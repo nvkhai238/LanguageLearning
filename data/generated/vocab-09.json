@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "exclusive",
+   "topic": "General",
+   "def": "Available only to a particular person or group of people.",
+   "vi": "dành riêng, độc quyền",
+   "example": "Club members enjoy exclusive access to the swimming pool after six.",
+   "exampleVi": "Sau sáu giờ, chỉ hội viên của câu lạc bộ mới được sử dụng hồ bơi."
+  },
+  {
+   "word": "membership",
+   "topic": "Society",
+   "def": "The state of belonging to a club, group or organization.",
+   "vi": "tư cách thành viên, tư cách hội viên",
+   "example": "My gym membership allows me to attend all fitness classes for free.",
+   "exampleVi": "Với tư cách hội viên phòng tập, tôi được tham gia miễn phí tất cả các lớp thể dục."
+  },
+  {
+   "word": "laboratory",
+   "topic": "Science",
+   "def": "A room or building with special equipment for scientific experiments and research.",
+   "vi": "phòng thí nghiệm",
+   "example": "The scientists tested water samples in a university laboratory.",
+   "exampleVi": "Các nhà khoa học đã kiểm tra các mẫu nước trong phòng thí nghiệm của một trường đại học."
+  },
+  {
+   "word": "precious",
+   "topic": "General",
+   "def": "Very valuable or important and worth taking care of.",
+   "vi": "quý giá, quý báu",
+   "example": "Clean water is a precious resource in many dry regions.",
+   "exampleVi": "Nước sạch là nguồn tài nguyên quý giá ở nhiều vùng khô hạn."
+  },
+  {
+   "word": "cotton",
+   "topic": "General",
+   "def": "A soft fabric made from the white fibres of a plant.",
+   "vi": "vải bông, vải cotton",
+   "example": "I prefer shirts made of cotton because they feel cool in summer.",
+   "exampleVi": "Tôi thích áo sơ mi làm bằng vải bông vì mặc rất mát vào mùa hè."
+  },
+  {
+   "word": "merchant",
+   "topic": "Business",
+   "def": "A person who buys and sells goods to make a profit.",
+   "vi": "thương gia, thương nhân",
+   "example": "The merchant buys coffee directly from farmers and sells it abroad.",
+   "exampleVi": "Thương nhân này mua cà phê trực tiếp từ nông dân rồi bán ra nước ngoài."
+  },
+  {
+   "word": "priest",
+   "topic": "Culture",
+   "def": "A person trained to lead religious ceremonies in a church or temple.",
+   "vi": "linh mục, thầy tế",
+   "example": "The priest led the wedding ceremony at our local Catholic church.",
+   "exampleVi": "Vị linh mục chủ trì lễ cưới tại nhà thờ Công giáo ở địa phương chúng tôi."
+  },
+  {
+   "word": "satisfied",
+   "topic": "Emotions",
+   "def": "Pleased because something meets your needs or expectations.",
+   "vi": "hài lòng, vừa ý",
+   "example": "Most customers were satisfied with the quality of the service.",
+   "exampleVi": "Hầu hết khách hàng đều hài lòng với chất lượng dịch vụ."
+  },
+  {
+   "word": "barely",
+   "topic": "General",
+   "def": "Only just or almost not at all.",
+   "vi": "hầu như không, chỉ vừa đủ",
+   "example": "The music was so loud that I could barely hear her.",
+   "exampleVi": "Nhạc lớn đến mức tôi hầu như không nghe được cô ấy nói gì."
+  },
+  {
+   "word": "bull",
+   "topic": "Animals",
+   "def": "An adult male animal of the cattle family.",
+   "vi": "bò đực",
+   "example": "The farmer keeps a large bull in a separate field.",
+   "exampleVi": "Người nông dân nuôi một con bò đực lớn trên một đồng cỏ riêng."
+  },
+  {
+   "word": "contain",
+   "topic": "General",
+   "def": "To have something inside or as part of something else.",
+   "vi": "chứa, bao gồm",
+   "example": "These drinks contain more sugar than most people realize.",
+   "exampleVi": "Những loại đồ uống này chứa nhiều đường hơn mức hầu hết mọi người nghĩ."
+  },
+  {
+   "word": "absolute",
+   "topic": "General",
+   "def": "Complete or total, without any limits or exceptions.",
+   "vi": "tuyệt đối, hoàn toàn",
+   "example": "The students worked in absolute silence during the final exam.",
+   "exampleVi": "Các học sinh làm bài trong im lặng tuyệt đối suốt kỳ thi cuối kỳ."
+  },
+  {
+   "word": "atmosphere",
+   "topic": "General",
+   "def": "The feeling or mood that people experience in a particular place.",
+   "vi": "bầu không khí, không khí",
+   "example": "Soft lighting and gentle music create a relaxing atmosphere in the café.",
+   "exampleVi": "Ánh đèn dịu nhẹ và tiếng nhạc du dương tạo nên bầu không khí thư giãn trong quán cà phê."
+  },
+  {
+   "word": "recall",
+   "topic": "Psychology",
+   "def": "To remember something that happened or that you learned in the past.",
+   "vi": "nhớ lại, hồi tưởng",
+   "example": "I can still recall my first day at primary school.",
+   "exampleVi": "Tôi vẫn nhớ ngày đầu tiên đi học tiểu học."
+  },
+  {
+   "word": "majority",
+   "topic": "General",
+   "def": "More than half of the people or things in a group.",
+   "vi": "đa số, phần lớn, phần đông",
+   "example": "The majority of students travel to school by bus.",
+   "exampleVi": "Đa số học sinh đến trường bằng xe buýt."
+  },
+  {
+   "word": "phoenix",
+   "topic": "Culture",
+   "def": "A magical bird in ancient stories that is born again from its own ashes.",
+   "vi": "chim phượng hoàng",
+   "example": "In the ancient story, the phoenix rises from its own ashes.",
+   "exampleVi": "Trong câu chuyện cổ, chim phượng hoàng tái sinh từ chính tro tàn của mình."
+  },
+  {
+   "word": "ward",
+   "topic": "Health",
+   "def": "A section of a hospital where patients with similar needs receive care.",
+   "vi": "khoa điều trị, khu bệnh phòng",
+   "example": "My sister works as a nurse in the children's ward.",
+   "exampleVi": "Chị tôi làm điều dưỡng tại khoa nhi."
+  },
+  {
+   "word": "drag",
+   "topic": "General",
+   "def": "To pull something along a surface, often with difficulty.",
+   "vi": "kéo, lôi",
+   "example": "We had to drag the heavy sofa across the room.",
+   "exampleVi": "Chúng tôi phải kéo chiếc ghế sofa nặng từ bên này sang bên kia phòng."
+  },
+  {
+   "word": "monthly",
+   "topic": "General",
+   "def": "Happening or done once every month.",
+   "vi": "hằng tháng, mỗi tháng một lần",
+   "example": "Our team holds a monthly meeting to discuss new projects.",
+   "exampleVi": "Nhóm chúng tôi tổ chức cuộc họp hằng tháng để thảo luận về các dự án mới."
+  },
+  {
+   "word": "define",
+   "topic": "Education",
+   "def": "To explain the exact meaning of a word or phrase.",
+   "vi": "định nghĩa, giải thích nghĩa",
+   "example": "The teacher asked us to define each word in our own words.",
+   "exampleVi": "Giáo viên yêu cầu chúng tôi giải thích nghĩa của từng từ bằng lời của mình."
+  },
+  {
+   "word": "boot",
+   "topic": "General",
+   "def": "A strong shoe that covers the foot and part of the leg.",
+   "vi": "ủng, giày cao cổ",
+   "example": "She wore rubber boots to keep her feet dry in the rain.",
+   "exampleVi": "Cô ấy đi ủng cao su để giữ cho chân khô ráo khi trời mưa."
+  },
+  {
+   "word": "lately",
+   "topic": "General",
+   "def": "During the recent past, especially the period leading up to now.",
+   "vi": "gần đây, dạo này",
+   "example": "I've been feeling tired lately because I haven't been sleeping well.",
+   "exampleVi": "Dạo này tôi thấy mệt vì ngủ không ngon giấc."
+  },
+  {
+   "word": "curious",
+   "topic": "Psychology",
+   "def": "Wanting to know or learn more about something.",
+   "vi": "tò mò, ham tìm hiểu",
+   "example": "Children are often curious about how things work.",
+   "exampleVi": "Trẻ em thường tò mò về cách mọi thứ hoạt động."
+  },
+  {
+   "word": "dramatic",
+   "topic": "General",
+   "def": "Very large or sudden and easy to notice.",
+   "vi": "đáng kể, mạnh mẽ, rõ rệt",
+   "example": "The city has seen a dramatic increase in housing costs.",
+   "exampleVi": "Chi phí nhà ở tại thành phố này đã tăng mạnh."
+  },
+  {
+   "word": "currency",
+   "topic": "Business",
+   "def": "The system of money used in a particular country or region.",
+   "vi": "tiền tệ, đồng tiền",
+   "example": "The local currency is accepted at every market in the city.",
+   "exampleVi": "Tất cả các chợ trong thành phố đều chấp nhận thanh toán bằng đồng nội tệ."
+  },
+  {
+   "word": "virtual",
+   "topic": "Technology",
+   "def": "Taking place online or through a computer instead of in person.",
+   "vi": "trực tuyến, ảo",
+   "example": "We held a virtual meeting with colleagues in three different countries.",
+   "exampleVi": "Chúng tôi đã tổ chức một cuộc họp trực tuyến với các đồng nghiệp ở ba quốc gia khác nhau."
+  },
+  {
+   "word": "clip",
+   "topic": "General",
+   "def": "A small object used to hold things together or keep something in place.",
+   "vi": "cái kẹp, cái ghim",
+   "example": "She used a metal clip to hold the papers together.",
+   "exampleVi": "Cô ấy dùng một chiếc kẹp kim loại để kẹp các tờ giấy lại với nhau."
+  },
+  {
+   "word": "naturally",
+   "topic": "General",
+   "def": "In a way that happens without human help or special effort.",
+   "vi": "một cách tự nhiên, tự nhiên",
+   "example": "These wild flowers grow naturally along the banks of the river.",
+   "exampleVi": "Những loài hoa dại này mọc tự nhiên dọc hai bên bờ sông."
+  },
+  {
+   "word": "robot",
+   "topic": "Technology",
+   "def": "A machine that can be programmed to carry out physical tasks automatically.",
+   "vi": "rô-bốt, người máy",
+   "example": "The factory uses robots to lift and move heavy boxes.",
+   "exampleVi": "Nhà máy sử dụng rô-bốt để nâng và di chuyển các thùng hàng nặng."
+  },
+  {
+   "word": "darkness",
+   "topic": "General",
+   "def": "The state of having little or no light.",
+   "vi": "bóng tối, màn đêm",
+   "example": "When the lights went out, the room was in complete darkness.",
+   "exampleVi": "Khi đèn tắt, căn phòng chìm trong bóng tối hoàn toàn."
+  },
+  {
+   "word": "accurate",
+   "topic": "General",
+   "def": "Correct and free from mistakes.",
+   "vi": "chính xác, đúng",
+   "example": "We need accurate information to make a sensible decision.",
+   "exampleVi": "Chúng ta cần thông tin chính xác để đưa ra quyết định hợp lý."
+  },
+  {
+   "word": "pump",
+   "topic": "Technology",
+   "def": "A device that moves liquid or gas from one place to another.",
+   "vi": "máy bơm, cái bơm",
+   "example": "Farmers use a water pump to bring water to their fields.",
+   "exampleVi": "Nông dân dùng máy bơm nước để đưa nước vào ruộng."
+  },
+  {
+   "word": "broad",
+   "topic": "General",
+   "def": "Covering a wide range of subjects, ideas or activities.",
+   "vi": "rộng, rộng lớn, bao quát",
+   "example": "The course covers a broad range of environmental issues.",
+   "exampleVi": "Khóa học đề cập đến nhiều vấn đề môi trường khác nhau."
+  },
+  {
+   "word": "household",
+   "topic": "Society",
+   "def": "All the people who live together in one home.",
+   "vi": "hộ gia đình, hộ",
+   "example": "Each household received a free recycling bin from the local council.",
+   "exampleVi": "Mỗi hộ gia đình được chính quyền địa phương cấp miễn phí một thùng đựng rác tái chế."
+  },
+  {
+   "word": "representative",
+   "topic": "Society",
+   "def": "A person who speaks or acts for another person, group or organization.",
+   "vi": "người đại diện, đại biểu",
+   "example": "Each class chose a representative to speak at the school meeting.",
+   "exampleVi": "Mỗi lớp chọn một người đại diện để phát biểu tại cuộc họp của trường."
+  },
+  {
+   "word": "plug",
+   "topic": "Technology",
+   "def": "A device at the end of a cable that connects to an electrical socket.",
+   "vi": "phích cắm điện, phích cắm",
+   "example": "I pulled the plug out of the socket before cleaning the fan.",
+   "exampleVi": "Tôi rút phích cắm ra khỏi ổ điện trước khi vệ sinh quạt."
+  },
+  {
+   "word": "origin",
+   "topic": "General",
+   "def": "The place, time or situation in which something first began or was made.",
+   "vi": "nguồn gốc, xuất xứ",
+   "example": "The label shows the country of origin of each product.",
+   "exampleVi": "Nhãn hàng ghi rõ quốc gia xuất xứ của từng sản phẩm."
+  },
+  {
+   "word": "struggle",
+   "topic": "General",
+   "def": "A difficult effort to achieve something or deal with a problem.",
+   "vi": "sự vật lộn, cuộc đấu tranh",
+   "example": "Paying the rent is a constant struggle for many families.",
+   "exampleVi": "Nhiều gia đình luôn phải chật vật xoay xở tiền thuê nhà."
+  },
+  {
+   "word": "technique",
+   "topic": "Education",
+   "def": "A particular way of doing something that requires skill or knowledge.",
+   "vi": "kỹ thuật, phương pháp",
+   "example": "Our teacher showed us a useful technique for remembering new vocabulary.",
+   "exampleVi": "Giáo viên đã chỉ cho chúng tôi một phương pháp hữu ích để ghi nhớ từ vựng mới."
+  },
+  {
+   "word": "grave",
+   "topic": "General",
+   "def": "A place in the ground where a dead person is buried.",
+   "vi": "ngôi mộ, phần mộ",
+   "example": "We visit our grandfather's grave every year and leave fresh flowers.",
+   "exampleVi": "Hằng năm, chúng tôi đến thăm mộ ông và đặt hoa tươi lên mộ."
+  },
+  {
+   "word": "routine",
+   "topic": "General",
+   "def": "A set of activities that you regularly do in the same order.",
+   "vi": "nếp sinh hoạt, thói quen, lịch sinh hoạt",
+   "example": "A short walk is part of my morning routine.",
+   "exampleVi": "Đi bộ một lát là một phần trong nếp sinh hoạt buổi sáng của tôi."
+  },
+  {
+   "word": "liquid",
+   "topic": "Science",
+   "def": "In a form that flows freely like water.",
+   "vi": "lỏng, ở thể lỏng",
+   "example": "Ice turns into liquid water when the temperature rises above freezing.",
+   "exampleVi": "Nước đá chuyển thành nước ở thể lỏng khi nhiệt độ tăng lên trên điểm đóng băng."
+  },
+  {
+   "word": "volunteer",
+   "topic": "Society",
+   "def": "To offer to do something by choice, often without being paid.",
+   "vi": "tình nguyện, tự nguyện, xung phong",
+   "example": "Several students volunteered to clean up the beach after the festival.",
+   "exampleVi": "Một số sinh viên đã tình nguyện dọn rác trên bãi biển sau lễ hội."
+  },
+  {
+   "word": "spiritual",
+   "topic": "Culture",
+   "def": "Relating to the soul, personal beliefs or a person's inner life.",
+   "vi": "thuộc về tâm linh, thuộc về tinh thần",
+   "example": "For many people, visiting the temple is a spiritual experience.",
+   "exampleVi": "Đối với nhiều người, đi chùa là một trải nghiệm tâm linh."
+  },
+  {
+   "word": "ridiculous",
+   "topic": "General",
+   "def": "Very silly or unreasonable and difficult to take seriously.",
+   "vi": "vô lý, lố bịch, ngớ ngẩn",
+   "example": "It's ridiculous to charge so much for a small bottle of water.",
+   "exampleVi": "Bán một chai nước nhỏ với giá cao như vậy thật vô lý."
+  },
+  {
+   "word": "boom",
+   "topic": "Business",
+   "def": "A period when a business or economy grows very quickly.",
+   "vi": "sự bùng nổ, thời kỳ tăng trưởng mạnh",
+   "example": "The tourism boom created thousands of jobs for local people.",
+   "exampleVi": "Sự bùng nổ du lịch đã tạo ra hàng nghìn việc làm cho người dân địa phương."
+  },
+  {
+   "word": "honestly",
+   "topic": "Communication",
+   "def": "In a way that tells the truth without hiding anything.",
+   "vi": "một cách trung thực, thành thật, thật lòng",
+   "example": "Please answer these questions honestly, even if you feel embarrassed.",
+   "exampleVi": "Hãy trả lời những câu hỏi này một cách trung thực, ngay cả khi bạn cảm thấy ngại."
+  },
+  {
+   "word": "workshop",
+   "topic": "Education",
+   "def": "A short course where people learn skills through practical activities and discussion.",
+   "vi": "buổi tập huấn, hội thảo thực hành",
+   "example": "I attended a workshop on writing effective job applications.",
+   "exampleVi": "Tôi đã tham dự một buổi tập huấn về cách viết đơn xin việc hiệu quả."
+  },
+  {
+   "word": "paradise",
+   "topic": "Travel",
+   "def": "A very enjoyable or beautiful place, especially for people with particular interests.",
+   "vi": "thiên đường, nơi lý tưởng",
+   "example": "With its clear waters and colourful fish, the island is a paradise for divers.",
+   "exampleVi": "Với làn nước trong vắt và những đàn cá đầy màu sắc, hòn đảo là thiên đường cho người mê lặn biển."
+  },
+  {
+   "word": "refuse",
+   "topic": "Environment",
+   "def": "Things or materials that people throw away because they no longer need them.",
+   "vi": "rác thải, rác",
+   "example": "The local council collects household refuse twice a week.",
+   "exampleVi": "Chính quyền địa phương thu gom rác thải sinh hoạt hai lần mỗi tuần."
+  },
+  {
+   "word": "celebrity",
+   "topic": "Culture",
+   "def": "A famous person who is widely known by the public.",
+   "vi": "người nổi tiếng, ngôi sao",
+   "example": "The young singer became a celebrity after winning a television competition.",
+   "exampleVi": "Ca sĩ trẻ ấy trở thành người nổi tiếng sau khi giành chiến thắng trong một cuộc thi trên truyền hình."
+  },
+  {
+   "word": "climate",
+   "topic": "Environment",
+   "def": "The usual weather conditions of a place over a long period.",
+   "vi": "khí hậu",
+   "example": "The region has a warm climate with mild winters.",
+   "exampleVi": "Vùng này có khí hậu ấm áp với mùa đông ôn hòa."
+  },
+  {
+   "word": "hopefully",
+   "topic": "General",
+   "def": "Used to express a wish for something to happen.",
+   "vi": "hy vọng là, mong rằng",
+   "example": "Hopefully, the weather will improve before our weekend camping trip.",
+   "exampleVi": "Hy vọng thời tiết sẽ tốt hơn trước chuyến cắm trại cuối tuần của chúng tôi."
+  },
+  {
+   "word": "formal",
+   "topic": "Communication",
+   "def": "Following accepted rules or customs for polite or official situations.",
+   "vi": "trang trọng, nghi thức",
+   "example": "You should use formal language when writing to a potential employer.",
+   "exampleVi": "Bạn nên dùng ngôn ngữ trang trọng khi viết thư cho nhà tuyển dụng tiềm năng."
+  },
+  {
+   "word": "gentleman",
+   "topic": "Society",
+   "def": "A polite word for a man, especially someone you do not know.",
+   "vi": "quý ông, ông",
+   "example": "An elderly gentleman asked me for directions to the station.",
+   "exampleVi": "Một ông lão hỏi tôi đường đến nhà ga."
+  },
+  {
+   "word": "dozen",
+   "topic": "General",
+   "def": "A group or quantity of twelve people or things.",
+   "vi": "một tá, mười hai",
+   "example": "I bought a dozen eggs to make cakes for the party.",
+   "exampleVi": "Tôi mua một tá trứng để làm bánh cho bữa tiệc."
+  },
+  {
+   "word": "inform",
+   "topic": "Communication",
+   "def": "To tell someone about something, especially in an official way.",
+   "vi": "thông báo, báo cho, cho biết",
+   "example": "The school will inform parents of any changes to the timetable.",
+   "exampleVi": "Nhà trường sẽ thông báo cho phụ huynh về mọi thay đổi trong thời khóa biểu."
+  },
+  {
+   "word": "frequency",
+   "topic": "General",
+   "def": "The number of times something happens during a particular period.",
+   "vi": "tần suất",
+   "example": "The company increased the frequency of buses during rush hour.",
+   "exampleVi": "Công ty đã tăng tần suất xe buýt vào giờ cao điểm."
+  },
+  {
+   "word": "fallen",
+   "topic": "General",
+   "def": "Having dropped from a higher position to the ground or another surface.",
+   "vi": "đã rụng, đã đổ, đã rơi xuống",
+   "example": "The children collected fallen leaves in the park after the storm.",
+   "exampleVi": "Bọn trẻ nhặt lá rụng trong công viên sau cơn bão."
+  },
+  {
+   "word": "twin",
+   "topic": "Society",
+   "def": "One of two children born to the same mother at the same birth.",
+   "vi": "người sinh đôi, anh chị em sinh đôi",
+   "example": "My twin and I were born just five minutes apart.",
+   "exampleVi": "Tôi và người anh em sinh đôi chào đời chỉ cách nhau năm phút."
+  },
+  {
+   "word": "chemistry",
+   "topic": "Science",
+   "def": "The science of what substances are made of and how they change or react.",
+   "vi": "hóa học, môn hóa học",
+   "example": "In chemistry class, we learned how acids react with metals.",
+   "exampleVi": "Trong giờ hóa học, chúng tôi đã học về cách axit phản ứng với kim loại."
+  },
+  {
+   "word": "deposit",
+   "topic": "Business",
+   "def": "Money paid in advance to reserve something or show that you intend to buy it.",
+   "vi": "tiền đặt cọc, tiền cọc",
+   "example": "We paid a small deposit to reserve a room at the hotel.",
+   "exampleVi": "Chúng tôi đã trả một khoản tiền đặt cọc nhỏ để giữ phòng khách sạn."
+  }
+ ]
+}

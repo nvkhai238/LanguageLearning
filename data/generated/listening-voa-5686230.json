@@ -1,0 +1,106 @@
+{
+ "level": "B2",
+ "topic": "Science",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "How could the new heart model help medical professionals in their training?",
+   "options": [
+    "By teaching them to identify heart diseases",
+    "By helping them practise surgical procedures",
+    "By showing them how to operate 3D printers",
+    "By helping them develop new heart medicines"
+   ],
+   "answer": [
+    "By helping them practise surgical procedures"
+   ],
+   "evidence": "The researchers say the model heart can be a useful tool to train medical professionals in operations related to human heart function.",
+   "explanation": "Mô hình có thể giúp nhân viên y tế thực hành các kỹ thuật phẫu thuật tim. Công nghệ in 3D được dùng để tạo ra mô hình, còn mục đích đào tạo là giúp họ thực hành phẫu thuật."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What could the team's printer already do before the latest project began?",
+   "options": [
+    "Produce complete hearts for patients",
+    "Create detailed images of human organs",
+    "Print a protein found in body tissues",
+    "Make artificial organs from hard plastic"
+   ],
+   "answer": [
+    "Print a protein found in body tissues"
+   ],
+   "evidence": "The team had already developed a 3D printer that could “bioprint” collagen.",
+   "explanation": "Nhóm nghiên cứu đã có máy in được collagen, một loại protein có trong các mô của cơ thể. Việc tạo ra một trái tim hoàn chỉnh để ghép cho bệnh nhân vẫn là mục tiêu trong tương lai."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What was the main weakness of earlier printed heart models?",
+   "options": [
+    "Their materials were too firm to feel realistic.",
+    "Their size was too small for surgical training.",
+    "Their surfaces were too soft to keep their shape.",
+    "Their design was too simple to show heart valves."
+   ],
+   "answer": [
+    "Their materials were too firm to feel realistic."
+   ],
+   "evidence": "But those models were made of harder substances – such as plastic or rubber – that were not effective in copying the soft tissue material found in the human heart.",
+   "explanation": "Các mô hình trước đây làm từ vật liệu khá cứng như nhựa hoặc cao su nên không mô phỏng tốt mô mềm của tim. Việc vật liệu quá mềm nên dễ mất hình dạng là khó khăn khi nhóm nghiên cứu thử quy trình in mới."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why did the researchers use gelatin during printing?",
+   "options": [
+    "To make the finished model feel firmer",
+    "To turn the liquid material into a powder",
+    "To help the printer work at a higher speed",
+    "To hold the soft parts in place as they formed"
+   ],
+   "answer": [
+    "To hold the soft parts in place as they formed"
+   ],
+   "evidence": "The method uses a gelatin substance to surround the structures during the printing so they do not collapse.",
+   "explanation": "Gelatin bao quanh và nâng đỡ các cấu trúc mềm để chúng không bị sụp xuống trong lúc in. Nhóm nghiên cứu dùng gelatin để giữ hình dạng trong quá trình in, chứ không phải để làm cho mô hình thành phẩm cứng hơn."
+  },
+  {
+   "type": "gap",
+   "prompt": "The natural material chosen for the new heart model comes from ____.",
+   "options": [],
+   "answer": [
+    "seaweed"
+   ],
+   "evidence": "The team’s new model heart is made from a material called alginate, a soft, natural substance made from seaweed.",
+   "explanation": "Vật liệu làm mô hình là alginate, một chất mềm có nguồn gốc từ rong biển. Câu hỏi yêu cầu điền nguồn gốc của vật liệu nên đáp án là “seaweed”."
+  },
+  {
+   "type": "gap",
+   "prompt": "Tests showed that the material could ____ enough to hold surgical stitches in place.",
+   "options": [],
+   "answer": [
+    "stretch"
+   ],
+   "evidence": "The team said the alginate was able to stretch to support the sutures.",
+   "explanation": "Kết quả thử nghiệm cho thấy alginate có thể co giãn đủ để giữ được các mũi khâu. “Surgical stitches” trong câu hỏi có cùng nghĩa với “sutures” trong bài nghe."
+  },
+  {
+   "type": "gap",
+   "prompt": "To design the life-size heart, the team used scans taken from a ____.",
+   "options": [],
+   "answer": [
+    "patient"
+   ],
+   "evidence": "They were able to use MRI images from a patient to model and print a full-size human heart.",
+   "explanation": "Nhóm nghiên cứu dùng hình ảnh chụp cộng hưởng từ của một bệnh nhân để thiết kế và in mô hình tim có kích thước thật. Từ cần điền là “patient”."
+  },
+  {
+   "type": "gap",
+   "prompt": "The researchers believe their technique could also produce models of livers and ____.",
+   "options": [],
+   "answer": [
+    "kidneys"
+   ],
+   "evidence": "The group says the same methods could be used to create other realistic organ models as well, such as livers or kidneys.",
+   "explanation": "Nhóm nghiên cứu cho rằng phương pháp này cũng có thể tạo ra mô hình các cơ quan khác như gan và thận. Sau “livers”, cơ quan được nhắc đến là “kidneys”."
+  }
+ ]
+}

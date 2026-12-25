@@ -1,0 +1,108 @@
+{
+ "level": "B2",
+ "topic": "Education",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What is the main purpose of OLLI in Washington, D.C.?",
+   "options": [
+    "To help older people return to work",
+    "To give retired people opportunities to study",
+    "To prepare university students for their careers",
+    "To train retired people to become teachers"
+   ],
+   "answer": [
+    "To give retired people opportunities to study"
+   ],
+   "evidence": "OLLI, which is on the grounds of American University (AU), offers classes especially for retirees.",
+   "explanation": "OLLI tổ chức các lớp học dành riêng cho người đã nghỉ hưu để họ có thể tiếp tục học tập. Dù một số học viên sau này trở thành giảng viên, mục đích của viện không phải là đào tạo giáo viên."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How does Tony Long describe most members when they were children?",
+   "options": [
+    "They preferred practical activities to studying.",
+    "They found their schoolwork unusually difficult.",
+    "They were particularly enthusiastic about school.",
+    "They wanted to leave school as early as possible."
+   ],
+   "answer": [
+    "They were particularly enthusiastic about school."
+   ],
+   "evidence": "I think the typical OLLI members … were the kids who were most excited about school",
+   "explanation": "Theo Long, phần lớn học viên có lẽ từng là những đứa trẻ rất hào hứng với việc đi học. Ý cho rằng họ muốn rời trường sớm trái với niềm say mê học tập mà ông mô tả."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why does Hansen think many people choose to stay in Washington after retirement?",
+   "options": [
+    "They find life in the city intellectually rewarding.",
+    "They want to continue working for the government.",
+    "They need to complete their university studies.",
+    "They hope to start new careers in politics."
+   ],
+   "answer": [
+    "They find life in the city intellectually rewarding."
+   ],
+   "evidence": "They really like it here because it's a stimulating environment here.",
+   "explanation": "Hansen cho rằng môi trường ở Washington khơi gợi sự tò mò và hứng thú tìm hiểu của người nghỉ hưu. Bà có nhắc đến nhiều người am hiểu chính trị, nhưng không nói rằng họ ở lại để bắt đầu sự nghiệp chính trị."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How did Hansen become a teacher at OLLI?",
+   "options": [
+    "She began teaching while working at a government agency.",
+    "She joined the institute after teaching law elsewhere.",
+    "She started teaching as soon as she retired.",
+    "She spent several years as a student there first."
+   ],
+   "answer": [
+    "She spent several years as a student there first."
+   ],
+   "evidence": "Hansen said she became very interested in the Supreme Court after retiring, and after taking classes at OLLI for a few years, decided to teach one.",
+   "explanation": "Hansen học tại OLLI vài năm rồi mới quyết định đứng lớp. Bà bắt đầu quan tâm đến Tòa án Tối cao sau khi nghỉ hưu, chứ không bắt đầu giảng dạy ngay lúc đó."
+  },
+  {
+   "type": "gap",
+   "prompt": "To get ready for her lessons, Hansen reads reports as well as ____.",
+   "options": [],
+   "answer": [
+    "books"
+   ],
+   "evidence": "She said she prepares for her classes, which are largely about recent Supreme Court cases, by reading many books and reports.",
+   "explanation": "Hansen chuẩn bị bài giảng bằng cách đọc nhiều sách và báo cáo. Đề đã nhắc đến báo cáo nên từ cần điền là “books”."
+  },
+  {
+   "type": "gap",
+   "prompt": "Mills can now explore constitutional law in greater depth because he has more ____ available.",
+   "options": [],
+   "answer": [
+    "time"
+   ],
+   "evidence": "I can dig deeper now that I have more time.",
+   "explanation": "Sau khi nghỉ hưu, Mills có nhiều thời gian hơn để tìm hiểu sâu về luật hiến pháp, một lĩnh vực ông đã quan tâm từ lâu."
+  },
+  {
+   "type": "gap",
+   "prompt": "Long believes that what each person knows can enrich the ____ in class.",
+   "options": [],
+   "answer": [
+    "discussion",
+    "discussions",
+    "classroom discussion"
+   ],
+   "evidence": "It's going to add to the classroom discussion.",
+   "explanation": "Long cho rằng kiến thức và kinh nghiệm của mỗi người đều góp phần làm cho cuộc thảo luận trên lớp phong phú hơn. Vì vậy, từ cần điền là “discussion”."
+  },
+  {
+   "type": "gap",
+   "prompt": "At OLLI, DeCarlo has taken classes on the Supreme Court, history and music, as well as ____.",
+   "options": [],
+   "answer": [
+    "movies"
+   ],
+   "evidence": "At OLLI, she has taken classes on music, movies and history.",
+   "explanation": "Ngoài lớp về Tòa án Tối cao, DeCarlo đã học các môn về âm nhạc, điện ảnh và lịch sử tại OLLI. Đề đã nêu lịch sử và âm nhạc nên môn còn thiếu là điện ảnh, tương ứng với “movies”."
+  }
+ ]
+}

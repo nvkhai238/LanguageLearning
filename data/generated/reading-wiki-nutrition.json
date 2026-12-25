@@ -1,0 +1,111 @@
+{
+ "level": "C1",
+ "title": "Neither Too Little nor Too Much: The Science of Nutrition",
+ "topic": "Health",
+ "paragraphs": [
+  "Nutrition, in the broadest sense, is the process by which an organism uses food and water to support its life. Every living thing needs carbon, energy and water, along with various other molecules; what differs is the means of getting them. Autotrophs produce their own nutrients from the carbon in inorganic substances such as carbon dioxide. Heterotrophs, animals among them, have to take theirs from other organisms. Mixotrophs, a group that includes carnivorous plants and some plankton, can do both. Fungi break down the material around them and absorb it through a network called the mycelium. Animals, too, differ among themselves. Many herbivores rely on fermentation by bacteria to make the cellulose in plants digestible, while obligate carnivores must eat meat to obtain certain vitamins or nutrients that their bodies cannot otherwise synthesise.",
+  "Nutrients must first be found, and finding them has a price. The search, known as foraging, may be random, or it may be systematic, with the organism going directly to a source of food. Taste and other forms of nutrient sensing enable it to detect what it needs and to regulate its intake. According to optimal foraging theory, such behaviour can be explained as a cost-benefit analysis, in which an animal must gain as many nutrients as possible while spending as little time and energy as it can. The model was created to analyse the habits of animals, but it can be extended to other organisms as well. Some foragers are specialists, adapted to a single source of food, whereas generalists can consume a variety. Humans have taken a different path, developing agriculture and cooking to replace foraging.",
+  "The scientific study of these matters is comparatively young. Analysis of food began during the chemical revolution of the late eighteenth century, and chemists of that century and the next experimented with different elements and food sources in order to develop theories of nutrition. The modern science dates from the 1910s, when individual micronutrients began to be identified. Thiamine was the first vitamin to be chemically identified, in 1926, and in 1932 vitamin C was recognised as a protection against scurvy. Hardship then left its mark on the field. During the Great Depression and the Second World War, fears of disease caused by food deficiencies led to the first recommended dietary allowances for humans. Its priorities remain largely human ones: people and agriculture receive heavy emphasis, while ecology is a secondary concern.",
+  "Nutrients can be classified in more than one way. One distinction concerns quantity. Macronutrients are the primary substances that an organism requires, and for animals the vital ones are carbohydrates, amino acids and fatty acids; micronutrients are needed only in trace amounts. Within the second group, those that are organic are called vitamins and those that are inorganic are called minerals. Another distinction concerns origin. A nutrient is described as essential if the body cannot synthesise it on its own, and as nonessential if it can. The second label should not be misread, for a balanced diet includes appropriate amounts of both kinds. Once absorbed by the cells, nutrients provide energy as well as the building blocks from which cellular structures are assembled.",
+  "What happens when supplies fall short? A deficiency may follow a sudden decrease in intake, but it may equally arise because the body is unable to absorb essential nutrients, and malnutrition can also result from other illnesses. The organism adapts by reducing the energy it consumes and expends, which prolongs the use of its stored nutrients, and it goes on drawing on its reserves until they are depleted. Harder to detect is the condition known as nutrient inadequacy. Here intake is above the level of deficiency yet below the level recommended, and the resulting symptoms may be hidden and difficult to identify. A person can therefore be undernourished in some respect without any obvious sign that something is wrong.",
+  "Abundance carries risks of its own. The lack of a single essential nutrient can cause bodily harm, but too much of one can be toxic. Over-nutrition of macronutrients is a major cause of obesity and increases the risk of diseases such as type 2 diabetes, stroke and some forms of cancer. The remedy is a balanced diet, yet what counts as balanced varies with age, weight, sex and physical activity, among other things. Daily Reference Values are an attempt to express the idea in figures. They are not recommendations; they combine various nutrient references to show professionals and policymakers the maximum and minimum intakes for the average person. Food labels draw on them too, as a reference for safe guidelines. Between too little and too much, in other words, there is a range rather than a single correct amount."
+ ],
+ "questions": [
+  {
+   "type": "heading",
+   "prompt": "Paragraph A",
+   "options": ["Weighing the costs of the search", "Why vitamin C is the most valuable vitamin", "The dangers of excess and the case for balance", "Many routes to the same necessities", "Bacteria that help animals to digest plants", "Shortages, both obvious and hidden", "A young science marked by hard times"],
+   "answer": ["Many routes to the same necessities"],
+   "evidence": "Every living thing needs carbon, energy and water, along with various other molecules; what differs is the means of getting them.",
+   "explanation": "Đoạn A cho thấy mọi sinh vật có nhu cầu cơ bản giống nhau nhưng mỗi nhóm đáp ứng một cách. Vi khuẩn giúp động vật ăn cỏ tiêu hóa thực vật chỉ là một ví dụ trong đoạn nên không thể làm tiêu đề."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph B",
+   "options": ["Weighing the costs of the search", "Why vitamin C is the most valuable vitamin", "The dangers of excess and the case for balance", "Many routes to the same necessities", "Bacteria that help animals to digest plants", "Shortages, both obvious and hidden", "A young science marked by hard times"],
+   "answer": ["Weighing the costs of the search"],
+   "evidence": "Nutrients must first be found, and finding them has a price.",
+   "explanation": "Đoạn B nói về việc tìm kiếm thức ăn và cái giá về thời gian, năng lượng của nó, với lý thuyết kiếm ăn tối ưu coi đây là phép tính chi phí và lợi ích."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph C",
+   "options": ["Weighing the costs of the search", "Why vitamin C is the most valuable vitamin", "The dangers of excess and the case for balance", "Many routes to the same necessities", "Bacteria that help animals to digest plants", "Shortages, both obvious and hidden", "A young science marked by hard times"],
+   "answer": ["A young science marked by hard times"],
+   "evidence": "The scientific study of these matters is comparatively young.",
+   "explanation": "Đoạn kể lịch sử còn khá ngắn của ngành dinh dưỡng và dấu ấn của Đại khủng hoảng cùng Thế chiến II. Vitamin C chỉ là một mốc trong đó, và bài không xếp hạng các vitamin."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph E",
+   "options": ["Weighing the costs of the search", "Why vitamin C is the most valuable vitamin", "The dangers of excess and the case for balance", "Many routes to the same necessities", "Bacteria that help animals to digest plants", "Shortages, both obvious and hidden", "A young science marked by hard times"],
+   "answer": ["Shortages, both obvious and hidden"],
+   "evidence": "Here intake is above the level of deficiency yet below the level recommended, and the resulting symptoms may be hidden and difficult to identify.",
+   "explanation": "Đoạn E bàn về hai kiểu thiếu dinh dưỡng: thiếu hụt thật sự và tình trạng chưa đủ mức khuyến nghị, vốn có triệu chứng khó nhận ra."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph F",
+   "options": ["Weighing the costs of the search", "Why vitamin C is the most valuable vitamin", "The dangers of excess and the case for balance", "Many routes to the same necessities", "Bacteria that help animals to digest plants", "Shortages, both obvious and hidden", "A young science marked by hard times"],
+   "answer": ["The dangers of excess and the case for balance"],
+   "evidence": "Abundance carries risks of its own.",
+   "explanation": "Đoạn cuối mở đầu bằng rủi ro của việc thừa chất, rồi chuyển sang chế độ ăn cân bằng và các giá trị tham chiếu dùng để xác định mức cân bằng đó."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Autotrophs appeared on Earth earlier than heterotrophs.",
+   "options": ["TRUE", "FALSE", "NOT GIVEN"],
+   "answer": ["NOT GIVEN"],
+   "evidence": "",
+   "explanation": "Bài chỉ phân biệt hai nhóm theo cách lấy chất dinh dưỡng, không nói nhóm nào xuất hiện trước trên Trái Đất."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Optimal foraging theory is relevant only to animals.",
+   "options": ["TRUE", "FALSE", "NOT GIVEN"],
+   "answer": ["FALSE"],
+   "evidence": "The model was created to analyse the habits of animals, but it can be extended to other organisms as well.",
+   "explanation": "Mô hình ban đầu được xây dựng cho động vật nhưng có thể mở rộng sang các sinh vật khác, nên \"only\" là sai."
+  },
+  {
+   "type": "tfng",
+   "prompt": "The chemical identification of thiamine came before the recognition that vitamin C guards against scurvy.",
+   "options": ["TRUE", "FALSE", "NOT GIVEN"],
+   "answer": ["TRUE"],
+   "evidence": "Thiamine was the first vitamin to be chemically identified, in 1926, and in 1932 vitamin C was recognised as a protection against scurvy.",
+   "explanation": "Thiamine được xác định năm 1926, còn tác dụng chống bệnh scorbut của vitamin C được công nhận năm 1932, tức là sáu năm sau."
+  },
+  {
+   "type": "tfng",
+   "prompt": "An organism short of nutrients cuts its use of energy to make its stores last longer.",
+   "options": ["TRUE", "FALSE", "NOT GIVEN"],
+   "answer": ["TRUE"],
+   "evidence": "The organism adapts by reducing the energy it consumes and expends, which prolongs the use of its stored nutrients",
+   "explanation": "Khi thiếu chất, sinh vật giảm năng lượng tiêu thụ và tiêu hao để kéo dài thời gian dùng chất dự trữ, đúng như nhận định."
+  },
+  {
+   "type": "gap",
+   "prompt": "Inorganic substances that are required in very small quantities are known as ____.",
+   "options": [],
+   "answer": ["minerals"],
+   "evidence": "Within the second group, those that are organic are called vitamins and those that are inorganic are called minerals.",
+   "explanation": "\"The second group\" là các vi chất, tức những chất chỉ cần với lượng rất nhỏ. Trong nhóm này, chất vô cơ gọi là khoáng chất, còn chất hữu cơ gọi là vitamin."
+  },
+  {
+   "type": "gap",
+   "prompt": "Consuming too many ____ is one of the main reasons for obesity.",
+   "options": [],
+   "answer": ["macronutrients"],
+   "evidence": "Over-nutrition of macronutrients is a major cause of obesity",
+   "explanation": "\"Over-nutrition\" nghĩa là nạp quá nhiều, còn \"a major cause\" tương ứng với \"one of the main reasons\". Thứ bị nạp thừa là các chất dinh dưỡng đa lượng."
+  },
+  {
+   "type": "gap",
+   "prompt": "Besides informing experts, Daily Reference Values underlie some of the advice printed on ____.",
+   "options": [],
+   "answer": ["food labels"],
+   "evidence": "Food labels draw on them too, as a reference for safe guidelines.",
+   "explanation": "\"Them\" chỉ Daily Reference Values. Ngoài giới chuyên môn và người làm chính sách, nhãn thực phẩm cũng lấy các giá trị này làm căn cứ."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "level": "B2",
+ "topic": "Technology",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What is the main purpose of NASA’s new robot?",
+   "options": [
+    "To look for evidence of life in places that are difficult to access",
+    "To find safer routes for astronauts to travel across icy surfaces",
+    "To study how living things survive in extremely cold conditions",
+    "To help traditional space vehicles move across difficult ground"
+   ],
+   "answer": [
+    "To look for evidence of life in places that are difficult to access"
+   ],
+   "evidence": "The American space agency NASA is testing a snake-like explorer designed to search for signs of life in hard-to-reach places.",
+   "explanation": "NASA muốn dùng robot để tìm dấu hiệu của sự sống ở những nơi khó tiếp cận. Robot có thể di chuyển theo những cách mà xe thám hiểm truyền thống không làm được, nhưng nhiệm vụ của nó không phải là giúp các xe đó di chuyển."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What will guide the engineers’ decisions about how to improve EELS?",
+   "options": [
+    "The results of earlier missions to Saturn",
+    "The performance of the present robot in tests",
+    "The number of places traditional rovers can reach",
+    "The experience of people controlling it from Earth"
+   ],
+   "answer": [
+    "The performance of the present robot in tests"
+   ],
+   "evidence": "Future development will be based on how the current model performs.",
+   "explanation": "Các kỹ sư sẽ dựa vào kết quả thử nghiệm phiên bản hiện tại để cải tiến robot. Việc so sánh với xe thám hiểm truyền thống chỉ cho thấy EELS có khả năng di chuyển linh hoạt hơn."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Where did NASA originally hope to use the snake-like robot to look for life?",
+   "options": [
+    "In an ocean on Saturn itself",
+    "On the frozen surface of Saturn itself",
+    "In an ocean on one of Saturn’s moons",
+    "On the outer layer of ice covering one of Saturn’s moons"
+   ],
+   "answer": [
+    "In an ocean on one of Saturn’s moons"
+   ],
+   "evidence": "The team said the idea for the snake-like robot came from NASA’s desire to search for signs of life in an ocean on Saturn’s moon Enceladus.",
+   "explanation": "Ý tưởng chế tạo robot bắt nguồn từ mong muốn tìm dấu hiệu sự sống trong một đại dương trên Enceladus, một vệ tinh của Sao Thổ. Lớp băng trên bề mặt vệ tinh này nằm phía trên đại dương mà NASA muốn khám phá."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What did the team learn from testing the two materials used for the robot’s turning parts?",
+   "options": [
+    "Plastic worked better on ordinary surfaces, while metal worked well in ice.",
+    "Metal worked better on ordinary surfaces, while plastic worked well in ice.",
+    "Plastic worked better than metal in every environment they tested.",
+    "Metal worked better than plastic in every environment they tested."
+   ],
+   "answer": [
+    "Plastic worked better on ordinary surfaces, while metal worked well in ice."
+   ],
+   "evidence": "The plastic screws have performed better on general surfaces, while the metal ones have been good in ice, the team said.",
+   "explanation": "Các bộ phận bằng nhựa hoạt động tốt hơn trên các bề mặt thông thường, còn loại bằng kim loại hoạt động tốt trong băng. Phương án cho rằng kim loại phù hợp hơn với bề mặt thông thường đã đảo ngược kết quả thử nghiệm."
+  },
+  {
+   "type": "gap",
+   "prompt": "According to the lead investigator, engineers have plenty of guidance on designing a vehicle with ____ wheels.",
+   "options": [],
+   "answer": [
+    "four",
+    "4"
+   ],
+   "evidence": "Ono noted that a lot of information exists about how to design a four-wheeled vehicle.",
+   "explanation": "Ono cho biết đã có nhiều tài liệu hướng dẫn thiết kế xe bốn bánh. Vì sau chỗ trống đã có từ “wheels”, chỉ cần điền số bốn."
+  },
+  {
+   "type": "gap",
+   "prompt": "EELS needs to make decisions independently because of ____ in communication between Earth and distant parts of space.",
+   "options": [],
+   "answer": [
+    "delays"
+   ],
+   "evidence": "The developers said EELS is designed to operate on its own because of the communications delays that exist between Earth and deep space.",
+   "explanation": "Việc liên lạc giữa Trái Đất và những vùng xa trong không gian có độ trễ. Vì vậy, robot cần tự đưa ra quyết định thay vì chờ con người điều khiển."
+  },
+  {
+   "type": "gap",
+   "prompt": "In the comparison with a self-driving car, the robot must find its own route because there are no ____ to drive on.",
+   "options": [],
+   "answer": [
+    "roads"
+   ],
+   "evidence": "Imagine a car driving autonomously, but there are no stop signs, no traffic signals, not even any roads.",
+   "explanation": "Thakker ví robot với một chiếc xe tự lái ở nơi thậm chí không có đường. Vì vậy, robot phải tự xác định lối đi."
+  },
+  {
+   "type": "gap",
+   "prompt": "The team plans to fit the finished robot with ____ devices that work like small motors.",
+   "options": [],
+   "answer": [
+    "48",
+    "forty-eight",
+    "forty eight"
+   ],
+   "evidence": "The team said, in its final form, the robot will contain 48 actuators.",
+   "explanation": "Theo nhóm phát triển, phiên bản hoàn chỉnh sẽ có 48 bộ truyền động. Người kể giải thích rằng các bộ phận này hoạt động như những động cơ nhỏ."
+  }
+ ]
+}

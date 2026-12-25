@@ -1,0 +1,115 @@
+{
+ "level": "B1",
+ "topic": "Animals",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "Why does the speaker suggest keeping a betta fish as a winter hobby?",
+   "options": [
+    "It gives people something enjoyable to do indoors.",
+    "It encourages people to spend more time outdoors.",
+    "It allows people to earn money during winter.",
+    "It requires no learning or preparation at all."
+   ],
+   "answer": [
+    "It gives people something enjoyable to do indoors."
+   ],
+   "evidence": "Keeping a betta fish can be a fun hobby that does not involve going outside.",
+   "explanation": "Nuôi cá betta là một thú vui mà mọi người có thể thực hiện trong nhà vào mùa đông. Tuy không đòi hỏi nhiều kỹ năng, người nuôi vẫn phải sẵn sàng học hỏi."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What is one advantage of choosing a bigger tank?",
+   "options": [
+    "The fish can survive without a filter.",
+    "The fish will develop more colorful fins.",
+    "The owner can change the water less frequently.",
+    "The owner can keep several males together safely."
+   ],
+   "answer": [
+    "The owner can change the water less frequently."
+   ],
+   "evidence": "Larger tanks are better because the water needs to be changed less often and provides a healthier environment for the fish.",
+   "explanation": "Bể lớn giúp người nuôi giảm tần suất thay nước và tạo môi trường sống tốt hơn cho cá. Dù bể lớn, người nuôi vẫn nên dùng bộ lọc để cá khỏe mạnh."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How should owners prepare the material that covers the bottom of the tank?",
+   "options": [
+    "Wash it with soap and leave it to dry.",
+    "Rinse it under a tap until the water looks clear.",
+    "Boil it in water before putting it in the tank.",
+    "Put it straight into the tank without washing it."
+   ],
+   "answer": [
+    "Rinse it under a tap until the water looks clear."
+   ],
+   "evidence": "Clean the rocks or sand with running water without soap until it runs clear before adding them to the tank.",
+   "explanation": "Người nuôi cần rửa sỏi hoặc cát dưới vòi nước cho đến khi nước chảy ra trong. Phương án dùng xà phòng sai vì người nói dặn rõ là không được dùng xà phòng."
+  },
+  {
+   "type": "mcq",
+   "prompt": "When might an electric light be particularly useful for a fish tank?",
+   "options": [
+    "When the owner wants to raise the water temperature.",
+    "When the owner wants to remove harmful chemicals.",
+    "When the owner wants to replace the water filter.",
+    "When the owner wants to grow living plants."
+   ],
+   "answer": [
+    "When the owner wants to grow living plants."
+   ],
+   "evidence": "But an electric light might be helpful if you wish to grow plants in the tank.",
+   "explanation": "Đèn điện có thể giúp cây thủy sinh phát triển trong bể. Để tăng nhiệt độ nước, người nói khuyên dùng máy sưởi."
+  },
+  {
+   "type": "gap",
+   "prompt": "The professor advises owners who use tap water to check it for ____.",
+   "options": [],
+   "answer": [
+    "heavy metals"
+   ],
+   "evidence": "If tap water is used in the tank, it is recommended to use a dechlorinating product and test for heavy metals.",
+   "explanation": "Giáo sư khuyên người nuôi dùng sản phẩm khử clo và kiểm tra xem nước máy có chứa kim loại nặng hay không."
+  },
+  {
+   "type": "gap",
+   "prompt": "To match a betta’s natural diet, its food should include either meat or ____.",
+   "options": [],
+   "answer": [
+    "insects"
+   ],
+   "evidence": "Whatever food you choose, make sure it contains meat or insects because that is what bettas eat in the wild.",
+   "explanation": "Trong tự nhiên, cá betta ăn thịt hoặc côn trùng nên thức ăn cho cá nuôi cũng cần có một trong hai thành phần này."
+  },
+  {
+   "type": "gap",
+   "prompt": "At each water change, owners should replace ____ of the water in the tank.",
+   "options": [],
+   "answer": [
+    "one fourth",
+    "one-fourth",
+    "1/4",
+    "¼",
+    "25%",
+    "a quarter",
+    "one quarter",
+    "a fourth",
+    "25 percent"
+   ],
+   "evidence": "It is suggested to change one fourth of your tank's water once every week or two.",
+   "explanation": "Mỗi lần thay nước, người nuôi nên thay một phần tư lượng nước trong bể, tương đương 25%."
+  },
+  {
+   "type": "gap",
+   "prompt": "Male bettas often need a tank of their own because they are ____.",
+   "options": [],
+   "answer": [
+    "aggressive",
+    "aggressive fish"
+   ],
+   "evidence": "Male betta fish are kept alone because they are aggressive fish.",
+   "explanation": "Cá betta đực có tính hung dữ và thường tấn công những con cá khác nên người nuôi thường phải nuôi riêng chúng."
+  }
+ ]
+}

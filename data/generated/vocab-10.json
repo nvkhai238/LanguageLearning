@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "retail",
+   "topic": "Business",
+   "def": "The business of selling goods directly to people for their personal use.",
+   "vi": "ngành bán lẻ, hoạt động bán lẻ",
+   "example": "She worked in retail for five years before opening her own shop.",
+   "exampleVi": "Cô ấy làm trong ngành bán lẻ năm năm trước khi mở cửa hàng riêng."
+  },
+  {
+   "word": "severe",
+   "topic": "General",
+   "def": "Very serious, unpleasant, or painful.",
+   "vi": "nghiêm trọng, dữ dội",
+   "example": "The severe storm damaged hundreds of homes along the coast.",
+   "exampleVi": "Cơn bão dữ dội đã làm hư hại hàng trăm ngôi nhà dọc bờ biển."
+  },
+  {
+   "word": "logic",
+   "topic": "Psychology",
+   "def": "A way of thinking that uses clear reasoning to reach a sensible conclusion.",
+   "vi": "lô-gic, lý lẽ, cách suy luận",
+   "example": "I couldn't understand the logic behind his decision to sell the house.",
+   "exampleVi": "Tôi không hiểu được lý lẽ đằng sau quyết định bán nhà của anh ấy."
+  },
+  {
+   "word": "sponsor",
+   "topic": "Business",
+   "def": "A person or organization that pays for an event, often in return for advertising.",
+   "vi": "nhà tài trợ",
+   "example": "A local bank became the main sponsor of the music festival.",
+   "exampleVi": "Một ngân hàng địa phương đã trở thành nhà tài trợ chính cho lễ hội âm nhạc."
+  },
+  {
+   "word": "wrap",
+   "topic": "General",
+   "def": "Paper or thin material used to cover or protect something.",
+   "vi": "giấy gói, màng bọc",
+   "example": "Cover the bowl with plastic wrap before putting it in the fridge.",
+   "exampleVi": "Hãy dùng màng bọc thực phẩm bọc kín miệng bát trước khi cho vào tủ lạnh."
+  },
+  {
+   "word": "scan",
+   "topic": "Health",
+   "def": "A medical examination that uses a machine to produce pictures of the inside of the body.",
+   "vi": "việc chụp chiếu, hình chụp (y khoa)",
+   "example": "The doctor ordered a brain scan to find the cause of her headaches.",
+   "exampleVi": "Bác sĩ chỉ định chụp não để tìm nguyên nhân khiến cô ấy đau đầu."
+  },
+  {
+   "word": "proceed",
+   "topic": "General",
+   "def": "To continue doing something or move forward to the next stage.",
+   "vi": "tiếp tục, tiến hành",
+   "example": "Once everyone has signed the form, we can proceed with the project.",
+   "exampleVi": "Sau khi mọi người ký vào biểu mẫu, chúng ta có thể tiếp tục triển khai dự án."
+  },
+  {
+   "word": "prescription",
+   "topic": "Health",
+   "def": "A written order from a doctor for a particular medicine or treatment.",
+   "vi": "đơn thuốc, toa thuốc",
+   "example": "You need a prescription to buy this medicine at the pharmacy.",
+   "exampleVi": "Bạn cần có đơn thuốc để mua loại thuốc này tại nhà thuốc."
+  },
+  {
+   "word": "assignment",
+   "topic": "Education",
+   "def": "A piece of work that a teacher asks students to complete.",
+   "vi": "bài tập, bài tập được giao",
+   "example": "Our first assignment was to write a short report on air pollution.",
+   "exampleVi": "Bài tập đầu tiên của chúng tôi là viết một báo cáo ngắn về ô nhiễm không khí."
+  },
+  {
+   "word": "penny",
+   "topic": "General",
+   "def": "A British coin worth one hundredth of a pound.",
+   "vi": "đồng xu, xu (tiền Anh)",
+   "example": "When my grandfather was young, a sweet cost only a penny.",
+   "exampleVi": "Hồi ông tôi còn trẻ, một viên kẹo chỉ có giá một xu."
+  },
+  {
+   "word": "survival",
+   "topic": "General",
+   "def": "The state of continuing to live or exist, especially in difficult conditions.",
+   "vi": "sự sống còn, sự sinh tồn",
+   "example": "Access to clean water is essential for human survival.",
+   "exampleVi": "Việc có nước sạch để sử dụng rất cần thiết cho sự sống còn của con người."
+  },
+  {
+   "word": "fitness",
+   "topic": "Health",
+   "def": "The condition of being physically healthy and strong enough to exercise.",
+   "vi": "thể lực, sức khỏe thể chất",
+   "example": "Regular swimming has greatly improved my fitness over the past year.",
+   "exampleVi": "Việc bơi lội thường xuyên đã giúp thể lực của tôi cải thiện đáng kể trong năm qua."
+  },
+  {
+   "word": "courage",
+   "topic": "Emotions",
+   "def": "The ability to do something difficult or frightening despite feeling afraid.",
+   "vi": "lòng can đảm, sự dũng cảm",
+   "example": "It took great courage to speak in front of such a large audience.",
+   "exampleVi": "Phải rất can đảm mới dám phát biểu trước đông đảo khán giả như vậy."
+  },
+  {
+   "word": "occur",
+   "topic": "General",
+   "def": "To happen or take place.",
+   "vi": "xảy ra, diễn ra",
+   "example": "Most accidents on this road occur during the evening rush hour.",
+   "exampleVi": "Hầu hết các vụ tai nạn trên con đường này xảy ra vào giờ cao điểm buổi chiều."
+  },
+  {
+   "word": "moral",
+   "topic": "Culture",
+   "def": "A lesson about right and wrong that you learn from a story or experience.",
+   "vi": "bài học đạo đức, bài học rút ra",
+   "example": "The moral of the story is that honesty matters more than money.",
+   "exampleVi": "Bài học rút ra từ câu chuyện là lòng trung thực quan trọng hơn tiền bạc."
+  },
+  {
+   "word": "anger",
+   "topic": "Emotions",
+   "def": "A strong feeling of being upset because something seems unfair, wrong, or hurtful.",
+   "vi": "sự tức giận, cơn giận",
+   "example": "She struggled to control her anger when she heard the unfair accusations.",
+   "exampleVi": "Cô ấy cố gắng kiềm chế cơn giận khi nghe những lời buộc tội bất công."
+  },
+  {
+   "word": "democracy",
+   "topic": "Society",
+   "def": "A system of government in which people choose their leaders or vote directly on decisions.",
+   "vi": "chế độ dân chủ, nền dân chủ",
+   "example": "Free and fair elections are an important part of democracy.",
+   "exampleVi": "Bầu cử tự do và công bằng là một phần quan trọng của nền dân chủ."
+  },
+  {
+   "word": "impressive",
+   "topic": "General",
+   "def": "Making you admire someone or something because of their quality, size, or achievements.",
+   "vi": "ấn tượng, đáng khâm phục",
+   "example": "Her ability to speak five languages fluently is really impressive.",
+   "exampleVi": "Khả năng nói thành thạo năm thứ tiếng của cô ấy thực sự rất ấn tượng."
+  },
+  {
+   "word": "formula",
+   "topic": "Science",
+   "def": "A mathematical rule written using numbers, letters, and symbols.",
+   "vi": "công thức",
+   "example": "We used a simple formula to calculate the area of a circle.",
+   "exampleVi": "Chúng tôi dùng một công thức đơn giản để tính diện tích hình tròn."
+  },
+  {
+   "word": "tend",
+   "topic": "General",
+   "def": "To usually do something or be likely to behave in a particular way.",
+   "vi": "có xu hướng, thường hay",
+   "example": "People tend to spend more time indoors during the winter.",
+   "exampleVi": "Mọi người có xu hướng ở trong nhà nhiều hơn vào mùa đông."
+  },
+  {
+   "word": "extraordinary",
+   "topic": "General",
+   "def": "Very unusual or much better than what you would normally expect.",
+   "vi": "phi thường, khác thường, đặc biệt",
+   "example": "He has an extraordinary memory and can remember every book he has read.",
+   "exampleVi": "Anh ấy có trí nhớ phi thường và có thể nhớ mọi cuốn sách mình từng đọc."
+  },
+  {
+   "word": "baker",
+   "topic": "Work",
+   "def": "Someone whose job is to make bread, cakes, and similar foods.",
+   "vi": "thợ làm bánh",
+   "example": "The baker starts work before sunrise to prepare fresh bread for breakfast.",
+   "exampleVi": "Người thợ làm bánh bắt đầu làm việc trước khi mặt trời mọc để chuẩn bị bánh mì mới ra lò cho bữa sáng."
+  },
+  {
+   "word": "tournament",
+   "topic": "General",
+   "def": "A competition involving several games or matches to decide the final winner.",
+   "vi": "giải đấu",
+   "example": "Sixteen teams competed in the school football tournament last weekend.",
+   "exampleVi": "Mười sáu đội đã tranh tài trong giải bóng đá của trường vào cuối tuần trước."
+  },
+  {
+   "word": "rubber",
+   "topic": "General",
+   "def": "A strong, flexible material made from tree sap or produced artificially.",
+   "vi": "cao su",
+   "example": "The soles of these shoes are made of thick rubber.",
+   "exampleVi": "Đế của đôi giày này được làm bằng cao su dày."
+  },
+  {
+   "word": "outdoor",
+   "topic": "General",
+   "def": "Taking place outside or designed for use outside buildings.",
+   "vi": "ngoài trời",
+   "example": "Heavy rain forced us to cancel all outdoor activities.",
+   "exampleVi": "Mưa lớn buộc chúng tôi phải hủy mọi hoạt động ngoài trời."
+  },
+  {
+   "word": "improvement",
+   "topic": "General",
+   "def": "A change that makes something better than it was before.",
+   "vi": "sự cải thiện, sự tiến bộ",
+   "example": "My teacher noticed a clear improvement in my writing this term.",
+   "exampleVi": "Giáo viên nhận thấy kỹ năng viết của tôi tiến bộ rõ rệt trong học kỳ này."
+  },
+  {
+   "word": "occasion",
+   "topic": "General",
+   "def": "A particular time when something happens.",
+   "vi": "dịp, lần",
+   "example": "On one occasion, we waited nearly two hours for a bus.",
+   "exampleVi": "Có lần chúng tôi phải đợi xe buýt gần hai tiếng."
+  },
+  {
+   "word": "nonsense",
+   "topic": "Communication",
+   "def": "Ideas or statements that are silly, unreasonable, or have no clear meaning.",
+   "vi": "điều vô lý, lời nói nhảm, chuyện nhảm nhí",
+   "example": "The claim that nobody wants to work anymore is complete nonsense.",
+   "exampleVi": "Ý kiến cho rằng chẳng còn ai muốn làm việc nữa thật là vô lý."
+  },
+  {
+   "word": "merely",
+   "topic": "General",
+   "def": "Used to emphasize that something is only what you describe and nothing more.",
+   "vi": "chỉ, đơn thuần là",
+   "example": "I wasn't complaining about the food, merely asking what was in it.",
+   "exampleVi": "Tôi đâu có phàn nàn về món ăn, tôi chỉ hỏi món đó có những thành phần gì thôi."
+  },
+  {
+   "word": "defend",
+   "topic": "General",
+   "def": "To protect someone or something from harm or attack.",
+   "vi": "bảo vệ, che chở",
+   "example": "Some birds defend their nests by attacking animals that come too close.",
+   "exampleVi": "Một số loài chim bảo vệ tổ bằng cách tấn công những con vật đến quá gần."
+  },
+  {
+   "word": "specialist",
+   "topic": "Work",
+   "def": "Someone with a lot of knowledge or skill in one particular subject or activity.",
+   "vi": "chuyên gia, nhà chuyên môn",
+   "example": "The company hired a specialist in online advertising to increase sales.",
+   "exampleVi": "Công ty đã thuê một chuyên gia quảng cáo trực tuyến để tăng doanh số."
+  },
+  {
+   "word": "destruction",
+   "topic": "Environment",
+   "def": "The act of damaging something so badly that it no longer exists or works.",
+   "vi": "sự phá hủy, sự tàn phá",
+   "example": "The destruction of forests threatens the survival of many animal species.",
+   "exampleVi": "Việc phá rừng đe dọa sự sống còn của nhiều loài động vật."
+  },
+  {
+   "word": "abstract",
+   "topic": "Education",
+   "def": "Relating to ideas or qualities rather than physical things you can see or touch.",
+   "vi": "trừu tượng",
+   "example": "Young children may find abstract ideas like justice difficult to understand.",
+   "exampleVi": "Trẻ nhỏ có thể thấy khó hiểu những khái niệm trừu tượng như công lý."
+  },
+  {
+   "word": "narrow",
+   "topic": "General",
+   "def": "Having very little space between the two sides.",
+   "vi": "hẹp, chật hẹp",
+   "example": "The street was too narrow for two cars to pass each other.",
+   "exampleVi": "Con phố quá hẹp nên hai ô tô không thể đi tránh nhau."
+  },
+  {
+   "word": "powder",
+   "topic": "General",
+   "def": "A dry substance made up of many very small particles.",
+   "vi": "bột",
+   "example": "Grind the dried mushrooms into a fine powder before adding them to the soup.",
+   "exampleVi": "Hãy nghiền nấm khô thành bột mịn trước khi cho vào súp."
+  },
+  {
+   "word": "qualified",
+   "topic": "Work",
+   "def": "Having the training, skills, or experience needed for a particular job.",
+   "vi": "đủ trình độ, đủ chuyên môn, đủ tiêu chuẩn",
+   "example": "Only qualified electricians should repair the wiring in this building.",
+   "exampleVi": "Chỉ thợ điện có đủ chuyên môn mới nên sửa hệ thống dây điện trong tòa nhà này."
+  },
+  {
+   "word": "wound",
+   "topic": "Health",
+   "def": "An injury in which the skin is cut or broken.",
+   "vi": "vết thương",
+   "example": "The nurse cleaned the wound on his leg and applied a bandage.",
+   "exampleVi": "Y tá làm sạch vết thương ở chân anh ấy rồi băng lại."
+  },
+  {
+   "word": "bold",
+   "topic": "General",
+   "def": "Willing to take risks or do things that require courage.",
+   "vi": "táo bạo, mạnh dạn, dũng cảm",
+   "example": "Leaving a secure job to start her own business was a bold decision.",
+   "exampleVi": "Nghỉ một công việc ổn định để tự kinh doanh là một quyết định táo bạo của cô ấy."
+  },
+  {
+   "word": "scary",
+   "topic": "Emotions",
+   "def": "Making you feel afraid or nervous.",
+   "vi": "đáng sợ, gây sợ hãi",
+   "example": "Walking home alone through the dark park was a scary experience.",
+   "exampleVi": "Đi bộ về nhà một mình qua công viên tối om là một trải nghiệm đáng sợ."
+  },
+  {
+   "word": "bishop",
+   "topic": "Culture",
+   "def": "A senior Christian leader responsible for churches in a particular area.",
+   "vi": "giám mục",
+   "example": "The bishop visited several churches in the region during Easter.",
+   "exampleVi": "Vị giám mục đã đến thăm một số nhà thờ trong vùng vào dịp lễ Phục sinh."
+  },
+  {
+   "word": "comparison",
+   "topic": "General",
+   "def": "An examination of two or more things to find their similarities and differences.",
+   "vi": "sự so sánh, sự đối chiếu",
+   "example": "A comparison of the two phones showed clear differences in battery life.",
+   "exampleVi": "Việc so sánh hai chiếc điện thoại cho thấy sự khác biệt rõ rệt về thời lượng pin."
+  },
+  {
+   "word": "ceremony",
+   "topic": "Culture",
+   "def": "A formal event held to celebrate or mark an important occasion.",
+   "vi": "buổi lễ, nghi lễ",
+   "example": "My parents attended my graduation ceremony at the university last Friday.",
+   "exampleVi": "Bố mẹ tôi đã đến dự lễ tốt nghiệp của tôi tại trường đại học vào thứ Sáu tuần trước."
+  },
+  {
+   "word": "delete",
+   "topic": "Technology",
+   "def": "To remove text, files, or other information from a computer or device.",
+   "vi": "xóa, xóa bỏ",
+   "example": "I accidentally deleted all the photos from my phone yesterday.",
+   "exampleVi": "Hôm qua tôi vô tình xóa hết ảnh trong điện thoại."
+  },
+  {
+   "word": "oral",
+   "topic": "Education",
+   "def": "An exam in which you answer questions by speaking instead of writing.",
+   "vi": "bài thi vấn đáp, bài thi nói",
+   "example": "For my French oral, I had to describe my hometown.",
+   "exampleVi": "Trong bài thi nói tiếng Pháp, tôi phải miêu tả quê hương mình."
+  },
+  {
+   "word": "agenda",
+   "topic": "Work",
+   "def": "A list of subjects that people plan to discuss at a meeting.",
+   "vi": "chương trình họp, chương trình nghị sự",
+   "example": "The first item on today's agenda is the budget for next year.",
+   "exampleVi": "Nội dung đầu tiên trong chương trình họp hôm nay là ngân sách cho năm tới."
+  },
+  {
+   "word": "layer",
+   "topic": "General",
+   "def": "An amount of material that covers a surface or lies between other materials.",
+   "vi": "lớp",
+   "example": "A thin layer of ice covered the lake this morning.",
+   "exampleVi": "Sáng nay, một lớp băng mỏng bao phủ mặt hồ."
+  },
+  {
+   "word": "pound",
+   "topic": "General",
+   "def": "A unit of weight equal to about 454 grams.",
+   "vi": "pao, cân Anh",
+   "example": "This recipe calls for one pound of potatoes and two large onions.",
+   "exampleVi": "Công thức này cần một pao khoai tây và hai củ hành tây lớn."
+  },
+  {
+   "word": "reward",
+   "topic": "General",
+   "def": "Something valuable given to someone for doing something good or helpful.",
+   "vi": "phần thưởng, tiền thưởng",
+   "example": "The family offered a reward for anyone who found their missing dog.",
+   "exampleVi": "Gia đình đó treo thưởng cho bất kỳ ai tìm được chú chó bị lạc của họ."
+  },
+  {
+   "word": "liver",
+   "topic": "Health",
+   "def": "A large organ that processes nutrients and removes harmful substances from the blood.",
+   "vi": "gan, lá gan",
+   "example": "The liver helps the body process nutrients from the food we eat.",
+   "exampleVi": "Gan giúp cơ thể chuyển hóa các chất dinh dưỡng từ thức ăn chúng ta ăn vào."
+  },
+  {
+   "word": "oxygen",
+   "topic": "Science",
+   "def": "A gas in the air that humans and most animals need to breathe.",
+   "vi": "khí ôxy, dưỡng khí",
+   "example": "Fish use their gills to take oxygen from the water.",
+   "exampleVi": "Cá dùng mang để lấy ôxy từ nước."
+  },
+  {
+   "word": "dirt",
+   "topic": "General",
+   "def": "Dust, mud, or other unwanted material that makes something dirty.",
+   "vi": "bụi bẩn, đất bẩn, vết bẩn",
+   "example": "She wiped the dirt off her shoes before entering the house.",
+   "exampleVi": "Cô ấy lau sạch đất bẩn trên giày trước khi vào nhà."
+  },
+  {
+   "word": "broadcast",
+   "topic": "Communication",
+   "def": "A programme sent out on radio or television for the public.",
+   "vi": "chương trình phát sóng, chương trình phát thanh hoặc truyền hình",
+   "example": "Millions of people watched the live broadcast of the opening ceremony.",
+   "exampleVi": "Hàng triệu người đã xem chương trình truyền hình trực tiếp lễ khai mạc."
+  },
+  {
+   "word": "organic",
+   "topic": "Environment",
+   "def": "Grown or produced without most artificial chemicals used in farming.",
+   "vi": "hữu cơ",
+   "example": "The farm grows organic vegetables without using artificial fertilizers.",
+   "exampleVi": "Trang trại trồng rau hữu cơ mà không sử dụng phân bón hóa học."
+  },
+  {
+   "word": "lecture",
+   "topic": "Education",
+   "def": "A talk given to a group of people to teach them about a subject.",
+   "vi": "bài giảng, buổi giảng",
+   "example": "Our professor gave a fascinating lecture on the history of medicine.",
+   "exampleVi": "Giáo sư của chúng tôi đã có một bài giảng hấp dẫn về lịch sử y học."
+  },
+  {
+   "word": "dump",
+   "topic": "Environment",
+   "def": "A place where people leave rubbish and other waste.",
+   "vi": "bãi rác, bãi đổ rác",
+   "example": "The city plans to turn the old rubbish dump into a park.",
+   "exampleVi": "Thành phố dự định biến bãi rác cũ thành công viên."
+  },
+  {
+   "word": "stretch",
+   "topic": "Health",
+   "def": "To extend a part of your body to make your muscles less tight.",
+   "vi": "duỗi, giãn cơ, vươn",
+   "example": "I stood up to stretch my legs after sitting for two hours.",
+   "exampleVi": "Tôi đứng dậy duỗi chân sau khi ngồi suốt hai tiếng."
+  },
+  {
+   "word": "conclusion",
+   "topic": "General",
+   "def": "An opinion or decision you reach after considering the available information.",
+   "vi": "kết luận, nhận định",
+   "example": "After examining the evidence, both researchers reached the same conclusion.",
+   "exampleVi": "Sau khi xem xét các bằng chứng, cả hai nhà nghiên cứu đều đi đến cùng một kết luận."
+  },
+  {
+   "word": "reception",
+   "topic": "Travel",
+   "def": "The desk in a hotel or office where visitors get help or information.",
+   "vi": "quầy lễ tân",
+   "example": "Please leave your room key at reception when you check out.",
+   "exampleVi": "Vui lòng để lại chìa khóa phòng tại quầy lễ tân khi trả phòng."
+  },
+  {
+   "word": "sacred",
+   "topic": "Culture",
+   "def": "Considered holy and deserving great respect because of a connection with religion.",
+   "vi": "thiêng liêng, linh thiêng",
+   "example": "Local people consider this mountain sacred and visit it to pray.",
+   "exampleVi": "Người dân địa phương coi ngọn núi này là nơi linh thiêng và thường đến đây cầu nguyện."
+  },
+  {
+   "word": "insane",
+   "topic": "General",
+   "def": "Extremely foolish, unreasonable, or dangerous.",
+   "vi": "điên rồ, hết sức vô lý",
+   "example": "It would be insane to drive through the mountains in this storm.",
+   "exampleVi": "Lái xe qua vùng núi giữa cơn bão này thì thật điên rồ."
+  },
+  {
+   "word": "reservation",
+   "topic": "Travel",
+   "def": "An arrangement to keep a room, seat, or table for someone to use later.",
+   "vi": "việc đặt chỗ trước, chỗ đặt trước",
+   "example": "I made a reservation for two at the restaurant near our hotel.",
+   "exampleVi": "Tôi đã đặt bàn cho hai người tại nhà hàng gần khách sạn của chúng tôi."
+  },
+  {
+   "word": "miracle",
+   "topic": "General",
+   "def": "A very fortunate event that seemed almost impossible.",
+   "vi": "điều kỳ diệu, phép màu, kỳ tích",
+   "example": "It was a miracle that everyone survived the plane crash.",
+   "exampleVi": "Việc tất cả mọi người đều sống sót sau vụ tai nạn máy bay quả là một phép màu."
+  }
+ ]
+}

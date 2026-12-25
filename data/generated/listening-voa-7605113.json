@@ -1,0 +1,108 @@
+{
+ "level": "B2",
+ "topic": "Technology",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What is the main aim of NASA’s proposed railway?",
+   "options": [
+    "To take astronauts from Earth to the moon",
+    "To support astronauts working on the moon",
+    "To send astronauts from the moon to Mars",
+    "To replace astronauts in lunar exploration"
+   ],
+   "answer": [
+    "To support astronauts working on the moon"
+   ],
+   "evidence": "The system aims to provide a “robotic transport system” to support future lunar activities of astronauts visiting the moon, NASA said in an online statement.",
+   "explanation": "Tuyến đường sắt sẽ hỗ trợ các hoạt động của phi hành gia trên Mặt Trăng. Việc đưa phi hành gia từ Trái Đất trở lại Mặt Trăng là mục tiêu của chương trình Artemis, không phải nhiệm vụ của tuyến đường sắt."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How might the planned moon base contribute to the exploration of Mars?",
+   "options": [
+    "It could receive soil samples sent from Mars.",
+    "It could train astronauts returning from Mars.",
+    "It could serve as a departure point for missions to Mars.",
+    "It could control railway systems built on Mars."
+   ],
+   "answer": [
+    "It could serve as a departure point for missions to Mars."
+   ],
+   "evidence": "It could also serve as a possible launch site for future exploration of Mars.",
+   "explanation": "Căn cứ trên Mặt Trăng có thể là nơi phóng tàu cho các chuyến thám hiểm Sao Hỏa. Bài có nhắc đến việc vận chuyển đất, nhưng đó là đất trên Mặt Trăng, không phải mẫu đất gửi về từ Sao Hỏa."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Where would the railway collect and deliver heavy supplies?",
+   "options": [
+    "At sites where spacecraft touch down",
+    "At laboratories where vehicles are tested",
+    "At bases where astronauts receive training",
+    "At factories where robots are assembled"
+   ],
+   "answer": [
+    "At sites where spacecraft touch down"
+   ],
+   "evidence": "The other main use of the proposed railway would be to transport larger loads of materials and equipment to and from the areas where spacecraft land.",
+   "explanation": "Tuyến đường sắt sẽ vận chuyển những lô vật liệu và thiết bị lớn đến và đi từ nơi tàu vũ trụ hạ cánh. Phòng thí nghiệm được nhắc đến là nơi phát triển hệ thống, không phải điểm giao nhận hàng trên Mặt Trăng."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why does NASA expect the carrier robots to need little maintenance?",
+   "options": [
+    "They will travel only short distances.",
+    "They will operate at very low speeds.",
+    "They will receive power from batteries.",
+    "They will have a simple design."
+   ],
+   "answer": [
+    "They will have a simple design."
+   ],
+   "evidence": "NASA said the simple design of the carrier robots should help them last a long time and require little ongoing care.",
+   "explanation": "NASA cho rằng thiết kế đơn giản sẽ giúp robot bền và ít cần bảo dưỡng. Bài có nêu tốc độ khá thấp của phiên bản nhỏ, nhưng không coi đó là lý do giúp robot ít cần bảo dưỡng."
+  },
+  {
+   "type": "gap",
+   "prompt": "Besides oxygen and hydrogen in liquid form, astronauts might obtain ____ from lunar soil.",
+   "options": [],
+   "answer": [
+    "water"
+   ],
+   "evidence": "Regolith can contain materials like water or liquid forms of oxygen and hydrogen.",
+   "explanation": "Ngoài oxy và hydro ở dạng lỏng, đất trên Mặt Trăng còn có thể chứa nước. Vì vậy, từ cần điền là “water”."
+  },
+  {
+   "type": "gap",
+   "prompt": "The magnetic robots can travel along the railway without any ____ parts.",
+   "options": [],
+   "answer": [
+    "moving"
+   ],
+   "evidence": "The robots have no moving parts and are unpowered.",
+   "explanation": "Các robot không có bộ phận chuyển động nào. Từ “moving” bổ nghĩa cho “parts” để diễn đạt đặc điểm này."
+  },
+  {
+   "type": "gap",
+   "prompt": "The maximum load for the smaller version of the railway is ____ kilograms.",
+   "options": [],
+   "answer": [
+    "30",
+    "thirty"
+   ],
+   "evidence": "A smaller version of the FLOAT system will permit robots to transport loads up to 30 kilograms at speeds of about 0.5 meters per second, the agency said.",
+   "explanation": "Cụm “up to 30 kilograms” cho biết tải trọng tối đa của phiên bản nhỏ là 30 kg. Con số 0,5 chỉ tốc độ di chuyển."
+  },
+  {
+   "type": "gap",
+   "prompt": "The latest funding will allow each project to continue for another ____ years.",
+   "options": [],
+   "answer": [
+    "two",
+    "2"
+   ],
+   "evidence": "Each of the projects received “up to $600,000 to continue working over the next two years” to progress further.",
+   "explanation": "Khoản tài trợ mới giúp mỗi dự án tiếp tục hoạt động trong hai năm tới. Vì sau chỗ trống đã có “years”, chỉ cần điền “two” hoặc “2”."
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "service",
+   "topic": "Business",
+   "def": "Work that a business does to help customers or meet their needs.",
+   "vi": "dịch vụ",
+   "example": "The hotel offers a free laundry service for guests staying over a week.",
+   "exampleVi": "Khách sạn cung cấp dịch vụ giặt là miễn phí cho khách lưu trú trên một tuần."
+  },
+  {
+   "word": "general",
+   "topic": "General",
+   "def": "Covering the most important points without going into detail.",
+   "vi": "chung, khái quát, tổng quát",
+   "example": "The teacher gave us a general introduction to the course.",
+   "exampleVi": "Giáo viên đã giới thiệu khái quát về khóa học cho chúng tôi."
+  },
+  {
+   "word": "security",
+   "topic": "Society",
+   "def": "The state of being protected from danger, crime or attack.",
+   "vi": "an ninh, sự an toàn",
+   "example": "The school installed cameras to improve security around the main entrance.",
+   "exampleVi": "Nhà trường đã lắp camera để tăng cường an ninh quanh cổng chính."
+  },
+  {
+   "word": "available",
+   "topic": "General",
+   "def": "Ready to be used, bought or obtained.",
+   "vi": "có sẵn, sẵn có",
+   "example": "Free drinking water is available on every floor of the building.",
+   "exampleVi": "Tầng nào của tòa nhà cũng có sẵn nước uống miễn phí."
+  },
+  {
+   "word": "able",
+   "topic": "General",
+   "def": "Having the skills, strength or resources needed to do something.",
+   "vi": "có thể, có khả năng",
+   "example": "After months of practice, she was able to swim across the lake.",
+   "exampleVi": "Sau nhiều tháng luyện tập, cô ấy đã có thể bơi qua hồ."
+  },
+  {
+   "word": "policy",
+   "topic": "Society",
+   "def": "A rule or plan that guides the decisions of a government or organisation.",
+   "vi": "chính sách, quy định",
+   "example": "The company introduced a new policy allowing staff to work from home.",
+   "exampleVi": "Công ty đã áp dụng chính sách mới cho phép nhân viên làm việc tại nhà."
+  },
+  {
+   "word": "department",
+   "topic": "Work",
+   "def": "A part of an organisation that deals with a particular area of work.",
+   "vi": "phòng, ban, bộ phận",
+   "example": "Please contact the sales department for information about our latest products.",
+   "exampleVi": "Vui lòng liên hệ với phòng kinh doanh để biết thêm thông tin về các sản phẩm mới nhất của chúng tôi."
+  },
+  {
+   "word": "press",
+   "topic": "Communication",
+   "def": "Newspapers and magazines, or the journalists who work for them.",
+   "vi": "báo chí, giới báo chí",
+   "example": "The local press reported on the closure of the town's only hospital.",
+   "exampleVi": "Báo chí địa phương đã đưa tin về việc bệnh viện duy nhất của thị trấn đóng cửa."
+  },
+  {
+   "word": "president",
+   "topic": "Society",
+   "def": "The official head of a country that is a republic.",
+   "vi": "tổng thống, chủ tịch nước",
+   "example": "Citizens will vote next month to choose their country's next president.",
+   "exampleVi": "Tháng tới, người dân sẽ bỏ phiếu bầu tổng thống tiếp theo của đất nước."
+  },
+  {
+   "word": "sort",
+   "topic": "General",
+   "def": "A group of things or people that share similar qualities.",
+   "vi": "loại, kiểu",
+   "example": "What sort of music do you usually listen to while studying?",
+   "exampleVi": "Bạn thường nghe thể loại nhạc nào khi học bài?"
+  },
+  {
+   "word": "main",
+   "topic": "General",
+   "def": "More important than the others of the same kind.",
+   "vi": "chính, chủ yếu",
+   "example": "The main reason we moved was to live closer to our parents.",
+   "exampleVi": "Lý do chính khiến chúng tôi chuyển nhà là để sống gần bố mẹ hơn."
+  },
+  {
+   "word": "total",
+   "topic": "General",
+   "def": "Including all the parts or amounts added together.",
+   "vi": "tổng cộng, toàn bộ",
+   "example": "The total cost of the trip includes flights, meals and accommodation.",
+   "exampleVi": "Tổng chi phí chuyến đi bao gồm vé máy bay, tiền ăn và tiền ở."
+  },
+  {
+   "word": "access",
+   "topic": "Society",
+   "def": "The right or opportunity to enter a place or use something.",
+   "vi": "quyền tiếp cận, khả năng tiếp cận",
+   "example": "Many rural communities still lack access to clean drinking water.",
+   "exampleVi": "Nhiều cộng đồng ở nông thôn vẫn chưa được tiếp cận với nguồn nước uống sạch."
+  },
+  {
+   "word": "property",
+   "topic": "General",
+   "def": "Something that belongs to a person, group or organisation.",
+   "vi": "tài sản, của cải",
+   "example": "Students should keep their personal property in a locked cupboard.",
+   "exampleVi": "Học sinh nên cất tài sản cá nhân trong tủ có khóa."
+  },
+  {
+   "word": "cell",
+   "topic": "Science",
+   "def": "The smallest living unit that makes up a plant or animal.",
+   "vi": "tế bào",
+   "example": "We used a microscope to examine the cells of an onion.",
+   "exampleVi": "Chúng tôi dùng kính hiển vi để quan sát các tế bào của củ hành tây."
+  },
+  {
+   "word": "rest",
+   "topic": "Health",
+   "def": "A period of relaxing or sleeping to regain energy.",
+   "vi": "sự nghỉ ngơi, thời gian nghỉ ngơi",
+   "example": "We stopped for a short rest after climbing the steep hill.",
+   "exampleVi": "Chúng tôi dừng lại nghỉ một lát sau khi leo lên ngọn đồi dốc."
+  },
+  {
+   "word": "location",
+   "topic": "General",
+   "def": "The particular place where someone or something is found.",
+   "vi": "vị trí, địa điểm",
+   "example": "The map shows the exact location of the nearest train station.",
+   "exampleVi": "Bản đồ cho biết vị trí chính xác của ga tàu gần nhất."
+  },
+  {
+   "word": "privacy",
+   "topic": "Society",
+   "def": "The freedom to live without others watching you or interfering in your personal life.",
+   "vi": "sự riêng tư, quyền riêng tư",
+   "example": "Sharing a bedroom with three sisters gave me very little privacy.",
+   "exampleVi": "Ở chung phòng ngủ với ba chị em gái khiến tôi hầu như không có không gian riêng."
+  },
+  {
+   "word": "process",
+   "topic": "General",
+   "def": "A series of actions or changes that lead to a particular result.",
+   "vi": "quá trình, quy trình",
+   "example": "The application process involves filling out a form and attending an interview.",
+   "exampleVi": "Quy trình ứng tuyển bao gồm việc điền đơn và tham gia phỏng vấn."
+  },
+  {
+   "word": "county",
+   "topic": "Society",
+   "def": "An area of a country or state often governed by a local authority.",
+   "vi": "hạt, quận hạt",
+   "example": "Our county has twelve towns and several small farming villages.",
+   "exampleVi": "Hạt của chúng tôi có mười hai thị trấn và một số làng nhỏ làm nghề nông."
+  },
+  {
+   "word": "insurance",
+   "topic": "Business",
+   "def": "An arrangement where you pay a company to cover certain losses or costs.",
+   "vi": "bảo hiểm",
+   "example": "Our travel insurance covered the cost of replacing the lost luggage.",
+   "exampleVi": "Bảo hiểm du lịch của chúng tôi đã chi trả chi phí mua lại những đồ đạc bị thất lạc trong hành lý."
+  },
+  {
+   "word": "management",
+   "topic": "Work",
+   "def": "The work of organising and controlling people, money or other resources.",
+   "vi": "sự quản lý, công tác quản lý",
+   "example": "Good time management helps students balance their studies and social lives.",
+   "exampleVi": "Việc quản lý thời gian hiệu quả giúp sinh viên cân bằng giữa học tập và giao lưu với bạn bè."
+  },
+  {
+   "word": "development",
+   "topic": "General",
+   "def": "The process of growing, improving or becoming more advanced.",
+   "vi": "sự phát triển, quá trình phát triển",
+   "example": "Reading aloud supports the development of language skills in young children.",
+   "exampleVi": "Đọc sách thành tiếng cho trẻ nhỏ nghe giúp trẻ phát triển kỹ năng ngôn ngữ."
+  },
+  {
+   "word": "current",
+   "topic": "General",
+   "def": "Existing or happening at the present time.",
+   "vi": "hiện tại, hiện nay, hiện hành",
+   "example": "My current job is much closer to home than my last one.",
+   "exampleVi": "Chỗ làm hiện tại của tôi gần nhà hơn chỗ làm trước đây rất nhiều."
+  },
+  {
+   "word": "link",
+   "topic": "General",
+   "def": "A connection between two or more people, things or ideas.",
+   "vi": "mối liên hệ, mối liên kết",
+   "example": "Researchers found a link between poor sleep and difficulty concentrating.",
+   "exampleVi": "Các nhà nghiên cứu phát hiện mối liên hệ giữa chất lượng giấc ngủ kém và tình trạng khó tập trung."
+  },
+  {
+   "word": "network",
+   "topic": "General",
+   "def": "A system of people or things connected to each other.",
+   "vi": "mạng lưới, hệ thống",
+   "example": "The city has a large network of buses and underground trains.",
+   "exampleVi": "Thành phố có mạng lưới xe buýt và tàu điện ngầm rộng khắp."
+  },
+  {
+   "word": "sometimes",
+   "topic": "General",
+   "def": "On some occasions, but not always.",
+   "vi": "thỉnh thoảng, đôi khi",
+   "example": "I usually cycle to work, but I sometimes take the bus.",
+   "exampleVi": "Tôi thường đạp xe đi làm nhưng thỉnh thoảng cũng đi xe buýt."
+  },
+  {
+   "word": "guide",
+   "topic": "Travel",
+   "def": "A person who shows visitors around a place and explains interesting things about it.",
+   "vi": "hướng dẫn viên, người dẫn đường",
+   "example": "Our guide explained the history of each building we visited.",
+   "exampleVi": "Hướng dẫn viên đã kể cho chúng tôi nghe về lịch sử của từng tòa nhà mà chúng tôi đến thăm."
+  },
+  {
+   "word": "risk",
+   "topic": "General",
+   "def": "The possibility that something bad or harmful will happen.",
+   "vi": "nguy cơ, rủi ro",
+   "example": "Heavy rain increases the risk of flooding in low areas.",
+   "exampleVi": "Mưa lớn làm tăng nguy cơ ngập lụt ở các vùng trũng."
+  },
+  {
+   "word": "legal",
+   "topic": "Society",
+   "def": "Allowed by the law of a country or area.",
+   "vi": "hợp pháp, được pháp luật cho phép",
+   "example": "Is it legal to park on this side of the street?",
+   "exampleVi": "Theo quy định, có được phép đỗ xe ở bên này đường không?"
+  },
+  {
+   "word": "paid",
+   "topic": "Work",
+   "def": "Providing money in return for work or during time away from work.",
+   "vi": "có trả lương, được hưởng lương",
+   "example": "The company offers paid internships to students during the summer holidays.",
+   "exampleVi": "Công ty có các chương trình thực tập có trả lương cho sinh viên trong kỳ nghỉ hè."
+  },
+  {
+   "word": "series",
+   "topic": "General",
+   "def": "A number of related things or events that follow one another.",
+   "vi": "chuỗi, loạt",
+   "example": "The university organised a series of talks on climate change.",
+   "exampleVi": "Trường đại học đã tổ chức một loạt buổi nói chuyện về biến đổi khí hậu."
+  },
+  {
+   "word": "huge",
+   "topic": "General",
+   "def": "Extremely large in size, amount or degree.",
+   "vi": "khổng lồ, rất lớn",
+   "example": "A huge crowd gathered outside the stadium before the match.",
+   "exampleVi": "Một đám đông khổng lồ tập trung bên ngoài sân vận động trước trận đấu."
+  },
+  {
+   "word": "decision",
+   "topic": "General",
+   "def": "A choice you make after thinking about different possibilities.",
+   "vi": "quyết định",
+   "example": "She made the decision to study abroad after discussing it with her family.",
+   "exampleVi": "Cô ấy quyết định đi du học sau khi bàn bạc với gia đình."
+  },
+  {
+   "word": "entire",
+   "topic": "General",
+   "def": "Including every part or member of something.",
+   "vi": "toàn bộ, toàn thể, cả",
+   "example": "The entire village lost power during the storm last night.",
+   "exampleVi": "Cả làng bị mất điện trong cơn bão tối qua."
+  },
+  {
+   "word": "worth",
+   "topic": "General",
+   "def": "Giving enough benefit or enjoyment to justify the time, money or effort spent.",
+   "vi": "đáng, đáng giá",
+   "example": "The view from the top is worth the long climb.",
+   "exampleVi": "Cảnh đẹp nhìn từ trên đỉnh núi rất đáng công leo cả quãng đường dài."
+  },
+  {
+   "word": "serious",
+   "topic": "General",
+   "def": "Important enough to need careful attention or cause concern.",
+   "vi": "nghiêm trọng, đáng lo ngại",
+   "example": "Air pollution has become a serious problem in many large cities.",
+   "exampleVi": "Ô nhiễm không khí đã trở thành một vấn đề nghiêm trọng ở nhiều thành phố lớn."
+  },
+  {
+   "word": "charge",
+   "topic": "Business",
+   "def": "An amount of money you must pay for a service.",
+   "vi": "khoản phí, phí",
+   "example": "There is an extra charge for delivery at weekends.",
+   "exampleVi": "Khách hàng phải trả thêm phí nếu muốn được giao hàng vào cuối tuần."
+  },
+  {
+   "word": "previous",
+   "topic": "General",
+   "def": "Happening or existing before the time or thing being discussed.",
+   "vi": "trước, trước đó, trước đây",
+   "example": "Sales increased by ten percent compared with the previous year.",
+   "exampleVi": "Doanh số tăng mười phần trăm so với năm trước."
+  },
+  {
+   "word": "safety",
+   "topic": "General",
+   "def": "The state of being free from danger or harm.",
+   "vi": "sự an toàn",
+   "example": "The school closed the playground because of concerns about children's safety.",
+   "exampleVi": "Nhà trường đã đóng cửa sân chơi vì lo ngại cho sự an toàn của trẻ em."
+  },
+  {
+   "word": "chief",
+   "topic": "General",
+   "def": "Most important among several things of the same kind.",
+   "vi": "chính, chủ yếu, hàng đầu",
+   "example": "Our chief concern is finding somewhere affordable to live.",
+   "exampleVi": "Mối quan tâm hàng đầu của chúng tôi là tìm được chỗ ở vừa túi tiền."
+  },
+  {
+   "word": "engine",
+   "topic": "Technology",
+   "def": "The part of a vehicle that produces the power needed to make it move.",
+   "vi": "động cơ",
+   "example": "The car engine made a strange noise when I started it.",
+   "exampleVi": "Động cơ ô tô phát ra tiếng động lạ khi tôi khởi động xe."
+  },
+  {
+   "word": "equipment",
+   "topic": "General",
+   "def": "The tools, machines or other items needed for a particular activity.",
+   "vi": "thiết bị, dụng cụ, trang thiết bị",
+   "example": "The school bought new sports equipment, including balls and tennis rackets.",
+   "exampleVi": "Nhà trường đã mua dụng cụ thể thao mới, trong đó có bóng và vợt quần vợt."
+  },
+  {
+   "word": "involved",
+   "topic": "General",
+   "def": "Taking part in an activity or being connected with a situation.",
+   "vi": "có tham gia, có liên quan",
+   "example": "Several parents are actively involved in organising the school festival.",
+   "exampleVi": "Một số phụ huynh đang tích cực tham gia tổ chức ngày hội của trường."
+  },
+  {
+   "word": "pain",
+   "topic": "Health",
+   "def": "An unpleasant physical feeling caused by illness or injury.",
+   "vi": "cơn đau, cảm giác đau, sự đau đớn",
+   "example": "I felt a sharp pain in my knee while running.",
+   "exampleVi": "Tôi thấy đau nhói ở đầu gối khi đang chạy."
+  },
+  {
+   "word": "industry",
+   "topic": "Business",
+   "def": "All the businesses that produce a particular type of product or provide a particular service.",
+   "vi": "ngành, ngành công nghiệp",
+   "example": "The tourism industry provides jobs for thousands of local people.",
+   "exampleVi": "Ngành du lịch tạo việc làm cho hàng nghìn người dân địa phương."
+  },
+  {
+   "word": "council",
+   "topic": "Society",
+   "def": "A group of people chosen to make decisions for a community or organisation.",
+   "vi": "hội đồng",
+   "example": "The city council voted to build a new public library.",
+   "exampleVi": "Hội đồng thành phố đã bỏ phiếu thông qua việc xây dựng một thư viện công cộng mới."
+  },
+  {
+   "word": "central",
+   "topic": "General",
+   "def": "Located in or near the middle of a place or area.",
+   "vi": "ở trung tâm, ở giữa",
+   "example": "Our hotel is in central London, within walking distance of several museums.",
+   "exampleVi": "Khách sạn của chúng tôi nằm ở trung tâm Luân Đôn, gần một số bảo tàng nên có thể đi bộ đến đó."
+  },
+  {
+   "word": "army",
+   "topic": "Society",
+   "def": "The part of a country's military forces trained to fight on land.",
+   "vi": "lục quân, quân đội",
+   "example": "He joined the army and trained to drive a tank.",
+   "exampleVi": "Anh ấy gia nhập lục quân và được huấn luyện lái xe tăng."
+  },
+  {
+   "word": "amount",
+   "topic": "General",
+   "def": "A quantity of something that can be measured.",
+   "vi": "lượng, số lượng",
+   "example": "This recipe requires only a small amount of sugar.",
+   "exampleVi": "Công thức này chỉ cần một lượng đường nhỏ."
+  },
+  {
+   "word": "financial",
+   "topic": "Business",
+   "def": "Related to money or the way it is managed.",
+   "vi": "thuộc về tài chính, liên quan đến tài chính",
+   "example": "The university offers financial support to students from low-income families.",
+   "exampleVi": "Trường đại học hỗ trợ tài chính cho sinh viên có hoàn cảnh gia đình khó khăn."
+  },
+  {
+   "word": "respect",
+   "topic": "Society",
+   "def": "A feeling of admiration for someone because of their qualities or achievements.",
+   "vi": "sự tôn trọng, lòng kính trọng, sự ngưỡng mộ",
+   "example": "Her honesty earned her the respect of her colleagues.",
+   "exampleVi": "Sự trung thực giúp cô ấy có được sự tôn trọng của đồng nghiệp."
+  },
+  {
+   "word": "standard",
+   "topic": "General",
+   "def": "A level of quality used to judge how good something is.",
+   "vi": "tiêu chuẩn, chuẩn mực",
+   "example": "The hotel maintains a high standard of cleanliness in every room.",
+   "exampleVi": "Khách sạn luôn duy trì tiêu chuẩn vệ sinh cao trong tất cả các phòng."
+  },
+  {
+   "word": "career",
+   "topic": "Work",
+   "def": "The work you do throughout your life, especially in one particular field.",
+   "vi": "sự nghiệp, nghề nghiệp",
+   "example": "She hopes to build a career in environmental research.",
+   "exampleVi": "Cô ấy hy vọng sẽ gây dựng được sự nghiệp trong lĩnh vực nghiên cứu môi trường."
+  },
+  {
+   "word": "relationship",
+   "topic": "Society",
+   "def": "The way two or more people are connected and behave towards each other.",
+   "vi": "mối quan hệ, quan hệ",
+   "example": "I have a good working relationship with my manager.",
+   "exampleVi": "Tôi có mối quan hệ công việc tốt với quản lý của mình."
+  },
+  {
+   "word": "responsible",
+   "topic": "Work",
+   "def": "Having the duty to do something or take care of someone or something.",
+   "vi": "chịu trách nhiệm, có trách nhiệm",
+   "example": "She is responsible for training all the new employees.",
+   "exampleVi": "Cô ấy chịu trách nhiệm đào tạo tất cả nhân viên mới."
+  },
+  {
+   "word": "comment",
+   "topic": "Communication",
+   "def": "Something you say or write to express an opinion or observation.",
+   "vi": "lời nhận xét, lời bình luận, ý kiến",
+   "example": "My teacher wrote several helpful comments on my essay.",
+   "exampleVi": "Giáo viên đã viết một số lời nhận xét hữu ích vào bài luận của tôi."
+  },
+  {
+   "word": "protect",
+   "topic": "General",
+   "def": "To keep someone or something safe from harm or damage.",
+   "vi": "bảo vệ, che chở",
+   "example": "These thick gloves protect your hands from sharp objects.",
+   "exampleVi": "Đôi găng tay dày này bảo vệ tay bạn khỏi các vật sắc nhọn."
+  },
+  {
+   "word": "season",
+   "topic": "Environment",
+   "def": "A part of the year with particular weather conditions.",
+   "vi": "mùa",
+   "example": "During the rainy season, the river often rises above its banks.",
+   "exampleVi": "Vào mùa mưa, nước sông thường dâng cao tràn bờ."
+  },
+  {
+   "word": "completely",
+   "topic": "General",
+   "def": "To the fullest possible degree, with nothing left out.",
+   "vi": "hoàn toàn, hẳn",
+   "example": "The streets were completely empty when we arrived at midnight.",
+   "exampleVi": "Khi chúng tôi đến vào lúc nửa đêm, đường phố hoàn toàn vắng tanh."
+  },
+  {
+   "word": "mission",
+   "topic": "Work",
+   "def": "An important task that someone is given or chooses to do.",
+   "vi": "nhiệm vụ, sứ mệnh",
+   "example": "The team's mission was to rescue people trapped by the floods.",
+   "exampleVi": "Nhiệm vụ của đội là giải cứu những người bị mắc kẹt do lũ lụt."
+  },
+  {
+   "word": "otherwise",
+   "topic": "General",
+   "def": "Used to say what will happen if something is not done.",
+   "vi": "nếu không, bằng không",
+   "example": "We need to leave now, otherwise we'll miss the last train.",
+   "exampleVi": "Chúng ta phải đi ngay bây giờ, nếu không sẽ lỡ chuyến tàu cuối cùng."
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "fund",
+   "topic": "Business",
+   "def": "A sum of money saved or collected for a particular purpose.",
+   "vi": "quỹ",
+   "example": "The school started a fund to buy books for its library.",
+   "exampleVi": "Trường đã lập một quỹ để mua sách cho thư viện."
+  },
+  {
+   "word": "calm",
+   "topic": "Emotions",
+   "def": "Feeling peaceful and free from worry or anger.",
+   "vi": "bình tĩnh, điềm tĩnh",
+   "example": "She stayed calm even when everyone else began to panic.",
+   "exampleVi": "Cô ấy vẫn giữ bình tĩnh ngay cả khi mọi người xung quanh bắt đầu hoảng loạn."
+  },
+  {
+   "word": "foundation",
+   "topic": "General",
+   "def": "The strong base of a building that supports its weight.",
+   "vi": "móng, nền móng",
+   "example": "The builders dug deep into the ground to lay the foundation.",
+   "exampleVi": "Những người thợ xây đào sâu xuống đất để đặt móng."
+  },
+  {
+   "word": "steel",
+   "topic": "Science",
+   "def": "A strong, hard metal made mainly from iron and carbon.",
+   "vi": "thép",
+   "example": "The bridge is made of steel to support heavy vehicles.",
+   "exampleVi": "Cây cầu được làm bằng thép để chịu được sức nặng của các phương tiện lớn."
+  },
+  {
+   "word": "taste",
+   "topic": "General",
+   "def": "The flavour of something you eat or drink.",
+   "vi": "vị, hương vị",
+   "example": "Adding a little sugar reduces the bitter taste of coffee.",
+   "exampleVi": "Thêm một chút đường sẽ làm giảm vị đắng của cà phê."
+  },
+  {
+   "word": "demand",
+   "topic": "Business",
+   "def": "The desire and ability of people to buy particular goods or services.",
+   "vi": "nhu cầu, lượng cầu",
+   "example": "Demand for electric cars has increased as fuel prices have risen.",
+   "exampleVi": "Nhu cầu mua ô tô điện đã tăng khi giá nhiên liệu tăng."
+  },
+  {
+   "word": "institute",
+   "topic": "Education",
+   "def": "An organization where people study or do research in a particular subject.",
+   "vi": "viện, học viện",
+   "example": "She studies computer programming at a local institute of technology.",
+   "exampleVi": "Cô ấy học lập trình máy tính tại một học viện công nghệ ở địa phương."
+  },
+  {
+   "word": "goods",
+   "topic": "Business",
+   "def": "Things that are produced to be bought or sold.",
+   "vi": "hàng hóa, sản phẩm",
+   "example": "The shop sells goods made by local farmers and artists.",
+   "exampleVi": "Cửa hàng bán các sản phẩm do nông dân và nghệ sĩ địa phương làm ra."
+  },
+  {
+   "word": "awesome",
+   "topic": "General",
+   "def": "Extremely good, exciting, or impressive.",
+   "vi": "tuyệt vời, tuyệt đỉnh",
+   "example": "We had an awesome view of the mountains from our hotel room.",
+   "exampleVi": "Từ phòng khách sạn, chúng tôi có thể ngắm khung cảnh núi non tuyệt đẹp."
+  },
+  {
+   "word": "edition",
+   "topic": "Education",
+   "def": "A particular version of a book, newspaper, or magazine.",
+   "vi": "ấn bản, phiên bản",
+   "example": "The latest edition of this textbook includes more practice exercises.",
+   "exampleVi": "Ấn bản mới nhất của cuốn giáo trình này có thêm nhiều bài tập thực hành."
+  },
+  {
+   "word": "income",
+   "topic": "Business",
+   "def": "Money that a person receives regularly from work or other sources.",
+   "vi": "thu nhập",
+   "example": "Many families spend nearly half their monthly income on rent.",
+   "exampleVi": "Nhiều gia đình dành gần một nửa thu nhập hằng tháng để trả tiền thuê nhà."
+  },
+  {
+   "word": "session",
+   "topic": "Education",
+   "def": "A period of time spent doing a particular activity.",
+   "vi": "buổi, phiên",
+   "example": "Our morning study session lasted two hours without a break.",
+   "exampleVi": "Buổi học sáng của chúng tôi kéo dài hai tiếng liên tục không nghỉ."
+  },
+  {
+   "word": "iron",
+   "topic": "Science",
+   "def": "A common grey metal that can rust and is used to make steel.",
+   "vi": "sắt",
+   "example": "The old gate was made of iron and covered in rust.",
+   "exampleVi": "Cánh cổng cũ được làm bằng sắt và đã gỉ sét khắp nơi."
+  },
+  {
+   "word": "independent",
+   "topic": "Psychology",
+   "def": "Able to live or do things without needing help from others.",
+   "vi": "độc lập, tự lập",
+   "example": "Living away from home helped me become more independent.",
+   "exampleVi": "Việc sống xa nhà giúp tôi trở nên tự lập hơn."
+  },
+  {
+   "word": "rise",
+   "topic": "General",
+   "def": "An increase in the amount, number, or level of something.",
+   "vi": "sự gia tăng, mức tăng",
+   "example": "The city has seen a sharp rise in housing costs.",
+   "exampleVi": "Chi phí nhà ở tại thành phố đã tăng mạnh."
+  },
+  {
+   "word": "growth",
+   "topic": "Business",
+   "def": "An increase in the size, number, value, or strength of something.",
+   "vi": "sự tăng trưởng, sự phát triển",
+   "example": "The company reported strong growth in online sales last year.",
+   "exampleVi": "Công ty cho biết doanh số bán hàng trực tuyến đã tăng trưởng mạnh trong năm ngoái."
+  },
+  {
+   "word": "honest",
+   "topic": "Society",
+   "def": "Telling the truth and avoiding cheating or lying.",
+   "vi": "trung thực, thành thật",
+   "example": "He was honest about the mistake he made at work.",
+   "exampleVi": "Anh ấy đã thành thật về sai sót mình mắc phải trong công việc."
+  },
+  {
+   "word": "guarantee",
+   "topic": "Business",
+   "def": "A promise to repair or replace a product if it stops working within a certain period.",
+   "vi": "cam kết bảo hành, chế độ bảo hành",
+   "example": "This washing machine comes with a two-year guarantee against manufacturing faults.",
+   "exampleVi": "Máy giặt này được bảo hành hai năm đối với các lỗi sản xuất."
+  },
+  {
+   "word": "finance",
+   "topic": "Business",
+   "def": "To provide the money needed for a project or purchase.",
+   "vi": "tài trợ, cấp vốn cho",
+   "example": "The government agreed to finance the construction of a new hospital.",
+   "exampleVi": "Chính phủ đã đồng ý cấp vốn cho việc xây dựng một bệnh viện mới."
+  },
+  {
+   "word": "annual",
+   "topic": "General",
+   "def": "Happening once every year.",
+   "vi": "hằng năm, thường niên",
+   "example": "Our school holds its annual sports festival every October.",
+   "exampleVi": "Trường chúng tôi tổ chức hội thao thường niên vào tháng Mười."
+  },
+  {
+   "word": "particularly",
+   "topic": "General",
+   "def": "More than usual or more than other people or things.",
+   "vi": "đặc biệt, nhất là",
+   "example": "I enjoy outdoor activities, particularly hiking in the mountains.",
+   "exampleVi": "Tôi thích các hoạt động ngoài trời, đặc biệt là đi bộ đường dài ở vùng núi."
+  },
+  {
+   "word": "basis",
+   "topic": "General",
+   "def": "The main idea or information on which something is built or decided.",
+   "vi": "cơ sở, nền tảng",
+   "example": "The survey results formed the basis of the new education policy.",
+   "exampleVi": "Kết quả khảo sát là cơ sở để xây dựng chính sách giáo dục mới."
+  },
+  {
+   "word": "hire",
+   "topic": "Work",
+   "def": "To give someone a job and pay them for their work.",
+   "vi": "tuyển dụng, thuê",
+   "example": "The restaurant plans to hire three more cooks this summer.",
+   "exampleVi": "Nhà hàng dự định tuyển thêm ba đầu bếp vào mùa hè này."
+  },
+  {
+   "word": "universe",
+   "topic": "Science",
+   "def": "All of space and everything in it, including stars and planets.",
+   "vi": "vũ trụ",
+   "example": "Scientists use powerful telescopes to study distant galaxies in the universe.",
+   "exampleVi": "Các nhà khoa học sử dụng kính thiên văn mạnh để nghiên cứu những thiên hà xa xôi trong vũ trụ."
+  },
+  {
+   "word": "parking",
+   "topic": "Travel",
+   "def": "Space available for people to leave their vehicles.",
+   "vi": "chỗ đỗ xe, chỗ để xe",
+   "example": "The hotel offers free parking for guests who arrive by car.",
+   "exampleVi": "Khách sạn có chỗ đỗ xe miễn phí cho khách đi ô tô đến."
+  },
+  {
+   "word": "drunk",
+   "topic": "Health",
+   "def": "Unable to think or act normally after drinking too much alcohol.",
+   "vi": "say rượu, say xỉn",
+   "example": "He was too drunk to walk home without help.",
+   "exampleVi": "Anh ấy say đến mức không thể tự đi bộ về nhà."
+  },
+  {
+   "word": "balance",
+   "topic": "General",
+   "def": "A state in which different parts of something exist in suitable amounts.",
+   "vi": "sự cân bằng, thế cân bằng",
+   "example": "She tries to maintain a healthy balance between work and family life.",
+   "exampleVi": "Cô ấy cố gắng duy trì sự cân bằng hợp lý giữa công việc và cuộc sống gia đình."
+  },
+  {
+   "word": "enemy",
+   "topic": "Society",
+   "def": "A person who hates someone and wants to harm them.",
+   "vi": "kẻ thù, kẻ địch",
+   "example": "The king feared that his enemies were planning to kill him.",
+   "exampleVi": "Nhà vua lo sợ rằng những kẻ thù của mình đang âm mưu giết ông."
+  },
+  {
+   "word": "benefit",
+   "topic": "General",
+   "def": "An advantage or positive result that comes from something.",
+   "vi": "lợi ích, điều có lợi",
+   "example": "One benefit of regular exercise is better sleep at night.",
+   "exampleVi": "Một lợi ích của việc tập thể dục thường xuyên là ngủ ngon hơn vào ban đêm."
+  },
+  {
+   "word": "complex",
+   "topic": "General",
+   "def": "Difficult to understand or deal with because of many connected parts.",
+   "vi": "phức tạp",
+   "example": "Climate change is a complex problem with many different causes.",
+   "exampleVi": "Biến đổi khí hậu là một vấn đề phức tạp với nhiều nguyên nhân khác nhau."
+  },
+  {
+   "word": "administration",
+   "topic": "Work",
+   "def": "The work of organizing and managing the activities of an organization.",
+   "vi": "công tác quản lý, công việc hành chính",
+   "example": "She handles the daily administration of a small language school.",
+   "exampleVi": "Cô ấy phụ trách công việc hành chính hằng ngày tại một trường ngoại ngữ nhỏ."
+  },
+  {
+   "word": "solid",
+   "topic": "Science",
+   "def": "Having a firm shape and being neither a liquid nor a gas.",
+   "vi": "rắn, ở thể rắn",
+   "example": "Water becomes solid ice when its temperature drops low enough.",
+   "exampleVi": "Nước chuyển thành băng ở thể rắn khi nhiệt độ xuống đủ thấp."
+  },
+  {
+   "word": "league",
+   "topic": "General",
+   "def": "A group of sports teams that compete against each other over a season.",
+   "vi": "giải đấu, hạng đấu",
+   "example": "Our football team finished second in the local league last season.",
+   "exampleVi": "Đội bóng của chúng tôi đứng thứ hai tại giải đấu địa phương mùa trước."
+  },
+  {
+   "word": "movement",
+   "topic": "General",
+   "def": "The act of changing position or moving part of the body.",
+   "vi": "sự chuyển động, cử động",
+   "example": "The camera records every movement near the front door.",
+   "exampleVi": "Camera ghi lại mọi chuyển động gần cửa chính."
+  },
+  {
+   "word": "southern",
+   "topic": "Travel",
+   "def": "Located in or connected with the south of an area.",
+   "vi": "ở phía nam, thuộc miền Nam",
+   "example": "We spent a week exploring the southern coast of Spain.",
+   "exampleVi": "Chúng tôi dành một tuần khám phá bờ biển phía nam Tây Ban Nha."
+  },
+  {
+   "word": "scared",
+   "topic": "Emotions",
+   "def": "Feeling afraid because of danger or something unpleasant.",
+   "vi": "sợ, sợ hãi",
+   "example": "The little boy was scared of sleeping alone in the dark.",
+   "exampleVi": "Cậu bé sợ phải ngủ một mình trong bóng tối."
+  },
+  {
+   "word": "internal",
+   "topic": "General",
+   "def": "Located or happening inside something.",
+   "vi": "bên trong, ở bên trong",
+   "example": "The mechanic checked the engine for signs of internal damage.",
+   "exampleVi": "Người thợ máy kiểm tra xem bên trong động cơ có dấu hiệu hư hỏng nào không."
+  },
+  {
+   "word": "violence",
+   "topic": "Society",
+   "def": "The use of physical force to hurt people or damage property.",
+   "vi": "bạo lực",
+   "example": "The school teaches students how to resolve conflicts without violence.",
+   "exampleVi": "Nhà trường dạy học sinh cách giải quyết mâu thuẫn mà không dùng bạo lực."
+  },
+  {
+   "word": "mental",
+   "topic": "Health",
+   "def": "Related to the mind, including thoughts and feelings.",
+   "vi": "thuộc về tinh thần, thuộc về tâm trí",
+   "example": "Getting enough sleep is important for both physical and mental health.",
+   "exampleVi": "Ngủ đủ giấc rất quan trọng đối với cả sức khỏe thể chất và tinh thần."
+  },
+  {
+   "word": "failure",
+   "topic": "General",
+   "def": "A situation in which someone does not achieve what they intended.",
+   "vi": "sự thất bại, thất bại",
+   "example": "Fear of failure prevents some people from trying new things.",
+   "exampleVi": "Nỗi sợ thất bại khiến một số người ngại thử những điều mới."
+  },
+  {
+   "word": "flow",
+   "topic": "General",
+   "def": "The continuous movement of a liquid, gas, people, or things.",
+   "vi": "dòng chảy, sự lưu chuyển",
+   "example": "Fallen trees blocked the flow of water through the stream.",
+   "exampleVi": "Những cây bị đổ đã chặn dòng chảy của con suối."
+  },
+  {
+   "word": "joint",
+   "topic": "Work",
+   "def": "Done or shared by two or more people or organizations together.",
+   "vi": "chung, có sự phối hợp",
+   "example": "The two universities launched a joint project to study air pollution.",
+   "exampleVi": "Hai trường đại học đã triển khai một dự án chung để nghiên cứu ô nhiễm không khí."
+  },
+  {
+   "word": "victim",
+   "topic": "Society",
+   "def": "Someone who suffers harm because of a crime, accident, or other event.",
+   "vi": "nạn nhân",
+   "example": "Local volunteers collected food and clothing for victims of the flood.",
+   "exampleVi": "Các tình nguyện viên địa phương đã quyên góp thực phẩm và quần áo cho các nạn nhân của trận lũ."
+  },
+  {
+   "word": "fellow",
+   "topic": "Society",
+   "def": "Someone who belongs to the same group as another person.",
+   "vi": "người cùng nhóm, bạn đồng môn, đồng nghiệp",
+   "example": "The young researcher earned the respect of her fellows at the institute.",
+   "exampleVi": "Nữ nghiên cứu viên trẻ đã giành được sự kính trọng của các đồng nghiệp trong viện."
+  },
+  {
+   "word": "blind",
+   "topic": "Health",
+   "def": "Unable to see or able to see very little.",
+   "vi": "mù, khiếm thị",
+   "example": "My uncle is blind and uses a white cane to get around.",
+   "exampleVi": "Chú tôi bị mù và dùng gậy trắng để đi lại."
+  },
+  {
+   "word": "monster",
+   "topic": "Culture",
+   "def": "A frightening and often dangerous creature, usually found in imaginary stories.",
+   "vi": "quái vật",
+   "example": "In the story, a giant monster lives under the bridge.",
+   "exampleVi": "Trong câu chuyện, một con quái vật khổng lồ sống dưới gầm cầu."
+  },
+  {
+   "word": "suddenly",
+   "topic": "General",
+   "def": "Quickly and unexpectedly, with little or no warning.",
+   "vi": "đột nhiên, bất chợt, bỗng",
+   "example": "We were having dinner when the lights suddenly went out.",
+   "exampleVi": "Chúng tôi đang ăn tối thì đèn bỗng tắt."
+  },
+  {
+   "word": "length",
+   "topic": "General",
+   "def": "The distance from one end of something to the other.",
+   "vi": "chiều dài, độ dài",
+   "example": "We measured the length of the room before buying a carpet.",
+   "exampleVi": "Chúng tôi đo chiều dài căn phòng trước khi mua thảm."
+  },
+  {
+   "word": "religion",
+   "topic": "Culture",
+   "def": "A system of spiritual beliefs and practices shared by a group of people.",
+   "vi": "tôn giáo, đạo",
+   "example": "Students learn about different religions and their traditions at school.",
+   "exampleVi": "Ở trường, học sinh được tìm hiểu về các tôn giáo khác nhau và truyền thống của từng tôn giáo."
+  },
+  {
+   "word": "volume",
+   "topic": "Technology",
+   "def": "The level of loudness of a sound.",
+   "vi": "âm lượng",
+   "example": "Could you turn down the volume on the television, please?",
+   "exampleVi": "Bạn có thể giảm âm lượng của tivi xuống được không?"
+  },
+  {
+   "word": "discount",
+   "topic": "Business",
+   "def": "An amount taken off the usual price of something.",
+   "vi": "mức giảm giá, khoản giảm giá",
+   "example": "Students get a twenty percent discount on all train tickets.",
+   "exampleVi": "Sinh viên được giảm 20% giá vé trên tất cả các chuyến tàu."
+  },
+  {
+   "word": "fuel",
+   "topic": "Environment",
+   "def": "A substance used to produce energy, especially by burning it.",
+   "vi": "nhiên liệu",
+   "example": "Smaller cars generally use less fuel than larger ones.",
+   "exampleVi": "Ô tô nhỏ thường tiêu thụ ít nhiên liệu hơn ô tô lớn."
+  },
+  {
+   "word": "transport",
+   "topic": "Travel",
+   "def": "A system of vehicles and services for moving people or goods between places.",
+   "vi": "hệ thống giao thông, phương tiện giao thông",
+   "example": "Reliable public transport makes it easier to travel around the city.",
+   "exampleVi": "Hệ thống giao thông công cộng đáng tin cậy giúp việc đi lại trong thành phố dễ dàng hơn."
+  },
+  {
+   "word": "witness",
+   "topic": "Society",
+   "def": "To see something happen, especially an accident or a crime.",
+   "vi": "chứng kiến, tận mắt thấy",
+   "example": "Several people witnessed the accident and called the police immediately.",
+   "exampleVi": "Nhiều người đã chứng kiến vụ tai nạn và lập tức gọi cảnh sát."
+  },
+  {
+   "word": "require",
+   "topic": "General",
+   "def": "To need something in order to do or achieve something.",
+   "vi": "cần, đòi hỏi",
+   "example": "Learning a new language requires regular practice and patience.",
+   "exampleVi": "Việc học một ngôn ngữ mới đòi hỏi sự luyện tập thường xuyên và lòng kiên nhẫn."
+  },
+  {
+   "word": "rare",
+   "topic": "General",
+   "def": "Unusual or difficult to find because there are very few examples.",
+   "vi": "hiếm, hiếm gặp",
+   "example": "This rare bird lives on only two small islands.",
+   "exampleVi": "Loài chim quý hiếm này chỉ sống trên hai hòn đảo nhỏ."
+  },
+  {
+   "word": "presence",
+   "topic": "General",
+   "def": "The fact that someone or something is in a particular place.",
+   "vi": "sự có mặt, sự hiện diện",
+   "example": "Her mother's presence helped her feel less nervous before the interview.",
+   "exampleVi": "Sự có mặt của mẹ giúp cô ấy bớt lo lắng trước buổi phỏng vấn."
+  },
+  {
+   "word": "monitor",
+   "topic": "Technology",
+   "def": "A screen that displays information and images from a computer.",
+   "vi": "màn hình máy tính",
+   "example": "I connected my laptop to a larger monitor for work.",
+   "exampleVi": "Tôi kết nối máy tính xách tay với một màn hình lớn hơn để làm việc."
+  },
+  {
+   "word": "northern",
+   "topic": "Travel",
+   "def": "Located in or connected with the north of an area.",
+   "vi": "ở phía bắc, thuộc miền Bắc",
+   "example": "The northern part of the country gets heavy snow in winter.",
+   "exampleVi": "Khu vực phía bắc của đất nước có tuyết rơi dày vào mùa đông."
+  },
+  {
+   "word": "wire",
+   "topic": "Technology",
+   "def": "A thin piece of metal often used to carry electricity.",
+   "vi": "dây kim loại, dây điện",
+   "example": "A loose wire stopped the kitchen light from working.",
+   "exampleVi": "Một dây điện bị lỏng khiến đèn bếp không sáng."
+  },
+  {
+   "word": "assume",
+   "topic": "Psychology",
+   "def": "To believe something is true without having enough proof.",
+   "vi": "cho rằng, mặc nhiên cho rằng",
+   "example": "I assumed the shop was open because the lights were on.",
+   "exampleVi": "Tôi cứ tưởng cửa hàng đang mở vì thấy đèn vẫn sáng."
+  },
+  {
+   "word": "republic",
+   "topic": "Society",
+   "def": "A country where the people or their representatives hold power instead of a king or queen.",
+   "vi": "nước cộng hòa, quốc gia cộng hòa",
+   "example": "The country became a republic after its last king stepped down.",
+   "exampleVi": "Đất nước trở thành một nước cộng hòa sau khi vị vua cuối cùng thoái vị."
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "level": "B2",
+ "topic": "Environment",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "How does the new system help crops to grow?",
+   "options": [
+    "It shades young plants from the strong sun.",
+    "It carries river water to the driest fields.",
+    "It keeps water and nutrients in the soil.",
+    "It warms the ground before seeds are planted."
+   ],
+   "answer": [
+    "It keeps water and nutrients in the soil."
+   ],
+   "evidence": "When put in the ground, they prevent the loss of water and other healthful substances from the soil.",
+   "explanation": "Các tấm màng nhựa đặt dưới đất giúp giữ lại nước và dưỡng chất. Chúng trông giống tấm phủ trong suốt nhưng được chôn trong đất, không dùng để che nắng cho cây."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why have farmers in the village of Ulilinzi found it hard to grow much food?",
+   "options": [
+    "The soil there is sandy and droughts are common.",
+    "The fields there are flooded during the rainy season.",
+    "The young people there have moved away to the cities.",
+    "The plants there are often destroyed by insects."
+   ],
+   "answer": [
+    "The soil there is sandy and droughts are common."
+   ],
+   "evidence": "In the village of Ulilinzi of southeastern Kenya, the sandy soil has made it nearly impossible to produce a lot of crops.",
+   "explanation": "Đất cát khiến việc trồng trọt gần như không thể đạt sản lượng cao, và hạn hán làm tình hình tệ hơn. Bài không hề nhắc đến lũ lụt, côn trùng hay việc người trẻ bỏ đi."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does Professor Smucker stress about the water system?",
+   "options": [
+    "It was built without any help from the government.",
+    "It works best in small containers near the home.",
+    "It has only been tried out in his own backyard.",
+    "It has been carefully tested in several US states."
+   ],
+   "answer": [
+    "It has been carefully tested in several US states."
+   ],
+   "evidence": "“We had a lot of government funding, going into millions and millions of dollars to put all these systems together and then test it in Texas, Arizona, California and Michigan,” he said.",
+   "explanation": "Giáo sư Smucker nhấn mạnh hệ thống đã được thử nghiệm ở bốn bang của Mỹ với hàng triệu đô la từ chính phủ. Ông nhắc đến sân sau nhà mình để nói rằng đây không phải là thứ chỉ làm thử ở đó."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does Sylvia Nyawira expect to see on these plots in five years?",
+   "options": [
+    "Soil that contains less organic matter",
+    "Even bigger harvests than there are now",
+    "About the same amount of food as today",
+    "Smaller harvests because the soil is tired"
+   ],
+   "answer": [
+    "Even bigger harvests than there are now"
+   ],
+   "evidence": "“So, even in five years to come, the yields that we have been witnessing in plots that have the technology are expected to be much higher.”",
+   "explanation": "Bà cho rằng năng suất sẽ còn cao hơn nhiều nhờ chất hữu cơ tích tụ dần trong đất. Vì chất hữu cơ tăng lên chứ không giảm đi nên các phương án còn lại đều trái với bài."
+  },
+  {
+   "type": "gap",
+   "prompt": "In Kenya, scientists tried out the membranes in fields of cowpeas and ____.",
+   "options": [],
+   "answer": [
+    "corn"
+   ],
+   "evidence": "He said the membranes were tested on farms that grow cowpeas and corn.",
+   "explanation": "Ông Kuyah cho biết màng được thử ở những trang trại trồng đậu mắt đen và ngô. Từ cần điền là “corn”."
+  },
+  {
+   "type": "gap",
+   "prompt": "Florence Mutisya is pleased because her ____ is now good.",
+   "options": [],
+   "answer": [
+    "harvest"
+   ],
+   "evidence": "“And I can say that this technology is working very well because now, I get [a] good harvest.”",
+   "explanation": "Bà Florence nói công nghệ này rất hiệu quả vì giờ bà có được vụ mùa tốt. “Harvest” nghĩa là vụ thu hoạch."
+  },
+  {
+   "type": "gap",
+   "prompt": "Healthier crops can also remove ____ from the air and store it in the ground.",
+   "options": [],
+   "answer": [
+    "carbon"
+   ],
+   "evidence": "“As you increase productivity, the crops are able to take carbon from the atmosphere and fix it into their biomass,” Kuyah said.",
+   "explanation": "Khi năng suất tăng, cây hấp thụ nhiều carbon từ khí quyển hơn rồi giữ lại trong đất. Đây là cách công nghệ này góp phần giảm tác động của biến đổi khí hậu."
+  },
+  {
+   "type": "gap",
+   "prompt": "Apart from its price, a disadvantage of the system is the amount of ____ it needs.",
+   "options": [],
+   "answer": [
+    "labor",
+    "labour"
+   ],
+   "evidence": "However, the new water retention technology has a high cost and requires a lot of labor.",
+   "explanation": "Bài nêu hai hạn chế: chi phí cao và tốn nhiều công lao động. “Labor” là cách viết Mỹ, “labour” là cách viết Anh."
+  }
+ ]
+}

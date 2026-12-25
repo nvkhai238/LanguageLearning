@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "ruthless",
+   "topic": "Psychology",
+   "def": "Showing no pity or concern for others when trying to achieve something.",
+   "vi": "tàn nhẫn, nhẫn tâm",
+   "example": "The ruthless businessman forced hundreds of families out of their homes to build a hotel.",
+   "exampleVi": "Vị doanh nhân tàn nhẫn đã buộc hàng trăm gia đình rời khỏi nhà để xây khách sạn."
+  },
+  {
+   "word": "recess",
+   "topic": "General",
+   "def": "A short period when an official meeting or other activity temporarily stops.",
+   "vi": "giờ giải lao, thời gian tạm nghỉ",
+   "example": "The judge called a short recess so the lawyers could examine the new evidence.",
+   "exampleVi": "Thẩm phán cho phiên tòa tạm nghỉ để các luật sư xem xét bằng chứng mới."
+  },
+  {
+   "word": "inclusive",
+   "topic": "Society",
+   "def": "Welcoming people from different backgrounds and giving everyone an opportunity to participate.",
+   "vi": "mang tính hòa nhập, không phân biệt đối xử",
+   "example": "The school aims to create an inclusive environment for students of all abilities.",
+   "exampleVi": "Nhà trường hướng tới việc tạo ra một môi trường hòa nhập cho học sinh ở mọi trình độ."
+  },
+  {
+   "word": "batter",
+   "topic": "General",
+   "def": "To hit someone or something hard and repeatedly.",
+   "vi": "đập liên tiếp, đánh tới tấp",
+   "example": "Powerful waves battered the coastal village throughout the night.",
+   "exampleVi": "Những con sóng dữ dội liên tiếp đánh vào ngôi làng ven biển suốt đêm."
+  },
+  {
+   "word": "peacock",
+   "topic": "Animals",
+   "def": "A large male bird with long, colourful feathers that spread out like a fan.",
+   "vi": "chim công trống",
+   "example": "The peacock spread its colourful feathers to attract a female.",
+   "exampleVi": "Con công trống xòe bộ lông sặc sỡ để thu hút con mái."
+  },
+  {
+   "word": "insecure",
+   "topic": "Emotions",
+   "def": "Lacking confidence in yourself or worrying that others may judge you negatively.",
+   "vi": "thiếu tự tin, bất an",
+   "example": "She felt insecure about her accent when speaking English in public.",
+   "exampleVi": "Cô ấy cảm thấy thiếu tự tin về giọng của mình khi nói tiếng Anh trước đám đông."
+  },
+  {
+   "word": "align",
+   "topic": "Work",
+   "def": "To make something consistent with a particular aim, principle, or plan.",
+   "vi": "điều chỉnh cho phù hợp, làm cho nhất quán",
+   "example": "The company needs to align its spending with its environmental goals.",
+   "exampleVi": "Công ty cần điều chỉnh các khoản chi tiêu cho phù hợp với mục tiêu môi trường của mình."
+  },
+  {
+   "word": "preach",
+   "topic": "Communication",
+   "def": "To strongly encourage people to follow a particular belief or way of behaving.",
+   "vi": "rao giảng, cổ xúy",
+   "example": "Some politicians preach tolerance but refuse to listen to opposing views.",
+   "exampleVi": "Một số chính trị gia rao giảng về lòng khoan dung nhưng lại từ chối lắng nghe ý kiến trái chiều."
+  },
+  {
+   "word": "fiddle",
+   "topic": "General",
+   "def": "To keep touching or moving something with your fingers, often because you feel nervous.",
+   "vi": "mân mê, nghịch",
+   "example": "He fiddled with his pen while waiting for the interview to begin.",
+   "exampleVi": "Anh ấy mân mê cây bút trong lúc chờ buổi phỏng vấn bắt đầu."
+  },
+  {
+   "word": "demolition",
+   "topic": "General",
+   "def": "The process of deliberately pulling down a building or other structure.",
+   "vi": "việc phá dỡ, sự tháo dỡ",
+   "example": "Local residents protested against the demolition of the historic railway station.",
+   "exampleVi": "Người dân địa phương phản đối việc phá dỡ nhà ga có giá trị lịch sử."
+  },
+  {
+   "word": "cite",
+   "topic": "Education",
+   "def": "To identify the source of information or ideas used in a piece of writing.",
+   "vi": "trích dẫn, dẫn nguồn",
+   "example": "Students must cite every source they use in their research papers.",
+   "exampleVi": "Sinh viên phải trích dẫn đầy đủ các nguồn tài liệu sử dụng trong bài nghiên cứu."
+  },
+  {
+   "word": "numb",
+   "topic": "Health",
+   "def": "Unable to feel touch, pain, or changes in temperature in part of the body.",
+   "vi": "tê, mất cảm giác",
+   "example": "My fingers went numb after an hour outside in the freezing cold.",
+   "exampleVi": "Các ngón tay tôi tê cóng sau một giờ ở ngoài trời lạnh buốt."
+  },
+  {
+   "word": "plaster",
+   "topic": "General",
+   "def": "A wet mixture that becomes hard and smooth when applied to walls or ceilings.",
+   "vi": "vữa trát, vữa trát tường",
+   "example": "The builder applied a fresh layer of plaster to the damaged wall.",
+   "exampleVi": "Người thợ xây trát một lớp vữa mới lên bức tường bị hư hại."
+  },
+  {
+   "word": "muscular",
+   "topic": "Health",
+   "def": "Having large, strong, well-developed muscles.",
+   "vi": "vạm vỡ, cơ bắp, lực lưỡng",
+   "example": "Years of swimming had given her strong shoulders and muscular arms.",
+   "exampleVi": "Nhiều năm bơi lội đã giúp cô có đôi vai khỏe và cánh tay săn chắc, đầy cơ bắp."
+  },
+  {
+   "word": "rendering",
+   "topic": "Technology",
+   "def": "An image produced by a computer from a digital model.",
+   "vi": "ảnh kết xuất, hình ảnh mô phỏng",
+   "example": "The architect showed us a realistic rendering of the proposed library.",
+   "exampleVi": "Kiến trúc sư cho chúng tôi xem hình ảnh mô phỏng chân thực của thư viện dự kiến xây dựng."
+  },
+  {
+   "word": "spacious",
+   "topic": "General",
+   "def": "Having plenty of room for people or things.",
+   "vi": "rộng rãi, thoáng rộng",
+   "example": "The apartment has a spacious kitchen with room for a large dining table.",
+   "exampleVi": "Căn hộ có gian bếp rộng rãi, đủ chỗ đặt một chiếc bàn ăn lớn."
+  },
+  {
+   "word": "radiator",
+   "topic": "General",
+   "def": "A metal device that heats a room using hot water or steam.",
+   "vi": "lò sưởi, bộ tản nhiệt (sưởi phòng)",
+   "example": "She moved her chair closer to the radiator to keep warm.",
+   "exampleVi": "Cô ấy kéo ghế lại gần lò sưởi để giữ ấm."
+  },
+  {
+   "word": "adjustable",
+   "topic": "General",
+   "def": "Designed so that its size, position, or other features can easily be changed.",
+   "vi": "có thể điều chỉnh, có thể tùy chỉnh",
+   "example": "The desk has adjustable legs to suit people of different heights.",
+   "exampleVi": "Chiếc bàn có chân điều chỉnh được độ cao để phù hợp với người dùng có chiều cao khác nhau."
+  },
+  {
+   "word": "bribe",
+   "topic": "Society",
+   "def": "To offer someone money or gifts to persuade them to act dishonestly.",
+   "vi": "hối lộ, đút lót",
+   "example": "The driver tried to bribe a police officer to avoid paying a fine.",
+   "exampleVi": "Người tài xế tìm cách hối lộ một cảnh sát để tránh phải nộp phạt."
+  },
+  {
+   "word": "induction",
+   "topic": "Work",
+   "def": "The process of introducing new employees to their workplace and responsibilities.",
+   "vi": "quá trình hướng dẫn nhân viên mới, chương trình hội nhập",
+   "example": "All new employees attend a two-day induction covering workplace procedures and safety rules.",
+   "exampleVi": "Tất cả nhân viên mới đều tham gia chương trình hội nhập kéo dài hai ngày về quy trình làm việc và nội quy an toàn."
+  },
+  {
+   "word": "sponsorship",
+   "topic": "Business",
+   "def": "Financial support for an activity or person, often provided in exchange for publicity.",
+   "vi": "sự tài trợ, nguồn tài trợ",
+   "example": "The festival relies on sponsorship from local businesses to cover its costs.",
+   "exampleVi": "Lễ hội dựa vào nguồn tài trợ của các doanh nghiệp địa phương để trang trải chi phí."
+  },
+  {
+   "word": "rotate",
+   "topic": "Science",
+   "def": "To turn around a fixed point or central line.",
+   "vi": "quay, xoay quanh trục",
+   "example": "The Earth rotates on its axis once approximately every twenty-four hours.",
+   "exampleVi": "Trái Đất tự quay quanh trục một vòng trong khoảng hai mươi tư giờ."
+  },
+  {
+   "word": "resent",
+   "topic": "Emotions",
+   "def": "To feel angry or upset about something you consider unfair.",
+   "vi": "bực tức, bất bình, ấm ức",
+   "example": "Many employees resent having to work overtime without extra pay.",
+   "exampleVi": "Nhiều nhân viên bất bình vì phải làm thêm giờ mà không được trả thêm tiền."
+  },
+  {
+   "word": "sequel",
+   "topic": "Culture",
+   "def": "A book, film, or other work that continues the story of an earlier one.",
+   "vi": "phần tiếp theo, phần tiếp nối",
+   "example": "The sequel follows the main character ten years after the first film ends.",
+   "exampleVi": "Phần tiếp theo kể về nhân vật chính mười năm sau khi bộ phim đầu tiên kết thúc."
+  },
+  {
+   "word": "chilly",
+   "topic": "Environment",
+   "def": "Cold enough to make you feel slightly uncomfortable.",
+   "vi": "se lạnh, hơi lạnh",
+   "example": "We put on our jackets when the evening air turned chilly.",
+   "exampleVi": "Chúng tôi mặc thêm áo khoác khi trời bắt đầu se lạnh vào buổi tối."
+  },
+  {
+   "word": "succession",
+   "topic": "General",
+   "def": "A series of things or events that follow one another.",
+   "vi": "một loạt, chuỗi liên tiếp",
+   "example": "A succession of severe storms damaged crops across the region.",
+   "exampleVi": "Một loạt cơn bão dữ dội liên tiếp gây thiệt hại cho mùa màng khắp vùng."
+  },
+  {
+   "word": "durable",
+   "topic": "General",
+   "def": "Able to last a long time without breaking or becoming badly worn.",
+   "vi": "bền, lâu hỏng",
+   "example": "These hiking boots are made from durable materials that withstand rough conditions.",
+   "exampleVi": "Đôi giày đi bộ đường dài này được làm từ những vật liệu bền, chịu được điều kiện khắc nghiệt."
+  },
+  {
+   "word": "elastic",
+   "topic": "General",
+   "def": "A stretchy material sewn into clothing to help it fit closely.",
+   "vi": "dây thun, dây chun",
+   "example": "The elastic in my shorts has stretched so much that they keep slipping down.",
+   "exampleVi": "Dây thun ở quần đùi của tôi đã giãn đến mức quần cứ tuột xuống."
+  },
+  {
+   "word": "accustomed",
+   "topic": "General",
+   "def": "Familiar with something because you have experienced it many times.",
+   "vi": "quen với, đã quen",
+   "example": "It took me several months to become accustomed to working night shifts.",
+   "exampleVi": "Tôi mất vài tháng mới quen với việc làm ca đêm."
+  },
+  {
+   "word": "cloak",
+   "topic": "Culture",
+   "def": "A long, loose piece of clothing worn over the shoulders, often with a hood.",
+   "vi": "áo choàng, áo choàng dài",
+   "example": "The actor wore a dark cloak that reached almost to the ground.",
+   "exampleVi": "Nam diễn viên mặc một chiếc áo choàng sẫm màu dài gần chạm đất."
+  },
+  {
+   "word": "substantially",
+   "topic": "General",
+   "def": "By a large amount or to a considerable degree.",
+   "vi": "đáng kể, rất nhiều",
+   "example": "House prices have risen substantially since the new railway station opened.",
+   "exampleVi": "Giá nhà đã tăng đáng kể kể từ khi nhà ga mới đi vào hoạt động."
+  },
+  {
+   "word": "anthropology",
+   "topic": "Science",
+   "def": "The scientific study of humans, their origins, societies, and cultures.",
+   "vi": "nhân học, nhân loại học",
+   "example": "She studied anthropology to understand how different cultures shape family relationships.",
+   "exampleVi": "Cô ấy học ngành nhân học để tìm hiểu cách các nền văn hóa khác nhau định hình quan hệ gia đình."
+  },
+  {
+   "word": "climax",
+   "topic": "Culture",
+   "def": "The most exciting or important point in a story or series of events.",
+   "vi": "cao trào, đỉnh điểm",
+   "example": "The film reaches its climax when the detective finally confronts the killer.",
+   "exampleVi": "Bộ phim lên đến cao trào khi vị thám tử cuối cùng cũng đối mặt với kẻ sát nhân."
+  },
+  {
+   "word": "convict",
+   "topic": "Society",
+   "def": "To officially find someone guilty of a crime in court.",
+   "vi": "kết tội, tuyên có tội",
+   "example": "The jury convicted the former director of fraud after a lengthy trial.",
+   "exampleVi": "Sau một phiên tòa kéo dài, bồi thẩm đoàn đã kết tội vị cựu giám đốc về hành vi gian lận."
+  },
+  {
+   "word": "cynical",
+   "topic": "Psychology",
+   "def": "Believing that people usually act for selfish reasons rather than out of genuine concern.",
+   "vi": "hoài nghi về động cơ của người khác, hay nghi ngờ",
+   "example": "Voters have become cynical about politicians who make generous promises before elections.",
+   "exampleVi": "Cử tri ngày càng hoài nghi về động cơ của những chính trị gia đưa ra nhiều lời hứa hấp dẫn trước kỳ bầu cử."
+  },
+  {
+   "word": "itinerary",
+   "topic": "Travel",
+   "def": "A detailed plan of a journey, including places to visit and activities to do.",
+   "vi": "lịch trình chuyến đi, lịch trình du lịch",
+   "example": "Our itinerary includes three days in Hanoi and a weekend in Ha Long Bay.",
+   "exampleVi": "Lịch trình của chúng tôi gồm ba ngày ở Hà Nội và một kỳ nghỉ cuối tuần tại vịnh Hạ Long."
+  },
+  {
+   "word": "organizational",
+   "topic": "Work",
+   "def": "Relating to the structure or operation of a company or other group.",
+   "vi": "thuộc về tổ chức, liên quan đến cơ cấu tổ chức",
+   "example": "Recent organizational changes have reduced the number of management positions in the company.",
+   "exampleVi": "Những thay đổi gần đây về cơ cấu tổ chức đã làm giảm số vị trí quản lý trong công ty."
+  },
+  {
+   "word": "inclusion",
+   "topic": "General",
+   "def": "The act of making someone or something part of a group, list, or whole.",
+   "vi": "việc đưa vào, sự bổ sung",
+   "example": "The inclusion of practical exercises made the course more useful for beginners.",
+   "exampleVi": "Việc bổ sung các bài tập thực hành giúp khóa học trở nên hữu ích hơn đối với người mới bắt đầu."
+  },
+  {
+   "word": "scrutiny",
+   "topic": "Society",
+   "def": "Careful and detailed examination of someone or something.",
+   "vi": "sự xem xét kỹ lưỡng, sự giám sát chặt chẽ",
+   "example": "Government spending came under public scrutiny after several expensive projects failed.",
+   "exampleVi": "Chi tiêu của chính phủ bị công chúng xem xét kỹ lưỡng sau khi một số dự án tốn kém thất bại."
+  },
+  {
+   "word": "retention",
+   "topic": "Education",
+   "def": "The ability to remember information over a period of time.",
+   "vi": "khả năng ghi nhớ, sự lưu giữ thông tin",
+   "example": "Regular revision improves the long-term retention of new vocabulary.",
+   "exampleVi": "Việc ôn tập thường xuyên giúp cải thiện khả năng ghi nhớ từ vựng mới về lâu dài."
+  },
+  {
+   "word": "buzzer",
+   "topic": "Technology",
+   "def": "An electrical device that makes a low, vibrating sound as a signal.",
+   "vi": "chuông báo, còi báo",
+   "example": "A buzzer sounded to signal the end of the quiz.",
+   "exampleVi": "Tiếng chuông báo vang lên báo hiệu phần thi đố vui đã kết thúc."
+  },
+  {
+   "word": "specification",
+   "topic": "Technology",
+   "def": "A detailed description of the requirements that a product or service must meet.",
+   "vi": "bản đặc tả, yêu cầu kỹ thuật, thông số kỹ thuật",
+   "example": "The engineers checked that the new equipment met all the technical specifications.",
+   "exampleVi": "Các kỹ sư kiểm tra để đảm bảo thiết bị mới đáp ứng mọi yêu cầu kỹ thuật."
+  },
+  {
+   "word": "posture",
+   "topic": "Health",
+   "def": "The way you hold your body when sitting, standing, or moving.",
+   "vi": "tư thế, dáng người",
+   "example": "Poor posture while sitting at a desk can lead to back pain.",
+   "exampleVi": "Ngồi làm việc sai tư thế có thể dẫn đến đau lưng."
+  },
+  {
+   "word": "mutually",
+   "topic": "General",
+   "def": "In a way that applies equally to both people or groups involved.",
+   "vi": "lẫn nhau, đôi bên cùng",
+   "example": "The two companies negotiated a mutually beneficial agreement to share transport costs.",
+   "exampleVi": "Hai công ty đã đàm phán một thỏa thuận có lợi cho cả đôi bên để cùng chia sẻ chi phí vận chuyển."
+  },
+  {
+   "word": "parasite",
+   "topic": "Science",
+   "def": "An organism that lives on or inside another organism and feeds at its expense.",
+   "vi": "sinh vật ký sinh, ký sinh trùng",
+   "example": "A tick is a parasite that feeds on the blood of animals.",
+   "exampleVi": "Ve là một loài ký sinh trùng sống bằng cách hút máu động vật."
+  },
+  {
+   "word": "demographic",
+   "topic": "Society",
+   "def": "Relating to population characteristics such as age, income, or place of residence.",
+   "vi": "thuộc về nhân khẩu học, liên quan đến dân số",
+   "example": "Demographic changes have increased demand for housing designed for older people.",
+   "exampleVi": "Những thay đổi về cơ cấu dân số đã làm tăng nhu cầu về nhà ở dành cho người cao tuổi."
+  },
+  {
+   "word": "inherent",
+   "topic": "General",
+   "def": "Existing as a natural or essential part of something.",
+   "vi": "vốn có, cố hữu",
+   "example": "There are inherent risks in starting a business with limited funds.",
+   "exampleVi": "Khởi nghiệp với nguồn vốn hạn chế luôn tiềm ẩn những rủi ro vốn có."
+  },
+  {
+   "word": "superficial",
+   "topic": "General",
+   "def": "Considering only obvious details without examining or understanding something deeply.",
+   "vi": "hời hợt, nông cạn, sơ sài",
+   "example": "The report offers only a superficial analysis of the causes of poverty.",
+   "exampleVi": "Báo cáo chỉ phân tích một cách hời hợt các nguyên nhân dẫn đến nghèo đói."
+  },
+  {
+   "word": "versatile",
+   "topic": "General",
+   "def": "Useful for many different purposes or activities.",
+   "vi": "đa năng, có nhiều công dụng",
+   "example": "This versatile kitchen tool can slice vegetables, grate cheese, and crush garlic.",
+   "exampleVi": "Dụng cụ nhà bếp đa năng này có thể thái rau củ, bào phô mai và nghiền tỏi."
+  },
+  {
+   "word": "phenomenal",
+   "topic": "General",
+   "def": "Extremely impressive or unusual in quality, size, or degree.",
+   "vi": "phi thường, đáng kinh ngạc, xuất sắc",
+   "example": "The company achieved phenomenal growth, doubling its sales in just six months.",
+   "exampleVi": "Công ty đạt mức tăng trưởng đáng kinh ngạc khi doanh số tăng gấp đôi chỉ trong sáu tháng."
+  },
+  {
+   "word": "hostess",
+   "topic": "Society",
+   "def": "A woman who welcomes and entertains guests at a social event.",
+   "vi": "nữ chủ nhà, nữ chủ tiệc",
+   "example": "Our hostess greeted each guest warmly and offered them a drink.",
+   "exampleVi": "Nữ chủ nhà niềm nở chào đón từng vị khách và mời họ dùng đồ uống."
+  },
+  {
+   "word": "aesthetic",
+   "topic": "Culture",
+   "def": "Relating to beauty or the appearance of something.",
+   "vi": "thuộc về thẩm mỹ, mang tính thẩm mỹ",
+   "example": "The wooden floors add to the aesthetic appeal of the apartment.",
+   "exampleVi": "Sàn gỗ làm tăng vẻ đẹp thẩm mỹ của căn hộ."
+  },
+  {
+   "word": "eccentric",
+   "topic": "Psychology",
+   "def": "Behaving in an unusual or slightly strange way compared with most people.",
+   "vi": "lập dị, khác người",
+   "example": "Our eccentric neighbour wears a different brightly coloured hat every day.",
+   "exampleVi": "Người hàng xóm lập dị của chúng tôi mỗi ngày lại đội một chiếc mũ sặc sỡ khác nhau."
+  },
+  {
+   "word": "niche",
+   "topic": "Business",
+   "def": "A specialized part of a market serving customers with particular needs.",
+   "vi": "thị trường ngách, phân khúc chuyên biệt",
+   "example": "The bakery found a profitable niche selling cakes for people with food allergies.",
+   "exampleVi": "Tiệm bánh tìm được một thị trường ngách sinh lời là bán bánh cho người bị dị ứng thực phẩm."
+  },
+  {
+   "word": "plunge",
+   "topic": "Business",
+   "def": "To fall suddenly and sharply in amount, level, or value.",
+   "vi": "lao dốc, giảm mạnh, sụt giảm đột ngột",
+   "example": "Share prices plunged after the company announced unexpectedly large losses.",
+   "exampleVi": "Giá cổ phiếu lao dốc sau khi công ty công bố khoản lỗ lớn ngoài dự kiến."
+  },
+  {
+   "word": "insensitive",
+   "topic": "Communication",
+   "def": "Showing little concern for how your words or actions affect other people's feelings.",
+   "vi": "vô tâm, thiếu tế nhị, thiếu tinh tế",
+   "example": "It was insensitive of him to joke about her recent job loss.",
+   "exampleVi": "Anh ấy thật thiếu tế nhị khi đem chuyện cô ấy vừa mất việc ra đùa."
+  },
+  {
+   "word": "intuitive",
+   "topic": "Technology",
+   "def": "Easy to understand or use without needing detailed instructions.",
+   "vi": "trực quan, dễ hiểu, dễ sử dụng",
+   "example": "The app has an intuitive interface that even first-time users can navigate easily.",
+   "exampleVi": "Ứng dụng có giao diện trực quan nên ngay cả người mới dùng lần đầu cũng dễ dàng thao tác."
+  },
+  {
+   "word": "rumble",
+   "topic": "General",
+   "def": "To make a deep, low sound that continues for some time.",
+   "vi": "ầm ì, ầm ầm, rền vang",
+   "example": "Thunder rumbled in the distance as dark clouds gathered overhead.",
+   "exampleVi": "Tiếng sấm rền vang từ xa khi mây đen kéo đến che kín bầu trời."
+  },
+  {
+   "word": "estimation",
+   "topic": "General",
+   "def": "The process of roughly calculating an amount, size, or value.",
+   "vi": "sự ước tính, việc ước lượng",
+   "example": "Accurate cost estimation helps construction companies avoid unexpected financial problems.",
+   "exampleVi": "Việc ước tính chi phí chính xác giúp các công ty xây dựng tránh những khó khăn tài chính ngoài dự kiến."
+  },
+  {
+   "word": "resin",
+   "topic": "Science",
+   "def": "A sticky substance produced by certain trees that gradually becomes hard.",
+   "vi": "nhựa cây",
+   "example": "Sticky resin flowed from a small cut in the pine tree's bark.",
+   "exampleVi": "Nhựa cây dính sệt chảy ra từ một vết cắt nhỏ trên vỏ cây thông."
+  },
+  {
+   "word": "collaborative",
+   "topic": "Work",
+   "def": "Involving two or more people or groups working together towards a common goal.",
+   "vi": "mang tính hợp tác, có sự phối hợp",
+   "example": "The research was a collaborative effort involving scientists from five countries.",
+   "exampleVi": "Nghiên cứu này là kết quả hợp tác của các nhà khoa học đến từ năm quốc gia."
+  },
+  {
+   "word": "pinnacle",
+   "topic": "General",
+   "def": "The highest level of success or achievement that someone can reach.",
+   "vi": "đỉnh cao, tột đỉnh",
+   "example": "Winning an Olympic gold medal was the pinnacle of her sporting career.",
+   "exampleVi": "Giành huy chương vàng Olympic là đỉnh cao trong sự nghiệp thể thao của cô."
+  }
+ ]
+}

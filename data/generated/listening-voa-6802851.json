@@ -1,0 +1,90 @@
+{
+ "level": "B2",
+ "topic": "Culture",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "Why did the museum create digital interactive exhibits?",
+   "options": [
+    "To feel more up to date and engaging",
+    "To replace objects that had been damaged",
+    "To let people visit without leaving home",
+    "To reduce the cost of running the museum"
+   ],
+   "answer": ["To feel more up to date and engaging"],
+   "evidence": "The museum built digital interactive exhibits to make it more modern and interesting for visitors.",
+   "explanation": "Bảo tàng muốn trở nên hiện đại và thú vị hơn với khách tham quan. “Digital” dễ khiến người nghe nghĩ đến tham quan từ xa, nhưng các hiện vật tương tác này nằm ngay trong bảo tàng."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does Jeremy Kinney say about the planets gallery?",
+   "options": [
+    "It shows planets but leaves out asteroids.",
+    "It uses very small models of the planets.",
+    "It is almost like standing on another world.",
+    "It stays at one location in the solar system."
+   ],
+   "answer": ["It is almost like standing on another world."],
+   "evidence": "It almost feels like you’re walking on them.",
+   "explanation": "Kinney nói khách tham quan gần như có cảm giác đang bước đi trên các hành tinh. Phòng trưng bày có cả tiểu hành tinh, dừng ở nhiều địa điểm và thể hiện ở quy mô lớn, nên ba phương án kia đều sai."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What amazed Ahmed Chaudry about the Wright Brothers' plane?",
+   "options": [
+    "It stayed in the air for twelve minutes.",
+    "It managed to fly, even if only briefly.",
+    "It was built without any difficulties.",
+    "It carried passengers on its first flight."
+   ],
+   "answer": ["It managed to fly, even if only briefly."],
+   "evidence": "“They only flew it for 12 seconds the first time, but it was incredible they were able to do that.”",
+   "explanation": "Chaudry thấy thật khó tin khi hai anh em làm được điều đó, dù chuyến bay đầu chỉ kéo dài 12 giây. Phương án “mười hai phút” đánh lừa người nghe bằng con số đúng nhưng sai đơn vị."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How is the museum different from the way it was in the past?",
+   "options": [
+    "It no longer displays aircraft from the early days.",
+    "It avoids talking about unfair treatment of people.",
+    "It pays less attention to journeys into space.",
+    "It shows more achievements by women and people of color."
+   ],
+   "answer": ["It shows more achievements by women and people of color."],
+   "evidence": "More important work by women and people of color are presented than were in the past.",
+   "explanation": "Bảo tàng nay giới thiệu nhiều đóng góp của phụ nữ và người da màu hơn trước. Bảo tàng cũng nói thẳng về sự phân biệt đối xử mà họ gặp phải, nên phương án “tránh nhắc đến” là sai."
+  },
+  {
+   "type": "gap",
+   "prompt": "Before it partly reopened, the museum was shut for nearly ____ months.",
+   "options": [],
+   "answer": ["seven", "7"],
+   "evidence": "The museum had been closed for almost seven months.",
+   "explanation": "Bảo tàng đã đóng cửa gần bảy tháng. “Nearly” và “shut” diễn đạt lại “almost” và “closed”."
+  },
+  {
+   "type": "gap",
+   "prompt": "One exhibit includes the ____ that Neil Armstrong had on when he traveled to the moon.",
+   "options": [],
+   "answer": ["spacesuit", "space suit"],
+   "evidence": "the spacesuit astronaut Neil Armstrong wore during the journey to the moon in 1969",
+   "explanation": "Khu trưng bày về Mặt Trăng có bộ đồ phi hành gia mà Armstrong đã mặc trong chuyến đi năm 1969. “Had on” đồng nghĩa với “wore”."
+  },
+  {
+   "type": "gap",
+   "prompt": "No woman before Jackie Cochran had flown at a speed greater than that of ____.",
+   "options": [],
+   "answer": ["sound"],
+   "evidence": "She was the first woman to fly faster than the speed of sound.",
+   "explanation": "Jackie Cochran là người phụ nữ đầu tiên bay nhanh hơn tốc độ âm thanh (the speed of sound)."
+  },
+  {
+   "type": "gap",
+   "prompt": "The remaining parts of the museum were expected to be ready in the year ____.",
+   "options": [],
+   "answer": ["2025"],
+   "evidence": "The rest of the museum is set to open in 2025.",
+   "explanation": "Cụm “is set to” cho biết kế hoạch: phần còn lại của bảo tàng dự kiến mở cửa vào năm 2025."
+  }
+ ]
+}

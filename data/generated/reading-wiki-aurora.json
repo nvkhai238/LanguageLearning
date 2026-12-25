@@ -1,0 +1,147 @@
+{
+ "title": "Why the Polar Lights Sometimes Travel South",
+ "topic": "Science",
+ "paragraphs": [
+  "A faint green glow appears on the horizon, almost too weak to see. It could be a cloud lit by the Moon, but the stars offer a clue. If they shine just as brightly through the glow as they do elsewhere in the sky, the observer may be looking at an aurora. From a different position, the same display might appear directly overhead. There, great arcs of light can fold like curtains or break into separate rays that change rapidly and fill the sky. Some displays are bright enough for someone to read a newspaper outdoors at night. What determines where these lights appear and what an observer sees?",
+  "The process begins when the solar wind picks up speed. This can disturb the magnetosphere, the region around Earth where the planet's magnetic field influences the movement of charged particles. The disturbance changes the paths of these particles, most of which are electrons and protons. Some turn back before they reach the atmosphere, while others enter its upper layers. There they collide with atoms and molecules, giving energy to oxygen and nitrogen, which then release light in colours including green, red and purple. The shape of the display depends in part on how much the particles accelerate on their way into the atmosphere.",
+  "Where, then, should an observer look for an aurora? In 1860, Elias Loomis used records of sightings to establish that the lights appeared mainly within a particular band of latitude. Hermann Fritz and Sophus Tromholt examined the pattern in greater detail in 1881. Known as the auroral zone, this band is about 660 km wide and is centred on latitude 67° in each hemisphere. The northern lights, or aurora borealis, can be seen from places such as Alaska, Iceland and Scotland. Their southern counterpart, the aurora australis, is visible from parts of New Zealand and Australia, among other places. The southern lights change at the same time as those in the northern zone.",
+  "Within this broad geographical picture, the area where a display is actually taking place is called the auroral oval. Its position shifts under the influence of the solar wind. During a geomagnetic storm, the ovals around both poles temporarily grow larger, bringing the lights within sight of people living closer to the equator. On rare occasions, observers as far south as the Mediterranean have seen the northern lights, while those as far north as Uruguay have witnessed the southern lights. During the Carrington Event, the most powerful geomagnetic storm ever observed, even people in the tropics saw auroras. Large storms occur most frequently at the peak of the 11-year sunspot cycle or in the following three years.",
+  "Even for observers who know where to look, there is still the question of how high above Earth the lights are. Carl Størmer and his colleagues used cameras to calculate the heights of more than 12,000 auroras by comparing views from different positions. The most common height was around 100 km, and the team recorded no displays below 70 km. Height also helps explain a feature of the great curtains of light. At the highest levels, oxygen atoms give off red light when they gain energy. As the number of these atoms falls with increasing height, the upper edges of the curtains appear faint."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "How can an observer distinguish a weak aurora from a cloud illuminated by the Moon?",
+   "options": [
+    "By checking whether the stars appear dimmer behind it",
+    "By seeing whether it stretches across the entire sky",
+    "By noting whether it is bright enough to read by",
+    "By watching whether it breaks into rapidly moving rays"
+   ],
+   "answer": [
+    "By checking whether the stars appear dimmer behind it"
+   ],
+   "evidence": "If they shine just as brightly through the glow as they do elsewhere in the sky, the observer may be looking at an aurora.",
+   "explanation": "Người quan sát có thể so sánh độ sáng của các ngôi sao bên trong và bên ngoài vùng sáng. Nếu ánh sao không mờ đi, đó có thể là cực quang. Các tia sáng biến đổi nhanh là đặc điểm của một số màn cực quang, nhưng bài đọc không dùng dấu hiệu này để phân biệt quầng sáng yếu với mây."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What happens to charged particles when faster solar wind disturbs Earth's magnetosphere?",
+   "options": [
+    "They all reverse direction before reaching the atmosphere.",
+    "They follow different routes from their previous ones.",
+    "They enter the atmosphere without changing direction.",
+    "They release coloured light before reaching the atmosphere."
+   ],
+   "answer": [
+    "They follow different routes from their previous ones."
+   ],
+   "evidence": "The disturbance changes the paths of these particles, most of which are electrons and protons.",
+   "explanation": "Sự xáo trộn trong từ quyển làm thay đổi quỹ đạo của các hạt mang điện. Phương án cho rằng tất cả các hạt đều quay ngược lại là sai vì một số hạt vẫn đi vào khí quyển."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What conclusion did Elias Loomis draw from observations of auroras?",
+   "options": [
+    "Sightings were evenly spread across all latitudes.",
+    "Sightings were limited to the areas directly over the poles.",
+    "Sightings were concentrated within a certain range of latitudes.",
+    "Sightings were more frequent near the equator than near the poles."
+   ],
+   "answer": [
+    "Sightings were concentrated within a certain range of latitudes."
+   ],
+   "evidence": "In 1860, Elias Loomis used records of sightings to establish that the lights appeared mainly within a particular band of latitude.",
+   "explanation": "Loomis nhận thấy phần lớn các lần quan sát thấy cực quang tập trung trong một dải vĩ độ nhất định. Phương án giới hạn cực quang ở ngay trên hai cực vừa xác định sai vị trí vừa biến xu hướng phổ biến thành một quy luật tuyệt đối."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Changes in the southern lights occur after the corresponding changes in the northern lights.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "The southern lights change at the same time as those in the northern zone.",
+   "explanation": "Bài đọc cho biết cực quang ở hai bán cầu thay đổi đồng thời. Từ “after” trong câu hỏi lại cho rằng sự thay đổi ở phía nam diễn ra muộn hơn."
+  },
+  {
+   "type": "tfng",
+   "prompt": "The solar wind can move the region in which an aurora is currently visible.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "Its position shifts under the influence of the solar wind.",
+   "explanation": "“Its” chỉ vùng bầu dục nơi cực quang đang xuất hiện. Vị trí của vùng này thay đổi dưới tác động của gió Mặt Trời."
+  },
+  {
+   "type": "tfng",
+   "prompt": "During geomagnetic storms, the northern oval generally expands more than the southern one.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "NOT GIVEN"
+   ],
+   "evidence": "",
+   "explanation": "Bài đọc cho biết cả hai vùng bầu dục đều mở rộng khi có bão địa từ, nhưng không so sánh mức độ mở rộng giữa hai bán cầu."
+  },
+  {
+   "type": "tfng",
+   "prompt": "People near the equator were able to observe auroras during the strongest geomagnetic storm on record.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "During the Carrington Event, the most powerful geomagnetic storm ever observed, even people in the tropics saw auroras.",
+   "explanation": "Trong sự kiện Carrington, cơn bão địa từ mạnh nhất từng được ghi nhận, ngay cả người dân ở vùng nhiệt đới cũng nhìn thấy cực quang."
+  },
+  {
+   "type": "gap",
+   "prompt": "Major geomagnetic storms are especially common when sunspot activity reaches its maximum and for ____ afterwards.",
+   "options": [],
+   "answer": [
+    "three years",
+    "3 years"
+   ],
+   "evidence": "Large storms occur most frequently at the peak of the 11-year sunspot cycle or in the following three years.",
+   "explanation": "Bão địa từ lớn thường xảy ra nhất khi chu kỳ vết đen Mặt Trời đạt đỉnh hoặc trong ba năm tiếp theo. Con số 11 năm chỉ độ dài của cả chu kỳ."
+  },
+  {
+   "type": "gap",
+   "prompt": "To measure the altitude of auroras, Størmer's team obtained images from several locations using ____.",
+   "options": [],
+   "answer": [
+    "cameras"
+   ],
+   "evidence": "Carl Størmer and his colleagues used cameras to calculate the heights of more than 12,000 auroras by comparing views from different positions.",
+   "explanation": "Nhóm nghiên cứu dùng máy ảnh để ghi lại cực quang từ nhiều vị trí rồi so sánh các hình ảnh nhằm tính độ cao."
+  },
+  {
+   "type": "gap",
+   "prompt": "The tops of auroral curtains look dim because there are fewer ____ at greater altitudes.",
+   "options": [],
+   "answer": [
+    "oxygen atoms",
+    "atoms"
+   ],
+   "evidence": "At the highest levels, oxygen atoms give off red light when they gain energy. As the number of these atoms falls with increasing height, the upper edges of the curtains appear faint.",
+   "explanation": "“These atoms” ở câu sau chỉ các nguyên tử oxy được nhắc đến ở câu trước. Càng lên cao, số nguyên tử oxy càng giảm nên phần trên của màn cực quang trông mờ hơn."
+  }
+ ],
+ "level": "B2"
+}

@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "buffer",
+   "topic": "General",
+   "def": "To protect someone or something from the harmful effects of a situation.",
+   "vi": "bảo vệ, giảm nhẹ tác động lên",
+   "example": "Government subsidies helped buffer low-income families against rising energy costs.",
+   "exampleVi": "Các khoản trợ cấp của chính phủ đã giúp các gia đình thu nhập thấp giảm bớt gánh nặng do giá năng lượng tăng."
+  },
+  {
+   "word": "structural",
+   "topic": "General",
+   "def": "Relating to the way something is built or organized.",
+   "vi": "thuộc về cấu trúc, thuộc về cơ cấu",
+   "example": "The education system needs structural changes to address inequality between regions.",
+   "exampleVi": "Hệ thống giáo dục cần những thay đổi về cơ cấu để giải quyết tình trạng bất bình đẳng giữa các vùng."
+  },
+  {
+   "word": "prophet",
+   "topic": "Culture",
+   "def": "A person believed to receive and share messages from God.",
+   "vi": "nhà tiên tri, vị ngôn sứ",
+   "example": "The prophet urged people to follow God's teachings and help the poor.",
+   "exampleVi": "Vị ngôn sứ kêu gọi mọi người làm theo lời Chúa dạy và giúp đỡ người nghèo."
+  },
+  {
+   "word": "violet",
+   "topic": "General",
+   "def": "Having a purple colour with a slightly blue shade.",
+   "vi": "màu tím, màu tím xanh",
+   "example": "The sky turned a beautiful violet colour just after sunset.",
+   "exampleVi": "Bầu trời chuyển sang một màu tím tuyệt đẹp ngay sau khi mặt trời lặn."
+  },
+  {
+   "word": "verdict",
+   "topic": "Society",
+   "def": "An official decision made by a jury about whether someone is guilty.",
+   "vi": "phán quyết của bồi thẩm đoàn",
+   "example": "The jury reached a verdict after three days of discussion.",
+   "exampleVi": "Bồi thẩm đoàn đã đi đến phán quyết sau ba ngày thảo luận."
+  },
+  {
+   "word": "ethical",
+   "topic": "Society",
+   "def": "Relating to principles about what is morally right and wrong.",
+   "vi": "thuộc về đạo đức, liên quan đến đạo đức",
+   "example": "The use of artificial intelligence in schools raises several ethical questions.",
+   "exampleVi": "Việc sử dụng trí tuệ nhân tạo trong trường học đặt ra một số vấn đề về đạo đức."
+  },
+  {
+   "word": "testament",
+   "topic": "General",
+   "def": "Something that clearly shows that a particular quality or fact exists.",
+   "vi": "minh chứng, bằng chứng",
+   "example": "Her remarkable recovery is a testament to her determination and patience.",
+   "exampleVi": "Sự hồi phục đáng kinh ngạc của cô ấy là minh chứng cho lòng quyết tâm và sự kiên nhẫn của cô."
+  },
+  {
+   "word": "plumbing",
+   "topic": "General",
+   "def": "The system of pipes and equipment that supplies water and removes waste from a building.",
+   "vi": "hệ thống đường ống nước, hệ thống cấp thoát nước",
+   "example": "The old plumbing in our apartment needs replacing because the pipes keep leaking.",
+   "exampleVi": "Hệ thống cấp thoát nước cũ trong căn hộ của chúng tôi cần được thay mới vì đường ống liên tục bị rò rỉ."
+  },
+  {
+   "word": "circulation",
+   "topic": "Health",
+   "def": "The movement of blood around the body.",
+   "vi": "sự tuần hoàn máu, sự lưu thông máu",
+   "example": "Regular walking can improve circulation and keep your heart healthy.",
+   "exampleVi": "Đi bộ thường xuyên có thể cải thiện tuần hoàn máu và giúp tim khỏe mạnh."
+  },
+  {
+   "word": "hostile",
+   "topic": "Society",
+   "def": "Showing strong dislike or opposition towards someone or something.",
+   "vi": "thù địch, chống đối",
+   "example": "Local residents became increasingly hostile towards the proposed airport expansion.",
+   "exampleVi": "Người dân địa phương ngày càng phản đối gay gắt đề xuất mở rộng sân bay."
+  },
+  {
+   "word": "lust",
+   "topic": "Emotions",
+   "def": "A very strong desire for something, especially sexual pleasure.",
+   "vi": "sự ham muốn mãnh liệt, dục vọng",
+   "example": "His lust for power eventually destroyed his closest friendships.",
+   "exampleVi": "Lòng ham muốn quyền lực mãnh liệt cuối cùng đã phá hủy những tình bạn thân thiết nhất của anh ấy."
+  },
+  {
+   "word": "voluntary",
+   "topic": "Society",
+   "def": "Done by choice without being forced or required.",
+   "vi": "tự nguyện, không bắt buộc",
+   "example": "Participation in the survey is entirely voluntary, and you may leave anytime.",
+   "exampleVi": "Việc tham gia khảo sát hoàn toàn tự nguyện và bạn có thể rút lui bất cứ lúc nào."
+  },
+  {
+   "word": "restoration",
+   "topic": "Culture",
+   "def": "The process of returning something to its original condition or appearance.",
+   "vi": "sự phục chế, sự trùng tu, sự khôi phục",
+   "example": "The restoration of the ancient temple took nearly ten years.",
+   "exampleVi": "Việc trùng tu ngôi đền cổ kéo dài gần mười năm."
+  },
+  {
+   "word": "advisory",
+   "topic": "Work",
+   "def": "Having the role of giving expert guidance or recommendations.",
+   "vi": "có chức năng tư vấn, mang tính cố vấn",
+   "example": "The government established an advisory committee to recommend changes to education policy.",
+   "exampleVi": "Chính phủ đã thành lập một ủy ban tư vấn để đề xuất những thay đổi trong chính sách giáo dục."
+  },
+  {
+   "word": "forensic",
+   "topic": "Science",
+   "def": "Relating to the use of scientific methods to investigate crimes and examine evidence.",
+   "vi": "thuộc khoa học hình sự, thuộc lĩnh vực giám định pháp y",
+   "example": "Forensic experts examined blood samples collected at the crime scene.",
+   "exampleVi": "Các chuyên gia giám định pháp y đã phân tích những mẫu máu thu được tại hiện trường vụ án."
+  },
+  {
+   "word": "sustainable",
+   "topic": "Environment",
+   "def": "Able to continue over time without harming the environment or exhausting natural resources.",
+   "vi": "bền vững",
+   "example": "Farmers are adopting sustainable methods that protect the soil and conserve water.",
+   "exampleVi": "Nông dân đang áp dụng các phương pháp canh tác bền vững giúp bảo vệ đất và tiết kiệm nước."
+  },
+  {
+   "word": "harassment",
+   "topic": "Society",
+   "def": "Repeated unwanted behaviour that makes someone feel upset, frightened, or threatened.",
+   "vi": "sự quấy rối, sự sách nhiễu",
+   "example": "Employees should be able to report workplace harassment without fear of punishment.",
+   "exampleVi": "Nhân viên cần có thể trình báo hành vi quấy rối tại nơi làm việc mà không sợ bị trừng phạt."
+  },
+  {
+   "word": "psychiatric",
+   "topic": "Health",
+   "def": "Relating to the medical study and treatment of mental illnesses.",
+   "vi": "thuộc chuyên khoa tâm thần, liên quan đến điều trị bệnh tâm thần",
+   "example": "The hospital provides psychiatric care for patients with severe depression.",
+   "exampleVi": "Bệnh viện cung cấp dịch vụ chăm sóc chuyên khoa tâm thần cho bệnh nhân bị trầm cảm nặng."
+  },
+  {
+   "word": "debut",
+   "topic": "Culture",
+   "def": "Someone's first public appearance or performance in a particular activity.",
+   "vi": "màn ra mắt, lần đầu biểu diễn",
+   "example": "The young singer made her professional debut at a local music festival.",
+   "exampleVi": "Nữ ca sĩ trẻ có màn ra mắt chuyên nghiệp tại một lễ hội âm nhạc địa phương."
+  },
+  {
+   "word": "inheritance",
+   "topic": "Society",
+   "def": "Money or property that someone receives from a person who has died.",
+   "vi": "tài sản thừa kế, gia tài được thừa hưởng",
+   "example": "She used her inheritance from her grandmother to buy a small apartment.",
+   "exampleVi": "Cô ấy dùng số tiền thừa kế từ bà để mua một căn hộ nhỏ."
+  },
+  {
+   "word": "carpenter",
+   "topic": "Work",
+   "def": "A skilled worker who makes or repairs wooden objects and structures.",
+   "vi": "thợ mộc",
+   "example": "We hired a carpenter to build wooden shelves for our kitchen.",
+   "exampleVi": "Chúng tôi thuê một người thợ mộc đóng kệ gỗ cho nhà bếp."
+  },
+  {
+   "word": "profound",
+   "topic": "General",
+   "def": "Very great or intense in degree, meaning, or effect.",
+   "vi": "sâu sắc, sâu rộng",
+   "example": "The invention of the internet had a profound impact on communication.",
+   "exampleVi": "Sự ra đời của Internet đã có tác động sâu sắc đến cách con người giao tiếp."
+  },
+  {
+   "word": "exterior",
+   "topic": "General",
+   "def": "The outer part or surface of something, especially a building.",
+   "vi": "phần bên ngoài, mặt ngoài",
+   "example": "Workers painted the exterior of the building to protect it from rain.",
+   "exampleVi": "Các công nhân sơn mặt ngoài của tòa nhà để chống mưa."
+  },
+  {
+   "word": "vicious",
+   "topic": "General",
+   "def": "Deliberately cruel or extremely violent and aggressive.",
+   "vi": "hung ác, tàn bạo, hung dữ",
+   "example": "The victim suffered serious injuries during a vicious attack outside the station.",
+   "exampleVi": "Nạn nhân bị thương nặng trong một vụ tấn công tàn bạo bên ngoài nhà ga."
+  },
+  {
+   "word": "dominant",
+   "topic": "General",
+   "def": "More powerful, important, or common than others of the same kind.",
+   "vi": "chiếm ưu thế, chủ đạo, thống trị",
+   "example": "Coal remains the dominant source of electricity in several countries.",
+   "exampleVi": "Than đá vẫn là nguồn năng lượng chủ đạo để sản xuất điện ở một số quốc gia."
+  },
+  {
+   "word": "synthetic",
+   "topic": "Science",
+   "def": "Made through chemical processes instead of being obtained directly from nature.",
+   "vi": "tổng hợp, nhân tạo",
+   "example": "Many sports clothes contain synthetic fibres that dry quickly after washing.",
+   "exampleVi": "Nhiều loại quần áo thể thao có chứa sợi tổng hợp giúp quần áo nhanh khô sau khi giặt."
+  },
+  {
+   "word": "bouquet",
+   "topic": "General",
+   "def": "A group of cut flowers arranged together attractively.",
+   "vi": "bó hoa",
+   "example": "He brought his mother a bouquet of fresh roses for her birthday.",
+   "exampleVi": "Anh ấy mang tặng mẹ một bó hoa hồng tươi nhân dịp sinh nhật bà."
+  },
+  {
+   "word": "naive",
+   "topic": "Psychology",
+   "def": "Too ready to trust others because of a lack of experience or judgement.",
+   "vi": "ngây thơ, cả tin, non nớt",
+   "example": "I was naive enough to believe that everyone online was honest.",
+   "exampleVi": "Tôi đã ngây thơ đến mức tin rằng ai trên mạng cũng trung thực."
+  },
+  {
+   "word": "fraction",
+   "topic": "General",
+   "def": "A small part or amount of something larger.",
+   "vi": "một phần nhỏ",
+   "example": "Only a fraction of the applicants were invited for an interview.",
+   "exampleVi": "Chỉ một phần nhỏ trong số các ứng viên được mời phỏng vấn."
+  },
+  {
+   "word": "acoustic",
+   "topic": "Culture",
+   "def": "Producing sound naturally without using electricity to make it louder.",
+   "vi": "không dùng thiết bị khuếch đại âm thanh, mộc",
+   "example": "She played an acoustic guitar and sang without a microphone.",
+   "exampleVi": "Cô ấy chơi đàn ghi-ta mộc và hát mà không dùng micro."
+  },
+  {
+   "word": "crude",
+   "topic": "General",
+   "def": "Still in a natural state and not yet processed or refined.",
+   "vi": "thô, chưa qua tinh chế",
+   "example": "The country exports crude oil and imports most of its petrol.",
+   "exampleVi": "Quốc gia này xuất khẩu dầu thô và nhập khẩu phần lớn lượng xăng tiêu thụ trong nước."
+  },
+  {
+   "word": "pigeon",
+   "topic": "Animals",
+   "def": "A bird with a rounded body and short legs, often seen in cities.",
+   "vi": "chim bồ câu",
+   "example": "A flock of pigeons gathered around the tourists in the square.",
+   "exampleVi": "Một đàn chim bồ câu tụ tập quanh những du khách ở quảng trường."
+  },
+  {
+   "word": "bliss",
+   "topic": "Emotions",
+   "def": "A state of complete happiness and enjoyment.",
+   "vi": "niềm hạnh phúc tột cùng, cảm giác sung sướng tột độ",
+   "example": "After a stressful week, a quiet morning by the lake was pure bliss.",
+   "exampleVi": "Sau một tuần căng thẳng, được tận hưởng buổi sáng yên tĩnh bên hồ quả là hạnh phúc tuyệt vời."
+  },
+  {
+   "word": "marvel",
+   "topic": "Emotions",
+   "def": "To feel great surprise and admiration for something.",
+   "vi": "kinh ngạc, trầm trồ, thán phục",
+   "example": "Visitors marvel at the intricate details of the ancient stone carvings.",
+   "exampleVi": "Du khách trầm trồ trước những chi tiết tinh xảo trên các tác phẩm chạm khắc đá cổ."
+  },
+  {
+   "word": "bypass",
+   "topic": "General",
+   "def": "To avoid using the usual procedure or going through the usual stages.",
+   "vi": "bỏ qua, lách qua (thủ tục, quy trình)",
+   "example": "The company tried to bypass safety checks to speed up production.",
+   "exampleVi": "Công ty đã tìm cách bỏ qua các bước kiểm tra an toàn để đẩy nhanh tiến độ sản xuất."
+  },
+  {
+   "word": "fuse",
+   "topic": "General",
+   "def": "To combine two or more things into a single whole.",
+   "vi": "kết hợp, hòa quyện, hợp nhất",
+   "example": "The restaurant fuses traditional Vietnamese flavours with modern European cooking techniques.",
+   "exampleVi": "Nhà hàng kết hợp hương vị truyền thống Việt Nam với kỹ thuật nấu ăn hiện đại của châu Âu."
+  },
+  {
+   "word": "fossil",
+   "topic": "Science",
+   "def": "The preserved remains or traces of a plant or animal from the distant past.",
+   "vi": "hóa thạch",
+   "example": "Scientists discovered a fossil of an ancient fish in the rocks.",
+   "exampleVi": "Các nhà khoa học phát hiện hóa thạch của một loài cá cổ đại trong các lớp đá."
+  },
+  {
+   "word": "terrain",
+   "topic": "Environment",
+   "def": "An area of land considered in terms of its physical features.",
+   "vi": "địa hình",
+   "example": "The steep, rocky terrain made it difficult for rescue teams to advance.",
+   "exampleVi": "Địa hình dốc và nhiều đá khiến các đội cứu hộ gặp khó khăn khi tiến về phía trước."
+  },
+  {
+   "word": "occupational",
+   "topic": "Work",
+   "def": "Relating to a person's job or the conditions in which they work.",
+   "vi": "thuộc về nghề nghiệp, liên quan đến công việc",
+   "example": "Exposure to loud machinery is a common occupational hazard in factories.",
+   "exampleVi": "Tiếp xúc với tiếng ồn lớn từ máy móc là một nguy cơ nghề nghiệp phổ biến trong các nhà máy."
+  },
+  {
+   "word": "firewall",
+   "topic": "Technology",
+   "def": "A security system that controls which data can enter or leave a computer or network.",
+   "vi": "tường lửa",
+   "example": "The company's firewall blocked an unauthorized attempt to access its network.",
+   "exampleVi": "Tường lửa của công ty đã chặn một lượt truy cập trái phép vào mạng nội bộ."
+  },
+  {
+   "word": "elaborate",
+   "topic": "General",
+   "def": "Containing many carefully planned or arranged details.",
+   "vi": "công phu, cầu kỳ, tỉ mỉ",
+   "example": "The organizers prepared an elaborate ceremony with hundreds of dancers and musicians.",
+   "exampleVi": "Ban tổ chức đã chuẩn bị một buổi lễ công phu với hàng trăm vũ công và nhạc công."
+  },
+  {
+   "word": "prop",
+   "topic": "General",
+   "def": "To support something by placing another object against or under it.",
+   "vi": "chống, kê, đỡ",
+   "example": "We used a wooden stick to prop the window open.",
+   "exampleVi": "Chúng tôi dùng một thanh gỗ chống cửa sổ để giữ cho cửa luôn mở."
+  },
+  {
+   "word": "liaison",
+   "topic": "Communication",
+   "def": "Communication between people or groups that helps them work together effectively.",
+   "vi": "sự liên lạc, sự phối hợp",
+   "example": "Close liaison between teachers and parents helps students overcome learning difficulties.",
+   "exampleVi": "Sự phối hợp chặt chẽ giữa giáo viên và phụ huynh giúp học sinh vượt qua những khó khăn trong học tập."
+  },
+  {
+   "word": "prospective",
+   "topic": "General",
+   "def": "Likely or expected to become something in the future.",
+   "vi": "tiềm năng, tương lai, dự kiến",
+   "example": "The university offers campus tours for prospective students and their families.",
+   "exampleVi": "Trường đại học tổ chức các chuyến tham quan khuôn viên dành cho những người có ý định theo học và gia đình họ."
+  },
+  {
+   "word": "thereby",
+   "topic": "General",
+   "def": "As a result of the action or situation just mentioned.",
+   "vi": "qua đó, nhờ đó, do đó",
+   "example": "The city expanded its bus network, thereby reducing traffic congestion.",
+   "exampleVi": "Thành phố đã mở rộng mạng lưới xe buýt, qua đó giảm tình trạng ùn tắc giao thông."
+  },
+  {
+   "word": "compromised",
+   "topic": "Technology",
+   "def": "No longer safe or secure because of damage or exposure to danger.",
+   "vi": "bị xâm phạm, không còn an toàn",
+   "example": "Users with compromised accounts received instructions on how to regain access.",
+   "exampleVi": "Những người dùng có tài khoản bị xâm phạm đã nhận được hướng dẫn cách lấy lại quyền truy cập."
+  },
+  {
+   "word": "psychiatrist",
+   "topic": "Health",
+   "def": "A medical doctor who diagnoses and treats mental illnesses.",
+   "vi": "bác sĩ chuyên khoa tâm thần",
+   "example": "Her doctor referred her to a psychiatrist for treatment of severe anxiety.",
+   "exampleVi": "Bác sĩ của cô ấy đã giới thiệu cô đến gặp một bác sĩ chuyên khoa tâm thần để điều trị chứng lo âu nghiêm trọng."
+  },
+  {
+   "word": "withdrawn",
+   "topic": "Psychology",
+   "def": "Quiet and unwilling to talk to or spend time with other people.",
+   "vi": "khép kín, thu mình, ít giao tiếp",
+   "example": "He became withdrawn after changing schools and rarely spoke to his classmates.",
+   "exampleVi": "Sau khi chuyển trường, cậu ấy trở nên khép kín và hiếm khi trò chuyện với các bạn cùng lớp."
+  },
+  {
+   "word": "clutch",
+   "topic": "General",
+   "def": "To hold something very tightly, especially because of fear or anxiety.",
+   "vi": "nắm chặt, ôm chặt, bám chặt",
+   "example": "The little girl clutched her mother's hand as they crossed the busy road.",
+   "exampleVi": "Cô bé nắm chặt tay mẹ khi hai mẹ con băng qua con đường đông đúc."
+  },
+  {
+   "word": "peninsula",
+   "topic": "Environment",
+   "def": "An area of land surrounded by water on most sides and connected to a larger landmass.",
+   "vi": "bán đảo",
+   "example": "The fishing village lies at the southern tip of a narrow peninsula.",
+   "exampleVi": "Làng chài nằm ở mũi phía nam của một bán đảo hẹp."
+  },
+  {
+   "word": "credibility",
+   "topic": "Communication",
+   "def": "The quality of being trusted and believed by others.",
+   "vi": "uy tín, độ tin cậy",
+   "example": "Publishing inaccurate statistics damaged the newspaper's credibility among its readers.",
+   "exampleVi": "Việc đăng tải số liệu thống kê không chính xác đã làm giảm uy tín của tờ báo trong mắt độc giả."
+  },
+  {
+   "word": "privileged",
+   "topic": "Society",
+   "def": "Having special rights, opportunities, or advantages that most other people do not have.",
+   "vi": "có đặc quyền, được hưởng nhiều ưu thế",
+   "example": "Children from privileged backgrounds often have access to better educational opportunities.",
+   "exampleVi": "Trẻ em xuất thân từ các gia đình có nhiều lợi thế thường có cơ hội học tập tốt hơn."
+  },
+  {
+   "word": "specimen",
+   "topic": "Science",
+   "def": "A sample of something collected for scientific study or medical testing.",
+   "vi": "mẫu vật, mẫu xét nghiệm",
+   "example": "Researchers collected plant specimens from different parts of the rainforest.",
+   "exampleVi": "Các nhà nghiên cứu đã thu thập mẫu thực vật từ nhiều khu vực khác nhau trong rừng mưa nhiệt đới."
+  },
+  {
+   "word": "tailor",
+   "topic": "Work",
+   "def": "A person whose job is to make, repair, or adjust clothes.",
+   "vi": "thợ may",
+   "example": "The tailor shortened my trousers so they would fit me perfectly.",
+   "exampleVi": "Người thợ may đã lên gấu quần để chiếc quần vừa vặn với tôi."
+  },
+  {
+   "word": "gadget",
+   "topic": "Technology",
+   "def": "A small, useful device designed to perform a particular task.",
+   "vi": "thiết bị nhỏ tiện dụng, dụng cụ tiện ích",
+   "example": "This clever kitchen gadget removes the skin from garlic in seconds.",
+   "exampleVi": "Dụng cụ nhà bếp tiện lợi này giúp bóc vỏ tỏi chỉ trong vài giây."
+  },
+  {
+   "word": "sauna",
+   "topic": "Health",
+   "def": "A small heated room where people sit to relax and sweat.",
+   "vi": "phòng xông hơi",
+   "example": "We spent ten minutes in the sauna after swimming at the gym.",
+   "exampleVi": "Chúng tôi ngồi trong phòng xông hơi mười phút sau khi bơi ở trung tâm thể hình."
+  },
+  {
+   "word": "descent",
+   "topic": "Travel",
+   "def": "The act of moving down from a higher place to a lower one.",
+   "vi": "sự đi xuống, sự hạ độ cao",
+   "example": "The plane began its descent shortly before we reached the coast.",
+   "exampleVi": "Máy bay bắt đầu hạ độ cao ngay trước khi chúng tôi đến gần bờ biển."
+  },
+  {
+   "word": "render",
+   "topic": "General",
+   "def": "To cause someone or something to be in a particular state.",
+   "vi": "khiến cho, làm cho",
+   "example": "Heavy flooding rendered several roads completely impassable for two days.",
+   "exampleVi": "Ngập lụt nghiêm trọng khiến một số tuyến đường hoàn toàn không thể lưu thông trong hai ngày."
+  },
+  {
+   "word": "aquarium",
+   "topic": "Animals",
+   "def": "A container, usually made of glass, where fish and other water animals are kept.",
+   "vi": "bể cá, bể thủy sinh",
+   "example": "She added several colourful fish to the aquarium in her living room.",
+   "exampleVi": "Cô ấy thả thêm vài con cá sặc sỡ vào bể cá trong phòng khách."
+  },
+  {
+   "word": "classy",
+   "topic": "General",
+   "def": "Attractive and stylish in an elegant and tasteful way.",
+   "vi": "thanh lịch, sang trọng, tinh tế",
+   "example": "She wore a simple black dress that looked both classy and modern.",
+   "exampleVi": "Cô ấy mặc một chiếc váy đen giản dị trông vừa thanh lịch vừa hiện đại."
+  },
+  {
+   "word": "revealing",
+   "topic": "Communication",
+   "def": "Providing interesting or important information that was previously unknown.",
+   "vi": "cho thấy nhiều điều, hé lộ nhiều thông tin",
+   "example": "The survey offers a revealing look at how teenagers spend their money.",
+   "exampleVi": "Cuộc khảo sát hé lộ nhiều điều đáng chú ý về cách thanh thiếu niên tiêu tiền."
+  },
+  {
+   "word": "refreshing",
+   "topic": "General",
+   "def": "Pleasantly different from what is usual or expected.",
+   "vi": "mới mẻ, đem lại cảm giác dễ chịu",
+   "example": "It was refreshing to hear a politician openly admit a mistake.",
+   "exampleVi": "Thật mới mẻ và dễ chịu khi nghe một chính trị gia công khai thừa nhận sai lầm."
+  }
+ ]
+}

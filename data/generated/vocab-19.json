@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "intent",
+   "topic": "Psychology",
+   "def": "Determined to do or achieve something.",
+   "vi": "quyết tâm, quyết chí",
+   "example": "She was intent on finishing her degree despite her financial difficulties.",
+   "exampleVi": "Cô ấy quyết tâm hoàn thành chương trình đại học dù gặp khó khăn về tài chính."
+  },
+  {
+   "word": "expansion",
+   "topic": "Business",
+   "def": "The process of becoming larger in size, number, or importance.",
+   "vi": "sự mở rộng, sự phát triển",
+   "example": "The company's rapid expansion created hundreds of new jobs in the region.",
+   "exampleVi": "Việc công ty mở rộng nhanh chóng đã tạo ra hàng trăm việc làm mới trong khu vực."
+  },
+  {
+   "word": "retreat",
+   "topic": "History",
+   "def": "The act of moving away from danger or an enemy.",
+   "vi": "sự rút lui, cuộc rút quân",
+   "example": "The general ordered a retreat when enemy forces surrounded the village.",
+   "exampleVi": "Vị tướng ra lệnh rút quân khi quân địch bao vây ngôi làng."
+  },
+  {
+   "word": "goat",
+   "topic": "Animals",
+   "def": "A farm animal with horns that is kept for its milk or meat.",
+   "vi": "con dê",
+   "example": "The farmer keeps several goats and makes cheese from their milk.",
+   "exampleVi": "Người nông dân nuôi vài con dê và dùng sữa dê để làm phô mai."
+  },
+  {
+   "word": "comprehensive",
+   "topic": "General",
+   "def": "Including all or nearly all the important details of something.",
+   "vi": "toàn diện, đầy đủ",
+   "example": "The report provides a comprehensive analysis of the causes of urban poverty.",
+   "exampleVi": "Báo cáo phân tích toàn diện các nguyên nhân gây ra tình trạng nghèo đói ở đô thị."
+  },
+  {
+   "word": "unlimited",
+   "topic": "General",
+   "def": "Having no restrictions on amount, number, or extent.",
+   "vi": "không giới hạn, vô hạn",
+   "example": "The monthly pass gives students unlimited access to all campus sports facilities.",
+   "exampleVi": "Với thẻ tháng, sinh viên có thể sử dụng mọi cơ sở thể thao trong trường không giới hạn số lần."
+  },
+  {
+   "word": "madness",
+   "topic": "Psychology",
+   "def": "Extremely foolish behaviour that could have serious consequences.",
+   "vi": "sự điên rồ, sự dại dột",
+   "example": "It would be madness to climb that mountain during a snowstorm.",
+   "exampleVi": "Leo ngọn núi đó giữa lúc có bão tuyết quả là điên rồ."
+  },
+  {
+   "word": "colleague",
+   "topic": "Work",
+   "def": "Someone you work with, especially in the same organization or profession.",
+   "vi": "đồng nghiệp",
+   "example": "A colleague helped me prepare for my first meeting with clients.",
+   "exampleVi": "Một đồng nghiệp đã giúp tôi chuẩn bị cho buổi gặp khách hàng đầu tiên."
+  },
+  {
+   "word": "effectively",
+   "topic": "General",
+   "def": "In a way that successfully produces the intended result.",
+   "vi": "một cách hiệu quả, có hiệu quả",
+   "example": "Regular practice helps students communicate more effectively in everyday situations.",
+   "exampleVi": "Việc luyện tập thường xuyên giúp học sinh giao tiếp hiệu quả hơn trong các tình huống hằng ngày."
+  },
+  {
+   "word": "mint",
+   "topic": "General",
+   "def": "A plant with strongly scented leaves used to flavour food and drinks.",
+   "vi": "bạc hà, cây bạc hà",
+   "example": "She added fresh mint leaves to the lemonade for a refreshing taste.",
+   "exampleVi": "Cô ấy cho thêm lá bạc hà tươi vào nước chanh để tạo vị thanh mát."
+  },
+  {
+   "word": "consult",
+   "topic": "Communication",
+   "def": "To ask someone for advice or information, especially an expert.",
+   "vi": "tham khảo ý kiến, hỏi ý kiến",
+   "example": "We decided to consult an architect before making changes to the house.",
+   "exampleVi": "Chúng tôi quyết định hỏi ý kiến kiến trúc sư trước khi sửa lại nhà."
+  },
+  {
+   "word": "disposal",
+   "topic": "Environment",
+   "def": "The act of getting rid of something that is no longer wanted.",
+   "vi": "sự xử lý, việc thải bỏ",
+   "example": "The safe disposal of electronic waste is a growing problem in many cities.",
+   "exampleVi": "Việc xử lý rác thải điện tử một cách an toàn đang là vấn đề ngày càng lớn ở nhiều thành phố."
+  },
+  {
+   "word": "decade",
+   "topic": "General",
+   "def": "A period of ten years.",
+   "vi": "thập kỷ, thập niên",
+   "example": "The population of this coastal town has doubled over the past decade.",
+   "exampleVi": "Dân số của thị trấn ven biển này đã tăng gấp đôi trong thập kỷ qua."
+  },
+  {
+   "word": "seminar",
+   "topic": "Education",
+   "def": "A small class where students discuss a particular subject with a teacher.",
+   "vi": "buổi học chuyên đề, buổi thảo luận chuyên đề",
+   "example": "In our history seminar, we discussed several letters written during the war.",
+   "exampleVi": "Trong buổi thảo luận chuyên đề lịch sử, chúng tôi đã trao đổi về một số bức thư được viết trong chiến tranh."
+  },
+  {
+   "word": "collector",
+   "topic": "Culture",
+   "def": "Someone who gathers and keeps objects of a particular kind as a hobby.",
+   "vi": "nhà sưu tập, người sưu tầm",
+   "example": "My uncle is a stamp collector who owns several rare Vietnamese stamps.",
+   "exampleVi": "Chú tôi là một nhà sưu tập tem và sở hữu vài con tem Việt Nam quý hiếm."
+  },
+  {
+   "word": "instantly",
+   "topic": "General",
+   "def": "Immediately, without any delay.",
+   "vi": "ngay lập tức, tức thì",
+   "example": "I instantly recognized her voice when she answered the phone.",
+   "exampleVi": "Tôi nhận ra giọng cô ấy ngay khi cô ấy nghe máy."
+  },
+  {
+   "word": "convert",
+   "topic": "Technology",
+   "def": "To change something from one form or state into another.",
+   "vi": "chuyển đổi, biến đổi",
+   "example": "Solar panels convert sunlight into electricity that can power our homes.",
+   "exampleVi": "Các tấm pin mặt trời chuyển đổi ánh sáng mặt trời thành điện năng phục vụ sinh hoạt gia đình."
+  },
+  {
+   "word": "sophisticated",
+   "topic": "Technology",
+   "def": "Advanced and complex in design or operation.",
+   "vi": "tinh vi, tiên tiến, phức tạp",
+   "example": "The hospital uses sophisticated equipment to detect early signs of disease.",
+   "exampleVi": "Bệnh viện sử dụng thiết bị tiên tiến để phát hiện các dấu hiệu sớm của bệnh."
+  },
+  {
+   "word": "legislation",
+   "topic": "Society",
+   "def": "A law or set of laws passed by a governing body.",
+   "vi": "luật, các quy định pháp luật",
+   "example": "Parliament passed new legislation to protect workers from unfair dismissal.",
+   "exampleVi": "Quốc hội đã thông qua luật mới để bảo vệ người lao động khỏi bị sa thải bất công."
+  },
+  {
+   "word": "participation",
+   "topic": "Society",
+   "def": "The act of taking part in an activity or event.",
+   "vi": "sự tham gia",
+   "example": "Public participation is essential when local authorities develop new transport plans.",
+   "exampleVi": "Sự tham gia của người dân rất cần thiết khi chính quyền địa phương xây dựng các kế hoạch giao thông mới."
+  },
+  {
+   "word": "grain",
+   "topic": "General",
+   "def": "The seeds of crops such as wheat, rice, and corn, used as food.",
+   "vi": "ngũ cốc, hạt ngũ cốc",
+   "example": "Farmers store grain in dry buildings to prevent it from going mouldy.",
+   "exampleVi": "Nông dân bảo quản ngũ cốc trong kho khô ráo để tránh bị mốc."
+  },
+  {
+   "word": "consciousness",
+   "topic": "Health",
+   "def": "The state of being awake and aware of yourself and your surroundings.",
+   "vi": "ý thức, sự tỉnh táo",
+   "example": "The cyclist regained consciousness a few minutes after the accident.",
+   "exampleVi": "Người đi xe đạp tỉnh lại vài phút sau vụ tai nạn."
+  },
+  {
+   "word": "boost",
+   "topic": "General",
+   "def": "Something that helps improve or increase something else.",
+   "vi": "cú hích, sự thúc đẩy",
+   "example": "Winning the competition gave her confidence a much-needed boost.",
+   "exampleVi": "Chiến thắng trong cuộc thi là cú hích rất cần thiết cho sự tự tin của cô ấy."
+  },
+  {
+   "word": "sail",
+   "topic": "Travel",
+   "def": "To travel across water in a boat or ship.",
+   "vi": "đi thuyền, đi tàu",
+   "example": "We sailed across the bay and reached the island before sunset.",
+   "exampleVi": "Chúng tôi đi thuyền qua vịnh và đến đảo trước khi mặt trời lặn."
+  },
+  {
+   "word": "stack",
+   "topic": "General",
+   "def": "A pile of similar things placed one on top of another.",
+   "vi": "chồng, xấp",
+   "example": "There was a tall stack of dirty plates beside the kitchen sink.",
+   "exampleVi": "Có một chồng đĩa bẩn cao ngất bên cạnh bồn rửa trong bếp."
+  },
+  {
+   "word": "suspicious",
+   "topic": "General",
+   "def": "Making you think that something may be wrong, dishonest, or illegal.",
+   "vi": "đáng ngờ, khả nghi",
+   "example": "The bank contacted me after noticing several suspicious transactions on my account.",
+   "exampleVi": "Ngân hàng đã liên hệ với tôi sau khi phát hiện một số giao dịch đáng ngờ trong tài khoản của tôi."
+  },
+  {
+   "word": "roommate",
+   "topic": "Society",
+   "def": "Someone who shares a room with you, especially at college or university.",
+   "vi": "bạn cùng phòng",
+   "example": "My roommate and I take turns cleaning our room at the weekend.",
+   "exampleVi": "Tôi và bạn cùng phòng thay phiên nhau dọn phòng vào cuối tuần."
+  },
+  {
+   "word": "flexible",
+   "topic": "Work",
+   "def": "Able to change or be changed to suit different needs or situations.",
+   "vi": "linh hoạt, linh động",
+   "example": "Flexible working hours allow parents to pick up their children from school.",
+   "exampleVi": "Giờ làm việc linh hoạt cho phép cha mẹ đón con tan học."
+  },
+  {
+   "word": "yield",
+   "topic": "General",
+   "def": "To produce a particular result or amount of something.",
+   "vi": "mang lại, tạo ra, cho ra",
+   "example": "The research may yield valuable information about how children learn languages.",
+   "exampleVi": "Nghiên cứu này có thể cung cấp thông tin quý giá về cách trẻ em học ngôn ngữ."
+  },
+  {
+   "word": "grief",
+   "topic": "Emotions",
+   "def": "Deep sadness, especially after the death of someone you love.",
+   "vi": "nỗi đau buồn, nỗi tiếc thương",
+   "example": "She struggled to cope with her grief after her father's death.",
+   "exampleVi": "Cô ấy chật vật đối mặt với nỗi đau buồn sau khi cha qua đời."
+  },
+  {
+   "word": "olive",
+   "topic": "General",
+   "def": "A small green or black fruit that is eaten or used to make oil.",
+   "vi": "quả ô liu",
+   "example": "He added sliced black olives and fresh tomatoes to the salad.",
+   "exampleVi": "Anh ấy cho thêm ô liu đen thái lát và cà chua tươi vào món salad."
+  },
+  {
+   "word": "rally",
+   "topic": "Society",
+   "def": "A large public meeting where people show support for a cause or express opposition.",
+   "vi": "cuộc mít tinh, cuộc tập hợp quần chúng",
+   "example": "Thousands of residents attended a rally in support of affordable housing.",
+   "exampleVi": "Hàng nghìn người dân đã tham dự một cuộc mít tinh ủng hộ việc phát triển nhà ở giá phải chăng."
+  },
+  {
+   "word": "toxic",
+   "topic": "Environment",
+   "def": "Containing substances that can cause illness or death.",
+   "vi": "độc hại, có độc",
+   "example": "The factory released toxic chemicals into a river near the village.",
+   "exampleVi": "Nhà máy đã xả hóa chất độc hại xuống một con sông gần làng."
+  },
+  {
+   "word": "conscience",
+   "topic": "Psychology",
+   "def": "Your inner sense of whether your own actions are right or wrong.",
+   "vi": "lương tâm",
+   "example": "His conscience would not let him keep the money he found.",
+   "exampleVi": "Lương tâm không cho phép anh ấy giữ lại số tiền nhặt được."
+  },
+  {
+   "word": "supplier",
+   "topic": "Business",
+   "def": "A person or company that provides goods or services.",
+   "vi": "nhà cung cấp, bên cung cấp",
+   "example": "The restaurant buys fresh vegetables from a local supplier every morning.",
+   "exampleVi": "Mỗi sáng, nhà hàng mua rau tươi từ một nhà cung cấp địa phương."
+  },
+  {
+   "word": "console",
+   "topic": "Emotions",
+   "def": "To make someone feel less sad after a loss or disappointment.",
+   "vi": "an ủi, động viên",
+   "example": "Her friends tried to console her after she failed the entrance exam.",
+   "exampleVi": "Bạn bè cố gắng an ủi cô ấy sau khi cô ấy trượt kỳ thi tuyển sinh."
+  },
+  {
+   "word": "gently",
+   "topic": "General",
+   "def": "With little force or pressure, so as to avoid causing harm.",
+   "vi": "nhẹ nhàng, nhẹ tay",
+   "example": "She gently lifted the injured bird and placed it in a box.",
+   "exampleVi": "Cô ấy nhẹ nhàng nhấc con chim bị thương lên rồi đặt nó vào hộp."
+  },
+  {
+   "word": "identical",
+   "topic": "General",
+   "def": "Exactly the same in appearance or other qualities.",
+   "vi": "giống hệt nhau, y hệt",
+   "example": "The two bags looked identical, so I accidentally took yours.",
+   "exampleVi": "Hai chiếc túi trông giống hệt nhau nên tôi đã cầm nhầm túi của bạn."
+  },
+  {
+   "word": "packet",
+   "topic": "General",
+   "def": "A small container or wrapper holding a product, especially food.",
+   "vi": "gói, bao nhỏ",
+   "example": "I bought a packet of biscuits to share with my classmates.",
+   "exampleVi": "Tôi mua một gói bánh quy để ăn chung với các bạn cùng lớp."
+  },
+  {
+   "word": "browser",
+   "topic": "Technology",
+   "def": "A computer program or app used to open and view websites.",
+   "vi": "trình duyệt web, trình duyệt",
+   "example": "Open your browser and type the website address into the search bar.",
+   "exampleVi": "Hãy mở trình duyệt và nhập địa chỉ trang web vào thanh tìm kiếm."
+  },
+  {
+   "word": "underneath",
+   "topic": "General",
+   "def": "In a position directly below something else.",
+   "vi": "ở bên dưới, ở phía dưới",
+   "example": "I lifted the sofa cushion and found my keys underneath.",
+   "exampleVi": "Tôi nhấc đệm ghế sofa lên và tìm thấy chìa khóa ở bên dưới."
+  },
+  {
+   "word": "essentially",
+   "topic": "General",
+   "def": "In all the most important ways or aspects.",
+   "vi": "về cơ bản, về bản chất",
+   "example": "The two proposals are essentially the same despite some minor differences.",
+   "exampleVi": "Hai đề xuất về cơ bản là giống nhau dù có một vài khác biệt nhỏ."
+  },
+  {
+   "word": "recreation",
+   "topic": "General",
+   "def": "Activities you do for enjoyment and relaxation in your free time.",
+   "vi": "hoạt động giải trí, sự giải trí",
+   "example": "The park provides plenty of space for outdoor recreation and exercise.",
+   "exampleVi": "Công viên có nhiều không gian cho các hoạt động giải trí và tập thể dục ngoài trời."
+  },
+  {
+   "word": "investor",
+   "topic": "Business",
+   "def": "A person or organization that puts money into something hoping to make a profit.",
+   "vi": "nhà đầu tư",
+   "example": "The young company is looking for investors to fund its expansion.",
+   "exampleVi": "Công ty non trẻ này đang tìm nhà đầu tư để có vốn mở rộng hoạt động."
+  },
+  {
+   "word": "twisted",
+   "topic": "General",
+   "def": "Made of several threads or strands wound around each other.",
+   "vi": "xoắn lại với nhau, se lại",
+   "example": "The bracelet was made of tightly twisted strands of coloured cotton.",
+   "exampleVi": "Chiếc vòng tay được làm từ những sợi chỉ bông nhiều màu xoắn chặt vào nhau."
+  },
+  {
+   "word": "leak",
+   "topic": "General",
+   "def": "A small hole or crack that allows liquid or gas to escape.",
+   "vi": "chỗ rò rỉ, lỗ thủng",
+   "example": "A plumber fixed the leak in the pipe under our sink.",
+   "exampleVi": "Thợ sửa ống nước đã bịt chỗ rò rỉ trên đường ống dưới bồn rửa nhà tôi."
+  },
+  {
+   "word": "nicely",
+   "topic": "General",
+   "def": "In a pleasant or satisfactory way.",
+   "vi": "một cách dễ chịu, một cách vừa ý, tốt đẹp",
+   "example": "The light blue curtains go nicely with the white walls.",
+   "exampleVi": "Rèm cửa màu xanh nhạt rất hợp với những bức tường trắng."
+  },
+  {
+   "word": "frankly",
+   "topic": "Communication",
+   "def": "In an honest and direct way, even when the truth may be uncomfortable.",
+   "vi": "thẳng thắn, nói thật lòng",
+   "example": "She spoke frankly about the difficulties of running a small business.",
+   "exampleVi": "Cô ấy thẳng thắn chia sẻ về những khó khăn khi điều hành một doanh nghiệp nhỏ."
+  },
+  {
+   "word": "lance",
+   "topic": "History",
+   "def": "A long weapon with a sharp metal point, traditionally used by soldiers on horseback.",
+   "vi": "cây thương, giáo dài",
+   "example": "The knight lowered his lance as he rode towards his opponent.",
+   "exampleVi": "Vị hiệp sĩ hạ thấp mũi thương khi thúc ngựa về phía đối thủ."
+  },
+  {
+   "word": "utility",
+   "topic": "Society",
+   "def": "An essential service such as electricity, gas, or water supplied to homes and businesses.",
+   "vi": "dịch vụ thiết yếu, dịch vụ điện nước",
+   "example": "The monthly rent includes basic utilities such as water and electricity.",
+   "exampleVi": "Tiền thuê nhà hằng tháng đã bao gồm các dịch vụ thiết yếu như điện và nước."
+  },
+  {
+   "word": "technically",
+   "topic": "General",
+   "def": "According to the exact facts or rules, even if people generally think differently.",
+   "vi": "nói chính xác thì, xét cho đúng thì",
+   "example": "Technically, a tomato is a fruit, although most people consider it a vegetable.",
+   "exampleVi": "Nói chính xác thì cà chua là một loại quả, dù hầu hết mọi người đều coi nó là rau."
+  },
+  {
+   "word": "conversion",
+   "topic": "General",
+   "def": "The process of changing something into a different form or adapting it for another use.",
+   "vi": "sự chuyển đổi, việc cải tạo",
+   "example": "The conversion of the old factory into apartments took two years.",
+   "exampleVi": "Việc cải tạo nhà máy cũ thành các căn hộ mất hai năm."
+  },
+  {
+   "word": "lobby",
+   "topic": "Travel",
+   "def": "A large area just inside the entrance to a hotel or other public building.",
+   "vi": "tiền sảnh, đại sảnh",
+   "example": "We waited in the hotel lobby while the receptionist checked our booking.",
+   "exampleVi": "Chúng tôi đợi ở sảnh khách sạn trong lúc nhân viên lễ tân kiểm tra thông tin đặt phòng."
+  },
+  {
+   "word": "preliminary",
+   "topic": "Science",
+   "def": "Happening before the main or final stage of an activity.",
+   "vi": "sơ bộ, ban đầu",
+   "example": "Preliminary results suggest that the new teaching method improves reading skills.",
+   "exampleVi": "Kết quả sơ bộ cho thấy phương pháp giảng dạy mới giúp cải thiện kỹ năng đọc."
+  },
+  {
+   "word": "devoted",
+   "topic": "Emotions",
+   "def": "Showing great love, care, or loyalty towards someone or something.",
+   "vi": "tận tụy, hết lòng, hết mực yêu thương",
+   "example": "He is a devoted father who spends every evening with his children.",
+   "exampleVi": "Anh ấy là một người cha hết lòng vì con và tối nào cũng dành thời gian bên các con."
+  },
+  {
+   "word": "injection",
+   "topic": "Health",
+   "def": "A dose of medicine put into the body using a needle.",
+   "vi": "mũi tiêm, liều thuốc tiêm",
+   "example": "The nurse gave me an injection to relieve the pain.",
+   "exampleVi": "Y tá đã tiêm cho tôi một mũi thuốc giảm đau."
+  },
+  {
+   "word": "exotic",
+   "topic": "Travel",
+   "def": "Unusual and interesting because it comes from a distant country.",
+   "vi": "lạ mắt, mới lạ, lạ lẫm",
+   "example": "The market sold exotic fruits from tropical islands I had never visited.",
+   "exampleVi": "Khu chợ bán những loại trái cây lạ mắt từ các hòn đảo nhiệt đới mà tôi chưa từng đến."
+  },
+  {
+   "word": "wipe",
+   "topic": "General",
+   "def": "To clean or dry a surface by rubbing it with a cloth or similar material.",
+   "vi": "lau, chùi, lau sạch",
+   "example": "Please wipe the kitchen table with a damp cloth after dinner.",
+   "exampleVi": "Sau bữa tối, bạn nhớ dùng khăn ẩm lau bàn bếp nhé."
+  },
+  {
+   "word": "optional",
+   "topic": "Education",
+   "def": "Available for you to choose if you want, but not required.",
+   "vi": "không bắt buộc, tùy chọn, tự chọn",
+   "example": "Attendance at the extra revision sessions is optional for all students.",
+   "exampleVi": "Việc tham gia các buổi ôn tập bổ sung là không bắt buộc đối với tất cả học sinh."
+  },
+  {
+   "word": "fatal",
+   "topic": "Health",
+   "def": "Causing someone's death.",
+   "vi": "gây tử vong, gây chết người",
+   "example": "The driver suffered fatal injuries when his car hit a tree.",
+   "exampleVi": "Tài xế bị thương dẫn đến tử vong khi ô tô của anh đâm vào một cái cây."
+  },
+  {
+   "word": "export",
+   "topic": "Business",
+   "def": "A product that one country sells to another country.",
+   "vi": "mặt hàng xuất khẩu, hàng xuất khẩu",
+   "example": "Coffee is one of Vietnam's most important agricultural exports.",
+   "exampleVi": "Cà phê là một trong những mặt hàng nông sản xuất khẩu quan trọng nhất của Việt Nam."
+  },
+  {
+   "word": "explorer",
+   "topic": "Travel",
+   "def": "Someone who travels to unfamiliar places to learn more about them.",
+   "vi": "nhà thám hiểm, người thám hiểm",
+   "example": "The explorers spent three months mapping caves in a remote mountain region.",
+   "exampleVi": "Các nhà thám hiểm đã dành ba tháng để lập bản đồ các hang động ở một vùng núi hẻo lánh."
+  }
+ ]
+}

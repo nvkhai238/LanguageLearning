@@ -1,0 +1,111 @@
+{
+ "level": "B1",
+ "topic": "Business",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What might surprise some people about America's top-selling vehicle?",
+   "options": [
+    "It runs only on electricity.",
+    "It is built in another country.",
+    "It is a truck and not a car.",
+    "It was first made 42 years ago."
+   ],
+   "answer": [
+    "It is a truck and not a car."
+   ],
+   "evidence": "And some people might be surprised to learn that the top seller is not a car, but a truck.",
+   "explanation": "Điều gây bất ngờ là chiếc xe bán chạy nhất lại là xe bán tải chứ không phải ô tô con. 42 năm là thời gian xe giữ vị trí số một, còn phiên bản đầu tiên ra đời từ năm 1948."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why does Vaux Adams say he needs a truck?",
+   "options": [
+    "He has things to move and yard work to do.",
+    "He drives a long way to work every morning.",
+    "He delivers goods for his father-in-law.",
+    "He often takes his children on camping trips."
+   ],
+   "answer": [
+    "He has things to move and yard work to do."
+   ],
+   "evidence": "“I'm just going to stick with the truck, because I bought a house, and I’ve got to move furniture, got to do yard work, so I needed it,” Adams told VOA.",
+   "explanation": "Adams mới mua nhà nên cần xe để chở đồ đạc và làm việc sân vườn. Bố vợ chỉ là người giới thiệu dòng xe này cho anh, chứ anh không giao hàng cho ông."
+  },
+  {
+   "type": "mcq",
+   "prompt": "According to Kevin Joostema, what was special about Ford's early pickup truck?",
+   "options": [
+    "It was the first to be sold outside the country.",
+    "It was cheaper than any family car at that time.",
+    "It was made for companies and not for families.",
+    "It was designed for ordinary people to use too."
+   ],
+   "answer": [
+    "It was designed for ordinary people to use too."
+   ],
+   "evidence": "Ford was the first carmaker to design a pickup truck for normal citizens instead of just for business use, said Kevin Joostema.",
+   "explanation": "Ford là hãng đầu tiên thiết kế xe bán tải cho người dân bình thường, không chỉ cho mục đích kinh doanh. Phương án nói xe chỉ dành cho công ty thì ngược hẳn với bài."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does Corey Williams say about the inside of the truck?",
+   "options": [
+    "It is simple but very easy to clean.",
+    "It feels like that of an expensive car.",
+    "It has less space than older models.",
+    "It reminds drivers that it is a truck."
+   ],
+   "answer": [
+    "It feels like that of an expensive car."
+   ],
+   "evidence": "You're getting into the interior, and it's like a luxury vehicle,” Williams says.",
+   "explanation": "Ông Williams ví nội thất xe như của một chiếc xe hạng sang. Ông còn nói người ngồi trong xe quên mất mình đang ở trong xe bán tải, nên phương án nói nội thất nhắc họ nhớ đây là xe bán tải trái ngược với bài."
+  },
+  {
+   "type": "gap",
+   "prompt": "The factory in Dearborn finishes a new pickup every ____ seconds.",
+   "options": [],
+   "answer": [
+    "53",
+    "fifty-three",
+    "fifty three"
+   ],
+   "evidence": "The American automaker says a new F-150 series pickup rolls off the manufacturing line at its Dearborn, Michigan truck factory every 53 seconds.",
+   "explanation": "Cứ 53 giây lại có một chiếc xe mới rời dây chuyền sản xuất. Cụm “rolls off the manufacturing line” nghĩa là xuất xưởng."
+  },
+  {
+   "type": "gap",
+   "prompt": "Adams enjoys technology, so he loves the large ____ in his truck.",
+   "options": [],
+   "answer": [
+    "touchscreen",
+    "touch screen",
+    "touch-screen"
+   ],
+   "evidence": "“I have one with a big touchscreen, which is amazing.",
+   "explanation": "Adams tự nhận là người mê công nghệ và rất thích màn hình cảm ứng lớn trên xe."
+  },
+  {
+   "type": "gap",
+   "prompt": "To suit different buyers, Ford offers a choice of ____ as well as models with more room inside.",
+   "options": [],
+   "answer": [
+    "engines",
+    "engine"
+   ],
+   "evidence": "These include different kinds of engines and larger spaces inside vehicles.",
+   "explanation": "Ford cung cấp nhiều loại động cơ khác nhau và khoang xe rộng hơn để đáp ứng nhu cầu của từng khách hàng. Từ cần điền là “engines”, ở dạng số nhiều."
+  },
+  {
+   "type": "gap",
+   "prompt": "Some experts say that a weak point of the truck is how much ____ it uses.",
+   "options": [],
+   "answer": [
+    "gas"
+   ],
+   "evidence": "Some industry experts admit one of the less desirable things about the F-150 is its high gas usage.",
+   "explanation": "Điểm ít được ưa chuộng của xe là tốn xăng. Trong tiếng Anh Mỹ, “gas” là xăng, tương đương với “petrol” trong tiếng Anh Anh."
+  }
+ ]
+}

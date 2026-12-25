@@ -1,0 +1,112 @@
+{
+ "level": "B2",
+ "topic": "Technology",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What did people lose when typing became more common?",
+   "options": [
+    "The ability to keep accurate records",
+    "The warmth of a message written by hand",
+    "The freedom to share information with others",
+    "The convenience of doing business by letter"
+   ],
+   "answer": [
+    "The warmth of a message written by hand"
+   ],
+   "evidence": "the charm and personal nature of a hand-written note or letter.",
+   "explanation": "Thư viết tay có nét duyên riêng và tạo cảm giác gần gũi. Việc lưu giữ hồ sơ được nhắc đến như một mục đích của chữ viết, chứ bài nghe không nói rằng đánh máy khiến hồ sơ kém chính xác."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What is special about the way the new robots write notes?",
+   "options": [
+    "They use the same writing style for every customer.",
+    "They turn handwritten messages into typed documents.",
+    "They can copy the way each customer writes by hand.",
+    "They teach customers how to improve their handwriting."
+   ],
+   "answer": [
+    "They can copy the way each customer writes by hand."
+   ],
+   "evidence": "These AI robots can write notes for humans in their own handwriting.",
+   "explanation": "Robot có thể viết theo nét chữ riêng của từng người. Vì vậy, phương án cho rằng robot dùng chung một kiểu chữ cho mọi khách hàng là sai."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why do businesses send thank-you notes written by robots?",
+   "options": [
+    "To build closer relationships with the recipients",
+    "To encourage customers to make annual donations",
+    "To keep a record of every customer purchase",
+    "To introduce customers to new writing equipment"
+   ],
+   "answer": [
+    "To build closer relationships with the recipients"
+   ],
+   "evidence": "to create a strong and personal connection with those who receive them.",
+   "explanation": "Doanh nghiệp muốn tạo sự gắn kết với người nhận thư. Việc khuyến khích đóng góp hằng năm là mục tiêu của các tổ chức phi lợi nhuận được nhắc đến ngay sau đó."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How did Jefferson respond when he found a fault in one of his writing machines?",
+   "options": [
+    "He went back to using his old copying press.",
+    "He stopped buying machines for a while.",
+    "He kept the machine and repaired it himself.",
+    "He traded it in for a slightly improved model."
+   ],
+   "answer": [
+    "He traded it in for a slightly improved model."
+   ],
+   "evidence": "He keeps buying machines and exchanges ones that are not quite perfect for the next one that’s a little bit better.",
+   "explanation": "Jefferson thường đổi những chiếc máy chưa hoàn hảo lấy mẫu tốt hơn một chút. Ông không quay lại dùng máy ép sao chép cũ vì các bản sao do máy đó tạo ra rất khó đọc."
+  },
+  {
+   "type": "gap",
+   "prompt": "At one stage, Jefferson owned more than ____ of these machines.",
+   "options": [],
+   "answer": [
+    "ten",
+    "10"
+   ],
+   "evidence": "The president had more than ten of the devices at one point, Morrill added.",
+   "explanation": "Có thời điểm Jefferson sở hữu hơn mười chiếc máy. Cụm “more than” đã có sẵn trong câu hỏi nên chỉ cần điền “ten” hoặc “10”."
+  },
+  {
+   "type": "gap",
+   "prompt": "Historians estimate that Jefferson wrote nearly ____ letters over the course of his life.",
+   "options": [],
+   "answer": [
+    "20,000",
+    "20000",
+    "twenty thousand"
+   ],
+   "evidence": "historians say Jefferson went on to write almost 20,000 letters in his lifetime.",
+   "explanation": "Theo các nhà sử học, Jefferson đã viết gần 20.000 lá thư trong suốt cuộc đời. Từ “nearly” trong câu hỏi có cùng nghĩa với “almost” trong bài nghe."
+  },
+  {
+   "type": "gap",
+   "prompt": "Jefferson complained that the ____ made by his old press were usually difficult to read.",
+   "options": [],
+   "answer": [
+    "copies"
+   ],
+   "evidence": "the old copying press the copies of which are hardly ever legible",
+   "explanation": "Jefferson cho biết các bản sao do máy ép cũ tạo ra hiếm khi đọc được rõ ràng. Từ cần điền là “copies”, nghĩa là “các bản sao”."
+  },
+  {
+   "type": "gap",
+   "prompt": "People who are unsure what to say can ask AI to help them improve their ____.",
+   "options": [],
+   "answer": [
+    "message",
+    "messages",
+    "note",
+    "notes"
+   ],
+   "evidence": "they can choose AI to help them create a more effective message.",
+   "explanation": "Khi chưa biết nên viết gì, người dùng có thể nhờ AI giúp soạn thông điệp sao cho hiệu quả hơn. Vì vậy, từ cần điền là “message”."
+  }
+ ]
+}

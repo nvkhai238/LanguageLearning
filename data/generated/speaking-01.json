@@ -1,0 +1,333 @@
+{
+ "items": [
+  {
+   "title": "A Place I Enjoyed Visiting",
+   "level": "B1",
+   "topic": "Travel",
+   "part1": [
+    "How often do you travel?",
+    "Who do you usually travel with?",
+    "Do you prefer visiting cities or the countryside?",
+    "What do you like to take photos of on holiday?",
+    "Is there a place you would like to visit again?"
+   ],
+   "cue": "Describe a place you visited and really enjoyed spending time in.",
+   "cuePoints": [
+    "where the place is",
+    "when you went there and who went with you",
+    "what you did during your visit",
+    "and explain why you enjoyed being there so much"
+   ],
+   "part3": [
+    "Why do some people enjoy returning to the same holiday destination?",
+    "How can tourism improve the lives of local people?",
+    "What problems can large numbers of visitors cause in small towns?",
+    "Why do people sometimes prefer travelling abroad to exploring their own country?",
+    "How can schools encourage young people to learn about places through travel?"
+   ],
+   "phrases": [
+    {
+     "en": "go on a short trip",
+     "vi": "đi du lịch vài ngày"
+    },
+    {
+     "en": "get away from the city",
+     "vi": "rời xa thành phố một thời gian"
+    },
+    {
+     "en": "stay at a small guesthouse",
+     "vi": "ở tại một nhà nghỉ nhỏ"
+    },
+    {
+     "en": "walk around the old town",
+     "vi": "đi dạo quanh khu phố cổ"
+    },
+    {
+     "en": "try the local food",
+     "vi": "thưởng thức các món ăn địa phương"
+    },
+    {
+     "en": "take lots of photos",
+     "vi": "chụp rất nhiều ảnh"
+    },
+    {
+     "en": "enjoy the fresh air",
+     "vi": "tận hưởng không khí trong lành"
+    },
+    {
+     "en": "have a great time",
+     "vi": "có khoảng thời gian rất vui vẻ"
+    },
+    {
+     "en": "feel right at home",
+     "vi": "cảm thấy thoải mái như ở nhà"
+    }
+   ],
+   "sample": "One place I really enjoyed visiting was Hoi An, a small town in central Vietnam. I went there with my older sister last summer, just after I finished my exams. We both wanted to get away from the city for a few days, so we decided to go on a short trip together.\n\nWe stayed at a small guesthouse near the river. The owner was a friendly woman who gave us a map and showed us some good places to eat. She even lent us two bicycles for free.\n\nOn our first afternoon, we decided to walk around the old town. I loved the yellow houses and the little shops selling colourful lanterns. My sister wanted to take lots of photos, so we stopped almost every five minutes.\n\nWe also had a chance to try the local food. My favourite dish was a kind of noodle dish called cao lau. I liked it so much that I had it for breakfast the next morning as well.\n\nThe best part of the trip was our bike ride through the rice fields. We went out quite early, when the roads were still quiet. It was lovely to enjoy the fresh air and listen to the birds.\n\nI think I enjoyed Hoi An so much because we didn't have a busy plan. We could spend as much time as we wanted in each place. My sister and I also had plenty of time to talk, which we rarely do at home."
+  },
+  {
+   "title": "A Teacher Who Helped Me",
+   "level": "B1",
+   "topic": "Education",
+   "part1": [
+    "Which subject did you enjoy most at school?",
+    "Do you remember your first teacher?",
+    "How often do you ask questions in class?",
+    "Do you prefer studying alone or with classmates?",
+    "What makes a lesson interesting for you?"
+   ],
+   "cue": "Describe a teacher who helped you with something you found difficult at school.",
+   "cuePoints": [
+    "who the teacher was",
+    "what you found difficult",
+    "how the teacher helped you",
+    "and explain how you felt after receiving this help"
+   ],
+   "part3": [
+    "Why do some students find it hard to ask teachers for help?",
+    "What qualities make a teacher easy to talk to?",
+    "How can teachers support students who learn at different speeds?",
+    "Should schools give students more chances to work in small groups?",
+    "How can parents and teachers work together to help children learn?"
+   ],
+   "phrases": [
+    {
+     "en": "have trouble with something",
+     "vi": "gặp khó khăn với việc gì đó"
+    },
+    {
+     "en": "fall behind in class",
+     "vi": "học không theo kịp các bạn trong lớp"
+    },
+    {
+     "en": "ask for help",
+     "vi": "nhờ giúp đỡ"
+    },
+    {
+     "en": "explain something step by step",
+     "vi": "giải thích điều gì đó từng bước một"
+    },
+    {
+     "en": "give someone extra practice",
+     "vi": "cho ai đó luyện tập thêm"
+    },
+    {
+     "en": "be patient with someone",
+     "vi": "kiên nhẫn với ai đó"
+    },
+    {
+     "en": "learn from my mistakes",
+     "vi": "học từ những lỗi sai của mình"
+    },
+    {
+     "en": "feel more confident",
+     "vi": "cảm thấy tự tin hơn"
+    },
+    {
+     "en": "make a big difference",
+     "vi": "tạo ra sự thay đổi đáng kể"
+    }
+   ],
+   "sample": "I'd like to talk about Mr Nam, who taught me maths when I was in grade eight. He was quite a young teacher, and he often told funny stories at the beginning of his lessons.\n\nAt that time, I had trouble with maths problems that were written as short stories. I could do most of the calculations, but when I read a question about two people travelling at different speeds, for example, I had no idea where to start.\n\nAfter I got a low mark on a test, I was worried that I would fall behind in class. I decided to ask for help, so I stayed behind after school one afternoon to speak to Mr Nam.\n\nHe took out a piece of paper and drew two little cars on a road. Then he asked me to write the speed of each car next to it. He explained the problem step by step and let me finish it on my own.\n\nFor the next few weeks, he gave me extra practice. He was very patient with me, even when I made the same mistake twice. He always asked me to check my work so I could learn from my mistakes.\n\nA month later, I got eight out of ten on a similar test. I remember running home to tell my mum. Mr Nam's help made a big difference because I finally felt confident enough to try difficult questions by myself."
+  },
+  {
+   "title": "My Favourite Festival",
+   "level": "B1",
+   "topic": "Culture",
+   "part1": [
+    "Which festival do you look forward to each year?",
+    "Who do you usually celebrate festivals with?",
+    "Do you enjoy decorating your home for festivals?",
+    "What festival food do you like best?",
+    "Did you enjoy festivals more as a child?"
+   ],
+   "cue": "Describe a festival you like that brings people together in your area.",
+   "cuePoints": [
+    "what the festival is and when it takes place",
+    "who you usually celebrate it with",
+    "what people do during the festival",
+    "and explain what you like most about this celebration"
+   ],
+   "part3": [
+    "Why are festivals important to local communities?",
+    "How can children learn about traditional festivals?",
+    "Why do some festival activities change over time?",
+    "What are the benefits of inviting tourists to local festivals?",
+    "Should towns spend public money on festival celebrations?"
+   ],
+   "phrases": [
+    {
+     "en": "look forward to something",
+     "vi": "mong chờ điều gì đó"
+    },
+    {
+     "en": "get together with family",
+     "vi": "quây quần bên gia đình"
+    },
+    {
+     "en": "put up decorations",
+     "vi": "treo đồ trang trí"
+    },
+    {
+     "en": "carry colourful lanterns",
+     "vi": "cầm đèn lồng đủ màu sắc"
+    },
+    {
+     "en": "watch a lion dance",
+     "vi": "xem múa lân"
+    },
+    {
+     "en": "share mooncakes",
+     "vi": "cùng nhau thưởng thức bánh trung thu"
+    },
+    {
+     "en": "join in the fun",
+     "vi": "tham gia vui chơi cùng mọi người"
+    },
+    {
+     "en": "bring back happy memories",
+     "vi": "gợi lại những kỷ niệm vui"
+    },
+    {
+     "en": "keep a tradition alive",
+     "vi": "gìn giữ một truyền thống"
+    }
+   ],
+   "sample": "The festival I look forward to every year is the Mid-Autumn Festival. In Vietnam, we call it Tet Trung Thu. It takes place on the fifteenth day of the eighth month of the lunar calendar, usually in September or October.\n\nI normally celebrate it with my family at my grandparents' house. They live on a small street where most of the neighbours know each other. A few days before the festival, people start to put up decorations outside their homes.\n\nOn the evening of the festival, my grandmother prepares a big plate of fruit, and we all sit outside and share mooncakes. My favourite ones have a sweet bean filling. My grandfather always makes a pot of tea for the adults.\n\nLater in the evening, the children carry colourful lanterns around the neighbourhood. Last year, I helped my little cousin make a star-shaped lantern from bamboo and red paper. It took us nearly two hours, but he was so proud of it.\n\nWe also went to watch a lion dance near the local market. The drums were really loud, and even my grandmother came out to join in the fun.\n\nWhat I like most about this festival is that it brings back happy memories of my childhood. My dad used to make lanterns for me when I was little. Now I can do the same thing for my younger cousins, and I think that's a lovely way to keep a tradition alive."
+  },
+  {
+   "title": "A Healthy Daily Habit",
+   "level": "B1",
+   "topic": "Health",
+   "part1": [
+    "What do you usually do after dinner?",
+    "How much walking do you do each day?",
+    "Do you enjoy exercising outdoors?",
+    "Who do you like to exercise with?",
+    "Is it easy for you to stick to a daily routine?"
+   ],
+   "cue": "Describe a healthy habit that has become part of your everyday life.",
+   "cuePoints": [
+    "what the habit is",
+    "when and why you started it",
+    "how you fit it into your day",
+    "and explain what changes you have noticed since you started"
+   ],
+   "part3": [
+    "Why do people sometimes find it difficult to keep healthy habits?",
+    "How can families encourage children to be more active?",
+    "What can cities do to make walking more enjoyable?",
+    "Should employers give workers more time for physical activity?",
+    "Why might simple changes to a daily routine be easier to keep up than big changes?"
+   ],
+   "phrases": [
+    {
+     "en": "go for a walk",
+     "vi": "đi bộ thư giãn"
+    },
+    {
+     "en": "get some exercise",
+     "vi": "vận động một chút"
+    },
+    {
+     "en": "spend too much time sitting down",
+     "vi": "dành quá nhiều thời gian để ngồi một chỗ"
+    },
+    {
+     "en": "start with small steps",
+     "vi": "bắt đầu từ những việc nhỏ"
+    },
+    {
+     "en": "make time for something",
+     "vi": "dành thời gian cho việc gì đó"
+    },
+    {
+     "en": "stick to a routine",
+     "vi": "duy trì nếp sinh hoạt đều đặn"
+    },
+    {
+     "en": "clear my head",
+     "vi": "giúp đầu óc thư thái hơn"
+    },
+    {
+     "en": "sleep more soundly",
+     "vi": "ngủ ngon giấc hơn"
+    },
+    {
+     "en": "have more energy",
+     "vi": "cảm thấy tràn đầy năng lượng hơn"
+    }
+   ],
+   "sample": "A healthy habit I have is going for a walk after dinner. I usually walk for about thirty minutes around a small park near my house, and my mum often comes with me.\n\nI started doing this about six months ago. At the time, I was taking several online classes, so I spent too much time sitting down. By the end of the day, I often felt tired, even though I hadn't done much physical activity.\n\nOne evening, my mum asked me to go for a walk with her. I was quite busy with homework, so we only went around the block once. It took about ten minutes, and I felt much better when I got home.\n\nAfter that, we started walking together most evenings. We slowly made our walks longer until we could walk around the whole park twice. These days, I try to finish washing the dishes by seven so I can make time for our walk.\n\nHaving someone to walk with makes it easier to stick to a routine. Sometimes I'm feeling lazy, but then I see my mum waiting by the door with her shoes on, and I get up straight away.\n\nI've noticed that walking helps me clear my head after a long day of studying. I also seem to sleep more soundly these days. Another thing I really enjoy is having half an hour to chat with my mum without either of us looking at our phones."
+  },
+  {
+   "title": "A Device I Rely On",
+   "level": "B2",
+   "topic": "Technology",
+   "part1": [
+    "Which device do you use most often?",
+    "What do you usually use your phone for in the morning?",
+    "How often do you charge your devices?",
+    "Do you enjoy trying out new technology?",
+    "When was the last time you went a day without your phone?"
+   ],
+   "cue": "Describe an electronic device you feel you could hardly live without.",
+   "cuePoints": [
+    "what the device is and how you got it",
+    "which of its features you use most",
+    "how it helps you manage your daily activities",
+    "and explain why you would find it so difficult to live without it"
+   ],
+   "part3": [
+    "Why have people become so dependent on personal electronic devices?",
+    "How does having constant access to technology affect people's ability to concentrate?",
+    "To what extent should schools teach students to manage their use of digital devices?",
+    "What difficulties might people face when essential services move online?",
+    "Who should be responsible for making electronic devices easier to repair?"
+   ],
+   "phrases": [
+    {
+     "en": "rely on something heavily",
+     "vi": "phụ thuộc rất nhiều vào thứ gì đó"
+    },
+    {
+     "en": "keep track of my schedule",
+     "vi": "theo dõi lịch trình của mình"
+    },
+    {
+     "en": "set a reminder",
+     "vi": "đặt lời nhắc"
+    },
+    {
+     "en": "get around an unfamiliar area",
+     "vi": "tìm đường đi lại ở một nơi xa lạ"
+    },
+    {
+     "en": "come in handy",
+     "vi": "rất hữu ích khi cần"
+    },
+    {
+     "en": "stay in touch with someone",
+     "vi": "giữ liên lạc với ai đó"
+    },
+    {
+     "en": "run out of battery",
+     "vi": "hết pin"
+    },
+    {
+     "en": "take something for granted",
+     "vi": "coi điều gì đó là hiển nhiên"
+    },
+    {
+     "en": "cut down on screen time",
+     "vi": "giảm thời gian sử dụng các thiết bị có màn hình"
+    },
+    {
+     "en": "manage without something",
+     "vi": "xoay xở khi không có thứ gì đó"
+    }
+   ],
+   "sample": "The device I'd struggle to live without is my smartphone. I've had it for just over two years, and I bought it with the money I earned from a part-time job at a bookshop. It's a fairly basic model, but it does everything I need it to do.\n\nThe feature I probably use most is the calendar. I'm a university student, and I also teach English to a couple of children in the evenings, so I need to keep track of my schedule. Whenever a parent asks to change a lesson, I update my calendar immediately and set a reminder for the following day.\n\nThe map app also comes in handy when I need to get around an unfamiliar area. Some of my students live down narrow streets that are surprisingly difficult to find, even if you've been there before.\n\nI realised how heavily I rely on my phone a few months ago when it ran out of battery on my way to meet a new student. I'd saved the address in a message, and I couldn't remember the house number. In the end, I had to find a café where I could charge my phone and contact the student's mother.\n\nThat experience made me realise how many little things I take for granted. I've since started carrying a small notebook with important addresses and phone numbers. I'm also trying to cut down on screen time in the evenings, although I still can't imagine managing without my phone for an entire week."
+  }
+ ]
+}

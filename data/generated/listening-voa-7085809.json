@@ -1,0 +1,108 @@
+{
+ "level": "B2",
+ "topic": "Society",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What made Noël particularly excited about the exchange program?",
+   "options": [
+    "He could train with a professional team he admired.",
+    "He could try to join a university team he admired.",
+    "He could introduce a slower style of play to UNC.",
+    "He could bring his Australian team to play against UNC."
+   ],
+   "answer": [
+    "He could try to join a university team he admired."
+   ],
+   "evidence": "So, when he learned his Australian university had an exchange program with UNC, he was excited to come to the U.S. and get a chance to join the team.",
+   "explanation": "Noël từng xem video của Darkside và rất thích lối chơi nhanh của đội nên muốn có cơ hội gia nhập đội này. Darkside là đội của trường đại học, còn Flyers mới là đội chuyên nghiệp."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Who decides whether a rule has been broken during an Ultimate game?",
+   "options": [
+    "The coaches of the two teams",
+    "The officials watching from the sidelines",
+    "The players taking part in the game",
+    "The organizers of the competition"
+   ],
+   "answer": [
+    "The players taking part in the game"
+   ],
+   "evidence": "Instead, players promise to obey the rules and try to make fair decisions about rule violations during play.",
+   "explanation": "Người chơi tự xem xét các tình huống phạm luật và cố gắng đưa ra quyết định công bằng. Người nghe có thể nghĩ trọng tài đứng ngoài sân để phân xử, nhưng chính người chơi đảm nhận việc này."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What benefit of playing Ultimate do both Hwang and Noël mention?",
+   "options": [
+    "They have become close friends with American students.",
+    "They have found it easier to manage their studies.",
+    "They have earned money to cover their living costs.",
+    "They have moved into shared homes with teammates."
+   ],
+   "answer": [
+    "They have become close friends with American students."
+   ],
+   "evidence": "It has also helped them form close connections with American students.",
+   "explanation": "Cả hai đều cho biết môn thể thao này giúp họ gắn bó với sinh viên Mỹ. Noël sống cùng đồng đội, còn Hwang chỉ thường xuyên đến chơi ở nhà các đồng đội."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How has joining the team affected Chow’s attitude to life outside the sport?",
+   "options": [
+    "She prefers to spend her free time training.",
+    "She feels more willing to try unfamiliar activities.",
+    "She wants to limit her social life to teammates.",
+    "She feels less interested in meeting new people."
+   ],
+   "answer": [
+    "She feels more willing to try unfamiliar activities."
+   ],
+   "evidence": "And joining a team has helped her feel open to other experiences as well.",
+   "explanation": "Chow cho biết việc tham gia đội khiến cô sẵn sàng thử những điều mới trong cuộc sống. Dù cô cảm thấy mình thuộc về một cộng đồng ngay khi gia nhập đội, cô không muốn giới hạn các mối quan hệ trong nhóm đồng đội."
+  },
+  {
+   "type": "gap",
+   "prompt": "Hwang wanted to avoid spending all his time alone in his apartment just ____.",
+   "options": [],
+   "answer": [
+    "studying"
+   ],
+   "evidence": "I really didn’t want myself to be just like stuck in an apartment, just studying",
+   "explanation": "Hwang không muốn suốt ngày ở một mình trong căn hộ và chỉ lo học. Từ “studying” diễn tả hoạt động mà anh nhắc đến."
+  },
+  {
+   "type": "gap",
+   "prompt": "On a typical competition weekend, a team plays ____ games on the first day.",
+   "options": [],
+   "answer": [
+    "four",
+    "4"
+   ],
+   "evidence": "At competitions, teams usually play four games on Saturday and three on Sunday.",
+   "explanation": "Ngày thi đấu đầu tiên là thứ Bảy, khi mỗi đội thường chơi bốn trận. Ba trận còn lại diễn ra vào Chủ nhật."
+  },
+  {
+   "type": "gap",
+   "prompt": "To help cover team expenses, each player pays a fee once a ____.",
+   "options": [],
+   "answer": [
+    "year"
+   ],
+   "evidence": "Each player pays a yearly fee to help pay for the costs of clothes, equipment and travel.",
+   "explanation": "Cụm “a yearly fee” có nghĩa là khoản phí đóng mỗi năm một lần. Khoản tiền này góp phần trang trải chi phí quần áo, dụng cụ và đi lại."
+  },
+  {
+   "type": "gap",
+   "prompt": "Before the final practice game, the professional coach said the students had shown more ____ than his own players.",
+   "options": [],
+   "answer": [
+    "energy",
+    "intensity"
+   ],
+   "evidence": "Before the evening’s final game, the Flyer’s coach tells his players that Darkside has played faster and with more energy than they have.",
+   "explanation": "Huấn luyện viên nhận xét rằng đội sinh viên chơi nhanh hơn và sung sức hơn đội chuyên nghiệp. Từ “energy” diễn tả sức lực mà người chơi thể hiện trên sân."
+  }
+ ]
+}

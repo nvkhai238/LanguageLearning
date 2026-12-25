@@ -1,0 +1,146 @@
+{
+ "title": "Who Gets to Enjoy the Shade?",
+ "topic": "Environment",
+ "paragraphs": [
+  "On a hot day in the city, the difference between one stretch of pavement and another can be considerable. In 2024, researchers studying pavements in Tacoma, Washington, examined how much of the distance between points ten metres apart was covered by tree branches. Where there was no cover, temperatures were up to five times as likely to rise above certain high levels as they were where branches covered the entire distance. Findings like these help explain why urban foresters regard trees as an essential part of a city's infrastructure. Their work involves planning how to care for individual trees as well as managing whole populations of them.",
+  "Trees cool streets and buildings by providing shade and releasing water vapour through their leaves. A 2024 review of 182 studies across 110 cities and regions found that these processes could bring temperatures down by as much as 12 degrees Celsius at the height of a pedestrian. How much land is planted with trees also matters. Restoring tree cover within a radius of ten metres was associated with a fall of 0.7 degrees Celsius in daytime air temperature. When the radius increased to 30 metres, the fall was 1.3 degrees, rising to over 1.5 degrees for a radius of either 60 or 90 metres. Such cooling reduces both the risk of heat stroke and the cost of keeping buildings cool.",
+  "The benefits of a leafy street extend beyond relief from the heat. Trees absorb pollutants from the air, including ozone and nitrogen dioxide, and communities with cleaner air have lower rates of asthma among children. When it rains, branches and leaves catch some of the water before it reaches the ground. Trees also help water soak into the soil, reducing the amount that flows over roads and pavements. In neighbourhoods with few trees, there is a greater risk that this flow will carry harmful chemicals into water supplies. These areas also offer fewer habitats for wildlife.",
+  "What happens when greenery returns to a neighbourhood? In 2018, researchers in Philadelphia explored this question by asking residents how often they experienced feelings such as hopelessness and depression. Rubbish was cleared from vacant plots of land, and on some plots trees and grass were planted and low fences put up. Clearing away rubbish alone produced no noticeable change in residents' mental health. Among people living near the newly planted plots, those with incomes below the poverty line reported a 68% decrease in feelings of depression. For those earning more than the poverty threshold, the figure was 41%.",
+  "Yet many of the people who stand to gain from urban trees live in areas where shade is scarce. Poorer neighbourhoods and those where most residents belong to minority groups tend to have less tree cover. One factor behind this pattern is redlining, a practice that contributed to unequal treatment of neighbourhoods along racial lines. The shortage of shade is particularly worrying for low-income households without access to air conditioning, since they face a greater risk during heat waves. To address the unequal distribution of trees, organisations such as American Forests involve volunteers in looking after urban forests and promote career opportunities in the field. The United States Forest Service also reaches out to communities through education programmes."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What did the researchers in Tacoma compare?",
+   "options": [
+    "The likelihood of extreme pavement temperatures under different amounts of tree cover",
+    "The average distance between trees on the hottest and coolest streets",
+    "The rate at which pavement temperatures rose at different times of day",
+    "The amount of shade needed to keep buildings and pavements equally cool"
+   ],
+   "answer": [
+    "The likelihood of extreme pavement temperatures under different amounts of tree cover"
+   ],
+   "evidence": "Where there was no cover, temperatures were up to five times as likely to rise above certain high levels as they were where branches covered the entire distance.",
+   "explanation": "Các nhà nghiên cứu so sánh khả năng nhiệt độ mặt đường vượt ngưỡng cao ở nơi có và không có tán cây che phủ. Khoảng cách mười mét là khoảng cách giữa các điểm khảo sát, không phải khoảng cách trung bình giữa các cây."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does the figure of 12 degrees Celsius represent in the 2024 review?",
+   "options": [
+    "The average reduction in temperature across all the places studied",
+    "The greatest cooling effect reported at the level of people walking",
+    "The difference between daytime and night-time temperatures on shaded streets",
+    "The temperature above which trees begin to release water vapour"
+   ],
+   "answer": [
+    "The greatest cooling effect reported at the level of people walking"
+   ],
+   "evidence": "A 2024 review of 182 studies across 110 cities and regions found that these processes could bring temperatures down by as much as 12 degrees Celsius at the height of a pedestrian.",
+   "explanation": "Cụm “as much as” cho biết mức giảm có thể lên tới 12 độ C ở độ cao ngang người đi bộ. Đây là mức giảm tối đa được ghi nhận, không phải mức trung bình của tất cả các địa điểm."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What pattern emerged when researchers considered the size of the area where trees were restored?",
+   "options": [
+    "The smallest area showed the greatest drop in air temperature.",
+    "The cooling effect disappeared once the radius exceeded 30 metres.",
+    "The temperature fell by the same amount at every radius examined.",
+    "The larger areas showed more cooling than the area with a ten-metre radius."
+   ],
+   "answer": [
+    "The larger areas showed more cooling than the area with a ten-metre radius."
+   ],
+   "evidence": "When the radius increased to 30 metres, the fall was 1.3 degrees, rising to over 1.5 degrees for a radius of either 60 or 90 metres.",
+   "explanation": "Ở bán kính 10 mét, nhiệt độ giảm 0,7 độ C. Mức giảm tăng lên 1,3 độ C ở bán kính 30 mét và vượt 1,5 độ C ở hai bán kính lớn hơn, nên tác dụng làm mát vẫn tiếp tục khi bán kính vượt 30 mét."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Childhood asthma is less common in communities where the air is cleaner.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "communities with cleaner air have lower rates of asthma among children.",
+   "explanation": "Bài đọc cho biết tỉ lệ trẻ em mắc bệnh hen suyễn thấp hơn ở những cộng đồng có chất lượng không khí tốt hơn."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Trees increase the volume of rainwater travelling across paved surfaces.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "Trees also help water soak into the soil, reducing the amount that flows over roads and pavements.",
+   "explanation": "Cây giúp nước thấm vào đất nên lượng nước chảy trên mặt đường và vỉa hè giảm đi. Nhận định lại cho rằng lượng nước này tăng lên."
+  },
+  {
+   "type": "tfng",
+   "prompt": "The Philadelphia researchers interviewed residents more than once during 2018.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "NOT GIVEN"
+   ],
+   "evidence": "",
+   "explanation": "Bài đọc cho biết nhóm nghiên cứu hỏi người dân về tần suất họ trải qua một số cảm xúc, nhưng không nêu số lần phỏng vấn trong năm 2018."
+  },
+  {
+   "type": "tfng",
+   "prompt": "In Philadelphia, residents experienced a measurable improvement in mental health when the only change to nearby plots was the removal of waste.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "Clearing away rubbish alone produced no noticeable change in residents' mental health.",
+   "explanation": "Ở những khu đất chỉ được dọn rác, nhóm nghiên cứu không ghi nhận thay đổi rõ rệt nào về sức khỏe tinh thần của cư dân."
+  },
+  {
+   "type": "gap",
+   "prompt": "Near the planted plots, the greater reduction in feelings of depression was reported by residents whose earnings fell below the ____.",
+   "options": [],
+   "answer": [
+    "poverty line",
+    "poverty threshold"
+   ],
+   "evidence": "Among people living near the newly planted plots, those with incomes below the poverty line reported a 68% decrease in feelings of depression.",
+   "explanation": "Nhóm có thu nhập dưới chuẩn nghèo cho biết cảm giác trầm cảm giảm 68%, cao hơn mức giảm 41% ở nhóm có thu nhập trên chuẩn nghèo. Cụm “poverty line” có nghĩa là chuẩn nghèo."
+  },
+  {
+   "type": "gap",
+   "prompt": "The passage identifies ____ as a practice that helped create racial inequalities in the amount of shade available in different neighbourhoods.",
+   "options": [],
+   "answer": [
+    "redlining"
+   ],
+   "evidence": "One factor behind this pattern is redlining, a practice that contributed to unequal treatment of neighbourhoods along racial lines.",
+   "explanation": "“Redlining” là tên của một hình thức phân biệt đối xử theo chủng tộc giữa các khu dân cư. Bài đọc nêu đây là một nguyên nhân dẫn đến sự chênh lệch về độ che phủ của cây xanh."
+  },
+  {
+   "type": "gap",
+   "prompt": "During periods of extreme heat, poorer families are especially vulnerable if they cannot use ____.",
+   "options": [],
+   "answer": [
+    "air conditioning"
+   ],
+   "evidence": "The shortage of shade is particularly worrying for low-income households without access to air conditioning, since they face a greater risk during heat waves.",
+   "explanation": "Các hộ thu nhập thấp không có điều kiện sử dụng điều hòa không khí gặp nhiều rủi ro hơn trong các đợt nắng nóng. Cụm cần điền là “air conditioning”."
+  }
+ ],
+ "level": "B2"
+}

@@ -1,0 +1,122 @@
+{
+ "title": "Why the Biggest Planets Grew Far from the Sun",
+ "topic": "Science",
+ "paragraphs": [
+  "The four planets closest to the Sun are all small and rocky. Further out, the other four planets are giants. Why did the planets grow to such different sizes? The story begins about 4.6 billion years ago, when gravity pulled a thick part of a large cloud of gas and dust inwards. As this part of the cloud grew smaller, it began to spin faster. Most of the material gathered at the centre, which became hotter than the area around it. Here, the Sun began to form.",
+  "Around the young Sun, the spinning cloud gradually became a flat disc. Within this disc, gravity drew bits of dust and gas together to form larger and larger objects. There may once have been hundreds of young planets. Some joined together, while others broke apart or were thrown out of the Solar System. The size that a planet could reach depended in part on how much solid material was available to build it. That, in turn, depended on the temperature in its part of the disc.",
+  "Close to the Sun, it was so hot that only metals and certain minerals called silicates could stay solid. Together, these materials made up only a small part of the original cloud. With so little solid material to draw on, the four inner planets could grow only so large. In order of distance from the Sun, these rocky planets are Mercury, Venus, Earth and Mars. Beyond Mars, on the way to Jupiter, lies a boundary called the frost line. On the far side of this line, it was cool enough for several kinds of ice to remain solid.",
+  "Beyond the frost line, there was far more ice available than there were metals and silicates closer to the Sun. This extra supply of solid material helped Jupiter, Saturn, Uranus and Neptune grow into giants. Once these planets had gained enough mass, their gravity could hold on to large amounts of gas. In this way, each developed a thick atmosphere of hydrogen and helium. Of the four giants, Jupiter and Saturn stand out. Together they account for nearly 90% of all the mass in the Solar System outside the Sun."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What happened as the part of the cloud that formed the Solar System became smaller?",
+   "options": [
+    "It turned more quickly.",
+    "It turned more slowly.",
+    "It stopped turning completely.",
+    "It kept turning at the same speed."
+   ],
+   "answer": [
+    "It turned more quickly."
+   ],
+   "evidence": "As this part of the cloud grew smaller, it began to spin faster.",
+   "explanation": "Khi phần đám mây này co lại, nó bắt đầu quay nhanh hơn. Phương án cho rằng nó quay chậm hơn đã nhầm sự giảm kích thước với sự giảm tốc độ quay."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How does the writer explain what happened to the many young planets that may once have existed?",
+   "options": [
+    "They all combined to form a single planet.",
+    "They all escaped from the Solar System.",
+    "They met different ends as the system developed.",
+    "They survived as separate planets in the disc."
+   ],
+   "answer": [
+    "They met different ends as the system developed."
+   ],
+   "evidence": "Some joined together, while others broke apart or were thrown out of the Solar System.",
+   "explanation": "Các hành tinh non có những kết cục khác nhau. Một số hợp lại, một số vỡ ra hoặc bị đẩy khỏi Hệ Mặt Trời. Phương án cho rằng tất cả đều thoát khỏi Hệ Mặt Trời chỉ đúng với một phần trong số đó."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What limited the growth of the planets nearest the Sun?",
+   "options": [
+    "The heat prevented even metals from staying solid.",
+    "Only a small share of the cloud could remain solid there.",
+    "The cloud consisted mainly of metals and silicates.",
+    "The temperature was low enough for ice to collect there."
+   ],
+   "answer": [
+    "Only a small share of the cloud could remain solid there."
+   ],
+   "evidence": "With so little solid material to draw on, the four inner planets could grow only so large.",
+   "explanation": "Các hành tinh phía trong có ít vật chất rắn để tích tụ nên kích thước của chúng bị giới hạn. Dù nhiệt độ ở đây rất cao, kim loại vẫn có thể tồn tại ở thể rắn."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Venus is nearer to the Sun than Earth is.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "In order of distance from the Sun, these rocky planets are Mercury, Venus, Earth and Mars.",
+   "explanation": "Bài đọc liệt kê các hành tinh theo thứ tự từ gần đến xa Mặt Trời. Sao Kim đứng trước Trái Đất nên ở gần Mặt Trời hơn."
+  },
+  {
+   "type": "tfng",
+   "prompt": "The frost line is closer to Mars than it is to Jupiter.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "NOT GIVEN"
+   ],
+   "evidence": "",
+   "explanation": "Bài đọc cho biết ranh giới này nằm giữa quỹ đạo của Sao Hỏa và Sao Mộc nhưng không cho biết nó gần hành tinh nào hơn."
+  },
+  {
+   "type": "tfng",
+   "prompt": "The inner planets had a greater supply of metals and silicates than the outer planets had of ice.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "Beyond the frost line, there was far more ice available than there were metals and silicates closer to the Sun.",
+   "explanation": "Bài đọc cho biết lượng băng ở vùng ngoài lớn hơn nhiều so với lượng kim loại và silicat ở vùng trong. Nhận định đã đảo ngược phép so sánh này."
+  },
+  {
+   "type": "gap",
+   "prompt": "After the outer planets became massive enough, the force of ____ kept gas from escaping.",
+   "options": [],
+   "answer": [
+    "gravity"
+   ],
+   "evidence": "Once these planets had gained enough mass, their gravity could hold on to large amounts of gas.",
+   "explanation": "Khi các hành tinh phía ngoài đạt đủ khối lượng, lực hấp dẫn của chúng có thể giữ lại một lượng lớn khí. Cụm “the force of gravity” có nghĩa là lực hấp dẫn."
+  },
+  {
+   "type": "gap",
+   "prompt": "If the Sun is left out of the calculation, Jupiter and Saturn together make up close to ____ of the remaining mass.",
+   "options": [],
+   "answer": [
+    "90%",
+    "90 percent",
+    "90 per cent"
+   ],
+   "evidence": "Together they account for nearly 90% of all the mass in the Solar System outside the Sun.",
+   "explanation": "Khi loại khối lượng của Mặt Trời khỏi phép tính, Sao Mộc và Sao Thổ cộng lại chiếm gần 90% phần khối lượng còn lại. Từ “nearly” trong bài tương ứng với “close to” trong câu hỏi."
+  }
+ ],
+ "level": "B1"
+}

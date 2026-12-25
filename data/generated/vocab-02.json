@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "loss",
+   "topic": "General",
+   "def": "The fact of no longer having something you once had.",
+   "vi": "sự mất đi, sự mất mát",
+   "example": "The loss of his job forced him to sell his car.",
+   "exampleVi": "Mất việc khiến anh ấy phải bán xe."
+  },
+  {
+   "word": "delivery",
+   "topic": "Business",
+   "def": "The act of taking goods or letters to a particular person or place.",
+   "vi": "việc giao hàng, việc chuyển phát",
+   "example": "The store offers free delivery for orders over fifty dollars.",
+   "exampleVi": "Cửa hàng miễn phí giao hàng cho các đơn hàng trên 50 đô la."
+  },
+  {
+   "word": "race",
+   "topic": "General",
+   "def": "A competition to see who can reach the finish line first.",
+   "vi": "cuộc đua",
+   "example": "She trained for months to win the five-kilometre race.",
+   "exampleVi": "Cô ấy đã tập luyện suốt nhiều tháng để giành chiến thắng trong cuộc đua 5 km."
+  },
+  {
+   "word": "content",
+   "topic": "Communication",
+   "def": "The information or ideas presented in a book, speech, video or other work.",
+   "vi": "nội dung",
+   "example": "The teacher checked the content of the video before showing it to students.",
+   "exampleVi": "Giáo viên đã kiểm tra nội dung video trước khi cho học sinh xem."
+  },
+  {
+   "word": "status",
+   "topic": "Society",
+   "def": "A person's position in society or within a particular group.",
+   "vi": "địa vị, vị thế",
+   "example": "In some societies, owning land gives people a higher social status.",
+   "exampleVi": "Ở một số xã hội, việc sở hữu đất đai giúp người ta có địa vị xã hội cao hơn."
+  },
+  {
+   "word": "beat",
+   "topic": "General",
+   "def": "To win against someone in a game or competition.",
+   "vi": "đánh bại, thắng",
+   "example": "Our team finally beat the champions in the last game of the season.",
+   "exampleVi": "Đội chúng tôi cuối cùng cũng đánh bại nhà vô địch trong trận đấu cuối mùa giải."
+  },
+  {
+   "word": "agreement",
+   "topic": "General",
+   "def": "An arrangement that two or more people or groups accept.",
+   "vi": "thỏa thuận, sự thỏa thuận",
+   "example": "The two companies reached an agreement to share the cost of transport.",
+   "exampleVi": "Hai công ty đã đạt được thỏa thuận cùng chia sẻ chi phí vận chuyển."
+  },
+  {
+   "word": "treatment",
+   "topic": "Health",
+   "def": "Medical care given to someone who is ill or injured.",
+   "vi": "việc điều trị, phương pháp điều trị",
+   "example": "She received treatment for a knee injury at the local hospital.",
+   "exampleVi": "Cô ấy được điều trị chấn thương đầu gối tại bệnh viện địa phương."
+  },
+  {
+   "word": "term",
+   "topic": "Business",
+   "def": "A condition that people must accept as part of an agreement.",
+   "vi": "điều khoản, điều kiện",
+   "example": "Read the terms of the rental agreement before you sign it.",
+   "exampleVi": "Hãy đọc các điều khoản trong hợp đồng thuê nhà trước khi ký."
+  },
+  {
+   "word": "protection",
+   "topic": "General",
+   "def": "The act of keeping someone or something safe from harm or danger.",
+   "vi": "sự bảo vệ, sự che chở",
+   "example": "These thick gloves provide protection against cuts when you handle broken glass.",
+   "exampleVi": "Đôi găng tay dày này giúp bạn tránh bị đứt tay khi cầm các mảnh kính vỡ."
+  },
+  {
+   "word": "professor",
+   "topic": "Education",
+   "def": "A teacher at a university or college, often one with a senior position.",
+   "vi": "giáo sư, giảng viên đại học",
+   "example": "Our history professor encouraged us to read letters written during the war.",
+   "exampleVi": "Giảng viên môn lịch sử khuyến khích chúng tôi đọc những bức thư được viết trong chiến tranh."
+  },
+  {
+   "word": "register",
+   "topic": "General",
+   "def": "An official list or book containing names, events or other details.",
+   "vi": "sổ đăng ký, danh sách chính thức",
+   "example": "All visitors must write their names in the register at reception.",
+   "exampleVi": "Tất cả khách đến thăm đều phải ghi tên vào sổ đăng ký tại quầy lễ tân."
+  },
+  {
+   "word": "skin",
+   "topic": "Health",
+   "def": "The outer layer that covers and protects the body of a person or animal.",
+   "vi": "da",
+   "example": "The skin on my hands gets dry during winter.",
+   "exampleVi": "Da tay tôi thường bị khô vào mùa đông."
+  },
+  {
+   "word": "operation",
+   "topic": "Health",
+   "def": "A medical procedure in which a doctor cuts into the body to treat a problem.",
+   "vi": "ca phẫu thuật, cuộc mổ",
+   "example": "He needed an operation to repair a broken bone in his arm.",
+   "exampleVi": "Anh ấy cần được phẫu thuật để chữa chỗ xương gãy ở cánh tay."
+  },
+  {
+   "word": "amazing",
+   "topic": "Emotions",
+   "def": "Very surprising in a way that makes you feel impressed.",
+   "vi": "đáng kinh ngạc, kỳ diệu",
+   "example": "It's amazing how quickly children can learn a new language.",
+   "exampleVi": "Thật đáng kinh ngạc khi trẻ em có thể học một ngôn ngữ mới nhanh đến vậy."
+  },
+  {
+   "word": "district",
+   "topic": "Society",
+   "def": "An area of a city or country with its own local government.",
+   "vi": "quận, huyện, khu hành chính",
+   "example": "The city is divided into twelve districts, each with its own council.",
+   "exampleVi": "Thành phố được chia thành mười hai quận, mỗi quận có một hội đồng riêng."
+  },
+  {
+   "word": "marriage",
+   "topic": "Society",
+   "def": "A legally or socially accepted relationship between people who become spouses.",
+   "vi": "hôn nhân, cuộc hôn nhân",
+   "example": "They celebrated twenty years of marriage with a family dinner.",
+   "exampleVi": "Họ tổ chức một bữa tối cùng gia đình để kỷ niệm hai mươi năm ngày cưới."
+  },
+  {
+   "word": "artist",
+   "topic": "Culture",
+   "def": "A person who creates paintings, drawings, sculptures or other works of art.",
+   "vi": "nghệ sĩ, họa sĩ",
+   "example": "A local artist painted a colourful picture of the fishing village.",
+   "exampleVi": "Một họa sĩ địa phương đã vẽ một bức tranh đầy màu sắc về làng chài."
+  },
+  {
+   "word": "soul",
+   "topic": "Culture",
+   "def": "The spiritual part of a person that some believe continues to exist after death.",
+   "vi": "linh hồn",
+   "example": "Some people believe that the soul lives on after the body dies.",
+   "exampleVi": "Một số người tin rằng linh hồn vẫn tồn tại sau khi thể xác chết đi."
+  },
+  {
+   "word": "command",
+   "topic": "Communication",
+   "def": "An order telling someone to do something.",
+   "vi": "mệnh lệnh, lệnh",
+   "example": "The soldiers waited for their officer to give the command to move forward.",
+   "exampleVi": "Những người lính chờ sĩ quan chỉ huy ra lệnh tiến lên."
+  },
+  {
+   "word": "digital",
+   "topic": "Technology",
+   "def": "Using computer technology to store, process or share information.",
+   "vi": "kỹ thuật số, thuộc công nghệ số",
+   "example": "The library offers digital copies of books that students can read online.",
+   "exampleVi": "Thư viện cung cấp các bản sách điện tử để sinh viên có thể đọc trực tuyến."
+  },
+  {
+   "word": "foot",
+   "topic": "Health",
+   "def": "The part of your body below the ankle that you stand and walk on.",
+   "vi": "bàn chân",
+   "example": "A small stone in my shoe hurt the bottom of my foot.",
+   "exampleVi": "Một viên sỏi nhỏ trong giày làm tôi đau lòng bàn chân."
+  },
+  {
+   "word": "distance",
+   "topic": "General",
+   "def": "The amount of space between two people, places or things.",
+   "vi": "khoảng cách, cự ly",
+   "example": "The distance between the two villages is about ten kilometres.",
+   "exampleVi": "Khoảng cách giữa hai ngôi làng là khoảng mười ki-lô-mét."
+  },
+  {
+   "word": "immediately",
+   "topic": "General",
+   "def": "At once, without waiting or any delay.",
+   "vi": "ngay lập tức, lập tức, ngay",
+   "example": "Everyone left the building immediately when the fire alarm sounded.",
+   "exampleVi": "Mọi người lập tức rời khỏi tòa nhà khi chuông báo cháy vang lên."
+  },
+  {
+   "word": "cancer",
+   "topic": "Health",
+   "def": "A disease in which abnormal cells grow uncontrollably and may spread through the body.",
+   "vi": "bệnh ung thư, ung thư",
+   "example": "The charity raises money for research into different types of cancer.",
+   "exampleVi": "Tổ chức từ thiện này gây quỹ để nghiên cứu các loại ung thư khác nhau."
+  },
+  {
+   "word": "application",
+   "topic": "Education",
+   "def": "A formal request for a job, a place on a course or something similar.",
+   "vi": "đơn xin, hồ sơ đăng ký",
+   "example": "I submitted my application for a university scholarship last week.",
+   "exampleVi": "Tuần trước, tôi đã nộp đơn xin học bổng đại học."
+  },
+  {
+   "word": "totally",
+   "topic": "General",
+   "def": "Completely or in every way.",
+   "vi": "hoàn toàn, tuyệt đối",
+   "example": "The town looks totally different from how I remember it.",
+   "exampleVi": "Thị trấn trông hoàn toàn khác với những gì tôi nhớ."
+  },
+  {
+   "word": "union",
+   "topic": "Work",
+   "def": "An organization that represents workers and protects their rights and interests.",
+   "vi": "công đoàn",
+   "example": "The union asked the company to improve working conditions for factory workers.",
+   "exampleVi": "Công đoàn yêu cầu công ty cải thiện điều kiện làm việc cho công nhân nhà máy."
+  },
+  {
+   "word": "waste",
+   "topic": "Environment",
+   "def": "Left over after use and no longer needed or wanted.",
+   "vi": "thải, bỏ đi, dư thừa",
+   "example": "The factory collects waste paper and sends it to a recycling centre.",
+   "exampleVi": "Nhà máy thu gom giấy loại và chuyển đến một trung tâm tái chế."
+  },
+  {
+   "word": "copyright",
+   "topic": "Culture",
+   "def": "The legal right to control who can copy, publish or distribute a creative work.",
+   "vi": "bản quyền, quyền tác giả",
+   "example": "The photographer owns the copyright to all the images in this book.",
+   "exampleVi": "Nhiếp ảnh gia sở hữu bản quyền của tất cả hình ảnh trong cuốn sách này."
+  },
+  {
+   "word": "absolutely",
+   "topic": "General",
+   "def": "Completely, often used to make a statement stronger.",
+   "vi": "hoàn toàn, tuyệt đối",
+   "example": "I'm absolutely certain that I locked the door before leaving.",
+   "exampleVi": "Tôi hoàn toàn chắc chắn rằng mình đã khóa cửa trước khi đi."
+  },
+  {
+   "word": "responsibility",
+   "topic": "Work",
+   "def": "A duty or task that you are expected to take care of.",
+   "vi": "trách nhiệm, nhiệm vụ",
+   "example": "One of my responsibilities is to train new members of staff.",
+   "exampleVi": "Một trong những nhiệm vụ của tôi là đào tạo nhân viên mới."
+  },
+  {
+   "word": "justice",
+   "topic": "Society",
+   "def": "Fair treatment of people, especially when deciding how to deal with wrongdoing.",
+   "vi": "công lý, sự công bằng",
+   "example": "The families of the victims are still fighting for justice.",
+   "exampleVi": "Gia đình các nạn nhân vẫn đang đấu tranh đòi công lý."
+  },
+  {
+   "word": "analysis",
+   "topic": "Education",
+   "def": "A careful study of something by examining its parts in detail.",
+   "vi": "sự phân tích, việc phân tích",
+   "example": "A detailed analysis of the survey results revealed several unexpected patterns.",
+   "exampleVi": "Việc phân tích kỹ kết quả khảo sát đã cho thấy một số xu hướng bất ngờ."
+  },
+  {
+   "word": "warning",
+   "topic": "Communication",
+   "def": "A message that tells someone about a possible danger or problem.",
+   "vi": "lời cảnh báo, thông báo cảnh báo",
+   "example": "The weather service issued a warning about heavy rain and strong winds.",
+   "exampleVi": "Cơ quan khí tượng đã phát cảnh báo về mưa lớn và gió mạnh."
+  },
+  {
+   "word": "score",
+   "topic": "Education",
+   "def": "The number of points someone gets in a test or examination.",
+   "vi": "điểm số, số điểm",
+   "example": "She improved her reading score by practising with sample tests every week.",
+   "exampleVi": "Cô ấy đã nâng điểm đọc hiểu nhờ luyện tập với các đề thi mẫu hằng tuần."
+  },
+  {
+   "word": "spirit",
+   "topic": "Emotions",
+   "def": "The energy and enthusiasm someone shows when doing something.",
+   "vi": "tinh thần, nhiệt huyết",
+   "example": "Despite losing the first game, the team showed great fighting spirit.",
+   "exampleVi": "Dù thua trận đầu tiên, cả đội vẫn thể hiện tinh thần chiến đấu rất cao."
+  },
+  {
+   "word": "construction",
+   "topic": "Work",
+   "def": "The process of building something such as a house, road or bridge.",
+   "vi": "việc xây dựng, công tác xây dựng",
+   "example": "Construction of the new bridge will begin early next year.",
+   "exampleVi": "Việc xây dựng cây cầu mới sẽ bắt đầu vào đầu năm sau."
+  },
+  {
+   "word": "individual",
+   "topic": "General",
+   "def": "Relating to one particular person or thing considered separately.",
+   "vi": "riêng, riêng lẻ, thuộc về từng cá nhân",
+   "example": "The teacher adjusts each lesson to meet the individual needs of her students.",
+   "exampleVi": "Cô giáo điều chỉnh từng bài học để đáp ứng nhu cầu riêng của mỗi học sinh."
+  },
+  {
+   "word": "disease",
+   "topic": "Health",
+   "def": "An illness that affects how the body of a person, animal or plant works.",
+   "vi": "bệnh, căn bệnh",
+   "example": "The disease spread quickly from one farm to another.",
+   "exampleVi": "Căn bệnh lây lan nhanh chóng từ trang trại này sang trang trại khác."
+  },
+  {
+   "word": "object",
+   "topic": "General",
+   "def": "A thing that you can see or touch and that is not alive.",
+   "vi": "đồ vật, vật thể",
+   "example": "The child picked up a shiny metal object from the ground.",
+   "exampleVi": "Đứa trẻ nhặt một vật bằng kim loại sáng bóng dưới đất lên."
+  },
+  {
+   "word": "package",
+   "topic": "General",
+   "def": "An item or group of items wrapped or boxed together, often for sending by post.",
+   "vi": "gói hàng, kiện hàng, bưu kiện",
+   "example": "The courier left a small package outside my front door.",
+   "exampleVi": "Nhân viên giao hàng để một gói hàng nhỏ trước cửa nhà tôi."
+  },
+  {
+   "word": "positive",
+   "topic": "Emotions",
+   "def": "Feeling hopeful and confident, or likely to bring good results.",
+   "vi": "tích cực, lạc quan",
+   "example": "She keeps a positive attitude even when her work is stressful.",
+   "exampleVi": "Cô ấy luôn giữ thái độ tích cực ngay cả khi công việc căng thẳng."
+  },
+  {
+   "word": "duty",
+   "topic": "Society",
+   "def": "Something you must do because it is morally right or required by law.",
+   "vi": "nghĩa vụ, bổn phận",
+   "example": "We have a duty to protect children from harm.",
+   "exampleVi": "Chúng ta có bổn phận bảo vệ trẻ em khỏi bị tổn hại."
+  },
+  {
+   "word": "theory",
+   "topic": "Science",
+   "def": "A set of ideas that explains how or why something happens.",
+   "vi": "lý thuyết, học thuyết, thuyết",
+   "example": "The theory of evolution explains how living things change over many generations.",
+   "exampleVi": "Thuyết tiến hóa giải thích cách sinh vật thay đổi qua nhiều thế hệ."
+  },
+  {
+   "word": "battle",
+   "topic": "History",
+   "def": "A fight between opposing armies or military groups.",
+   "vi": "trận đánh, trận chiến",
+   "example": "Hundreds of soldiers died in the battle for control of the city.",
+   "exampleVi": "Hàng trăm binh sĩ đã thiệt mạng trong trận chiến giành quyền kiểm soát thành phố."
+  },
+  {
+   "word": "stick",
+   "topic": "General",
+   "def": "To become or remain attached to a surface.",
+   "vi": "dính, bám",
+   "example": "These labels won't stick to the bottles if the glass is wet.",
+   "exampleVi": "Những chiếc nhãn này sẽ không dính vào chai nếu bề mặt thủy tinh còn ướt."
+  },
+  {
+   "word": "supply",
+   "topic": "General",
+   "def": "An amount of something available for people to use.",
+   "vi": "nguồn cung, lượng dự trữ",
+   "example": "The village has a reliable supply of clean drinking water.",
+   "exampleVi": "Ngôi làng có nguồn nước uống sạch và ổn định."
+  },
+  {
+   "word": "password",
+   "topic": "Technology",
+   "def": "A secret word or combination of characters used to access a computer or account.",
+   "vi": "mật khẩu",
+   "example": "I forgot my password and couldn't log in to my email account.",
+   "exampleVi": "Tôi quên mật khẩu nên không thể đăng nhập vào tài khoản email."
+  },
+  {
+   "word": "limited",
+   "topic": "General",
+   "def": "Small in amount or number, often less than needed.",
+   "vi": "hạn chế, có hạn, ít ỏi",
+   "example": "The village has limited space for new houses because of the surrounding hills.",
+   "exampleVi": "Do có đồi núi bao quanh, ngôi làng có ít đất để xây nhà mới."
+  },
+  {
+   "word": "commercial",
+   "topic": "Business",
+   "def": "Related to buying and selling goods or services.",
+   "vi": "thuộc về thương mại, mang tính thương mại",
+   "example": "The city centre is a busy commercial area full of shops and offices.",
+   "exampleVi": "Trung tâm thành phố là một khu thương mại sầm uất với nhiều cửa hàng và văn phòng."
+  },
+  {
+   "word": "directly",
+   "topic": "General",
+   "def": "Without anyone or anything else coming between the people or things involved.",
+   "vi": "trực tiếp",
+   "example": "Customers can speak directly to the manager if they have a complaint.",
+   "exampleVi": "Khách hàng có thể trao đổi trực tiếp với quản lý nếu có điều gì cần khiếu nại."
+  },
+  {
+   "word": "global",
+   "topic": "General",
+   "def": "Relating to or affecting the whole world.",
+   "vi": "toàn cầu, trên toàn thế giới",
+   "example": "Climate change is a global problem that requires international cooperation.",
+   "exampleVi": "Biến đổi khí hậu là một vấn đề toàn cầu đòi hỏi sự hợp tác quốc tế."
+  },
+  {
+   "word": "approach",
+   "topic": "General",
+   "def": "A way of dealing with a problem or doing something.",
+   "vi": "cách tiếp cận, phương pháp",
+   "example": "Our teacher uses a practical approach to teaching science through experiments.",
+   "exampleVi": "Giáo viên của chúng tôi dạy khoa học theo phương pháp thực hành thông qua các thí nghiệm."
+  },
+  {
+   "word": "region",
+   "topic": "Travel",
+   "def": "A large area of land that shares particular geographical or cultural features.",
+   "vi": "vùng, miền, khu vực",
+   "example": "This mountainous region is famous for its tea farms and cool weather.",
+   "exampleVi": "Vùng núi này nổi tiếng với những đồi chè và khí hậu mát mẻ."
+  },
+  {
+   "word": "port",
+   "topic": "Travel",
+   "def": "A place on the coast where ships stop to load or unload goods or passengers.",
+   "vi": "cảng, cảng biển",
+   "example": "The ship arrived at the port carrying fresh fruit from Spain.",
+   "exampleVi": "Con tàu chở trái cây tươi từ Tây Ban Nha đã cập cảng."
+  },
+  {
+   "word": "flash",
+   "topic": "Environment",
+   "def": "Happening very suddenly and quickly.",
+   "vi": "đột ngột, bất ngờ, chớp nhoáng",
+   "example": "Heavy rain caused flash floods that swept away several cars within minutes.",
+   "exampleVi": "Mưa lớn gây ra lũ quét cuốn trôi nhiều ô tô chỉ trong vài phút."
+  },
+  {
+   "word": "channel",
+   "topic": "Communication",
+   "def": "A way of sending information or messages from one person or group to another.",
+   "vi": "kênh thông tin, kênh liên lạc",
+   "example": "Email remains our main channel of communication with parents.",
+   "exampleVi": "Email vẫn là kênh liên lạc chính của chúng tôi với phụ huynh."
+  },
+  {
+   "word": "holy",
+   "topic": "Culture",
+   "def": "Considered special and worthy of great respect in a religion.",
+   "vi": "linh thiêng, thiêng liêng",
+   "example": "Millions of people visit this holy site each year to pray.",
+   "exampleVi": "Mỗi năm, hàng triệu người đến địa điểm linh thiêng này để cầu nguyện."
+  },
+  {
+   "word": "potential",
+   "topic": "General",
+   "def": "An ability that someone or something has but has not yet fully developed.",
+   "vi": "tiềm năng, khả năng tiềm ẩn",
+   "example": "Her coach believes she has the potential to become a national champion.",
+   "exampleVi": "Huấn luyện viên tin rằng cô ấy có tiềm năng trở thành nhà vô địch quốc gia."
+  },
+  {
+   "word": "teen",
+   "topic": "Society",
+   "def": "A person between thirteen and nineteen years old.",
+   "vi": "thanh thiếu niên, người từ 13 đến 19 tuổi",
+   "example": "Many teens get their first part-time job during the summer holidays.",
+   "exampleVi": "Nhiều bạn trẻ ở tuổi thiếu niên có công việc làm thêm đầu tiên trong kỳ nghỉ hè."
+  },
+  {
+   "word": "definitely",
+   "topic": "General",
+   "def": "Without any doubt or uncertainty.",
+   "vi": "chắc chắn, nhất định",
+   "example": "I'll definitely attend your graduation ceremony, even if I have to travel overnight.",
+   "exampleVi": "Tôi nhất định sẽ đến dự lễ tốt nghiệp của bạn, dù có phải đi cả đêm."
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "recuperate",
+   "topic": "Health",
+   "def": "To get better and stronger again after being ill, injured or very tired.",
+   "vi": "hồi phục, bình phục, lấy lại sức",
+   "example": "She spent two months at her parents' house recuperating from a serious operation.",
+   "exampleVi": "Cô ấy ở nhà bố mẹ hai tháng để hồi phục sau một ca phẫu thuật lớn."
+  },
+  {
+   "word": "reclusive",
+   "topic": "Psychology",
+   "def": "Living alone and avoiding other people.",
+   "vi": "sống ẩn dật, sống khép kín, xa lánh mọi người",
+   "example": "The reclusive writer has not given an interview or left his farm for twenty years.",
+   "exampleVi": "Nhà văn sống ẩn dật ấy đã hai mươi năm không trả lời phỏng vấn hay rời khỏi trang trại của mình."
+  },
+  {
+   "word": "flit",
+   "topic": "Animals",
+   "def": "To move quickly and lightly from one place to another without staying long.",
+   "vi": "bay chuyền, lướt nhẹ, chuyển nhanh",
+   "example": "Small birds flitted from branch to branch, never resting for more than a second.",
+   "exampleVi": "Những chú chim nhỏ chuyền từ cành này sang cành khác, chẳng khi nào đậu quá một giây."
+  },
+  {
+   "word": "acrobatic",
+   "topic": "Culture",
+   "def": "Involving difficult and skilful movements of the body, such as jumps and balances.",
+   "vi": "nhào lộn, thuộc về xiếc nhào lộn",
+   "example": "The goalkeeper made an acrobatic save, leaping sideways to push the ball away.",
+   "exampleVi": "Thủ môn cứu thua bằng một pha nhào lộn đẹp mắt, bay người sang bên để đẩy bóng ra."
+  },
+  {
+   "word": "artifice",
+   "topic": "General",
+   "def": "The clever use of tricks to deceive people.",
+   "vi": "mánh khóe, thủ đoạn, sự xảo trá",
+   "example": "Her tears were pure artifice, designed to make the police feel sorry for her.",
+   "exampleVi": "Nước mắt của cô ta hoàn toàn là mánh khóe nhằm khiến cảnh sát thương hại."
+  },
+  {
+   "word": "wistful",
+   "topic": "Emotions",
+   "def": "Sad and thoughtful because you are longing for something you cannot have.",
+   "vi": "bâng khuâng, đượm buồn, luyến tiếc",
+   "example": "Grandpa gave a wistful smile as he looked at photos of his old village.",
+   "exampleVi": "Ông mỉm cười bâng khuâng khi ngắm những bức ảnh về ngôi làng cũ của mình."
+  },
+  {
+   "word": "preeminent",
+   "topic": "General",
+   "def": "More important, successful or respected than all others in a field.",
+   "vi": "kiệt xuất, hàng đầu, ưu tú nhất",
+   "example": "She is the world's preeminent expert on coral reefs, and governments often seek her advice.",
+   "exampleVi": "Bà là chuyên gia hàng đầu thế giới về rạn san hô và thường được các chính phủ xin ý kiến."
+  },
+  {
+   "word": "acrobatics",
+   "topic": "Culture",
+   "def": "Skilful physical acts such as balancing, jumping and turning in the air.",
+   "vi": "nghệ thuật nhào lộn, xiếc nhào lộn",
+   "example": "The circus show combined acrobatics on high ropes with live music and dance.",
+   "exampleVi": "Buổi diễn xiếc kết hợp màn nhào lộn trên dây cao với nhạc sống và múa."
+  },
+  {
+   "word": "unobtrusive",
+   "topic": "General",
+   "def": "Not attracting attention or easily noticed.",
+   "vi": "kín đáo, không gây chú ý, khó nhận thấy",
+   "example": "The security cameras are small and unobtrusive, so most visitors never notice them.",
+   "exampleVi": "Camera an ninh nhỏ và kín đáo nên hầu hết khách tham quan không hề để ý."
+  },
+  {
+   "word": "prissy",
+   "topic": "Psychology",
+   "def": "Too careful about behaving correctly and too easily shocked by anything rude or dirty.",
+   "vi": "kiểu cách, khó tính, quá câu nệ",
+   "example": "My prissy aunt refuses to sit on the grass or eat with her fingers.",
+   "exampleVi": "Bà dì kiểu cách của tôi nhất quyết không chịu ngồi xuống cỏ hay ăn bốc."
+  },
+  {
+   "word": "rickety",
+   "topic": "General",
+   "def": "Badly made or old and likely to break or fall down.",
+   "vi": "ọp ẹp, lung lay, xiêu vẹo",
+   "example": "Be careful on that rickety wooden bridge, because some of the boards are loose.",
+   "exampleVi": "Cẩn thận khi qua cây cầu gỗ ọp ẹp đó, vì có vài tấm ván bị lỏng."
+  },
+  {
+   "word": "paradoxically",
+   "topic": "General",
+   "def": "In a way that seems strange because it is the opposite of what you expect.",
+   "vi": "nghịch lý thay, trái khoáy là",
+   "example": "Paradoxically, building wider roads can make traffic worse by encouraging more people to drive.",
+   "exampleVi": "Nghịch lý thay, mở rộng đường có thể khiến giao thông tệ hơn vì khuyến khích nhiều người lái xe hơn."
+  },
+  {
+   "word": "romper",
+   "topic": "General",
+   "def": "A one-piece item of clothing for a baby, covering the body and legs.",
+   "vi": "bộ áo liền quần (cho trẻ nhỏ)",
+   "example": "The baby looked adorable in a soft blue romper with buttons down the front.",
+   "exampleVi": "Em bé trông đáng yêu vô cùng trong bộ áo liền quần mềm màu xanh có hàng cúc phía trước."
+  },
+  {
+   "word": "eccentricity",
+   "topic": "Psychology",
+   "def": "Strange or unusual behaviour that is usually harmless.",
+   "vi": "tính lập dị, sự kỳ quặc",
+   "example": "The professor was loved for his eccentricity, such as wearing slippers to every lecture.",
+   "exampleVi": "Vị giáo sư được yêu mến vì tính lập dị, chẳng hạn như buổi giảng nào ông cũng đi dép lê."
+  },
+  {
+   "word": "torrential",
+   "topic": "Environment",
+   "def": "Falling very heavily and in large amounts, used about rain.",
+   "vi": "như trút nước, xối xả",
+   "example": "Three days of torrential rain caused floods and landslides across the central provinces.",
+   "exampleVi": "Mưa xối xả suốt ba ngày gây lũ lụt và sạt lở đất khắp các tỉnh miền Trung."
+  },
+  {
+   "word": "lyricist",
+   "topic": "Culture",
+   "def": "A person who writes the words for songs.",
+   "vi": "người viết lời bài hát, tác giả lời ca",
+   "example": "The composer wrote the melody first, and then a lyricist added the words.",
+   "exampleVi": "Nhạc sĩ viết giai điệu trước, sau đó một người viết lời mới thêm phần ca từ."
+  },
+  {
+   "word": "maliciously",
+   "topic": "Emotions",
+   "def": "With the intention of harming or upsetting someone.",
+   "vi": "một cách ác ý, với ý đồ xấu",
+   "example": "A former colleague maliciously spread false rumours to damage her reputation.",
+   "exampleVi": "Một đồng nghiệp cũ đã ác ý tung tin đồn thất thiệt để bôi nhọ danh tiếng của cô."
+  },
+  {
+   "word": "egalitarian",
+   "topic": "Society",
+   "def": "Based on the belief that all people are equal and deserve the same rights.",
+   "vi": "bình đẳng, theo chủ nghĩa bình đẳng",
+   "example": "In this egalitarian company, the director and the cleaners eat at the same table.",
+   "exampleVi": "Ở công ty đề cao sự bình đẳng này, giám đốc và nhân viên vệ sinh ngồi ăn chung một bàn."
+  },
+  {
+   "word": "revulsion",
+   "topic": "Emotions",
+   "def": "A very strong feeling of disgust or horror.",
+   "vi": "sự ghê tởm, sự kinh tởm",
+   "example": "Viewers reacted with revulsion to the video of workers beating the animals.",
+   "exampleVi": "Người xem kinh tởm trước đoạn video công nhân đánh đập các con vật."
+  },
+  {
+   "word": "proportionally",
+   "topic": "Science",
+   "def": "In a way that keeps the correct relationship in size or amount with something else.",
+   "vi": "theo tỷ lệ, tương ứng, tính theo tỷ lệ",
+   "example": "If you double the number of guests, increase the amount of rice proportionally.",
+   "exampleVi": "Nếu số khách tăng gấp đôi, hãy tăng lượng gạo lên theo tỷ lệ tương ứng."
+  },
+  {
+   "word": "melodious",
+   "topic": "Culture",
+   "def": "Pleasant to listen to, like music.",
+   "vi": "du dương, êm tai, thánh thót",
+   "example": "We woke up to the melodious song of birds outside our window.",
+   "exampleVi": "Chúng tôi thức giấc trong tiếng chim hót du dương ngoài cửa sổ."
+  },
+  {
+   "word": "summarily",
+   "topic": "Society",
+   "def": "Immediately, without following the normal process or giving people a chance to argue.",
+   "vi": "ngay tức khắc, lập tức không cần xét xử",
+   "example": "Two employees were summarily dismissed for stealing, without any chance to explain themselves.",
+   "exampleVi": "Hai nhân viên bị sa thải ngay lập tức vì tội trộm cắp, không hề có cơ hội giải thích."
+  },
+  {
+   "word": "allusion",
+   "topic": "Communication",
+   "def": "An indirect mention of a person, book, event or idea.",
+   "vi": "sự ám chỉ, lời nói gián tiếp, điển tích",
+   "example": "The title of the novel is an allusion to a famous line from Shakespeare.",
+   "exampleVi": "Nhan đề cuốn tiểu thuyết là một sự ám chỉ đến câu văn nổi tiếng của Shakespeare."
+  },
+  {
+   "word": "contractually",
+   "topic": "Business",
+   "def": "In a way that is required or agreed in a formal legal agreement.",
+   "vi": "theo hợp đồng, về mặt hợp đồng",
+   "example": "The singer is contractually obliged to release two more albums before she can leave.",
+   "exampleVi": "Theo hợp đồng, nữ ca sĩ buộc phải phát hành thêm hai album nữa mới được rời đi."
+  },
+  {
+   "word": "mottled",
+   "topic": "Animals",
+   "def": "Covered with irregular spots or areas of different colours.",
+   "vi": "lốm đốm, loang lổ",
+   "example": "The frog's mottled brown and green skin makes it hard to see among leaves.",
+   "exampleVi": "Lớp da lốm đốm nâu xanh khiến con ếch khó bị phát hiện giữa đám lá."
+  },
+  {
+   "word": "magnanimous",
+   "topic": "Emotions",
+   "def": "Kind and generous, especially towards someone you have defeated or who has hurt you.",
+   "vi": "cao thượng, rộng lượng, hào hiệp",
+   "example": "The champion was magnanimous in victory, praising her opponent's courage and skill.",
+   "exampleVi": "Nhà vô địch tỏ ra cao thượng khi chiến thắng, hết lời khen ngợi lòng dũng cảm và kỹ năng của đối thủ."
+  },
+  {
+   "word": "prise",
+   "topic": "General",
+   "def": "To force something open or away from something else, often with a tool.",
+   "vi": "nạy, cạy, bẩy ra",
+   "example": "He used a screwdriver to prise the lid off the old paint tin.",
+   "exampleVi": "Anh ấy dùng tua vít để nạy nắp hộp sơn cũ."
+  },
+  {
+   "word": "feign",
+   "topic": "Emotions",
+   "def": "To pretend to have a particular feeling, illness or condition.",
+   "vi": "giả vờ, vờ, giả bộ",
+   "example": "Tom feigned illness so that he could stay home and watch the match.",
+   "exampleVi": "Tom giả vờ ốm để được ở nhà xem trận đấu."
+  },
+  {
+   "word": "drudgery",
+   "topic": "Work",
+   "def": "Hard, boring work that must be done again and again.",
+   "vi": "công việc cực nhọc nhàm chán, việc lặt vặt vất vả",
+   "example": "Washing machines freed millions of women from the drudgery of scrubbing clothes by hand.",
+   "exampleVi": "Máy giặt đã giải phóng hàng triệu phụ nữ khỏi công việc giặt tay cực nhọc và nhàm chán."
+  },
+  {
+   "word": "unadulterated",
+   "topic": "General",
+   "def": "Pure and not mixed with anything else.",
+   "vi": "nguyên chất, không pha tạp, tinh khiết",
+   "example": "The farm sells unadulterated honey, with no added sugar, water or chemicals.",
+   "exampleVi": "Trang trại này bán mật ong nguyên chất, không pha thêm đường, nước hay hóa chất."
+  },
+  {
+   "word": "hermetic",
+   "topic": "Technology",
+   "def": "Closed so tightly that no air can get in or out.",
+   "vi": "kín khí, kín hoàn toàn",
+   "example": "A hermetic seal keeps the coffee fresh by stopping any air from getting in.",
+   "exampleVi": "Lớp niêm phong kín khí giữ cà phê luôn tươi ngon vì không cho không khí lọt vào."
+  },
+  {
+   "word": "archetypal",
+   "topic": "Culture",
+   "def": "Having all the most typical features of a particular kind of person or thing.",
+   "vi": "điển hình, tiêu biểu, nguyên mẫu",
+   "example": "With his cape and hidden identity, Superman is the archetypal comic book hero.",
+   "exampleVi": "Với chiếc áo choàng và thân phận bí mật, Superman là người hùng truyện tranh điển hình."
+  },
+  {
+   "word": "abhorrent",
+   "topic": "Emotions",
+   "def": "Causing strong disgust and hatred, especially for moral reasons.",
+   "vi": "ghê tởm, đáng kinh tởm, đáng ghê sợ",
+   "example": "Most people today find the idea of slavery morally abhorrent.",
+   "exampleVi": "Ngày nay, hầu hết mọi người đều thấy chế độ nô lệ là điều đáng ghê tởm về mặt đạo đức."
+  },
+  {
+   "word": "inducement",
+   "topic": "Business",
+   "def": "Something offered to persuade a person to do something.",
+   "vi": "sự khích lệ, ưu đãi lôi kéo, phần thưởng khuyến khích",
+   "example": "The bank offered new customers a free suitcase as an inducement to open an account.",
+   "exampleVi": "Ngân hàng tặng khách hàng mới một chiếc va li miễn phí để khuyến khích họ mở tài khoản."
+  },
+  {
+   "word": "colloquial",
+   "topic": "Communication",
+   "def": "Used in informal conversation rather than in formal speech or writing.",
+   "vi": "thông tục, khẩu ngữ, thuộc văn nói",
+   "example": "Avoid colloquial expressions such as \"kids\" and \"loads of\" in an academic essay.",
+   "exampleVi": "Trong bài luận học thuật, hãy tránh những cách nói khẩu ngữ như \"kids\" hay \"loads of\"."
+  },
+  {
+   "word": "posit",
+   "topic": "Science",
+   "def": "To suggest that something is true as a starting point for discussion or study.",
+   "vi": "đặt giả thuyết, giả định, cho rằng",
+   "example": "Some scientists posit that life on Earth began near hot springs under the sea.",
+   "exampleVi": "Một số nhà khoa học đặt giả thuyết rằng sự sống trên Trái Đất bắt nguồn gần các suối nước nóng dưới đáy biển."
+  },
+  {
+   "word": "mien",
+   "topic": "Emotions",
+   "def": "A person's appearance or manner, especially as a sign of their feelings or character.",
+   "vi": "vẻ mặt, dáng vẻ, phong thái",
+   "example": "Despite his stern mien, the old judge was a gentle and funny grandfather.",
+   "exampleVi": "Dù dáng vẻ nghiêm nghị, vị thẩm phán già lại là một người ông hiền hậu và hài hước."
+  },
+  {
+   "word": "antithesis",
+   "topic": "General",
+   "def": "The exact opposite of something or someone.",
+   "vi": "sự đối lập hoàn toàn, thái cực đối lập",
+   "example": "Her calm, patient style is the antithesis of her brother's loud, impulsive behaviour.",
+   "exampleVi": "Phong cách điềm tĩnh, kiên nhẫn của cô đối lập hoàn toàn với kiểu ồn ào, bốc đồng của anh trai."
+  },
+  {
+   "word": "disparaging",
+   "topic": "Communication",
+   "def": "Showing that you think someone or something is worthless or of low quality.",
+   "vi": "chê bai, miệt thị, coi thường",
+   "example": "He apologized for making disparaging remarks about his colleague's accent and education.",
+   "exampleVi": "Anh ta xin lỗi vì đã buông lời miệt thị giọng nói và học vấn của đồng nghiệp."
+  },
+  {
+   "word": "inexorably",
+   "topic": "General",
+   "def": "In a way that continues and cannot be stopped.",
+   "vi": "không thể ngăn cản, không gì cản nổi, một cách tất yếu",
+   "example": "As the ice melts, sea levels are rising inexorably, threatening coastal cities everywhere.",
+   "exampleVi": "Khi băng tan, mực nước biển dâng lên không gì cản nổi, đe dọa các thành phố ven biển khắp nơi."
+  },
+  {
+   "word": "connotation",
+   "topic": "Communication",
+   "def": "A feeling or idea that a word suggests in addition to its basic meaning.",
+   "vi": "hàm ý, nghĩa liên tưởng, sắc thái nghĩa",
+   "example": "The word \"cheap\" often has a negative connotation, suggesting that something is of poor quality.",
+   "exampleVi": "Từ \"cheap\" thường mang sắc thái tiêu cực, ngụ ý rằng món đồ có chất lượng kém."
+  },
+  {
+   "word": "mangle",
+   "topic": "General",
+   "def": "To damage something badly by crushing, tearing or twisting it out of shape.",
+   "vi": "làm biến dạng, nghiền nát, làm nát bét",
+   "example": "The bicycle was mangled when a truck reversed over it in the car park.",
+   "exampleVi": "Chiếc xe đạp bị nát bét khi một chiếc xe tải lùi cán qua trong bãi đỗ."
+  },
+  {
+   "word": "incipient",
+   "topic": "Health",
+   "def": "Just beginning to happen or develop.",
+   "vi": "chớm phát, mới bắt đầu, ở giai đoạn đầu",
+   "example": "The scan showed signs of incipient heart disease, so doctors could treat it early.",
+   "exampleVi": "Kết quả chụp cho thấy dấu hiệu bệnh tim mới chớm, nhờ đó bác sĩ có thể điều trị sớm."
+  },
+  {
+   "word": "encumbrance",
+   "topic": "General",
+   "def": "Something heavy or difficult that slows you down or limits your freedom.",
+   "vi": "gánh nặng, vật cản trở, điều vướng víu",
+   "example": "On such a long hike, a heavy tent is an unnecessary encumbrance.",
+   "exampleVi": "Trong chuyến đi bộ dài như vậy, mang theo một chiếc lều nặng chỉ thêm vướng víu không cần thiết."
+  },
+  {
+   "word": "postural",
+   "topic": "Health",
+   "def": "Connected with the way you hold your body when you sit, stand or walk.",
+   "vi": "thuộc về tư thế",
+   "example": "Bending over a laptop all day can lead to postural problems and back pain.",
+   "exampleVi": "Cúi người trước máy tính cả ngày có thể dẫn đến các vấn đề về tư thế và đau lưng."
+  },
+  {
+   "word": "axiomatic",
+   "topic": "General",
+   "def": "So obviously true that no proof is needed.",
+   "vi": "hiển nhiên, không cần chứng minh",
+   "example": "It is axiomatic that good teachers must know their subject well.",
+   "exampleVi": "Giáo viên giỏi thì phải nắm vững môn mình dạy, đó là điều hiển nhiên."
+  },
+  {
+   "word": "engender",
+   "topic": "Society",
+   "def": "To cause a feeling or situation to exist.",
+   "vi": "gây ra, làm nảy sinh, tạo nên",
+   "example": "Secret meetings engender suspicion, whereas open discussion helps people trust their leaders.",
+   "exampleVi": "Những cuộc họp kín làm nảy sinh nghi ngờ, còn thảo luận cởi mở giúp người dân tin tưởng lãnh đạo."
+  },
+  {
+   "word": "outmoded",
+   "topic": "General",
+   "def": "Old-fashioned and no longer useful or suitable for modern life.",
+   "vi": "lỗi thời, lạc hậu, cổ lỗ",
+   "example": "The factory lost customers because it still relied on outmoded machines from the 1970s.",
+   "exampleVi": "Nhà máy mất khách vì vẫn dùng những cỗ máy lỗi thời từ thập niên 1970."
+  },
+  {
+   "word": "sheaf",
+   "topic": "General",
+   "def": "A number of things, such as papers or stalks of grain, held or tied together.",
+   "vi": "bó, tập, xấp",
+   "example": "The lawyer entered the room carrying a thick sheaf of papers under her arm.",
+   "exampleVi": "Nữ luật sư bước vào phòng, tay cắp một tập giấy tờ dày cộp."
+  },
+  {
+   "word": "dissension",
+   "topic": "Society",
+   "def": "Disagreement and argument among people who belong to the same group.",
+   "vi": "sự bất đồng, mối bất hòa, sự chia rẽ",
+   "example": "The plan to raise taxes caused serious dissension within the ruling party.",
+   "exampleVi": "Kế hoạch tăng thuế gây ra sự chia rẽ nghiêm trọng trong nội bộ đảng cầm quyền."
+  },
+  {
+   "word": "preconception",
+   "topic": "Psychology",
+   "def": "An opinion you form before you have enough information or experience.",
+   "vi": "định kiến, thành kiến, quan niệm có sẵn",
+   "example": "Living in Japan for a year destroyed many of my preconceptions about the country.",
+   "exampleVi": "Một năm sống ở Nhật đã phá tan nhiều định kiến của tôi về đất nước này."
+  },
+  {
+   "word": "virginal",
+   "topic": "General",
+   "def": "Pure, clean and untouched, as if never used or spoiled.",
+   "vi": "tinh khôi, trinh nguyên, trong trắng",
+   "example": "In the morning, the whole valley was covered with virginal white snow without a footprint.",
+   "exampleVi": "Buổi sáng, cả thung lũng phủ một lớp tuyết trắng tinh khôi, không một dấu chân."
+  },
+  {
+   "word": "breadwinner",
+   "topic": "Society",
+   "def": "The person who earns most of the money that a family needs.",
+   "vi": "trụ cột kinh tế (gia đình), lao động chính",
+   "example": "When her husband lost his job, Lan became the family's main breadwinner.",
+   "exampleVi": "Khi chồng mất việc, Lan trở thành trụ cột kinh tế của gia đình."
+  },
+  {
+   "word": "consternation",
+   "topic": "Emotions",
+   "def": "A feeling of shock, worry and confusion after something unexpected happens.",
+   "vi": "sự sửng sốt, sự hoang mang, sự thất kinh",
+   "example": "To the consternation of parents, the school suddenly announced that it would close.",
+   "exampleVi": "Nhà trường đột ngột thông báo đóng cửa khiến các phụ huynh hoang mang."
+  },
+  {
+   "word": "improvisational",
+   "topic": "Culture",
+   "def": "Created or performed without preparation, using whatever comes to mind.",
+   "vi": "ngẫu hứng, ứng tác",
+   "example": "In improvisational theatre, actors have no script and invent every line on stage.",
+   "exampleVi": "Trong kịch ứng tác, diễn viên không có kịch bản mà tự nghĩ ra từng câu thoại ngay trên sân khấu."
+  },
+  {
+   "word": "unencumbered",
+   "topic": "General",
+   "def": "Free from problems, duties or heavy things that would slow you down.",
+   "vi": "không vướng bận, không bị ràng buộc, thảnh thơi",
+   "example": "Unencumbered by debt or family duties, he decided to travel the world for a year.",
+   "exampleVi": "Không vướng bận nợ nần hay việc gia đình, anh quyết định đi du lịch vòng quanh thế giới một năm."
+  },
+  {
+   "word": "inexorable",
+   "topic": "General",
+   "def": "Impossible to stop or prevent from continuing.",
+   "vi": "không thể ngăn cản, không thể tránh khỏi, tất yếu",
+   "example": "The inexorable rise of online shopping has forced many small stores to close.",
+   "exampleVi": "Sự phát triển không thể ngăn cản của mua sắm trực tuyến đã buộc nhiều cửa hàng nhỏ phải đóng cửa."
+  },
+  {
+   "word": "contemptuous",
+   "topic": "Emotions",
+   "def": "Showing that you have no respect for someone or something.",
+   "vi": "khinh thường, khinh bỉ, khinh miệt",
+   "example": "She gave him a contemptuous look and walked away without answering his question.",
+   "exampleVi": "Cô nhìn anh ta đầy khinh bỉ rồi bỏ đi mà không trả lời câu hỏi."
+  },
+  {
+   "word": "timidity",
+   "topic": "Emotions",
+   "def": "Lack of courage or confidence, especially when dealing with other people.",
+   "vi": "sự nhút nhát, sự rụt rè",
+   "example": "Because of his timidity, he never raised his hand even when he knew the answer.",
+   "exampleVi": "Vì nhút nhát, cậu không bao giờ giơ tay ngay cả khi biết câu trả lời."
+  },
+  {
+   "word": "impeccably",
+   "topic": "General",
+   "def": "Perfectly, without any mistakes or faults.",
+   "vi": "một cách hoàn hảo, không chê vào đâu được",
+   "example": "The hotel staff were impeccably dressed in clean white shirts and black ties.",
+   "exampleVi": "Nhân viên khách sạn ăn mặc chỉn chu không chê vào đâu được, sơ mi trắng tinh và cà vạt đen."
+  },
+  {
+   "word": "unexcused",
+   "topic": "Education",
+   "def": "Without an accepted reason or permission, used especially about absence from school.",
+   "vi": "không phép, không có lý do chính đáng",
+   "example": "Students with more than five unexcused absences will not be allowed to take the exam.",
+   "exampleVi": "Sinh viên vắng không phép quá năm buổi sẽ không được dự thi."
+  },
+  {
+   "word": "allegorical",
+   "topic": "Culture",
+   "def": "Using characters and events as symbols to express a deeper moral or political meaning.",
+   "vi": "mang tính ngụ ngôn, phúng dụ, có ý nghĩa ẩn dụ",
+   "example": "It is an allegorical tale in which each animal represents a human weakness.",
+   "exampleVi": "Đó là một câu chuyện mang tính ngụ ngôn, trong đó mỗi con vật tượng trưng cho một tật xấu của con người."
+  }
+ ]
+}

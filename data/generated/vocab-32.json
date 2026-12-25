@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "paternal",
+   "topic": "Society",
+   "def": "Related to a father or to his side of the family.",
+   "vi": "thuộc về cha, bên nội",
+   "example": "My paternal grandparents live in Hue, while my mother's family comes from Hanoi.",
+   "exampleVi": "Ông bà nội tôi sống ở Huế, còn gia đình mẹ tôi quê ở Hà Nội."
+  },
+  {
+   "word": "strapping",
+   "topic": "Health",
+   "def": "Tall, strong and healthy-looking, usually describing a young person.",
+   "vi": "vạm vỡ, lực lưỡng",
+   "example": "The thin little boy had grown into a strapping young man of nineteen.",
+   "exampleVi": "Cậu bé gầy gò ngày nào đã trở thành một chàng trai mười chín tuổi vạm vỡ."
+  },
+  {
+   "word": "principally",
+   "topic": "General",
+   "def": "Mainly; more than anything else.",
+   "vi": "chủ yếu, phần lớn",
+   "example": "The region depends principally on tourism, although some farming still continues.",
+   "exampleVi": "Vùng này chủ yếu sống nhờ du lịch, dù vẫn còn một ít hoạt động nông nghiệp."
+  },
+  {
+   "word": "conjure",
+   "topic": "Culture",
+   "def": "To make a picture, memory or idea appear in someone's mind.",
+   "vi": "gợi lên, làm hiện lên",
+   "example": "The word \"holiday\" conjures up images of sunny beaches and clear blue water.",
+   "exampleVi": "Từ \"kỳ nghỉ\" gợi lên hình ảnh những bãi biển đầy nắng và làn nước trong xanh."
+  },
+  {
+   "word": "prophetic",
+   "topic": "General",
+   "def": "Correctly saying what will happen in the future.",
+   "vi": "mang tính tiên tri, tiên đoán đúng",
+   "example": "His warning about the bank proved prophetic when it collapsed two years later.",
+   "exampleVi": "Lời cảnh báo của ông về ngân hàng đó đã ứng nghiệm khi nó sụp đổ hai năm sau."
+  },
+  {
+   "word": "explanatory",
+   "topic": "Education",
+   "def": "Intended to make something clear or easier to understand.",
+   "vi": "để giải thích, mang tính giải thích",
+   "example": "Each picture in the exhibition has a short explanatory note beside it.",
+   "exampleVi": "Mỗi bức tranh trong triển lãm đều có một ghi chú giải thích ngắn bên cạnh."
+  },
+  {
+   "word": "shortlist",
+   "topic": "Work",
+   "def": "To choose a few of the best people or things before making a final decision.",
+   "vi": "đưa vào danh sách rút gọn, chọn vào vòng trong",
+   "example": "The company shortlisted five candidates from over two hundred applications for the job.",
+   "exampleVi": "Công ty đưa năm ứng viên vào danh sách rút gọn từ hơn hai trăm hồ sơ ứng tuyển."
+  },
+  {
+   "word": "wooded",
+   "topic": "Environment",
+   "def": "Covered with many trees.",
+   "vi": "có nhiều cây, được rừng bao phủ",
+   "example": "The path climbs a wooded hill where deer hide among the trees.",
+   "exampleVi": "Con đường mòn leo lên ngọn đồi rợp cây, nơi hươu nai ẩn mình giữa rừng."
+  },
+  {
+   "word": "flattery",
+   "topic": "Communication",
+   "def": "Praise that is exaggerated or insincere, often given to get something.",
+   "vi": "lời nịnh nọt, sự tâng bốc",
+   "example": "He tried to win his boss's favour with flattery, but she was not fooled.",
+   "exampleVi": "Anh ta cố lấy lòng sếp bằng những lời nịnh nọt, nhưng bà không mắc lừa."
+  },
+  {
+   "word": "gusto",
+   "topic": "Emotions",
+   "def": "Great energy and enjoyment when doing something.",
+   "vi": "sự hào hứng, sự say sưa, sự nhiệt tình",
+   "example": "The hungry hikers ate the simple soup with great gusto.",
+   "exampleVi": "Những người đi bộ đường dài đang đói ăn ngon lành món súp đạm bạc."
+  },
+  {
+   "word": "resilience",
+   "topic": "Psychology",
+   "def": "The ability to recover quickly after difficulty, illness or shock.",
+   "vi": "khả năng phục hồi, sự kiên cường",
+   "example": "The town showed remarkable resilience, reopening its shops only days after the flood.",
+   "exampleVi": "Thị trấn thể hiện sự kiên cường đáng nể khi mở lại các cửa hàng chỉ vài ngày sau trận lụt."
+  },
+  {
+   "word": "evoke",
+   "topic": "Emotions",
+   "def": "To bring a feeling, memory or image into someone's mind.",
+   "vi": "gợi lên, khơi gợi",
+   "example": "The old song evoked happy memories of her childhood by the sea.",
+   "exampleVi": "Bài hát cũ gợi lên những ký ức vui vẻ về tuổi thơ bên bờ biển của cô."
+  },
+  {
+   "word": "anthropologist",
+   "topic": "Science",
+   "def": "A scientist who studies human beings, their societies and their cultures.",
+   "vi": "nhà nhân học, nhà nhân chủng học",
+   "example": "The anthropologist lived with the tribe for two years to study its customs.",
+   "exampleVi": "Nhà nhân học sống cùng bộ tộc hai năm để nghiên cứu các phong tục của họ."
+  },
+  {
+   "word": "repel",
+   "topic": "General",
+   "def": "To drive something away or keep it from coming near.",
+   "vi": "xua đuổi, đẩy lùi",
+   "example": "This spray repels mosquitoes for up to eight hours, so use it before hiking.",
+   "exampleVi": "Loại xịt này xua muỗi tới tám tiếng, vì vậy hãy dùng trước khi đi bộ đường dài."
+  },
+  {
+   "word": "churn",
+   "topic": "General",
+   "def": "To move liquid, mud or something similar around violently.",
+   "vi": "khuấy động, cuộn lên, quấy",
+   "example": "The storm churned the sea into huge brown waves that crashed over the road.",
+   "exampleVi": "Cơn bão khuấy động mặt biển thành những con sóng nâu khổng lồ đổ ập lên con đường."
+  },
+  {
+   "word": "cynicism",
+   "topic": "Psychology",
+   "def": "The belief that people act only for themselves and that good things rarely happen.",
+   "vi": "sự hoài nghi, thái độ yếm thế",
+   "example": "Years of broken promises have created widespread cynicism about politicians.",
+   "exampleVi": "Nhiều năm thất hứa đã khiến người dân có thái độ hoài nghi sâu rộng đối với các chính trị gia."
+  },
+  {
+   "word": "disdain",
+   "topic": "Emotions",
+   "def": "The feeling that someone or something is not good enough to deserve your respect.",
+   "vi": "sự khinh thường, sự coi khinh",
+   "example": "The famous chef looked at the frozen pizza with obvious disdain.",
+   "exampleVi": "Vị đầu bếp nổi tiếng nhìn chiếc pizza đông lạnh với vẻ khinh thường ra mặt."
+  },
+  {
+   "word": "realist",
+   "topic": "Psychology",
+   "def": "A person who accepts situations as they truly are, not as they wish them.",
+   "vi": "người thực tế, người có óc thực tế",
+   "example": "I am a realist, so I know we cannot finish this project by Friday.",
+   "exampleVi": "Tôi là người thực tế, nên tôi biết chúng ta không thể xong dự án này trước thứ Sáu."
+  },
+  {
+   "word": "versatility",
+   "topic": "General",
+   "def": "The ability to do many different things or be used in many ways.",
+   "vi": "sự linh hoạt, tính đa năng, sự đa tài",
+   "example": "The actor showed his versatility by playing both a clown and a killer.",
+   "exampleVi": "Nam diễn viên chứng tỏ sự đa tài khi đóng cả vai chú hề lẫn vai kẻ sát nhân."
+  },
+  {
+   "word": "macabre",
+   "topic": "Culture",
+   "def": "Strange, disturbing and connected with death.",
+   "vi": "rùng rợn, ghê rợn",
+   "example": "The writer is known for macabre tales about ghosts, graves and dead bodies.",
+   "exampleVi": "Nhà văn này nổi tiếng với những câu chuyện rùng rợn về ma, mồ mả và xác chết."
+  },
+  {
+   "word": "pedicure",
+   "topic": "Health",
+   "def": "A beauty treatment for the feet and toenails.",
+   "vi": "việc làm móng chân, việc chăm sóc bàn chân",
+   "example": "She treated herself to a pedicure before her beach holiday in Da Nang.",
+   "exampleVi": "Cô ấy tự thưởng cho mình một buổi làm móng chân trước kỳ nghỉ biển ở Đà Nẵng."
+  },
+  {
+   "word": "cynic",
+   "topic": "Psychology",
+   "def": "A person who believes that others are always selfish and dishonest.",
+   "vi": "người hay hoài nghi, người yếm thế",
+   "example": "A cynic would say that the company only gives to charity for free publicity.",
+   "exampleVi": "Người hay hoài nghi sẽ nói rằng công ty làm từ thiện chỉ để được quảng cáo miễn phí."
+  },
+  {
+   "word": "daydream",
+   "topic": "Psychology",
+   "def": "Pleasant thoughts that take your attention away from what you are doing.",
+   "vi": "sự mơ màng, giấc mơ giữa ban ngày",
+   "example": "The teacher's loud voice woke him from a pleasant daydream about the summer holidays.",
+   "exampleVi": "Giọng nói to của cô giáo kéo cậu ra khỏi cơn mơ màng dễ chịu về kỳ nghỉ hè."
+  },
+  {
+   "word": "reassurance",
+   "topic": "Emotions",
+   "def": "Words or actions that make someone feel less worried or doubtful.",
+   "vi": "sự trấn an, lời động viên",
+   "example": "Nervous patients need reassurance from their doctor before a major operation.",
+   "exampleVi": "Những bệnh nhân lo lắng cần được bác sĩ trấn an trước một ca phẫu thuật lớn."
+  },
+  {
+   "word": "transatlantic",
+   "topic": "Travel",
+   "def": "Crossing the ocean between Europe or Africa and the Americas.",
+   "vi": "xuyên Đại Tây Dương",
+   "example": "The transatlantic flight from London to New York takes about eight hours.",
+   "exampleVi": "Chuyến bay xuyên Đại Tây Dương từ London đến New York mất khoảng tám tiếng."
+  },
+  {
+   "word": "inexplicable",
+   "topic": "General",
+   "def": "Too strange or unusual to be understood or given a reason.",
+   "vi": "không thể giải thích được, khó hiểu",
+   "example": "For some inexplicable reason, the lights went out every night at exactly ten.",
+   "exampleVi": "Vì một lý do không thể giải thích được, đêm nào đèn cũng tắt đúng mười giờ."
+  },
+  {
+   "word": "dismay",
+   "topic": "Emotions",
+   "def": "To make someone feel shocked, worried and disappointed.",
+   "vi": "làm bàng hoàng, làm thất vọng, làm lo lắng",
+   "example": "The decision to close the local hospital dismayed thousands of residents.",
+   "exampleVi": "Quyết định đóng cửa bệnh viện địa phương khiến hàng nghìn người dân bàng hoàng, thất vọng."
+  },
+  {
+   "word": "impede",
+   "topic": "General",
+   "def": "To make it difficult for someone or something to move or make progress.",
+   "vi": "cản trở, ngăn trở",
+   "example": "Fallen trees impeded the rescue teams as they tried to reach the village.",
+   "exampleVi": "Cây đổ cản trở các đội cứu hộ khi họ tìm cách tiếp cận ngôi làng."
+  },
+  {
+   "word": "relinquish",
+   "topic": "Society",
+   "def": "To give up power, a position or a right, often unwillingly.",
+   "vi": "từ bỏ, buông bỏ, nhường lại",
+   "example": "The old king refused to relinquish power, even when his health was failing.",
+   "exampleVi": "Vị vua già không chịu từ bỏ quyền lực, ngay cả khi sức khỏe đã suy yếu."
+  },
+  {
+   "word": "shambles",
+   "topic": "General",
+   "def": "A situation or place that is completely disorganized and untidy.",
+   "vi": "tình trạng hỗn loạn, mớ hỗn độn",
+   "example": "The kitchen was a shambles after the party, with dirty dishes piled everywhere.",
+   "exampleVi": "Sau bữa tiệc, căn bếp là một mớ hỗn độn, bát đĩa bẩn chất đống khắp nơi."
+  },
+  {
+   "word": "subtly",
+   "topic": "General",
+   "def": "In a way that is not obvious or easy to notice.",
+   "vi": "một cách tinh tế, một cách kín đáo",
+   "example": "The two paintings look identical, but their colours are subtly different.",
+   "exampleVi": "Hai bức tranh trông giống hệt nhau, nhưng màu sắc có sự khác biệt rất tinh tế."
+  },
+  {
+   "word": "rudimentary",
+   "topic": "Education",
+   "def": "Very basic and simple, and not fully developed.",
+   "vi": "sơ đẳng, thô sơ",
+   "example": "He has only a rudimentary knowledge of French, just enough to order a meal.",
+   "exampleVi": "Anh ấy chỉ có vốn tiếng Pháp sơ đẳng, vừa đủ để gọi món."
+  },
+  {
+   "word": "effortless",
+   "topic": "General",
+   "def": "Seeming very easy to do, as if no hard work were needed.",
+   "vi": "nhẹ nhàng, dễ dàng, không tốn sức",
+   "example": "The dancer made every jump look effortless, though she had practised for years.",
+   "exampleVi": "Nữ vũ công khiến mỗi cú nhảy trông thật nhẹ nhàng, dù cô đã luyện tập nhiều năm."
+  },
+  {
+   "word": "sentient",
+   "topic": "Science",
+   "def": "Able to feel and experience things through the senses.",
+   "vi": "có tri giác, có cảm giác",
+   "example": "Many people avoid meat because they believe animals are sentient beings that feel pain.",
+   "exampleVi": "Nhiều người không ăn thịt vì tin rằng động vật là sinh vật có tri giác, biết đau đớn."
+  },
+  {
+   "word": "confide",
+   "topic": "Communication",
+   "def": "To tell someone you trust about a secret or private matter.",
+   "vi": "tâm sự, thổ lộ, giãi bày",
+   "example": "She confided to her sister that she was planning to leave her job.",
+   "exampleVi": "Cô ấy tâm sự với chị gái rằng mình đang định nghỉ việc."
+  },
+  {
+   "word": "riveting",
+   "topic": "Culture",
+   "def": "So interesting or exciting that you cannot stop watching or listening.",
+   "vi": "cuốn hút, hấp dẫn, lôi cuốn",
+   "example": "The documentary was so riveting that nobody in the room touched their phone.",
+   "exampleVi": "Bộ phim tài liệu cuốn hút đến mức không ai trong phòng động đến điện thoại."
+  },
+  {
+   "word": "prowl",
+   "topic": "Animals",
+   "def": "To move around quietly while hunting or looking for something to attack or steal.",
+   "vi": "lảng vảng, rình mò, đi rình mồi",
+   "example": "At night, leopards prowl through the forest in search of food.",
+   "exampleVi": "Ban đêm, báo hoa mai đi rình mồi khắp khu rừng để kiếm ăn."
+  },
+  {
+   "word": "impediment",
+   "topic": "General",
+   "def": "Something that makes progress or movement difficult.",
+   "vi": "trở ngại, vật cản, chướng ngại",
+   "example": "Poor roads are a serious impediment to economic growth in the mountain provinces.",
+   "exampleVi": "Đường sá kém là trở ngại nghiêm trọng đối với tăng trưởng kinh tế ở các tỉnh miền núi."
+  },
+  {
+   "word": "counsel",
+   "topic": "Communication",
+   "def": "Advice, especially from someone who is wise or experienced.",
+   "vi": "lời khuyên, lời chỉ bảo",
+   "example": "Before changing careers, he sought the wise counsel of his former professor.",
+   "exampleVi": "Trước khi đổi nghề, anh ấy đã tìm đến lời khuyên sáng suốt của vị giáo sư cũ."
+  },
+  {
+   "word": "echo",
+   "topic": "Science",
+   "def": "A sound heard again after it bounces off a surface such as a wall.",
+   "vi": "tiếng vang, tiếng vọng",
+   "example": "She shouted into the cave and heard the echo of her own voice.",
+   "exampleVi": "Cô ấy hét vào trong hang và nghe thấy tiếng vọng của chính mình."
+  },
+  {
+   "word": "integration",
+   "topic": "Society",
+   "def": "The process of becoming a full part of a society, group or system.",
+   "vi": "sự hòa nhập, sự hội nhập, sự tích hợp",
+   "example": "Free language classes support the integration of immigrants into the local community.",
+   "exampleVi": "Các lớp học ngôn ngữ miễn phí giúp người nhập cư hòa nhập vào cộng đồng địa phương."
+  },
+  {
+   "word": "proposition",
+   "topic": "Business",
+   "def": "An offer or suggestion for someone to consider, especially in business.",
+   "vi": "lời đề nghị, đề xuất",
+   "example": "The investor made us an attractive proposition: money in return for ten percent of the company.",
+   "exampleVi": "Nhà đầu tư đưa ra một lời đề nghị hấp dẫn: rót vốn để đổi lấy mười phần trăm công ty."
+  },
+  {
+   "word": "hull",
+   "topic": "Travel",
+   "def": "The main body of a ship, including the part under the water.",
+   "vi": "thân tàu, vỏ tàu",
+   "example": "Water poured in when a sharp rock tore a hole in the ship's hull.",
+   "exampleVi": "Nước tràn vào khi một tảng đá sắc nhọn xé thủng thân tàu."
+  },
+  {
+   "word": "mesh",
+   "topic": "General",
+   "def": "To fit or work together well.",
+   "vi": "ăn khớp, hòa hợp",
+   "example": "Her creative ideas mesh perfectly with his practical approach to business.",
+   "exampleVi": "Những ý tưởng sáng tạo của cô ấy ăn khớp hoàn hảo với lối kinh doanh thực tế của anh ấy."
+  },
+  {
+   "word": "herald",
+   "topic": "General",
+   "def": "To be a sign that something important is about to happen or begin.",
+   "vi": "báo hiệu, báo trước",
+   "example": "The first yellow apricot blossoms herald the arrival of spring in southern Vietnam.",
+   "exampleVi": "Những bông mai vàng đầu tiên báo hiệu mùa xuân đã về với miền Nam Việt Nam."
+  },
+  {
+   "word": "scroll",
+   "topic": "History",
+   "def": "A long roll of paper or similar material with writing on it.",
+   "vi": "cuộn giấy, cuộn văn tự cổ",
+   "example": "Archaeologists carefully unrolled the ancient scroll to read the writing inside.",
+   "exampleVi": "Các nhà khảo cổ cẩn thận mở cuộn văn tự cổ để đọc những dòng chữ bên trong."
+  },
+  {
+   "word": "merit",
+   "topic": "Work",
+   "def": "A good quality that makes someone or something deserve praise or reward.",
+   "vi": "năng lực, công trạng, ưu điểm",
+   "example": "Employees are promoted on merit, not because of their age or connections.",
+   "exampleVi": "Nhân viên được thăng chức nhờ năng lực, chứ không phải nhờ tuổi tác hay quan hệ."
+  },
+  {
+   "word": "cosmic",
+   "topic": "Science",
+   "def": "Connected with space and the whole universe.",
+   "vi": "thuộc vũ trụ",
+   "example": "Astronomers use this telescope to study cosmic dust between distant stars.",
+   "exampleVi": "Các nhà thiên văn dùng kính viễn vọng này để nghiên cứu bụi vũ trụ giữa các ngôi sao xa xôi."
+  },
+  {
+   "word": "tactical",
+   "topic": "General",
+   "def": "Carefully planned to help you achieve a particular aim or gain an advantage.",
+   "vi": "có tính chiến thuật, thuộc chiến thuật",
+   "example": "The coach made a tactical change at half-time, and the team won the match.",
+   "exampleVi": "Huấn luyện viên thay đổi chiến thuật vào giờ nghỉ giữa hiệp và đội đã thắng trận."
+  },
+  {
+   "word": "gale",
+   "topic": "Environment",
+   "def": "An extremely strong wind.",
+   "vi": "gió mạnh, cơn gió lớn",
+   "example": "The gale blew down several trees and tore tiles off the roof.",
+   "exampleVi": "Cơn gió lớn quật đổ mấy cái cây và thổi bay ngói trên mái nhà."
+  },
+  {
+   "word": "provincial",
+   "topic": "Society",
+   "def": "Connected with one of the main administrative areas of a country.",
+   "vi": "thuộc tỉnh, cấp tỉnh",
+   "example": "The provincial government has promised to build three new hospitals outside the capital.",
+   "exampleVi": "Chính quyền tỉnh đã hứa xây ba bệnh viện mới bên ngoài tỉnh lỵ."
+  },
+  {
+   "word": "transmitter",
+   "topic": "Technology",
+   "def": "Equipment that sends out radio, television or other electronic signals.",
+   "vi": "máy phát, thiết bị phát sóng",
+   "example": "Scientists attached a small transmitter to the turtle to follow its journey.",
+   "exampleVi": "Các nhà khoa học gắn một thiết bị phát sóng nhỏ lên con rùa để theo dõi hành trình của nó."
+  },
+  {
+   "word": "hypothesis",
+   "topic": "Science",
+   "def": "A possible explanation that has not yet been proved and needs to be tested.",
+   "vi": "giả thuyết",
+   "example": "The team designed an experiment to test the hypothesis that music improves memory.",
+   "exampleVi": "Nhóm nghiên cứu thiết kế một thí nghiệm để kiểm chứng giả thuyết rằng âm nhạc cải thiện trí nhớ."
+  },
+  {
+   "word": "parameter",
+   "topic": "Science",
+   "def": "A limit or measurable factor that affects how something is done or works.",
+   "vi": "tham số, thông số, giới hạn",
+   "example": "Temperature is the most important parameter to control during this chemical process.",
+   "exampleVi": "Nhiệt độ là thông số quan trọng nhất cần kiểm soát trong quá trình hóa học này."
+  },
+  {
+   "word": "vicinity",
+   "topic": "General",
+   "def": "The area around a particular place.",
+   "vi": "vùng lân cận, khu vực xung quanh",
+   "example": "There are several good restaurants in the vicinity of the train station.",
+   "exampleVi": "Có vài nhà hàng ngon ở khu vực xung quanh ga tàu."
+  },
+  {
+   "word": "regulatory",
+   "topic": "Business",
+   "def": "Having the power to control an industry or activity by making official rules.",
+   "vi": "có chức năng quản lý, thuộc về quy định",
+   "example": "The new drug needs approval from the regulatory agency before it can be sold.",
+   "exampleVi": "Loại thuốc mới cần được cơ quan quản lý phê duyệt trước khi bán ra."
+  },
+  {
+   "word": "cognitive",
+   "topic": "Psychology",
+   "def": "Related to the mental processes of thinking, learning and understanding.",
+   "vi": "thuộc nhận thức, về nhận thức",
+   "example": "Regular reading and puzzles may slow cognitive decline in older people.",
+   "exampleVi": "Đọc sách và giải đố thường xuyên có thể làm chậm sự suy giảm nhận thức ở người cao tuổi."
+  },
+  {
+   "word": "commodity",
+   "topic": "Business",
+   "def": "A product or raw material that is bought and sold.",
+   "vi": "hàng hóa, mặt hàng",
+   "example": "Coffee is a valuable commodity that Vietnam exports to dozens of countries every year.",
+   "exampleVi": "Cà phê là mặt hàng có giá trị mà Việt Nam xuất khẩu sang hàng chục nước mỗi năm."
+  },
+  {
+   "word": "rebound",
+   "topic": "General",
+   "def": "To bounce back after hitting a surface, or to improve again after falling.",
+   "vi": "bật lại, nảy lại, phục hồi",
+   "example": "The ball hit the post and rebounded straight to the striker's feet.",
+   "exampleVi": "Bóng đập cột dọc rồi bật lại ngay chân tiền đạo."
+  },
+  {
+   "word": "ironic",
+   "topic": "Communication",
+   "def": "Strange or amusing because it is the opposite of what you would expect.",
+   "vi": "trớ trêu, mỉa mai",
+   "example": "It is ironic that the fire station was the only building that burned down.",
+   "exampleVi": "Thật trớ trêu khi trạm cứu hỏa lại là tòa nhà duy nhất bị cháy rụi."
+  },
+  {
+   "word": "residue",
+   "topic": "Science",
+   "def": "A small amount of something that remains after the main part has gone.",
+   "vi": "cặn, chất còn sót lại, dư lượng",
+   "example": "Wash the fruit carefully to remove any chemical residue left on its skin.",
+   "exampleVi": "Hãy rửa kỹ trái cây để loại bỏ mọi dư lượng hóa chất còn sót trên vỏ."
+  },
+  {
+   "word": "hypothetical",
+   "topic": "General",
+   "def": "Based on an imagined situation rather than on real facts.",
+   "vi": "giả định, giả thiết",
+   "example": "Let me ask a hypothetical question: what would you do if you lost your job?",
+   "exampleVi": "Cho tôi hỏi một câu giả định: bạn sẽ làm gì nếu mất việc?"
+  }
+ ]
+}

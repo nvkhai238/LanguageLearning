@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "provoke",
+   "topic": "Society",
+   "def": "To cause a strong reaction or feeling, especially an unpleasant one.",
+   "vi": "gây ra, khơi lên",
+   "example": "The proposed tax increase provoked widespread anger among small business owners.",
+   "exampleVi": "Đề xuất tăng thuế đã khiến nhiều chủ doanh nghiệp nhỏ phẫn nộ."
+  },
+  {
+   "word": "beforehand",
+   "topic": "General",
+   "def": "At a time earlier than a particular event or action.",
+   "vi": "trước đó, từ trước",
+   "example": "If you plan to attend the workshop, please register beforehand.",
+   "exampleVi": "Nếu bạn định tham dự hội thảo, vui lòng đăng ký trước."
+  },
+  {
+   "word": "candid",
+   "topic": "Communication",
+   "def": "Honest and direct about what you think or feel, even when it might upset others.",
+   "vi": "thẳng thắn, thật lòng",
+   "example": "She gave a candid assessment of the problems facing our school.",
+   "exampleVi": "Cô ấy thẳng thắn đánh giá những vấn đề mà trường chúng tôi đang gặp phải."
+  },
+  {
+   "word": "notable",
+   "topic": "General",
+   "def": "Important or unusual enough to deserve attention.",
+   "vi": "đáng chú ý, nổi bật",
+   "example": "There has been a notable improvement in air quality since the factory closed.",
+   "exampleVi": "Chất lượng không khí đã cải thiện đáng kể kể từ khi nhà máy đóng cửa."
+  },
+  {
+   "word": "intellect",
+   "topic": "Psychology",
+   "def": "The ability to think clearly, understand complex ideas and make judgments.",
+   "vi": "trí tuệ, năng lực tư duy",
+   "example": "Her sharp intellect helped her grasp complex scientific theories at an early age.",
+   "exampleVi": "Trí tuệ sắc bén giúp cô hiểu được những lý thuyết khoa học phức tạp từ khi còn nhỏ."
+  },
+  {
+   "word": "demise",
+   "topic": "Business",
+   "def": "The end or failure of something that once existed or was successful.",
+   "vi": "sự sụp đổ, sự suy tàn, sự chấm dứt",
+   "example": "The rise of online shopping contributed to the demise of many local bookstores.",
+   "exampleVi": "Sự phát triển của mua sắm trực tuyến đã góp phần khiến nhiều hiệu sách địa phương phải đóng cửa."
+  },
+  {
+   "word": "suffice",
+   "topic": "General",
+   "def": "To be enough for a particular purpose or need.",
+   "vi": "là đủ, đáp ứng đủ",
+   "example": "A brief explanation will suffice for the purposes of this report.",
+   "exampleVi": "Một lời giải thích ngắn gọn là đủ cho mục đích của báo cáo này."
+  },
+  {
+   "word": "torment",
+   "topic": "Emotions",
+   "def": "To cause someone severe physical pain or emotional suffering.",
+   "vi": "giày vò, hành hạ",
+   "example": "Memories of the accident continued to torment him for years.",
+   "exampleVi": "Những ký ức về vụ tai nạn vẫn giày vò anh suốt nhiều năm."
+  },
+  {
+   "word": "persecution",
+   "topic": "Society",
+   "def": "Cruel or unfair treatment of people because of their beliefs, identity or background.",
+   "vi": "sự bức hại, sự đàn áp",
+   "example": "Thousands of families fled the country to escape religious persecution.",
+   "exampleVi": "Hàng nghìn gia đình đã rời bỏ đất nước để trốn tránh sự đàn áp tôn giáo."
+  },
+  {
+   "word": "conform",
+   "topic": "Society",
+   "def": "To behave according to the usual standards or expectations of a group.",
+   "vi": "làm theo, tuân theo",
+   "example": "Teenagers often feel pressure to conform to their friends' expectations.",
+   "exampleVi": "Thanh thiếu niên thường cảm thấy áp lực phải làm theo những gì bạn bè mong đợi."
+  },
+  {
+   "word": "exodus",
+   "topic": "Society",
+   "def": "The departure of a large number of people from a place at the same time.",
+   "vi": "cuộc di cư ồ ạt, làn sóng rời đi",
+   "example": "The closure of the mines triggered a mass exodus from the region.",
+   "exampleVi": "Việc đóng cửa các mỏ đã khiến người dân ồ ạt rời khỏi khu vực."
+  },
+  {
+   "word": "premise",
+   "topic": "Education",
+   "def": "An idea accepted as true and used as the basis for an argument.",
+   "vi": "tiền đề, giả định cơ sở",
+   "example": "His argument rests on the premise that everyone has equal access to education.",
+   "exampleVi": "Lập luận của ông dựa trên tiền đề rằng mọi người đều có cơ hội tiếp cận giáo dục như nhau."
+  },
+  {
+   "word": "reap",
+   "topic": "General",
+   "def": "To receive something as a result of your actions or efforts.",
+   "vi": "gặt hái, thu được, hưởng",
+   "example": "Students who practise regularly will reap the benefits when exam day arrives.",
+   "exampleVi": "Những học sinh luyện tập thường xuyên sẽ gặt hái thành quả khi đến ngày thi."
+  },
+  {
+   "word": "customary",
+   "topic": "Culture",
+   "def": "Usual or traditional in a particular society or situation.",
+   "vi": "theo thông lệ, theo tập quán, thường lệ",
+   "example": "In many households, it is customary to remove your shoes before entering.",
+   "exampleVi": "Ở nhiều gia đình, mọi người có thói quen cởi giày trước khi vào nhà."
+  },
+  {
+   "word": "confinement",
+   "topic": "Society",
+   "def": "The state of being kept in a place and prevented from leaving.",
+   "vi": "sự giam giữ, tình trạng bị giam cầm",
+   "example": "Months of confinement in a small cell affected the prisoner's mental health.",
+   "exampleVi": "Nhiều tháng bị giam trong phòng giam chật hẹp đã ảnh hưởng đến sức khỏe tinh thần của người tù."
+  },
+  {
+   "word": "degradation",
+   "topic": "Environment",
+   "def": "The process by which something gradually becomes worse in quality or condition.",
+   "vi": "sự suy thoái, sự xuống cấp",
+   "example": "Intensive farming can lead to soil degradation and lower crop yields.",
+   "exampleVi": "Việc thâm canh có thể dẫn đến suy thoái đất và làm giảm năng suất cây trồng."
+  },
+  {
+   "word": "craving",
+   "topic": "Health",
+   "def": "A very strong desire for something, especially a particular food.",
+   "vi": "cơn thèm, sự thèm muốn, niềm khao khát",
+   "example": "I often get a craving for chocolate late at night.",
+   "exampleVi": "Tôi thường lên cơn thèm sô cô la vào đêm khuya."
+  },
+  {
+   "word": "elusive",
+   "topic": "General",
+   "def": "Difficult to find, achieve or understand despite repeated efforts.",
+   "vi": "khó tìm, khó đạt được, khó nắm bắt",
+   "example": "Despite years of negotiations, a lasting peace agreement remains elusive.",
+   "exampleVi": "Dù đã đàm phán nhiều năm, các bên vẫn khó đạt được một thỏa thuận hòa bình lâu dài."
+  },
+  {
+   "word": "plausible",
+   "topic": "General",
+   "def": "Seeming reasonable or likely to be true.",
+   "vi": "có vẻ hợp lý, có vẻ đáng tin",
+   "example": "She offered a plausible explanation for the sudden drop in sales.",
+   "exampleVi": "Cô ấy đưa ra một lời giải thích có vẻ hợp lý cho việc doanh số đột ngột sụt giảm."
+  },
+  {
+   "word": "snail",
+   "topic": "Animals",
+   "def": "A small, slow-moving animal with a soft body and a spiral shell.",
+   "vi": "ốc, ốc sên",
+   "example": "A snail left a shiny trail across the garden path.",
+   "exampleVi": "Một con ốc sên để lại vệt nhớt lấp lánh trên lối đi trong vườn."
+  },
+  {
+   "word": "pertinent",
+   "topic": "Communication",
+   "def": "Directly connected to the subject being discussed or considered.",
+   "vi": "liên quan trực tiếp, đúng trọng tâm",
+   "example": "The interviewer asked several pertinent questions about my previous work experience.",
+   "exampleVi": "Người phỏng vấn đặt một số câu hỏi đúng trọng tâm về kinh nghiệm làm việc trước đây của tôi."
+  },
+  {
+   "word": "discourse",
+   "topic": "Communication",
+   "def": "Spoken or written discussion of a particular subject, especially in public or academic settings.",
+   "vi": "diễn ngôn, sự bàn luận",
+   "example": "Social media has changed the tone of public discourse on immigration.",
+   "exampleVi": "Mạng xã hội đã làm thay đổi giọng điệu của các cuộc thảo luận công khai về vấn đề nhập cư."
+  },
+  {
+   "word": "hedgehog",
+   "topic": "Animals",
+   "def": "A small mammal with sharp spines on its back that can curl into a ball.",
+   "vi": "con nhím (loài nhỏ, biết cuộn tròn)",
+   "example": "The hedgehog curled into a ball when the dog approached.",
+   "exampleVi": "Con nhím cuộn tròn mình lại khi con chó đến gần."
+  },
+  {
+   "word": "expire",
+   "topic": "General",
+   "def": "To reach the date when something is no longer valid or usable.",
+   "vi": "hết hạn, hết hiệu lực",
+   "example": "My passport expires next month, so I need to renew it soon.",
+   "exampleVi": "Hộ chiếu của tôi sẽ hết hạn vào tháng tới nên tôi cần sớm làm lại."
+  },
+  {
+   "word": "tedious",
+   "topic": "Work",
+   "def": "Boring and tiring because something takes too long or involves repeated actions.",
+   "vi": "tẻ nhạt, nhàm chán, mất thời gian",
+   "example": "Checking hundreds of receipts by hand was a tedious task.",
+   "exampleVi": "Kiểm tra thủ công hàng trăm hóa đơn là một công việc tẻ nhạt."
+  },
+  {
+   "word": "collaborate",
+   "topic": "Work",
+   "def": "To work with other people to achieve a shared goal.",
+   "vi": "hợp tác, cộng tác",
+   "example": "Scientists from three countries collaborated on a study of ocean pollution.",
+   "exampleVi": "Các nhà khoa học từ ba quốc gia đã hợp tác trong một nghiên cứu về ô nhiễm đại dương."
+  },
+  {
+   "word": "predecessor",
+   "topic": "Work",
+   "def": "The person who held a particular job or position before someone else.",
+   "vi": "người tiền nhiệm",
+   "example": "The new principal continued several programmes introduced by her predecessor.",
+   "exampleVi": "Nữ hiệu trưởng mới tiếp tục triển khai một số chương trình do người tiền nhiệm khởi xướng."
+  },
+  {
+   "word": "staggering",
+   "topic": "General",
+   "def": "Extremely surprising because of a very large amount, size or degree.",
+   "vi": "đáng kinh ngạc, gây sửng sốt",
+   "example": "The city spends a staggering amount of money on road repairs each year.",
+   "exampleVi": "Mỗi năm, thành phố chi một khoản tiền lớn đến kinh ngạc để sửa chữa đường sá."
+  },
+  {
+   "word": "compliant",
+   "topic": "Business",
+   "def": "Meeting the requirements of a particular rule, law or standard.",
+   "vi": "tuân thủ, đáp ứng quy định",
+   "example": "All new buildings must be compliant with local fire safety regulations.",
+   "exampleVi": "Tất cả các tòa nhà mới đều phải tuân thủ quy định phòng cháy chữa cháy của địa phương."
+  },
+  {
+   "word": "oversee",
+   "topic": "Work",
+   "def": "To supervise an activity or project and make sure it is done correctly.",
+   "vi": "giám sát, quản lý",
+   "example": "An experienced engineer will oversee the construction of the new bridge.",
+   "exampleVi": "Một kỹ sư giàu kinh nghiệm sẽ giám sát việc xây dựng cây cầu mới."
+  },
+  {
+   "word": "indefinitely",
+   "topic": "General",
+   "def": "For a period of time with no fixed or known end.",
+   "vi": "vô thời hạn, chưa biết đến bao giờ",
+   "example": "The museum will remain closed indefinitely while engineers assess the damage.",
+   "exampleVi": "Bảo tàng sẽ đóng cửa vô thời hạn trong thời gian các kỹ sư đánh giá mức độ hư hại."
+  },
+  {
+   "word": "hostility",
+   "topic": "Emotions",
+   "def": "Strong feelings of dislike or anger towards someone or something.",
+   "vi": "sự thù địch, thái độ ác cảm",
+   "example": "Local residents expressed open hostility towards the proposed waste treatment plant.",
+   "exampleVi": "Người dân địa phương công khai bày tỏ thái độ phản đối gay gắt đối với dự án xây dựng nhà máy xử lý chất thải."
+  },
+  {
+   "word": "knowledgeable",
+   "topic": "Education",
+   "def": "Knowing a lot about a particular subject.",
+   "vi": "am hiểu, có kiến thức sâu rộng",
+   "example": "Our guide was particularly knowledgeable about the history of the ancient temples.",
+   "exampleVi": "Hướng dẫn viên của chúng tôi đặc biệt am hiểu về lịch sử của những ngôi đền cổ."
+  },
+  {
+   "word": "clutter",
+   "topic": "General",
+   "def": "A messy collection of things that fills a space and makes it look untidy.",
+   "vi": "đống đồ lộn xộn, đồ đạc bừa bộn",
+   "example": "I cleared the clutter from my desk to make room for my laptop.",
+   "exampleVi": "Tôi dọn đống đồ lộn xộn trên bàn để lấy chỗ đặt máy tính xách tay."
+  },
+  {
+   "word": "remorse",
+   "topic": "Emotions",
+   "def": "A deep feeling of guilt and regret about something wrong you have done.",
+   "vi": "sự hối hận, sự ăn năn",
+   "example": "He felt deep remorse for lying to his closest friend.",
+   "exampleVi": "Anh vô cùng hối hận vì đã nói dối người bạn thân nhất của mình."
+  },
+  {
+   "word": "concerto",
+   "topic": "Culture",
+   "def": "A piece of music written for one or more solo instruments accompanied by an orchestra.",
+   "vi": "bản concerto (viết cho nhạc cụ độc tấu và dàn nhạc)",
+   "example": "She performed a violin concerto with the city orchestra last night.",
+   "exampleVi": "Tối qua, cô biểu diễn một bản concerto cho đàn vĩ cầm cùng dàn nhạc thành phố."
+  },
+  {
+   "word": "creamy",
+   "topic": "General",
+   "def": "Having a rich taste or a smooth, thick texture like cream.",
+   "vi": "béo ngậy, sánh mịn",
+   "example": "Blending the cooked potatoes gives the soup a smooth, creamy texture.",
+   "exampleVi": "Xay nhuyễn khoai tây đã nấu chín giúp món súp có độ sánh mịn."
+  },
+  {
+   "word": "malfunction",
+   "topic": "Technology",
+   "def": "To stop working properly or fail to work at all.",
+   "vi": "gặp trục trặc, hoạt động sai, bị hỏng",
+   "example": "The ticket machine malfunctioned and charged me twice for one journey.",
+   "exampleVi": "Máy bán vé gặp trục trặc và trừ tiền của tôi hai lần cho cùng một chuyến đi."
+  },
+  {
+   "word": "tycoon",
+   "topic": "Business",
+   "def": "A very wealthy and powerful person in business.",
+   "vi": "nhà tài phiệt, ông trùm kinh doanh",
+   "example": "The property tycoon owns several luxury hotels across Southeast Asia.",
+   "exampleVi": "Nhà tài phiệt bất động sản này sở hữu nhiều khách sạn sang trọng trên khắp Đông Nam Á."
+  },
+  {
+   "word": "victorious",
+   "topic": "General",
+   "def": "Having won a competition, battle or struggle.",
+   "vi": "chiến thắng, thắng cuộc, giành phần thắng",
+   "example": "Despite a slow start, the home team emerged victorious in the final.",
+   "exampleVi": "Dù khởi đầu chậm chạp, đội chủ nhà vẫn giành chiến thắng trong trận chung kết."
+  },
+  {
+   "word": "conditional",
+   "topic": "General",
+   "def": "Depending on a particular requirement being met.",
+   "vi": "có điều kiện, phụ thuộc vào điều kiện",
+   "example": "The university made me an offer conditional on my final exam results.",
+   "exampleVi": "Trường đại học đề nghị nhận tôi với điều kiện kết quả thi cuối kỳ của tôi đạt yêu cầu."
+  },
+  {
+   "word": "ingenious",
+   "topic": "General",
+   "def": "Showing cleverness and originality in solving a problem or creating something.",
+   "vi": "tài tình, thông minh, đầy sáng tạo",
+   "example": "The villagers developed an ingenious system for collecting rainwater from rooftops.",
+   "exampleVi": "Dân làng đã nghĩ ra một hệ thống thu nước mưa từ mái nhà rất tài tình."
+  },
+  {
+   "word": "benign",
+   "topic": "Health",
+   "def": "Unlikely to cause serious harm to someone's health, especially when describing a growth.",
+   "vi": "lành tính, không nguy hiểm",
+   "example": "The tests confirmed that the lump in her neck was benign.",
+   "exampleVi": "Các xét nghiệm xác nhận khối u ở cổ cô là lành tính."
+  },
+  {
+   "word": "turmoil",
+   "topic": "Society",
+   "def": "A state of great confusion, disorder or uncertainty.",
+   "vi": "tình trạng hỗn loạn, sự bất ổn",
+   "example": "The sudden resignation of several ministers plunged the government into turmoil.",
+   "exampleVi": "Việc một số bộ trưởng đột ngột từ chức đã khiến chính phủ rơi vào tình trạng hỗn loạn."
+  },
+  {
+   "word": "flourish",
+   "topic": "General",
+   "def": "A bold or dramatic movement intended to attract attention or impress people.",
+   "vi": "động tác điệu nghệ, cử chỉ phô trương",
+   "example": "With a dramatic flourish, the magician pulled a rose from his sleeve.",
+   "exampleVi": "Bằng một động tác đầy kịch tính, nhà ảo thuật rút một bông hồng từ trong tay áo ra."
+  },
+  {
+   "word": "graft",
+   "topic": "Science",
+   "def": "To attach part of one plant to another so that they grow together.",
+   "vi": "ghép cây, ghép cành",
+   "example": "Farmers graft branches from productive apple trees onto stronger rootstocks.",
+   "exampleVi": "Nông dân ghép cành từ những cây táo sai quả vào các gốc ghép khỏe hơn."
+  },
+  {
+   "word": "crave",
+   "topic": "Emotions",
+   "def": "To have a very strong desire for something.",
+   "vi": "khao khát, thèm, thèm muốn",
+   "example": "After weeks of working alone, I began to crave human company.",
+   "exampleVi": "Sau nhiều tuần làm việc một mình, tôi bắt đầu khao khát có người bầu bạn."
+  },
+  {
+   "word": "synopsis",
+   "topic": "Culture",
+   "def": "A short account of the main events or ideas in a book, film or other work.",
+   "vi": "bản tóm tắt, phần tóm lược",
+   "example": "The publisher asked for a brief synopsis of my novel.",
+   "exampleVi": "Nhà xuất bản yêu cầu tôi gửi một bản tóm tắt ngắn gọn về cuốn tiểu thuyết của mình."
+  },
+  {
+   "word": "tangled",
+   "topic": "General",
+   "def": "Twisted together in a way that makes things difficult to separate.",
+   "vi": "rối, rối tung, quấn vào nhau",
+   "example": "It took me ten minutes to separate the tangled cables behind my desk.",
+   "exampleVi": "Tôi mất mười phút để gỡ đám dây cáp rối tung phía sau bàn làm việc."
+  },
+  {
+   "word": "stamina",
+   "topic": "Health",
+   "def": "The physical or mental strength needed to continue doing something for a long time.",
+   "vi": "sức bền, sức dẻo dai",
+   "example": "Regular swimming helped her build the stamina needed for long-distance running.",
+   "exampleVi": "Bơi lội thường xuyên giúp cô rèn luyện sức bền cần thiết để chạy đường dài."
+  },
+  {
+   "word": "conservatory",
+   "topic": "Education",
+   "def": "A school where students receive advanced training in music.",
+   "vi": "nhạc viện, trường đào tạo âm nhạc",
+   "example": "She studied classical piano at a conservatory before becoming a professional musician.",
+   "exampleVi": "Cô học piano cổ điển tại một nhạc viện trước khi trở thành nhạc công chuyên nghiệp."
+  },
+  {
+   "word": "hypocrisy",
+   "topic": "Society",
+   "def": "The practice of claiming to have moral standards that your own behaviour contradicts.",
+   "vi": "thói đạo đức giả, sự giả nhân giả nghĩa",
+   "example": "Voters accused the minister of hypocrisy for demanding cuts while raising his own salary.",
+   "exampleVi": "Cử tri chỉ trích vị bộ trưởng là đạo đức giả vì yêu cầu cắt giảm chi tiêu trong khi lại tự tăng lương."
+  },
+  {
+   "word": "marginal",
+   "topic": "General",
+   "def": "Very small in amount or effect, making little difference overall.",
+   "vi": "rất nhỏ, không đáng kể",
+   "example": "The new policy led to only a marginal increase in employment.",
+   "exampleVi": "Chính sách mới chỉ giúp số người có việc làm tăng không đáng kể."
+  },
+  {
+   "word": "realism",
+   "topic": "General",
+   "def": "The ability to accept facts and judge what is possible in a situation.",
+   "vi": "óc thực tế, cách nhìn thực tế",
+   "example": "We need more realism when setting deadlines for such a complex project.",
+   "exampleVi": "Chúng ta cần có cái nhìn thực tế hơn khi đặt thời hạn cho một dự án phức tạp như vậy."
+  },
+  {
+   "word": "battered",
+   "topic": "General",
+   "def": "Damaged or worn out by repeated use or rough treatment.",
+   "vi": "cũ nát, móp méo, sờn rách",
+   "example": "He carried his belongings in a battered suitcase with a broken handle.",
+   "exampleVi": "Anh đựng đồ đạc trong một chiếc va li cũ nát bị gãy quai."
+  },
+  {
+   "word": "tinker",
+   "topic": "Technology",
+   "def": "To try to repair or improve something by making small, experimental changes.",
+   "vi": "mày mò sửa chữa, thử chỉnh sửa",
+   "example": "My brother spends weekends tinkering with old radios in the garage.",
+   "exampleVi": "Anh trai tôi thường dành những ngày cuối tuần để mày mò sửa radio cũ trong ga ra."
+  },
+  {
+   "word": "discard",
+   "topic": "Environment",
+   "def": "To throw something away because it is no longer useful or wanted.",
+   "vi": "vứt bỏ, loại bỏ",
+   "example": "Many people discard perfectly good clothes simply because fashions change.",
+   "exampleVi": "Nhiều người vứt bỏ quần áo vẫn còn tốt chỉ vì xu hướng thời trang thay đổi."
+  },
+  {
+   "word": "staple",
+   "topic": "Culture",
+   "def": "A basic food that people eat regularly as a major part of their diet.",
+   "vi": "lương thực chính, thực phẩm thiết yếu",
+   "example": "Rice is a staple in the diets of millions of people across Asia.",
+   "exampleVi": "Gạo là lương thực chính của hàng triệu người trên khắp châu Á."
+  },
+  {
+   "word": "sarcastic",
+   "topic": "Communication",
+   "def": "Using words that often mean the opposite of what you intend to mock or criticise someone.",
+   "vi": "mỉa mai, châm chọc, châm biếm",
+   "example": "His sarcastic comment about my excellent timing made everyone notice I was late.",
+   "exampleVi": "Lời nhận xét mỉa mai của anh ấy về việc tôi đến thật đúng lúc khiến mọi người chú ý đến chuyện tôi đi muộn."
+  },
+  {
+   "word": "avid",
+   "topic": "General",
+   "def": "Very enthusiastic about a particular activity or subject.",
+   "vi": "say mê, ham mê, nhiệt thành",
+   "example": "An avid reader, she finishes at least two novels every week.",
+   "exampleVi": "Vốn là người say mê đọc sách, cô đọc hết ít nhất hai cuốn tiểu thuyết mỗi tuần."
+  },
+  {
+   "word": "flatter",
+   "topic": "Communication",
+   "def": "To praise someone, often insincerely, to please them or gain their favour.",
+   "vi": "nịnh nọt, tâng bốc, xu nịnh",
+   "example": "He tried to flatter his manager by praising every idea she suggested.",
+   "exampleVi": "Anh ta cố nịnh cấp trên bằng cách khen ngợi mọi ý tưởng bà đưa ra."
+  },
+  {
+   "word": "wary",
+   "topic": "Psychology",
+   "def": "Careful because you think something might be dangerous or someone might deceive you.",
+   "vi": "cảnh giác, dè chừng, thận trọng",
+   "example": "Consumers should be wary of online offers that seem too good to be true.",
+   "exampleVi": "Người tiêu dùng nên cảnh giác với những lời chào mời trên mạng hấp dẫn đến mức khó tin."
+  }
+ ]
+}

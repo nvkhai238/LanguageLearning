@@ -1,0 +1,108 @@
+{
+ "level": "B2",
+ "topic": "Science",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What did the Michigan State University study find that honeybees could do?",
+   "options": [
+    "Recognize lung cancer by smelling the air a patient breathes out",
+    "Identify lung cancer by examining a patient's blood",
+    "Detect lung cancer by sensing changes in body temperature",
+    "Recognize lung cancer by observing a patient's breathing patterns"
+   ],
+   "answer": [
+    "Recognize lung cancer by smelling the air a patient breathes out"
+   ],
+   "evidence": "The researchers wrote in a study published last month that honeybees can sniff out lung cancer on a patient’s breath.",
+   "explanation": "Nghiên cứu cho thấy ong mật có thể phát hiện ung thư phổi qua mùi hơi thở của bệnh nhân. Ong nhận biết mùi chứ không quan sát nhịp thở của người bệnh."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why does Saha think insects are particularly good at detecting smells?",
+   "options": [
+    "They have larger brains than most other animals.",
+    "They can see chemical changes in their surroundings.",
+    "They rely heavily on smell to understand their surroundings.",
+    "They develop a stronger sense of smell through training."
+   ],
+   "answer": [
+    "They rely heavily on smell to understand their surroundings."
+   ],
+   "evidence": "[The] insects’ world is all based on smell, so their sense of smell is very, very good,” Saha said.",
+   "explanation": "Theo Saha, côn trùng chủ yếu dựa vào khứu giác để nhận biết thế giới xung quanh nên chúng rất nhạy với mùi. Ông không cho rằng khả năng này là do quá trình huấn luyện."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Besides distinguishing healthy breath from cancer breath, what else could the bees do in the experiment?",
+   "options": [
+    "Determine how long a patient had been ill",
+    "Identify which stage a patient's cancer had reached",
+    "Distinguish lung cancer from several other diseases",
+    "Tell apart several forms of cancer affecting the lungs"
+   ],
+   "answer": [
+    "Tell apart several forms of cancer affecting the lungs"
+   ],
+   "evidence": "The scientists added that the bees could also tell the difference between different kinds of lung cancer.",
+   "explanation": "Ong còn phân biệt được các loại ung thư phổi khác nhau. Saha có đề cập đến khả năng phát hiện các bệnh khác, nhưng thí nghiệm này chưa chứng minh ong phân biệt được ung thư phổi với những bệnh đó."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why might testing a patient's breath help doctors find cancer sooner?",
+   "options": [
+    "Patients start breathing faster before a growth appears.",
+    "Breath changes soon after a cancer begins to grow.",
+    "Small growths make patients feel short of breath immediately.",
+    "Cancer affects breath only when a growth becomes large."
+   ],
+   "answer": [
+    "Breath changes soon after a cancer begins to grow."
+   ],
+   "evidence": "But, he added, when cancer starts growing the breath starts changing much earlier.",
+   "explanation": "Hơi thở bắt đầu thay đổi từ khi ung thư mới phát triển. Khối u lớn và khó kiểm soát là tình trạng thường gặp khi phát hiện bệnh muộn, chứ không phải lúc hơi thở mới bắt đầu thay đổi."
+  },
+  {
+   "type": "gap",
+   "prompt": "Saha wants the portable device to give patients their results ____.",
+   "options": [],
+   "answer": [
+    "immediately"
+   ],
+   "evidence": "This would deliver test results immediately.",
+   "explanation": "Saha muốn thiết bị có thể trả kết quả ngay sau khi bệnh nhân thổi vào máy. Từ “immediately” có nghĩa là ngay lập tức."
+  },
+  {
+   "type": "gap",
+   "prompt": "Saha hopes to show that the sensors can be used to diagnose people within ____ years.",
+   "options": [],
+   "answer": [
+    "five",
+    "5"
+   ],
+   "evidence": "“Hopefully, within the next five years, we'll have something to show that humans can be diagnosed using these insect brain disc sensors,” Saha said.",
+   "explanation": "Saha hy vọng trong vòng năm năm tới, nhóm nghiên cứu có thể chứng minh rằng các cảm biến này dùng được để chẩn đoán bệnh ở người."
+  },
+  {
+   "type": "gap",
+   "prompt": "When the dogs are away from the training center, they stay with ____.",
+   "options": [],
+   "answer": [
+    "families",
+    "a family"
+   ],
+   "evidence": "The dogs are in a program where they live with families and are brought to “work” each day.",
+   "explanation": "Những chú chó sống cùng các gia đình và được đưa đến trung tâm làm việc hằng ngày. Vì vậy, từ cần điền là “families”."
+  },
+  {
+   "type": "gap",
+   "prompt": "To keep the dogs interested, the work needs to feel like a fun ____ to them.",
+   "options": [],
+   "answer": [
+    "game"
+   ],
+   "evidence": "And so, it's a really fun game for them.",
+   "explanation": "Otto giải thích rằng những chú chó cần yêu thích công việc thì mới tập trung tham gia. Với chúng, công việc này giống như một trò chơi thú vị."
+  }
+ ]
+}

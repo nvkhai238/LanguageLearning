@@ -1,0 +1,109 @@
+{
+ "level": "B2",
+ "topic": "Science",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What is the main finding of the new research?",
+   "options": [
+    "A distant planet may have a large body of liquid water.",
+    "A distant planet has been confirmed to support life.",
+    "A planet in our solar system may have a new ocean.",
+    "A planet outside our solar system has lost its water."
+   ],
+   "answer": [
+    "A distant planet may have a large body of liquid water."
+   ],
+   "evidence": "Researchers say new telescope observations suggest an Earth-like planet outside our solar system may hold a large liquid ocean.",
+   "explanation": "Các quan sát mới cho thấy một hành tinh xa xôi có thể có đại dương lớn chứa nước ở thể lỏng. Các nhà nghiên cứu chưa xác nhận có sự sống trên hành tinh này."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why did the researchers combine the new telescope observations with older information?",
+   "options": [
+    "To calculate how far the planet is from Earth.",
+    "To determine how quickly the planet travels through space.",
+    "To revise their calculations of the planet’s mass and size.",
+    "To establish how long the planet has existed."
+   ],
+   "answer": [
+    "To revise their calculations of the planet’s mass and size."
+   ],
+   "evidence": "Researchers combined the information from the James Webb with existing data to make new estimates for the exoplanet’s mass and size.",
+   "explanation": "Nhóm nghiên cứu kết hợp dữ liệu mới và cũ để ước tính lại khối lượng và kích thước của hành tinh. Bài nghe có đề cập đến khoảng cách từ hành tinh đến Trái Đất nhưng đó không phải mục đích của việc kết hợp dữ liệu."
+  },
+  {
+   "type": "mcq",
+   "prompt": "According to the latest study, what kind of planet is LHS 1140 b most likely to be?",
+   "options": [
+    "A planet made mainly of gas.",
+    "A rocky planet smaller than Earth.",
+    "A planet made entirely of ice.",
+    "A rocky planet larger than Earth."
+   ],
+   "answer": [
+    "A rocky planet larger than Earth."
+   ],
+   "evidence": "But the researchers said the new study provides evidence that LHS 1140 b is more likely a super-Earth, a rocky planet bigger than Earth.",
+   "explanation": "Nghiên cứu mới cho thấy đây nhiều khả năng là một hành tinh đá lớn hơn Trái Đất. Giả thuyết cho rằng hành tinh này chủ yếu gồm khí xuất phát từ một số nghiên cứu trước đó."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why is the planet’s position in its star’s habitable zone important?",
+   "options": [
+    "It means the planet receives no heat from its star.",
+    "It means temperatures may allow water to remain liquid.",
+    "It proves that the planet has a protective atmosphere.",
+    "It proves that ice covers the planet’s entire surface."
+   ],
+   "answer": [
+    "It means temperatures may allow water to remain liquid."
+   ],
+   "evidence": "Exoplanets found within this zone are believed to have temperatures that would permit water to exist in liquid form.",
+   "explanation": "Trong vùng có thể sinh sống, nhiệt độ có thể phù hợp để nước tồn tại ở thể lỏng. Vị trí này chưa đủ để chứng minh hành tinh có khí quyển bảo vệ."
+  },
+  {
+   "type": "gap",
+   "prompt": "Scientists think water could account for between 10 and ____ percent of the planet’s total mass.",
+   "options": [],
+   "answer": [
+    "20",
+    "twenty"
+   ],
+   "evidence": "The researchers estimated that 10 to 20 percent of LHS 1140 b’s mass might be made up of water.",
+   "explanation": "Các nhà nghiên cứu ước tính nước có thể chiếm từ 10% đến 20% khối lượng hành tinh. Chỗ trống cần điền mức cao nhất trong khoảng này."
+  },
+  {
+   "type": "gap",
+   "prompt": "The possible ocean would lie on the part of the planet that is permanently turned towards its ____.",
+   "options": [],
+   "answer": [
+    "star"
+   ],
+   "evidence": "The possibility of a large liquid ocean would be found on the side of the planet always facing the star that it orbits.",
+   "explanation": "Nếu có đại dương, đại dương này sẽ nằm ở phía luôn hướng về ngôi sao mà hành tinh quay quanh."
+  },
+  {
+   "type": "gap",
+   "prompt": "Doyon thinks researchers need at least one additional ____ to establish whether the planet has an atmosphere.",
+   "options": [],
+   "answer": [
+    "year"
+   ],
+   "evidence": "He estimated that at least one more year of observations will be needed “to confirm that LHS 1140 b has an atmosphere.”",
+   "explanation": "Doyon ước tính cần quan sát thêm ít nhất một năm để xác nhận hành tinh có khí quyển hay không. Khoảng thời gian vài năm được nhắc đến sau đó là để kiểm chứng những đặc điểm khác."
+  },
+  {
+   "type": "gap",
+   "prompt": "MacDonald believes further research could show that the team has already detected signs of ____ on the planet.",
+   "options": [],
+   "answer": [
+    "air",
+    "an atmosphere",
+    "atmosphere"
+   ],
+   "evidence": "we might just have found evidence of air on this world.",
+   "explanation": "MacDonald cho rằng nhóm nghiên cứu có thể đã tìm thấy dấu hiệu của không khí trên hành tinh này. Họ vẫn cần thu thập và phân tích thêm dữ liệu để kiểm chứng."
+  }
+ ]
+}

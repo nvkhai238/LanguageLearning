@@ -1,0 +1,110 @@
+{
+ "level": "B1",
+ "topic": "Education",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What was unusual about Kara Baker's achievements when she finished high school?",
+   "options": [
+    "She had already earned a college degree.",
+    "She had already qualified as a veterinarian.",
+    "She had completed her studies at Purdue University.",
+    "She had finished high school two years early."
+   ],
+   "answer": [
+    "She had already earned a college degree."
+   ],
+   "evidence": "She also completed a two-year associate degree at the local community college, Ivy Tech.",
+   "explanation": "Khi tốt nghiệp trung học, Baker đã có thêm bằng cao đẳng. Hai năm là thời lượng của chương trình cao đẳng, không phải số năm cô tốt nghiệp trung học sớm."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What are the free summer courses mainly intended to do?",
+   "options": [
+    "Help students move directly from school into employment.",
+    "Encourage students to attend college in another state.",
+    "Attract new college students and help existing ones graduate.",
+    "Allow students to replace their regular high school classes."
+   ],
+   "answer": [
+    "Attract new college students and help existing ones graduate."
+   ],
+   "evidence": "Programs like these aim to get more students to enter community college and to help them finish programs they have already started.",
+   "explanation": "Các chương trình này nhằm thu hút thêm sinh viên vào cao đẳng cộng đồng và giúp những người đang học hoàn thành chương trình. Học sinh có thể học thêm các môn ở bậc cao đẳng khi còn học trung học, chứ không dùng các môn này để thay thế các lớp trung học thông thường."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why did Baker look for extra learning opportunities during the pandemic?",
+   "options": [
+    "She wanted to change her future career.",
+    "She wanted to catch up on her education.",
+    "She needed to replace cancelled online college classes.",
+    "She needed to prepare for an early graduation."
+   ],
+   "answer": [
+    "She wanted to catch up on her education."
+   ],
+   "evidence": "Baker said she was looking for programs to help her recover time lost in her education during the COVID-19 pandemic.",
+   "explanation": "Baker muốn bù lại thời gian học tập bị mất vì đại dịch. Các lớp cao đẳng trực tuyến của cô vẫn tiếp tục diễn ra nên cô không cần tìm lớp thay thế."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How did Ivy Tech expand its free summer courses in 2022?",
+   "options": [
+    "It made the courses available throughout the school year.",
+    "It limited the courses to students about to graduate.",
+    "It removed all entry requirements for high school students.",
+    "It opened the courses to students outside the dual-credit program."
+   ],
+   "answer": [
+    "It opened the courses to students outside the dual-credit program."
+   ],
+   "evidence": "So, in 2022, Ivy Tech began offering free college credit courses in summer to high school students, even if they were not in a dual-credit program.",
+   "explanation": "Từ năm 2022, học sinh chưa tham gia chương trình tín chỉ kép cũng có thể học miễn phí vào mùa hè. Trường vẫn yêu cầu học sinh đáp ứng các điều kiện tham gia."
+  },
+  {
+   "type": "gap",
+   "prompt": "A typical three-credit course at Ivy Tech costs around ____ dollars.",
+   "options": [],
+   "answer": [
+    "510",
+    "five hundred ten",
+    "five hundred and ten",
+    "$510"
+   ],
+   "evidence": "A three-credit class at Ivy Tech usually costs students about $510.",
+   "explanation": "Học phí thông thường của một môn ba tín chỉ tại Ivy Tech là khoảng 510 đô la."
+  },
+  {
+   "type": "gap",
+   "prompt": "Baker expects that earning credits early will reduce the amount she spends on student ____.",
+   "options": [],
+   "answer": [
+    "loans"
+   ],
+   "evidence": "For her, the college credit she received means less money spent on student loans.",
+   "explanation": "Baker cho biết việc tích lũy tín chỉ sớm giúp cô giảm số tiền phải chi cho các khoản vay sinh viên."
+  },
+  {
+   "type": "gap",
+   "prompt": "At NOVA, students can get help with their coursework ____ at no extra charge.",
+   "options": [],
+   "answer": [
+    "online"
+   ],
+   "evidence": "In addition to classes, students receive free online help with their studies.",
+   "explanation": "Ngoài các buổi học, sinh viên còn được hỗ trợ học tập miễn phí qua mạng."
+  },
+  {
+   "type": "gap",
+   "prompt": "In Oregon, the BOLT program covers the cost of ____ as well as course fees.",
+   "options": [],
+   "answer": [
+    "textbooks",
+    "text books"
+   ],
+   "evidence": "Like the program at Ivy Tech in Indiana, the BOLT program also pays for the cost of textbooks.",
+   "explanation": "Ngoài việc miễn học phí, chương trình BOLT còn chi trả tiền mua giáo trình cho học sinh."
+  }
+ ]
+}

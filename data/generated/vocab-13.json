@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "environment",
+   "topic": "Environment",
+   "def": "The natural world, including the air, water, land, plants and animals.",
+   "vi": "môi trường, môi trường tự nhiên",
+   "example": "Reducing plastic waste is an effective way to protect the environment.",
+   "exampleVi": "Giảm rác thải nhựa là một cách hiệu quả để bảo vệ môi trường."
+  },
+  {
+   "word": "quote",
+   "topic": "Communication",
+   "def": "A group of words repeated exactly as someone originally said or wrote them.",
+   "vi": "câu trích dẫn, đoạn trích dẫn",
+   "example": "She began her speech with a famous quote about the importance of education.",
+   "exampleVi": "Cô ấy mở đầu bài phát biểu bằng một câu trích dẫn nổi tiếng về tầm quan trọng của giáo dục."
+  },
+  {
+   "word": "minister",
+   "topic": "Society",
+   "def": "A senior government official responsible for a particular area of public policy.",
+   "vi": "bộ trưởng",
+   "example": "The education minister announced plans to build fifty new schools.",
+   "exampleVi": "Bộ trưởng Giáo dục công bố kế hoạch xây dựng 50 trường học mới."
+  },
+  {
+   "word": "thread",
+   "topic": "General",
+   "def": "A long, thin strand of cotton or other material used for sewing.",
+   "vi": "chỉ, sợi chỉ",
+   "example": "I need some black thread to sew this button back on.",
+   "exampleVi": "Tôi cần một ít chỉ đen để khâu lại chiếc cúc áo này."
+  },
+  {
+   "word": "evil",
+   "topic": "General",
+   "def": "Extremely bad or cruel, especially because of a desire to harm others.",
+   "vi": "độc ác, xấu xa, tàn ác",
+   "example": "The evil king ordered his guards to imprison anyone who questioned him.",
+   "exampleVi": "Vị vua độc ác ra lệnh cho lính canh bỏ tù bất cứ ai dám chất vấn ông ta."
+  },
+  {
+   "word": "faith",
+   "topic": "Psychology",
+   "def": "Strong trust in someone's abilities or in the value of something.",
+   "vi": "niềm tin, sự tin tưởng",
+   "example": "My parents never lost faith in my ability to succeed.",
+   "exampleVi": "Bố mẹ tôi luôn tin rằng tôi có đủ khả năng để thành công."
+  },
+  {
+   "word": "friendly",
+   "topic": "Society",
+   "def": "Kind, pleasant and easy to talk to.",
+   "vi": "thân thiện, niềm nở, dễ gần",
+   "example": "Our new neighbours are very friendly and often invite us over for coffee.",
+   "exampleVi": "Những người hàng xóm mới rất thân thiện và thường mời chúng tôi sang nhà uống cà phê."
+  },
+  {
+   "word": "index",
+   "topic": "Education",
+   "def": "An alphabetical list of subjects in a book, showing which pages mention them.",
+   "vi": "bảng tra cứu, bảng chỉ mục",
+   "example": "Check the index at the back of the textbook to find information about volcanoes.",
+   "exampleVi": "Hãy xem bảng tra cứu ở cuối sách giáo khoa để tìm thông tin về núi lửa."
+  },
+  {
+   "word": "western",
+   "topic": "General",
+   "def": "Located in or facing the direction where the sun sets.",
+   "vi": "ở phía tây, thuộc phía tây, hướng tây",
+   "example": "Heavy rain is expected in the western part of the country tonight.",
+   "exampleVi": "Dự báo tối nay khu vực phía tây đất nước sẽ có mưa lớn."
+  },
+  {
+   "word": "neither",
+   "topic": "General",
+   "def": "Used to say that a negative statement is also true of another person or thing.",
+   "vi": "cũng không",
+   "example": "I couldn't understand the instructions, and neither could my classmates.",
+   "exampleVi": "Tôi không hiểu phần hướng dẫn và các bạn cùng lớp cũng vậy."
+  },
+  {
+   "word": "division",
+   "topic": "General",
+   "def": "The process of separating something into smaller parts or groups.",
+   "vi": "sự phân chia, việc phân chia",
+   "example": "A fair division of household chores can prevent arguments between partners.",
+   "exampleVi": "Việc phân chia công việc nhà một cách công bằng có thể giúp các cặp đôi tránh cãi vã."
+  },
+  {
+   "word": "reference",
+   "topic": "Work",
+   "def": "Information someone provides about your character or abilities when you apply for a job.",
+   "vi": "lời giới thiệu, thư giới thiệu, nhận xét của người giới thiệu",
+   "example": "My former manager wrote a glowing reference for my job application.",
+   "exampleVi": "Quản lý cũ đã viết một lá thư giới thiệu hết lời khen ngợi tôi để tôi nộp cùng hồ sơ xin việc."
+  },
+  {
+   "word": "technical",
+   "topic": "Technology",
+   "def": "Relating to the practical use of machines, computers or other technology.",
+   "vi": "thuộc về kỹ thuật, mang tính kỹ thuật",
+   "example": "The online exam was delayed because of a technical problem with the server.",
+   "exampleVi": "Bài thi trực tuyến bị hoãn vì máy chủ gặp sự cố kỹ thuật."
+  },
+  {
+   "word": "commission",
+   "topic": "Business",
+   "def": "Money paid to someone for arranging a sale, usually a percentage of the selling price.",
+   "vi": "tiền hoa hồng, phí hoa hồng",
+   "example": "The estate agent earns a commission on every house she sells.",
+   "exampleVi": "Nhân viên môi giới bất động sản này được hưởng hoa hồng cho mỗi căn nhà cô bán được."
+  },
+  {
+   "word": "understanding",
+   "topic": "Emotions",
+   "def": "Showing kindness and sympathy towards someone who is experiencing difficulties.",
+   "vi": "biết thông cảm, biết cảm thông, thấu hiểu",
+   "example": "My teacher was very understanding when I explained why my assignment was late.",
+   "exampleVi": "Giáo viên rất thông cảm khi tôi giải thích lý do nộp bài muộn."
+  },
+  {
+   "word": "feedback",
+   "topic": "Communication",
+   "def": "Comments about someone's work or performance that help them improve.",
+   "vi": "ý kiến phản hồi, lời nhận xét, góp ý",
+   "example": "My tutor gave me useful feedback on my first IELTS essay.",
+   "exampleVi": "Gia sư đã cho tôi những góp ý hữu ích về bài luận IELTS đầu tiên."
+  },
+  {
+   "word": "cable",
+   "topic": "Technology",
+   "def": "A set of covered wires used to carry electricity or electronic signals.",
+   "vi": "dây cáp, cáp",
+   "example": "Connect your laptop to the monitor using this cable.",
+   "exampleVi": "Hãy dùng dây cáp này để kết nối máy tính xách tay với màn hình."
+  },
+  {
+   "word": "corporate",
+   "topic": "Business",
+   "def": "Relating to a company or to large businesses in general.",
+   "vi": "thuộc doanh nghiệp, thuộc công ty",
+   "example": "The company changed its corporate policies to allow employees to work from home.",
+   "exampleVi": "Công ty đã điều chỉnh các chính sách nội bộ để cho phép nhân viên làm việc tại nhà."
+  },
+  {
+   "word": "prime",
+   "topic": "General",
+   "def": "Most important or significant among several possibilities.",
+   "vi": "chính, chủ yếu, hàng đầu",
+   "example": "The prime reason for moving was to find better job opportunities.",
+   "exampleVi": "Lý do chính khiến chúng tôi chuyển đi là để tìm kiếm cơ hội việc làm tốt hơn."
+  },
+  {
+   "word": "tough",
+   "topic": "General",
+   "def": "Strong enough to resist damage or wear.",
+   "vi": "bền, chắc, dai",
+   "example": "These boots are made from tough leather that can withstand years of use.",
+   "exampleVi": "Đôi giày bốt này được làm từ loại da bền chắc, có thể sử dụng trong nhiều năm."
+  },
+  {
+   "word": "executive",
+   "topic": "Business",
+   "def": "Relating to the responsibility for managing an organization and making important decisions.",
+   "vi": "thuộc ban điều hành, có quyền điều hành",
+   "example": "The executive team meets every Monday to review the company's performance.",
+   "exampleVi": "Ban điều hành họp vào thứ Hai hằng tuần để đánh giá tình hình hoạt động của công ty."
+  },
+  {
+   "word": "database",
+   "topic": "Technology",
+   "def": "An organized collection of information that can be stored and searched on a computer.",
+   "vi": "cơ sở dữ liệu",
+   "example": "The library maintains a database of all the books in its collection.",
+   "exampleVi": "Thư viện duy trì một cơ sở dữ liệu về toàn bộ sách trong kho."
+  },
+  {
+   "word": "multiple",
+   "topic": "General",
+   "def": "Consisting of or involving more than one person or thing.",
+   "vi": "nhiều, gồm nhiều phần",
+   "example": "Students should consult multiple sources before drawing conclusions about a complex issue.",
+   "exampleVi": "Sinh viên nên tham khảo nhiều nguồn trước khi đưa ra kết luận về một vấn đề phức tạp."
+  },
+  {
+   "word": "theme",
+   "topic": "Culture",
+   "def": "A main subject or idea explored in a book, film, speech or other work.",
+   "vi": "chủ đề, tư tưởng chủ đạo",
+   "example": "The relationship between freedom and responsibility is a central theme of the novel.",
+   "exampleVi": "Mối quan hệ giữa tự do và trách nhiệm là một chủ đề chính của cuốn tiểu thuyết."
+  },
+  {
+   "word": "clothing",
+   "topic": "General",
+   "def": "Items that people wear to cover or protect their bodies.",
+   "vi": "quần áo, trang phục",
+   "example": "Visitors should bring warm clothing because temperatures drop sharply at night.",
+   "exampleVi": "Du khách nên mang theo quần áo ấm vì nhiệt độ giảm mạnh vào ban đêm."
+  },
+  {
+   "word": "actual",
+   "topic": "General",
+   "def": "Real or true, especially when different from what was expected or believed.",
+   "vi": "thực tế, có thật, thực sự",
+   "example": "The actual cost of the repairs was twice the original estimate.",
+   "exampleVi": "Chi phí sửa chữa thực tế cao gấp đôi mức dự tính ban đầu."
+  },
+  {
+   "word": "crew",
+   "topic": "Travel",
+   "def": "A group of people who work together to operate a ship, aircraft or spacecraft.",
+   "vi": "phi hành đoàn, thủy thủ đoàn",
+   "example": "The cabin crew showed passengers how to use their life jackets.",
+   "exampleVi": "Đội tiếp viên hàng không hướng dẫn hành khách cách sử dụng áo phao."
+  },
+  {
+   "word": "marketing",
+   "topic": "Business",
+   "def": "The activities involved in understanding customers' needs and promoting and selling products or services.",
+   "vi": "hoạt động tiếp thị, tiếp thị",
+   "example": "The company spends a large part of its budget on digital marketing.",
+   "exampleVi": "Công ty dành một phần lớn ngân sách cho hoạt động tiếp thị kỹ thuật số."
+  },
+  {
+   "word": "investment",
+   "topic": "Business",
+   "def": "Money put into a business or asset in the hope of making a profit.",
+   "vi": "khoản đầu tư, vốn đầu tư",
+   "example": "Her investment in the small company doubled in value within five years.",
+   "exampleVi": "Khoản đầu tư của cô ấy vào công ty nhỏ đó đã tăng gấp đôi giá trị trong vòng năm năm."
+  },
+  {
+   "word": "species",
+   "topic": "Science",
+   "def": "A group of similar living things that can usually reproduce together and have fertile young.",
+   "vi": "loài",
+   "example": "Several species of birds migrate to this wetland during the winter.",
+   "exampleVi": "Một số loài chim di cư đến vùng đất ngập nước này vào mùa đông."
+  },
+  {
+   "word": "campaign",
+   "topic": "Society",
+   "def": "A series of organized activities intended to achieve a particular goal.",
+   "vi": "chiến dịch, cuộc vận động",
+   "example": "The city launched a campaign to encourage residents to use public transport.",
+   "exampleVi": "Thành phố phát động một chiến dịch khuyến khích người dân sử dụng phương tiện giao thông công cộng."
+  },
+  {
+   "word": "willing",
+   "topic": "Psychology",
+   "def": "Ready and happy to do something, even if it requires effort.",
+   "vi": "sẵn lòng, sẵn sàng, bằng lòng",
+   "example": "Many students are willing to volunteer their time to help younger children.",
+   "exampleVi": "Nhiều sinh viên sẵn lòng dành thời gian làm tình nguyện để giúp đỡ các em nhỏ."
+  },
+  {
+   "word": "gear",
+   "topic": "Travel",
+   "def": "The equipment needed for a particular activity, especially a sport or outdoor activity.",
+   "vi": "trang thiết bị, dụng cụ, đồ dùng",
+   "example": "We rented all the camping gear we needed for our weekend trip.",
+   "exampleVi": "Chúng tôi đã thuê đầy đủ dụng cụ cắm trại cần thiết cho chuyến đi cuối tuần."
+  },
+  {
+   "word": "cast",
+   "topic": "Culture",
+   "def": "All the actors who perform together in a film, play or television show.",
+   "vi": "dàn diễn viên",
+   "example": "The film features a talented cast of young actors from across Asia.",
+   "exampleVi": "Bộ phim có sự góp mặt của dàn diễn viên trẻ tài năng đến từ khắp châu Á."
+  },
+  {
+   "word": "submit",
+   "topic": "Education",
+   "def": "To formally send or give something to someone for consideration, approval or marking.",
+   "vi": "nộp, trình, đệ trình",
+   "example": "All students must submit their research proposals by the end of March.",
+   "exampleVi": "Tất cả sinh viên phải nộp đề cương nghiên cứu trước khi tháng Ba kết thúc."
+  },
+  {
+   "word": "mature",
+   "topic": "Psychology",
+   "def": "Showing the sensible behaviour and good judgment expected of an adult.",
+   "vi": "chín chắn, trưởng thành",
+   "example": "She was mature enough to admit her mistake and apologize.",
+   "exampleVi": "Cô ấy đủ chín chắn để thừa nhận sai lầm và xin lỗi."
+  },
+  {
+   "word": "motion",
+   "topic": "Science",
+   "def": "The act or state of moving from one position to another.",
+   "vi": "sự chuyển động, chuyển động",
+   "example": "The camera automatically starts recording when it detects motion near the entrance.",
+   "exampleVi": "Camera tự động bắt đầu ghi hình khi phát hiện chuyển động gần lối vào."
+  },
+  {
+   "word": "throat",
+   "topic": "Health",
+   "def": "The passage inside your neck through which food and air travel.",
+   "vi": "họng, cổ họng",
+   "example": "My throat was so sore that I could barely swallow water.",
+   "exampleVi": "Tôi đau họng đến mức gần như không nuốt nổi nước."
+  },
+  {
+   "word": "lyrics",
+   "topic": "Culture",
+   "def": "The words that are sung in a song.",
+   "vi": "lời bài hát, ca từ",
+   "example": "I remember the melody perfectly, but I keep forgetting the lyrics.",
+   "exampleVi": "Tôi nhớ rất rõ giai điệu nhưng cứ quên lời bài hát."
+  },
+  {
+   "word": "primary",
+   "topic": "General",
+   "def": "More important than anything else of the same kind.",
+   "vi": "chính, chủ yếu, hàng đầu",
+   "example": "The primary aim of the programme is to reduce childhood poverty.",
+   "exampleVi": "Mục tiêu chính của chương trình là giảm tình trạng nghèo đói ở trẻ em."
+  },
+  {
+   "word": "skip",
+   "topic": "General",
+   "def": "To leave out something that would normally be included or done.",
+   "vi": "bỏ qua, bỏ, bỏ sót",
+   "example": "I sometimes skip breakfast when I have an early morning class.",
+   "exampleVi": "Đôi khi tôi bỏ bữa sáng khi có tiết học sớm."
+  },
+  {
+   "word": "core",
+   "topic": "General",
+   "def": "The central or most important part of something.",
+   "vi": "phần cốt lõi, trọng tâm, bản chất",
+   "example": "A lack of affordable housing lies at the core of the problem.",
+   "exampleVi": "Tình trạng thiếu nhà ở giá phải chăng là cốt lõi của vấn đề."
+  },
+  {
+   "word": "purchase",
+   "topic": "Business",
+   "def": "The act of buying something with money.",
+   "vi": "việc mua hàng, sự mua sắm",
+   "example": "Please keep your receipt as proof of purchase in case you need a refund.",
+   "exampleVi": "Vui lòng giữ lại hóa đơn để làm bằng chứng mua hàng trong trường hợp bạn cần được hoàn tiền."
+  },
+  {
+   "word": "route",
+   "topic": "Travel",
+   "def": "The way you travel from one place to another.",
+   "vi": "tuyến đường, lộ trình, đường đi",
+   "example": "We took a longer route home to avoid the evening traffic.",
+   "exampleVi": "Chúng tôi chọn đường vòng xa hơn để tránh kẹt xe vào buổi chiều tối."
+  },
+  {
+   "word": "therapy",
+   "topic": "Health",
+   "def": "Treatment intended to improve a person's physical or mental health.",
+   "vi": "liệu pháp, phương pháp điều trị",
+   "example": "Physical therapy helped him walk again after his knee injury.",
+   "exampleVi": "Vật lý trị liệu đã giúp anh ấy đi lại được sau chấn thương đầu gối."
+  },
+  {
+   "word": "alert",
+   "topic": "Communication",
+   "def": "To warn someone about a danger or problem that needs attention.",
+   "vi": "cảnh báo, báo động, báo cho biết",
+   "example": "Smoke detectors alert residents to the danger of a fire.",
+   "exampleVi": "Thiết bị báo khói cảnh báo cư dân về nguy cơ hỏa hoạn."
+  },
+  {
+   "word": "prior",
+   "topic": "General",
+   "def": "Existing or happening before a particular time or event.",
+   "vi": "trước đó, có từ trước, trước",
+   "example": "No prior experience is required to apply for this position.",
+   "exampleVi": "Ứng viên không cần có kinh nghiệm từ trước để ứng tuyển vào vị trí này."
+  },
+  {
+   "word": "corporation",
+   "topic": "Business",
+   "def": "A company recognized by law as separate from the people who own it.",
+   "vi": "công ty có tư cách pháp nhân, tập đoàn",
+   "example": "The small family business eventually grew into a multinational corporation.",
+   "exampleVi": "Doanh nghiệp gia đình nhỏ bé ấy cuối cùng đã phát triển thành một tập đoàn đa quốc gia."
+  },
+  {
+   "word": "seller",
+   "topic": "Business",
+   "def": "A person or business that offers goods or services in exchange for money.",
+   "vi": "người bán, bên bán",
+   "example": "The seller agreed to lower the price because the table was scratched.",
+   "exampleVi": "Người bán đồng ý giảm giá vì chiếc bàn bị trầy xước."
+  },
+  {
+   "word": "suck",
+   "topic": "General",
+   "def": "To draw liquid into your mouth using your lips and tongue.",
+   "vi": "hút, mút",
+   "example": "The child tried to suck the thick milkshake through a narrow straw.",
+   "exampleVi": "Đứa trẻ cố hút món sữa lắc đặc qua một chiếc ống hút nhỏ."
+  },
+  {
+   "word": "remains",
+   "topic": "History",
+   "def": "Parts of buildings or objects that have survived from an earlier time.",
+   "vi": "tàn tích, di tích, dấu tích",
+   "example": "Archaeologists discovered the remains of an ancient village beneath the farmland.",
+   "exampleVi": "Các nhà khảo cổ phát hiện tàn tích của một ngôi làng cổ bên dưới khu đất canh tác."
+  },
+  {
+   "word": "identify",
+   "topic": "General",
+   "def": "To recognize or establish who someone is or what something is.",
+   "vi": "xác định, nhận diện, nhận ra",
+   "example": "Researchers are trying to identify the main causes of air pollution.",
+   "exampleVi": "Các nhà nghiên cứu đang cố gắng xác định những nguyên nhân chính gây ô nhiễm không khí."
+  },
+  {
+   "word": "devil",
+   "topic": "Culture",
+   "def": "An evil spirit believed to harm people or encourage them to do wrong.",
+   "vi": "quỷ, ác quỷ, ma quỷ",
+   "example": "In the old legend, a devil tricks villagers into giving away their land.",
+   "exampleVi": "Trong truyền thuyết xưa, một con quỷ lừa dân làng giao đất cho nó."
+  },
+  {
+   "word": "mate",
+   "topic": "Society",
+   "def": "An informal word for a friend, especially in British and Australian English.",
+   "vi": "bạn, bạn bè, bạn thân",
+   "example": "I'm meeting a few mates from university for dinner tonight.",
+   "exampleVi": "Tối nay tôi sẽ đi ăn với vài người bạn thời đại học."
+  },
+  {
+   "word": "gang",
+   "topic": "Society",
+   "def": "A group of people who regularly commit crimes together.",
+   "vi": "băng nhóm, băng đảng",
+   "example": "Police arrested a gang responsible for several robberies in the area.",
+   "exampleVi": "Cảnh sát đã bắt giữ một băng nhóm gây ra nhiều vụ cướp trong khu vực."
+  },
+  {
+   "word": "hardware",
+   "topic": "Technology",
+   "def": "The physical parts of a computer, such as its processor, keyboard and screen.",
+   "vi": "phần cứng",
+   "example": "The new software requires more powerful hardware than our current computers have.",
+   "exampleVi": "Phần mềm mới đòi hỏi phần cứng mạnh hơn cấu hình của các máy tính chúng tôi đang dùng."
+  },
+  {
+   "word": "mortgage",
+   "topic": "Business",
+   "def": "A loan for buying property that the lender can take if you fail to repay.",
+   "vi": "khoản vay thế chấp bất động sản, khoản vay thế chấp mua nhà",
+   "example": "They took out a mortgage to buy their first home.",
+   "exampleVi": "Họ vay thế chấp để mua căn nhà đầu tiên."
+  },
+  {
+   "word": "previously",
+   "topic": "General",
+   "def": "At an earlier time, before the event or situation being discussed.",
+   "vi": "trước đây, trước đó, từ trước",
+   "example": "The building was previously used as a factory before becoming a museum.",
+   "exampleVi": "Tòa nhà này từng được dùng làm nhà máy trước khi trở thành bảo tàng."
+  },
+  {
+   "word": "employee",
+   "topic": "Work",
+   "def": "Someone who is paid to work for a person, company or organization.",
+   "vi": "nhân viên, người lao động",
+   "example": "Every new employee receives training during their first week at the company.",
+   "exampleVi": "Mỗi nhân viên mới đều được đào tạo trong tuần đầu tiên làm việc tại công ty."
+  },
+  {
+   "word": "electronics",
+   "topic": "Technology",
+   "def": "Devices such as computers, phones and televisions that use electronic circuits to operate.",
+   "vi": "đồ điện tử, thiết bị điện tử",
+   "example": "The store sells consumer electronics, including smartphones, laptops and wireless headphones.",
+   "exampleVi": "Cửa hàng bán đồ điện tử tiêu dùng, bao gồm điện thoại thông minh, máy tính xách tay và tai nghe không dây."
+  },
+  {
+   "word": "determined",
+   "topic": "Psychology",
+   "def": "Having firmly decided to achieve something despite difficulties.",
+   "vi": "quyết tâm, kiên quyết, kiên định",
+   "example": "Despite failing twice, she was determined to pass her driving test.",
+   "exampleVi": "Dù đã trượt hai lần, cô ấy vẫn quyết tâm thi đỗ bằng lái xe."
+  },
+  {
+   "word": "enterprise",
+   "topic": "Business",
+   "def": "A business or company that provides goods or services.",
+   "vi": "doanh nghiệp, cơ sở kinh doanh",
+   "example": "The government offers financial support to small enterprises in rural areas.",
+   "exampleVi": "Chính phủ hỗ trợ tài chính cho các doanh nghiệp nhỏ ở vùng nông thôn."
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "virus",
+   "topic": "Health",
+   "def": "A tiny infectious agent that can cause disease and reproduce only inside living cells.",
+   "vi": "vi-rút, siêu vi",
+   "example": "The virus spreads easily when infected people cough or sneeze.",
+   "exampleVi": "Vi-rút này dễ lây lan khi người nhiễm bệnh ho hoặc hắt hơi."
+  },
+  {
+   "word": "deliver",
+   "topic": "Business",
+   "def": "To take goods, letters, or packages to a particular person or place.",
+   "vi": "giao, chuyển phát",
+   "example": "The supermarket delivers fresh vegetables to our house every Monday.",
+   "exampleVi": "Siêu thị giao rau tươi đến nhà chúng tôi vào thứ Hai hằng tuần."
+  },
+  {
+   "word": "critical",
+   "topic": "General",
+   "def": "Extremely important for the success or development of something.",
+   "vi": "hết sức quan trọng, mang tính quyết định",
+   "example": "Clean water is critical to the survival of these plants.",
+   "exampleVi": "Nước sạch có vai trò sống còn đối với những loài cây này."
+  },
+  {
+   "word": "nuclear",
+   "topic": "Science",
+   "def": "Involving energy released from the central parts of atoms.",
+   "vi": "hạt nhân, thuộc về năng lượng hạt nhân",
+   "example": "The country uses nuclear power to generate much of its electricity.",
+   "exampleVi": "Quốc gia này sử dụng năng lượng hạt nhân để sản xuất phần lớn điện năng."
+  },
+  {
+   "word": "assistance",
+   "topic": "General",
+   "def": "Help given to someone who needs it.",
+   "vi": "sự giúp đỡ, sự hỗ trợ",
+   "example": "Passengers who need assistance can ask a member of staff.",
+   "exampleVi": "Hành khách cần hỗ trợ có thể nhờ nhân viên giúp đỡ."
+  },
+  {
+   "word": "connect",
+   "topic": "Technology",
+   "def": "To join two things so that they can work together.",
+   "vi": "kết nối, nối",
+   "example": "You can connect your laptop to the screen using this cable.",
+   "exampleVi": "Bạn có thể dùng dây cáp này để kết nối máy tính xách tay với màn hình."
+  },
+  {
+   "word": "fantasy",
+   "topic": "Psychology",
+   "def": "An imagined situation that is unlikely to happen in real life.",
+   "vi": "điều tưởng tượng, ảo mộng",
+   "example": "Living on a private island was just a childhood fantasy.",
+   "exampleVi": "Được sống trên một hòn đảo riêng chỉ là một giấc mơ viển vông thời thơ ấu."
+  },
+  {
+   "word": "tiny",
+   "topic": "General",
+   "def": "Extremely small in size or amount.",
+   "vi": "tí hon, nhỏ xíu",
+   "example": "A tiny bird built a nest outside my bedroom window.",
+   "exampleVi": "Một chú chim nhỏ xíu làm tổ bên ngoài cửa sổ phòng ngủ của tôi."
+  },
+  {
+   "word": "religious",
+   "topic": "Culture",
+   "def": "Related to belief in a god or the practices of a particular faith.",
+   "vi": "thuộc về tôn giáo, mang tính tôn giáo",
+   "example": "Many families gather here to celebrate important religious festivals.",
+   "exampleVi": "Nhiều gia đình tụ họp ở đây để mừng các ngày lễ tôn giáo quan trọng."
+  },
+  {
+   "word": "stuck",
+   "topic": "General",
+   "def": "Unable to move or get out of a particular position.",
+   "vi": "bị kẹt, mắc kẹt",
+   "example": "Our car got stuck in the mud after heavy rain.",
+   "exampleVi": "Xe của chúng tôi bị mắc kẹt trong bùn sau trận mưa lớn."
+  },
+  {
+   "word": "guilty",
+   "topic": "Emotions",
+   "def": "Feeling unhappy because you believe you have done something wrong.",
+   "vi": "áy náy, cảm thấy có lỗi",
+   "example": "I felt guilty about forgetting my best friend's birthday.",
+   "exampleVi": "Tôi cảm thấy có lỗi vì đã quên sinh nhật của bạn thân."
+  },
+  {
+   "word": "alternative",
+   "topic": "General",
+   "def": "Different from the usual choice and available to use instead.",
+   "vi": "thay thế, khác",
+   "example": "We found an alternative route because the main road was closed.",
+   "exampleVi": "Chúng tôi tìm được một tuyến đường khác vì đường chính bị đóng."
+  },
+  {
+   "word": "election",
+   "topic": "Society",
+   "def": "A process in which people vote to choose a leader or representative.",
+   "vi": "cuộc bầu cử, kỳ bầu cử",
+   "example": "Residents will choose a new mayor in next month's election.",
+   "exampleVi": "Người dân sẽ bầu thị trưởng mới trong cuộc bầu cử tháng tới."
+  },
+  {
+   "word": "limit",
+   "topic": "General",
+   "def": "The greatest amount or number that is allowed or possible.",
+   "vi": "giới hạn, mức tối đa",
+   "example": "There is a limit of two tickets per person.",
+   "exampleVi": "Mỗi người chỉ được mua tối đa hai vé."
+  },
+  {
+   "word": "pure",
+   "topic": "Science",
+   "def": "Containing only one substance and nothing else.",
+   "vi": "tinh khiết, nguyên chất",
+   "example": "This bottle contains pure water with no added minerals.",
+   "exampleVi": "Chai này chứa nước tinh khiết, không bổ sung khoáng chất."
+  },
+  {
+   "word": "ensure",
+   "topic": "General",
+   "def": "To make certain that something happens or is true.",
+   "vi": "đảm bảo, bảo đảm",
+   "example": "Please check your answers to ensure you haven't missed any questions.",
+   "exampleVi": "Hãy kiểm tra lại bài làm để đảm bảo bạn không bỏ sót câu hỏi nào."
+  },
+  {
+   "word": "facility",
+   "topic": "General",
+   "def": "A place or building designed for a particular activity or service.",
+   "vi": "cơ sở, công trình chuyên dụng",
+   "example": "The town has opened a new sports facility with two swimming pools.",
+   "exampleVi": "Thị trấn vừa đưa vào hoạt động một cơ sở thể thao mới có hai bể bơi."
+  },
+  {
+   "word": "industrial",
+   "topic": "Business",
+   "def": "Related to factories and the production of goods.",
+   "vi": "thuộc về công nghiệp, dùng trong công nghiệp",
+   "example": "Several factories have moved to the new industrial area outside town.",
+   "exampleVi": "Một số nhà máy đã chuyển đến khu công nghiệp mới ở ngoại ô thị trấn."
+  },
+  {
+   "word": "maximum",
+   "topic": "General",
+   "def": "Being the largest amount, number, or degree allowed or possible.",
+   "vi": "tối đa, cao nhất",
+   "example": "The maximum number of students in each class is thirty.",
+   "exampleVi": "Mỗi lớp có tối đa ba mươi học sinh."
+  },
+  {
+   "word": "bunch",
+   "topic": "General",
+   "def": "A group of similar things that grow together or are held together.",
+   "vi": "bó, chùm, nải",
+   "example": "She bought a bunch of bananas at the local market.",
+   "exampleVi": "Cô ấy mua một nải chuối ở chợ gần nhà."
+  },
+  {
+   "word": "equal",
+   "topic": "General",
+   "def": "The same in size, amount, number, or value.",
+   "vi": "bằng nhau, ngang nhau",
+   "example": "We divided the cake into eight equal pieces for the children.",
+   "exampleVi": "Chúng tôi chia chiếc bánh thành tám phần bằng nhau cho bọn trẻ."
+  },
+  {
+   "word": "lift",
+   "topic": "General",
+   "def": "A machine that carries people or goods between floors of a building.",
+   "vi": "thang máy",
+   "example": "We took the lift to our room on the tenth floor.",
+   "exampleVi": "Chúng tôi đi thang máy lên phòng ở tầng mười."
+  },
+  {
+   "word": "mess",
+   "topic": "General",
+   "def": "A dirty or untidy state in which things are out of place.",
+   "vi": "tình trạng bừa bộn, đống lộn xộn",
+   "example": "The kitchen was a mess after we finished baking the cake.",
+   "exampleVi": "Căn bếp bừa bộn sau khi chúng tôi làm bánh xong."
+  },
+  {
+   "word": "pattern",
+   "topic": "Culture",
+   "def": "A repeated arrangement of shapes, lines or colours.",
+   "vi": "hoa văn, họa tiết",
+   "example": "Her dress has a pattern of small blue flowers on a white background.",
+   "exampleVi": "Chiếc váy của cô ấy có họa tiết hoa nhỏ màu xanh trên nền trắng."
+  },
+  {
+   "word": "employment",
+   "topic": "Work",
+   "def": "Paid work or the state of having a paid job.",
+   "vi": "việc làm, tình trạng có việc làm",
+   "example": "Many young people move to large cities to find employment.",
+   "exampleVi": "Nhiều người trẻ chuyển đến các thành phố lớn để tìm việc làm."
+  },
+  {
+   "word": "sharp",
+   "topic": "General",
+   "def": "Having an edge or point that can easily cut or make holes.",
+   "vi": "sắc, bén, nhọn",
+   "example": "Use a sharp knife to cut the tomatoes into thin slices.",
+   "exampleVi": "Hãy dùng dao sắc để thái cà chua thành từng lát mỏng."
+  },
+  {
+   "word": "vice",
+   "topic": "Work",
+   "def": "Having a position immediately below someone else in rank.",
+   "vi": "phó, cấp phó",
+   "example": "The vice president led the meeting while the president was away.",
+   "exampleVi": "Phó chủ tịch chủ trì cuộc họp khi chủ tịch vắng mặt."
+  },
+  {
+   "word": "selection",
+   "topic": "General",
+   "def": "A range of different things that you can choose from.",
+   "vi": "các lựa chọn, nhiều loại",
+   "example": "The shop offers a wide selection of books for young children.",
+   "exampleVi": "Cửa hàng có rất nhiều loại sách dành cho trẻ nhỏ."
+  },
+  {
+   "word": "motor",
+   "topic": "Technology",
+   "def": "A machine that uses energy to make something move.",
+   "vi": "động cơ, mô-tơ",
+   "example": "A small electric motor turns the blades of the fan.",
+   "exampleVi": "Một động cơ điện nhỏ làm quay các cánh quạt."
+  },
+  {
+   "word": "gain",
+   "topic": "General",
+   "def": "An increase in the amount or level of something.",
+   "vi": "sự gia tăng, mức tăng",
+   "example": "The company reported a significant gain in sales last year.",
+   "exampleVi": "Công ty cho biết doanh số bán hàng đã tăng đáng kể vào năm ngoái."
+  },
+  {
+   "word": "satellite",
+   "topic": "Technology",
+   "def": "A device sent into space to travel around Earth and collect or send information.",
+   "vi": "vệ tinh nhân tạo, vệ tinh",
+   "example": "The satellite sends images of storms back to Earth every hour.",
+   "exampleVi": "Vệ tinh gửi hình ảnh các cơn bão về Trái Đất mỗi giờ."
+  },
+  {
+   "word": "mayor",
+   "topic": "Society",
+   "def": "The person who leads the local government of a city or town.",
+   "vi": "thị trưởng",
+   "example": "The mayor announced plans to build three new public parks.",
+   "exampleVi": "Thị trưởng công bố kế hoạch xây dựng ba công viên công cộng mới."
+  },
+  {
+   "word": "visual",
+   "topic": "General",
+   "def": "Related to seeing or to things that people can see.",
+   "vi": "thuộc về thị giác, trực quan",
+   "example": "The teacher used visual aids such as maps and photographs.",
+   "exampleVi": "Giáo viên sử dụng các phương tiện trực quan như bản đồ và ảnh chụp."
+  },
+  {
+   "word": "alcohol",
+   "topic": "Health",
+   "def": "Drinks such as beer and wine that can make people drunk.",
+   "vi": "rượu bia, đồ uống có cồn",
+   "example": "The restaurant serves fresh fruit juice but does not sell alcohol.",
+   "exampleVi": "Nhà hàng phục vụ nước ép trái cây tươi nhưng không bán rượu bia."
+  },
+  {
+   "word": "environmental",
+   "topic": "Environment",
+   "def": "Related to the natural world and the effects of human activities on it.",
+   "vi": "thuộc về môi trường, liên quan đến môi trường",
+   "example": "Air pollution is a serious environmental problem in many cities.",
+   "exampleVi": "Ô nhiễm không khí là một vấn đề môi trường nghiêm trọng ở nhiều thành phố."
+  },
+  {
+   "word": "recommend",
+   "topic": "Communication",
+   "def": "To suggest something because you think it is good or suitable.",
+   "vi": "giới thiệu, đề xuất, khuyên dùng",
+   "example": "Can you recommend a good dictionary for English learners?",
+   "exampleVi": "Bạn có thể giới thiệu một cuốn từ điển hay cho người học tiếng Anh không?"
+  },
+  {
+   "word": "palm",
+   "topic": "General",
+   "def": "The inside part of your hand between your wrist and fingers.",
+   "vi": "lòng bàn tay",
+   "example": "She held a small silver coin in the palm of her hand.",
+   "exampleVi": "Cô ấy cầm một đồng xu bạc nhỏ trong lòng bàn tay."
+  },
+  {
+   "word": "identity",
+   "topic": "Society",
+   "def": "The qualities and characteristics that make a person or group who they are.",
+   "vi": "bản sắc, bản sắc riêng",
+   "example": "Language plays an important role in shaping our cultural identity.",
+   "exampleVi": "Ngôn ngữ đóng vai trò quan trọng trong việc hình thành bản sắc văn hóa của chúng ta."
+  },
+  {
+   "word": "whenever",
+   "topic": "General",
+   "def": "At any time that you want or that is convenient.",
+   "vi": "bất cứ lúc nào, khi nào cũng được",
+   "example": "You can visit us whenever you have some free time.",
+   "exampleVi": "Bạn có thể đến thăm chúng tôi bất cứ khi nào rảnh."
+  },
+  {
+   "word": "sheet",
+   "topic": "General",
+   "def": "A single flat piece of paper used for writing or printing.",
+   "vi": "tờ giấy",
+   "example": "Please write your name on a separate sheet of paper.",
+   "exampleVi": "Vui lòng viết tên bạn lên một tờ giấy riêng."
+  },
+  {
+   "word": "registration",
+   "topic": "General",
+   "def": "The process of officially signing up for an activity, course, or service.",
+   "vi": "việc đăng ký, thủ tục đăng ký",
+   "example": "Online registration for the summer course closes on Friday.",
+   "exampleVi": "Hạn đăng ký trực tuyến cho khóa học hè là thứ Sáu."
+  },
+  {
+   "word": "weapon",
+   "topic": "Society",
+   "def": "An object used to attack someone or defend yourself.",
+   "vi": "vũ khí",
+   "example": "The museum displays weapons that soldiers used hundreds of years ago.",
+   "exampleVi": "Bảo tàng trưng bày những vũ khí mà binh lính sử dụng cách đây hàng trăm năm."
+  },
+  {
+   "word": "upper",
+   "topic": "General",
+   "def": "Located above something else or near the top of something.",
+   "vi": "ở phía trên, trên",
+   "example": "The upper floors of the building have excellent views of the river.",
+   "exampleVi": "Từ các tầng trên của tòa nhà có thể ngắm cảnh sông rất đẹp."
+  },
+  {
+   "word": "grab",
+   "topic": "General",
+   "def": "To take hold of someone or something suddenly and firmly.",
+   "vi": "chộp lấy, nắm lấy, túm lấy",
+   "example": "She grabbed my arm to stop me from falling.",
+   "exampleVi": "Cô ấy chộp lấy tay tôi để tôi khỏi ngã."
+  },
+  {
+   "word": "governor",
+   "topic": "Society",
+   "def": "The person who leads the government of a state or province.",
+   "vi": "thống đốc, tỉnh trưởng",
+   "example": "The governor promised to improve public schools across the state.",
+   "exampleVi": "Thống đốc hứa sẽ cải thiện các trường công lập trên toàn bang."
+  },
+  {
+   "word": "economy",
+   "topic": "Business",
+   "def": "The system through which a country produces, buys, and sells goods and services.",
+   "vi": "nền kinh tế",
+   "example": "Tourism plays an important role in the local economy.",
+   "exampleVi": "Du lịch đóng vai trò quan trọng trong nền kinh tế địa phương."
+  },
+  {
+   "word": "bomb",
+   "topic": "Society",
+   "def": "A weapon designed to explode and cause damage.",
+   "vi": "bom, quả bom",
+   "example": "Workers discovered an unexploded bomb while repairing the old bridge.",
+   "exampleVi": "Các công nhân phát hiện một quả bom chưa nổ khi sửa cây cầu cũ."
+  },
+  {
+   "word": "exact",
+   "topic": "General",
+   "def": "Completely correct and accurate in every detail.",
+   "vi": "chính xác, chuẩn xác",
+   "example": "I remember the year but cannot recall the exact date.",
+   "exampleVi": "Tôi nhớ năm đó nhưng không nhớ chính xác ngày tháng."
+  },
+  {
+   "word": "properly",
+   "topic": "General",
+   "def": "In the correct or suitable way.",
+   "vi": "đúng cách, đúng đắn",
+   "example": "The printer won't work properly unless you install the software.",
+   "exampleVi": "Máy in sẽ không hoạt động bình thường nếu bạn chưa cài đặt phần mềm."
+  },
+  {
+   "word": "eventually",
+   "topic": "General",
+   "def": "In the end, especially after a long time or several difficulties.",
+   "vi": "cuối cùng, rốt cuộc",
+   "example": "After months of searching, she eventually found a suitable apartment.",
+   "exampleVi": "Sau nhiều tháng tìm kiếm, cuối cùng cô ấy cũng tìm được một căn hộ phù hợp."
+  },
+  {
+   "word": "giant",
+   "topic": "General",
+   "def": "Extremely large in size or amount.",
+   "vi": "khổng lồ, rất lớn",
+   "example": "A giant screen showed the match to thousands of fans.",
+   "exampleVi": "Một màn hình khổng lồ chiếu trận đấu cho hàng nghìn người hâm mộ xem."
+  },
+  {
+   "word": "suspect",
+   "topic": "Society",
+   "def": "A person who police think may have committed a crime.",
+   "vi": "nghi phạm, người bị tình nghi",
+   "example": "Police questioned two suspects about the robbery at the bank.",
+   "exampleVi": "Cảnh sát thẩm vấn hai nghi phạm về vụ cướp ngân hàng."
+  },
+  {
+   "word": "dare",
+   "topic": "General",
+   "def": "To have enough courage to do something difficult or frightening.",
+   "vi": "dám, có đủ can đảm",
+   "example": "Nobody dared to swim across the river in the dark.",
+   "exampleVi": "Không ai dám bơi qua sông trong bóng tối."
+  },
+  {
+   "word": "arrest",
+   "topic": "Society",
+   "def": "The act of taking someone into police custody because they may have committed a crime.",
+   "vi": "việc bắt giữ, vụ bắt giữ",
+   "example": "The police made an arrest shortly after the bank robbery.",
+   "exampleVi": "Cảnh sát đã bắt giữ một người ngay sau vụ cướp ngân hàng."
+  },
+  {
+   "word": "threat",
+   "topic": "General",
+   "def": "Someone or something that could cause harm or danger.",
+   "vi": "mối đe dọa, mối nguy",
+   "example": "Rising sea levels pose a serious threat to coastal communities.",
+   "exampleVi": "Mực nước biển dâng gây ra mối đe dọa nghiêm trọng đối với các cộng đồng ven biển."
+  },
+  {
+   "word": "gene",
+   "topic": "Science",
+   "def": "A section of DNA that carries information about characteristics passed from parents to children.",
+   "vi": "gen",
+   "example": "Several genes influence the colour of a person's eyes.",
+   "exampleVi": "Nhiều gen khác nhau ảnh hưởng đến màu mắt của mỗi người."
+  },
+  {
+   "word": "comfort",
+   "topic": "General",
+   "def": "A pleasant feeling of being relaxed and free from pain or worry.",
+   "vi": "sự thoải mái, sự dễ chịu",
+   "example": "The soft seats provide extra comfort on long journeys.",
+   "exampleVi": "Những chiếc ghế mềm giúp hành khách cảm thấy thoải mái hơn trong các chuyến đi dài."
+  },
+  {
+   "word": "obvious",
+   "topic": "General",
+   "def": "Easy to see, notice, or understand.",
+   "vi": "rõ ràng, dễ nhận thấy",
+   "example": "It was obvious from her smile that she liked the gift.",
+   "exampleVi": "Nhìn nụ cười của cô ấy, ai cũng thấy rõ là cô ấy thích món quà."
+  },
+  {
+   "word": "bang",
+   "topic": "General",
+   "def": "A sudden loud noise, often caused by something hitting another object.",
+   "vi": "tiếng động lớn, tiếng rầm, tiếng nổ",
+   "example": "The door closed with a loud bang behind us.",
+   "exampleVi": "Cánh cửa đóng sầm lại sau lưng chúng tôi."
+  },
+  {
+   "word": "border",
+   "topic": "Travel",
+   "def": "The line that separates two countries or regions.",
+   "vi": "biên giới, ranh giới",
+   "example": "We crossed the border between France and Spain by train.",
+   "exampleVi": "Chúng tôi đi tàu hỏa qua biên giới giữa Pháp và Tây Ban Nha."
+  },
+  {
+   "word": "finger",
+   "topic": "General",
+   "def": "One of the long, thin parts at the end of your hand.",
+   "vi": "ngón tay",
+   "example": "She wore a silver ring on her middle finger.",
+   "exampleVi": "Cô ấy đeo một chiếc nhẫn bạc ở ngón tay giữa."
+  },
+  {
+   "word": "innocent",
+   "topic": "Society",
+   "def": "Having done nothing wrong or having committed no crime.",
+   "vi": "vô tội, trong sạch",
+   "example": "New evidence showed that the man was innocent of the crime.",
+   "exampleVi": "Bằng chứng mới cho thấy người đàn ông đó không phạm tội."
+  }
+ ]
+}

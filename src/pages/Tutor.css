@@ -1,0 +1,40 @@
+.tutor .filters { grid-template-columns: 1fr; max-width: 40rem; }
+.tutorcols { display: grid; gap: 2rem; }
+.chat > ol { display: grid; gap: 1.25rem; }
+.chat li.user, .chat li.assistant { display: grid; gap: 0.5rem; }
+.chat li.assistant { padding-right: 10%; }
+/* Blue rule for the learner's own words, as in the rest of the app. */
+.chat li.user { margin-left: 10%; padding-left: 0.875rem; border-left: 3px solid var(--pen); }
+.chat li.user > .reading { color: var(--pen); }
+.chat mark { color: var(--red); background: none; text-decoration: underline wavy var(--red) 1.5px; text-underline-offset: 0.3em; }
+.chat .fine { color: var(--green); font-size: 0.9375rem; font-weight: 600; }
+.fixes { display: grid; gap: 0.625rem; }
+.fixes > p strong { color: var(--red); }
+.fixes ul, .book ul { display: grid; gap: 0.625rem; font-size: 0.9375rem; }
+.fixes del, .book del { color: var(--red); }
+.fixes ins, .book ins { color: var(--green); font-weight: 600; text-decoration: none; }
+.type { margin-left: 0.5rem; color: var(--muted); font-size: 0.8125rem; }
+.why { display: block; }
+.natural { font-size: 0.9375rem; }
+
+.setup { display: grid; gap: 0.5rem; margin-top: 1.25rem; padding: 0.875rem 1rem; background: var(--red-soft); border-left: 3px solid var(--red); }
+.setup code { overflow-wrap: anywhere; font-size: 0.9375em; }
+.compose { display: grid; gap: 0.5rem; margin: 1.5rem 0 0.75rem; }
+.compose > label { font-weight: 600; }
+.compose textarea { width: 100%; min-height: 0; padding: 0.75rem; font-family: var(--text); font-size: 1.0625rem; line-height: 1.6; color: var(--pen); background: var(--sheet); border: 1px solid var(--edge); border-radius: var(--radius); resize: vertical; }
+.compose .live { background: var(--red); border-color: var(--red); }
+.toggle { display: inline-flex; gap: 0.5rem; align-items: center; min-height: 2.75rem; }
+.toggle input { width: 1.125rem; height: 1.125rem; accent-color: var(--pen); }
+
+.book { display: grid; gap: 1rem; align-content: start; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.book > p { color: var(--muted); }
+.book .counts { gap: 0; }
+.book .counts li { display: flex; justify-content: space-between; padding: 0.375rem 0; border-bottom: 1px solid var(--line); }
+
+@media (min-width: 560px) {
+  .tutor .filters { grid-template-columns: 2fr 1fr; }
+}
+@media (min-width: 1000px) {
+  .tutorcols { grid-template-columns: minmax(0, 1fr) 19rem; gap: 3rem; }
+  .book { padding: 0 0 0 1.5rem; border-top: 0; border-left: 1px solid var(--line); }
+}

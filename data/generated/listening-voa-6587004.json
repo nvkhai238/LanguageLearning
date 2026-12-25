@@ -1,0 +1,107 @@
+{
+ "level": "B1",
+ "topic": "Education",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What is the main aim of the after-school program at Phoenix Bikes?",
+   "options": [
+    "To train teenagers to sell bicycles",
+    "To teach teenagers to fix bicycles",
+    "To prepare teenagers for bicycle races",
+    "To help teenagers design new bicycles"
+   ],
+   "answer": [
+    "To teach teenagers to fix bicycles"
+   ],
+   "evidence": "But it also teaches teenagers how to repair bikes.",
+   "explanation": "Mục tiêu chính của chương trình là dạy thanh thiếu niên sửa xe đạp. Cửa hàng có bán xe, nhưng học sinh không tham gia chương trình để học cách bán xe."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why do students take a bicycle apart in their first lesson?",
+   "options": [
+    "To check which parts need replacing",
+    "To practise putting the wheels back on",
+    "To find out what makes up a bicycle",
+    "To choose a suitable frame for themselves"
+   ],
+   "answer": [
+    "To find out what makes up a bicycle"
+   ],
+   "evidence": "By doing this, they learn all the parts of a bike.",
+   "explanation": "Việc tháo rời xe giúp học sinh tìm hiểu tất cả các bộ phận của xe đạp. Dù xe được tặng thường bị hỏng hoặc thiếu bộ phận, mục đích của bài học đầu tiên là giúp học sinh hiểu cấu tạo của xe."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Who receives the bicycle that students repair together in the first few weeks?",
+   "options": [
+    "A local person who needs a bicycle",
+    "A student who helped repair the bicycle",
+    "A customer who paid for the bicycle",
+    "A shop employee who taught the group"
+   ],
+   "answer": [
+    "A local person who needs a bicycle"
+   ],
+   "evidence": "The finished bike is then given to a person in need from the community.",
+   "explanation": "Chiếc xe cả nhóm sửa trong những tuần đầu được tặng cho một người có hoàn cảnh khó khăn trong cộng đồng. Đến bốn tuần cuối, học sinh mới sửa chiếc xe mà mình được mang về."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why did Anthony choose a bicycle that needed so much work?",
+   "options": [
+    "It already had all the parts he needed.",
+    "It looked easy for him to repair.",
+    "It had brakes that worked particularly well.",
+    "It appealed to him because of its appearance."
+   ],
+   "answer": [
+    "It appealed to him because of its appearance."
+   ],
+   "evidence": "It was junky but it looked nice, that’s really my only reason behind it.",
+   "explanation": "Anthony chọn chiếc xe vì thích vẻ ngoài của nó. Em sẵn sàng bỏ thêm công sức để sửa xe, chứ không phải vì nghĩ rằng chiếc xe dễ sửa."
+  },
+  {
+   "type": "gap",
+   "prompt": "Owen fitted pedals so he could check whether the ____ worked properly.",
+   "options": [],
+   "answer": [
+    "gears"
+   ],
+   "evidence": "first I went and put pedals on so I could test the gears",
+   "explanation": "Owen lắp bàn đạp để có thể kiểm tra xem bộ số của xe có hoạt động tốt hay không."
+  },
+  {
+   "type": "gap",
+   "prompt": "For Owen, the most difficult job was fitting the ____.",
+   "options": [],
+   "answer": [
+    "brakes",
+    "brake"
+   ],
+   "evidence": "Then putting on the brakes—that was the hardest part.",
+   "explanation": "Owen cho biết lắp phanh là công đoạn khó nhất. Em phải gắn lại phanh rồi điều chỉnh để phanh hoạt động được."
+  },
+  {
+   "type": "gap",
+   "prompt": "According to the director, bicycles appeal to teenagers because they offer both a way to travel and a sense of ____.",
+   "options": [],
+   "answer": [
+    "freedom"
+   ],
+   "evidence": "Gage added that bikes are interesting for teenagers especially because they are a means of transportation and freedom.",
+   "explanation": "Theo giám đốc, xe đạp thu hút thanh thiếu niên vì vừa giúp các em đi lại vừa mang đến cảm giác tự do."
+  },
+  {
+   "type": "gap",
+   "prompt": "After completing the course, some students stay on at the shop and ____ there, repairing more bicycles for donation.",
+   "options": [],
+   "answer": [
+    "volunteer"
+   ],
+   "evidence": "And others stay to volunteer at the store and fix more bikes to give away.",
+   "explanation": "Một số học sinh ở lại cửa hàng làm tình nguyện viên sau khi hoàn thành khóa học. Các em tiếp tục sửa xe để tặng cho người khác."
+  }
+ ]
+}

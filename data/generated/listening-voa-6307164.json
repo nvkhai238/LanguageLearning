@@ -1,0 +1,109 @@
+{
+ "level": "B2",
+ "topic": "Health",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What new possibility does the American research team suggest?",
+   "options": [
+    "Sleeping too much may also affect thinking ability.",
+    "Sleeping longer may prevent all brain diseases.",
+    "Sleeping less may improve mental performance.",
+    "Sleeping habits may have little effect on the brain."
+   ],
+   "answer": [
+    "Sleeping too much may also affect thinking ability."
+   ],
+   "evidence": "Now, an American team of scientists reports that too much sleep might be similarly linked to such conditions.",
+   "explanation": "Nhóm nghiên cứu cho rằng ngủ quá nhiều cũng có thể liên quan đến tình trạng suy giảm nhận thức. Phương án cho rằng ngủ lâu hơn có thể ngăn ngừa mọi bệnh về não trái với phát hiện này."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What was true of most participants when their thinking ability was assessed?",
+   "options": [
+    "They had serious difficulties with thinking.",
+    "They showed very slight signs of damage.",
+    "They showed no signs of cognitive problems.",
+    "They had already developed mild cognitive problems."
+   ],
+   "answer": [
+    "They showed no signs of cognitive problems."
+   ],
+   "evidence": "Eighty-eight of the group had been identified as free of cognitive impairment, or damage.",
+   "explanation": "Trong số 100 người tham gia, 88 người không có dấu hiệu suy giảm nhận thức. Chỉ 11 người bị suy giảm ở mức rất nhẹ, nên nhóm này không chiếm đa số."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What happened to the test results of people whose sleep duration fell between the two extremes?",
+   "options": [
+    "Their results improved steadily.",
+    "Their results remained stable.",
+    "Their results became much worse.",
+    "Their results varied considerably."
+   ],
+   "answer": [
+    "Their results remained stable."
+   ],
+   "evidence": "But the scores stayed the same for those in the middle of the range.",
+   "explanation": "Điểm số của nhóm có thời lượng ngủ ở khoảng giữa không thay đổi. Dù đây được xem là khoảng thời gian ngủ lý tưởng, điểm số của nhóm này không tăng dần."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why was Greg Elder surprised by the 6.5-hour limit found in the study?",
+   "options": [
+    "It exceeded the usual sleep advice for older people.",
+    "It matched the usual sleep advice for older people.",
+    "It suggested older people needed less sleep than babies.",
+    "It fell below the usual sleep advice for older people."
+   ],
+   "answer": [
+    "It fell below the usual sleep advice for older people."
+   ],
+   "evidence": "“this is low when we consider that older adults are recommended to get between seven and eight hours of sleep every night.”",
+   "explanation": "Elder ngạc nhiên vì ngưỡng 6,5 giờ thấp hơn mức 7 đến 8 giờ mỗi đêm được khuyến nghị cho người lớn tuổi. Vì vậy, ngưỡng này không trùng với mức khuyến nghị."
+  },
+  {
+   "type": "gap",
+   "prompt": "Elder pointed out that the researchers had overlooked the participants’ financial circumstances and their overall ____.",
+   "options": [],
+   "answer": [
+    "health"
+   ],
+   "evidence": "Elder also noted that the research did not consider other information about the individuals studied, including their general health or economic conditions.",
+   "explanation": "Elder cho biết nghiên cứu chưa xét đến tình trạng sức khỏe tổng thể và điều kiện kinh tế của người tham gia. Từ “overall” trong câu hỏi có nghĩa tương đương với “general” trong bài nghe."
+  },
+  {
+   "type": "gap",
+   "prompt": "A study from 2018 found that the body produced more beta-amyloid after just ____ without sleep.",
+   "options": [],
+   "answer": [
+    "one night",
+    "1 night",
+    "a night"
+   ],
+   "evidence": "A small 2018 study published in the Proceedings of the National Academy of Sciences found that losing just one night of sleep led to an increase in beta-amyloid production.",
+   "explanation": "Nghiên cứu năm 2018 cho thấy chỉ cần mất ngủ một đêm là lượng beta-amyloid được sản sinh đã tăng lên."
+  },
+  {
+   "type": "gap",
+   "prompt": "For healthy adults in general, the recommended amount of sleep each night ranges from seven to ____ hours.",
+   "options": [],
+   "answer": [
+    "nine",
+    "9"
+   ],
+   "evidence": "The National Sleep Foundation advises that healthy adults need between seven and nine hours of sleep per night.",
+   "explanation": "Người trưởng thành khỏe mạnh nói chung được khuyến nghị ngủ từ 7 đến 9 giờ mỗi đêm. Mức tối đa 8 giờ là khuyến nghị riêng cho người trên 65 tuổi."
+  },
+  {
+   "type": "gap",
+   "prompt": "According to the lead researcher, people can keep their usual sleep habits if they feel ____.",
+   "options": [],
+   "answer": [
+    "rested"
+   ],
+   "evidence": "If people feel rested, there is no need to change how they sleep.",
+   "explanation": "Theo trưởng nhóm nghiên cứu, nếu cảm thấy đã nghỉ ngơi đủ thì mọi người có thể giữ nguyên thói quen ngủ của mình."
+  }
+ ]
+}

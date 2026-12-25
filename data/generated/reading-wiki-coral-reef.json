@@ -1,0 +1,146 @@
+{
+ "title": "How Coral Reefs Keep Pace with the Sea",
+ "topic": "Environment",
+ "paragraphs": [
+  "How can a ring of living coral surround a stretch of water where a volcanic island once stood? The answer lies partly in the way the tiny animals that build a reef grow. Most reefs are the work of stony corals, whose individual members, known as polyps, live in groups called colonies. Each polyp produces a hard outer skeleton of calcium carbonate that gives it support and protection. Together, these skeletons form the main structure of the reef. Pieces of shell and the remains of certain types of algae can also become part of the structure, helping it resist damage during storms.",
+  "For all the strength of their skeletons, tropical corals face strict limits on where they can grow. Most reefs develop best in warm, clear, shallow water with plenty of sunlight and water movement. Healthy tropical reefs can spread outwards by one to three centimetres a year, while their annual growth upwards can reach 25 centimetres. Yet there is a limit to how far they can rise. Coral dies if it is lifted above the surface of the sea. At the other extreme, if the water becomes too deep, too little light reaches the organisms that live inside some corals and use sunlight to produce food. The corals that depend on them may then die.",
+  "The ability to grow upwards was particularly important after the Last Glacial Period, when most of today's coral reefs began to form. As ice melted, the sea rose and covered the continental shelves, the areas of land that extend out under the sea from the continents. Coral communities settled on these newly flooded surfaces. Where the reef grew upwards as fast as the water rose, the living coral remained close enough to the surface to receive sufficient light. Reefs that fell behind were in danger of drowning. Much the same thing can happen when the sea floor beneath a reef sinks too quickly.",
+  "During the voyage of the Beagle, Charles Darwin developed an idea that connected the sinking of the sea floor with three apparently different forms of reef. In the first stage, a narrow band of coral, called a fringing reef, grows along the coast of an extinct volcanic island. As the island slowly sinks, living coral builds upwards on the remains of earlier generations. A stretch of water called a lagoon opens up between the coast and what has now become a barrier reef. Eventually, the island disappears beneath the waves, leaving a roughly circular reef known as an atoll around a central lagoon. Darwin predicted that researchers would find the rocky remains of the volcano beneath the lagoon, and later studies supported his prediction.",
+  "Australia's Great Barrier Reef shows how far this process can go along a continental shelf. About 20,000 years ago, the sea there was 120 metres lower than it is today. As the water rose across the Australian coastal plain, many of its hills became islands. Eventually, the sea covered most of these islands, allowing corals to grow over the hills. For the past 6,000 years, the sea level in the region has remained relatively stable. Since the Australian continent is unlikely to sink beneath the waves, the reef's development stopped at the barrier stage. The result is the world's largest barrier reef, stretching for 2,000 kilometres."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What contribution do shell fragments and material from algae make to a coral reef?",
+   "options": [
+    "They strengthen the reef against the effects of rough weather.",
+    "They supply the food that individual coral animals depend on.",
+    "They form the greater part of the reef's solid framework.",
+    "They provide the outer covering that each coral animal produces."
+   ],
+   "answer": [
+    "They strengthen the reef against the effects of rough weather."
+   ],
+   "evidence": "Pieces of shell and the remains of certain types of algae can also become part of the structure, helping it resist damage during storms.",
+   "explanation": "Các mảnh vỏ và xác tảo giúp rạn san hô chịu được tác động của bão. Phương án cho rằng chúng tạo nên phần lớn bộ khung dễ gây nhầm vì chúng cũng góp phần hình thành rạn, nhưng thành phần chính là bộ xương của san hô."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How does the growth of a healthy tropical reef vary with direction?",
+   "options": [
+    "It can gain considerably more height than width in a year.",
+    "It can expand sideways much faster than it can gain height.",
+    "It grows at the same maximum rate in both directions.",
+    "It stops gaining height once it begins to spread sideways."
+   ],
+   "answer": [
+    "It can gain considerably more height than width in a year."
+   ],
+   "evidence": "Healthy tropical reefs can spread outwards by one to three centimetres a year, while their annual growth upwards can reach 25 centimetres.",
+   "explanation": "Mỗi năm, rạn có thể cao thêm tới 25 cm nhưng chỉ lan rộng thêm từ 1 đến 3 cm. Phương án cho rằng rạn có thể lan ngang nhanh hơn nhiều đã đảo ngược hai tốc độ này."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why did some reefs risk drowning as the ice melted after the Last Glacial Period?",
+   "options": [
+    "The retreating water left the living coral exposed to the air.",
+    "The rising water outpaced the increase in the reefs' height.",
+    "The expanding ice prevented coral from settling on the shelves.",
+    "The falling sea floor carried the reefs above the water surface."
+   ],
+   "answer": [
+    "The rising water outpaced the increase in the reefs' height."
+   ],
+   "evidence": "Where the reef grew upwards as fast as the water rose, the living coral remained close enough to the surface to receive sufficient light. Reefs that fell behind were in danger of drowning.",
+   "explanation": "Khi mực nước biển dâng nhanh hơn tốc độ phát triển theo chiều cao của rạn, san hô có nguy cơ bị chìm quá sâu. San hô cũng có thể chết khi lộ ra ngoài không khí, nhưng trong giai đoạn này nước biển dâng lên chứ không rút xuống."
+  },
+  {
+   "type": "tfng",
+   "prompt": "A rapid drop in the sea floor can put a reef at risk in much the same way as a rise in sea level.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "Much the same thing can happen when the sea floor beneath a reef sinks too quickly.",
+   "explanation": "Cụm “Much the same thing” chỉ nguy cơ rạn bị chìm quá sâu đã nêu ở câu trước. Đáy biển hạ xuống quá nhanh cũng có thể gây ra tình trạng này."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Darwin had already developed his explanation for the three reef forms before he sailed on the Beagle.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "During the voyage of the Beagle, Charles Darwin developed an idea that connected the sinking of the sea floor with three apparently different forms of reef.",
+   "explanation": "Darwin hình thành ý tưởng trong chuyến đi trên tàu Beagle. Nhận định lại cho rằng ông đã có cách giải thích này trước khi lên đường."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Darwin estimated how many years it would take a fringing reef to become a barrier reef.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "NOT GIVEN"
+   ],
+   "evidence": "",
+   "explanation": "Bài đọc mô tả các giai đoạn chuyển từ rạn viền bờ sang rạn chắn. Bài không cho biết Darwin có ước tính thời gian của quá trình này hay không."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Later research backed Darwin's view about what lay below the water enclosed by an atoll.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "Darwin predicted that researchers would find the rocky remains of the volcano beneath the lagoon, and later studies supported his prediction.",
+   "explanation": "Darwin dự đoán bên dưới đầm nước giữa rạn vòng có phần đá còn lại của núi lửa. Các nghiên cứu sau đó đã củng cố dự đoán này."
+  },
+  {
+   "type": "gap",
+   "prompt": "As the sea advanced inland in Australia, many former hilltops were temporarily surrounded by water and became ____.",
+   "options": [],
+   "answer": [
+    "islands"
+   ],
+   "evidence": "As the water rose across the Australian coastal plain, many of its hills became islands.",
+   "explanation": "Khi nước biển tràn vào đồng bằng ven biển, nhiều ngọn đồi trở thành đảo. Từ “islands” ở dạng số nhiều phù hợp với chủ ngữ “many former hilltops”."
+  },
+  {
+   "type": "gap",
+   "prompt": "The waters around the Great Barrier Reef have shown little change in level for the last ____ years.",
+   "options": [],
+   "answer": [
+    "6,000",
+    "6000"
+   ],
+   "evidence": "For the past 6,000 years, the sea level in the region has remained relatively stable.",
+   "explanation": "Mực nước biển ở khu vực này tương đối ổn định trong 6.000 năm qua. Chỗ trống chỉ cần điền con số vì câu hỏi đã có đơn vị “years”."
+  },
+  {
+   "type": "gap",
+   "prompt": "The Australian mainland is expected to remain above water, so the reef progressed only as far as the ____ stage.",
+   "options": [],
+   "answer": [
+    "barrier"
+   ],
+   "evidence": "Since the Australian continent is unlikely to sink beneath the waves, the reef's development stopped at the barrier stage.",
+   "explanation": "Vì lục địa Úc khó có khả năng chìm dưới biển, quá trình phát triển của rạn dừng ở giai đoạn rạn chắn. Từ “barrier” bổ nghĩa cho “stage” trong câu hỏi."
+  }
+ ],
+ "level": "B2"
+}

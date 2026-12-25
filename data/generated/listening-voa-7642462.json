@@ -1,0 +1,107 @@
+{
+ "level": "B2",
+ "topic": "Business",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What are many American employees quietly doing?",
+   "options": [
+    "Working from holiday places without informing their boss",
+    "Spending their holidays at home in order to save money",
+    "Taking more days off than their company officially allows",
+    "Looking for a new job while they are away on a trip"
+   ],
+   "answer": [
+    "Working from holiday places without informing their boss"
+   ],
+   "evidence": "This is when employees work remotely from a vacation place without telling their boss.",
+   "explanation": "“Workation” là việc làm từ xa ở nơi nghỉ mát mà không báo cho sếp. Nghỉ phép tại nhà là nghĩa của từ “staycation”, được nêu trong bài chỉ để so sánh."
+  },
+  {
+   "type": "mcq",
+   "prompt": "According to Rudi Riekstins, what effect did the pandemic have?",
+   "options": [
+    "It left workers with less money to spend on travel.",
+    "It made employers watch their remote staff closely.",
+    "It made people reconsider what they wanted from life.",
+    "It taught people to enjoy a busy, work-driven life."
+   ],
+   "answer": [
+    "It made people reconsider what they wanted from life."
+   ],
+   "evidence": "He told VOA the pandemic made people question what they really wanted in their work and personal lives.",
+   "explanation": "Đại dịch khiến mọi người tự hỏi mình thực sự muốn gì trong công việc và cuộc sống. Phương án nói họ học cách tận hưởng cuộc sống bận rộn là sai, vì nhiều người muốn thoát khỏi vòng xoáy công việc bận rộn, tức “rat race”."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why does Riekstins believe that travelling workers do a better job?",
+   "options": [
+    "They work longer hours in a quiet hotel room.",
+    "New experiences make them more creative.",
+    "They receive clearer orders from managers.",
+    "Cheaper living costs reduce their stress."
+   ],
+   "answer": [
+    "New experiences make them more creative."
+   ],
+   "evidence": "“You start to be stimulated emotionally, mentally, and physically, and then when you show up to work, you are more creative.”",
+   "explanation": "Theo ông, khi đi du lịch, người ta được kích thích cả về cảm xúc, trí óc lẫn thể chất nên sáng tạo hơn khi làm việc. Ông không nhắc đến giờ làm dài hơn hay chi phí sinh hoạt."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why did the Gray Havens Inn start its special program?",
+   "options": [
+    "To thank guests who had stayed there many times",
+    "To help its own staff enjoy a cheaper holiday",
+    "To fill its rooms with families during the summer",
+    "To bring in more young people who work remotely"
+   ],
+   "answer": [
+    "To bring in more young people who work remotely"
+   ],
+   "evidence": "the 13-room Gray Havens Inn, which sits near the water, created a special program that aims to appeal to younger, remote workers.",
+   "explanation": "Nhà nghỉ này muốn thu hút thêm khách trẻ làm việc từ xa vì lượng khách trẻ chưa nhiều như mong muốn. Bài không nói gì đến khách quen, nhân viên hay các gia đình."
+  },
+  {
+   "type": "gap",
+   "prompt": "The word \"staycation\" is used when people spend their vacation at ____.",
+   "options": [],
+   "answer": [
+    "home"
+   ],
+   "evidence": "This word describes when a person decides to stay home during vacation rather than traveling.",
+   "explanation": "“Staycation” ghép từ “stay” và “vacation”, chỉ kỳ nghỉ mà người ta ở nhà thay vì đi du lịch."
+  },
+  {
+   "type": "gap",
+   "prompt": "Guests at the inn pay 25 percent less for their room if they stay for ____ days.",
+   "options": [],
+   "answer": [
+    "seven",
+    "7"
+   ],
+   "evidence": "The special includes 25 percent off the room rate for a seven-day stay.",
+   "explanation": "Ưu đãi giảm 25% giá phòng áp dụng cho kỳ nghỉ bảy ngày (a seven-day stay)."
+  },
+  {
+   "type": "gap",
+   "prompt": "As part of the deal, guests get ____ every day and a gift when they arrive.",
+   "options": [],
+   "answer": [
+    "breakfast"
+   ],
+   "evidence": "The room comes with daily breakfast, a welcome gift, and some food and drinks.",
+   "explanation": "Gói ưu đãi gồm bữa sáng hằng ngày và một món quà chào mừng. “Every day” trong câu hỏi tương đương với “daily” trong bài."
+  },
+  {
+   "type": "gap",
+   "prompt": "Some Gen Z workers trick their employer with a fake background showing an ____ at home.",
+   "options": [],
+   "answer": [
+    "office"
+   ],
+   "evidence": "one in six Gen Z workers used a false online background of a home office to fool their employer.",
+   "explanation": "Cứ sáu người lao động Gen Z thì có một người dùng phông nền giả hình văn phòng tại nhà (home office) để đánh lừa sếp."
+  }
+ ]
+}

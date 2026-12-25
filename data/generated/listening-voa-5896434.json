@@ -1,0 +1,108 @@
+{
+ "level": "B2",
+ "topic": "Culture",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What do visitors hear when they walk under the Speaking Willow?",
+   "options": [
+    "Soft music that was written for the museum",
+    "A famous speech in several translations",
+    "Many languages being spoken all at once",
+    "Actors performing a scene from a play"
+   ],
+   "answer": [
+    "Many languages being spoken all at once"
+   ],
+   "evidence": "As they pass under the artwork, they can hear recordings of speech in hundreds of languages coming from the tree.",
+   "explanation": "Từ cái cây phát ra bản ghi âm giọng nói của hàng trăm ngôn ngữ cùng một lúc. Rạp hát chỉ được nhắc đến để so sánh tiếng ồn, chứ không có diễn viên nào biểu diễn."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why does Ann Friedman think the museum needs activities that visitors can join in?",
+   "options": [
+    "Language is an idea with no objects to display.",
+    "Young visitors dislike reading signs on walls.",
+    "Old books are too valuable for people to touch.",
+    "The building is too small for large displays."
+   ],
+   "answer": [
+    "Language is an idea with no objects to display."
+   ],
+   "evidence": "“How do you make an abstract concept like words and language come to life without objects that you can touch and see and feel?",
+   "explanation": "Ngôn ngữ là khái niệm trừu tượng, không có hiện vật để nhìn hay chạm vào, nên cần trải nghiệm để người xem tham gia. Các lý do còn lại không được bà nêu ra."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does the Japanese presenter's example show?",
+   "options": [
+    "Politeness is becoming less important in Japan.",
+    "Japanese has just one word for addressing others.",
+    "Speakers of Japanese see the future as behind them.",
+    "The words people choose reflect their relationship."
+   ],
+   "answer": [
+    "The words people choose reflect their relationship."
+   ],
+   "evidence": "The words speak to the nature of the relationship between the speaker and listener.",
+   "explanation": "Tiếng Nhật có nhiều từ để xưng hô, và từ được chọn cho thấy quan hệ giữa người nói và người nghe. Quan niệm tương lai nằm ở phía sau là của người Quechua ở Peru."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What happens in the library room when a visitor puts a book on the table?",
+   "options": [
+    "A guide comes over to talk about the story.",
+    "Someone's voice reads and images are shown.",
+    "A computer changes the story into a cartoon.",
+    "The lights go down and a short film starts."
+   ],
+   "answer": [
+    "Someone's voice reads and images are shown."
+   ],
+   "evidence": "When a book is placed on the table, a recorded reading begins and pictures appear.",
+   "explanation": "Khi đặt sách lên bàn, một bản đọc thu âm sẽ phát lên và hình ảnh hiện ra. Hoạt động dạy máy tính vẽ tranh hoạt hình nằm ở một phòng khác."
+  },
+  {
+   "type": "gap",
+   "prompt": "In one room, visitors can watch a video of ____ starting to talk.",
+   "options": [],
+   "answer": [
+    "babies",
+    "a baby"
+   ],
+   "evidence": "In one room, a video plays, showing babies saying their first words.",
+   "explanation": "Đoạn video chiếu cảnh các em bé nói những từ đầu tiên. Chú ý dạng số nhiều “babies”."
+  },
+  {
+   "type": "gap",
+   "prompt": "The exhibit about where English words come from took ____ years to create.",
+   "options": [],
+   "answer": [
+    "two",
+    "2"
+   ],
+   "evidence": "That exhibit took two years to build, Friedman said, noting the time used for creation of software and sound design.",
+   "explanation": "Bà Friedman cho biết mất hai năm để hoàn thành khu trưng bày này, tính cả thời gian làm phần mềm và thiết kế âm thanh."
+  },
+  {
+   "type": "gap",
+   "prompt": "\"Arachnid\" is the word scientists use for ____ and some other creatures.",
+   "options": [],
+   "answer": [
+    "spiders"
+   ],
+   "evidence": "It is the scientific word for spiders, among other creatures.",
+   "explanation": "“Arachnid” là tên khoa học chỉ nhện và một số loài khác. Từ cần điền ở dạng số nhiều: “spiders”."
+  },
+  {
+   "type": "gap",
+   "prompt": "The museum was planned with ____ in mind, although most adults will enjoy it too.",
+   "options": [],
+   "answer": [
+    "teenagers"
+   ],
+   "evidence": "The museum is designed mainly for teenagers, but most adults can also learn from and enjoy a visit to Planet Word.",
+   "explanation": "Bảo tàng được thiết kế chủ yếu cho thanh thiếu niên, dù người lớn cũng có thể học hỏi và thấy thú vị."
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "ranger",
+   "topic": "Environment",
+   "def": "A person whose job is to protect a forest or national park.",
+   "vi": "kiểm lâm viên, nhân viên bảo vệ công viên quốc gia",
+   "example": "The park ranger warned visitors about bears near the campsite.",
+   "exampleVi": "Nhân viên kiểm lâm cảnh báo du khách về những con gấu gần khu cắm trại."
+  },
+  {
+   "word": "venue",
+   "topic": "General",
+   "def": "A place where an event or meeting takes place.",
+   "vi": "địa điểm tổ chức",
+   "example": "The organisers chose a larger venue to accommodate more guests.",
+   "exampleVi": "Ban tổ chức đã chọn một địa điểm rộng hơn để đón được nhiều khách hơn."
+  },
+  {
+   "word": "neat",
+   "topic": "General",
+   "def": "Clean and arranged in an orderly way.",
+   "vi": "gọn gàng, ngăn nắp",
+   "example": "She keeps her desk neat by putting everything away after work.",
+   "exampleVi": "Cô ấy giữ bàn làm việc gọn gàng bằng cách cất mọi thứ sau giờ làm."
+  },
+  {
+   "word": "stability",
+   "topic": "General",
+   "def": "The condition of remaining steady without sudden or major changes.",
+   "vi": "sự ổn định, tính ổn định",
+   "example": "A permanent job gave her family greater financial stability.",
+   "exampleVi": "Một công việc lâu dài giúp gia đình cô ấy ổn định hơn về tài chính."
+  },
+  {
+   "word": "exceptional",
+   "topic": "General",
+   "def": "Much better than usual or average.",
+   "vi": "xuất sắc, vượt trội, đặc biệt tốt",
+   "example": "The young pianist showed exceptional talent at her first public performance.",
+   "exampleVi": "Cô nghệ sĩ dương cầm trẻ đã thể hiện tài năng xuất chúng trong lần đầu biểu diễn trước công chúng."
+  },
+  {
+   "word": "nursery",
+   "topic": "Education",
+   "def": "A place where young children are cared for during the day before starting school.",
+   "vi": "nhà trẻ, trường mầm non",
+   "example": "We take our two-year-old daughter to nursery before going to work.",
+   "exampleVi": "Chúng tôi đưa con gái hai tuổi đến nhà trẻ trước khi đi làm."
+  },
+  {
+   "word": "analyst",
+   "topic": "Work",
+   "def": "Someone whose job is to examine information carefully and explain what it means.",
+   "vi": "chuyên viên phân tích, nhà phân tích",
+   "example": "The data analyst examined sales figures to identify changes in customer behaviour.",
+   "exampleVi": "Chuyên viên phân tích dữ liệu đã xem xét số liệu bán hàng để xác định những thay đổi trong hành vi khách hàng."
+  },
+  {
+   "word": "dignity",
+   "topic": "Society",
+   "def": "The value every person has that makes them deserving of respect.",
+   "vi": "nhân phẩm, phẩm giá",
+   "example": "Everyone deserves to be treated with dignity, regardless of their background.",
+   "exampleVi": "Mọi người đều xứng đáng được tôn trọng phẩm giá, bất kể xuất thân của họ."
+  },
+  {
+   "word": "confess",
+   "topic": "Communication",
+   "def": "To admit that you have done something wrong or embarrassing.",
+   "vi": "thú nhận, thú tội",
+   "example": "He finally confessed to taking money from his mother's purse.",
+   "exampleVi": "Cuối cùng anh ấy cũng thú nhận đã lấy tiền trong ví của mẹ."
+  },
+  {
+   "word": "naval",
+   "topic": "Society",
+   "def": "Relating to a country's military forces that operate at sea.",
+   "vi": "thuộc hải quân, liên quan đến hải quân",
+   "example": "Several naval officers attended the opening of the new military base.",
+   "exampleVi": "Một số sĩ quan hải quân đã tham dự lễ khánh thành căn cứ quân sự mới."
+  },
+  {
+   "word": "desktop",
+   "topic": "Technology",
+   "def": "A computer designed to stay on a desk rather than be carried around.",
+   "vi": "máy tính để bàn",
+   "example": "I use a desktop at home and a laptop when travelling.",
+   "exampleVi": "Tôi dùng máy tính để bàn ở nhà và máy tính xách tay khi đi xa."
+  },
+  {
+   "word": "dispute",
+   "topic": "Society",
+   "def": "A serious disagreement between people, groups or countries.",
+   "vi": "cuộc tranh chấp, sự bất đồng, cuộc tranh cãi",
+   "example": "The two neighbours had a dispute over the boundary between their gardens.",
+   "exampleVi": "Hai người hàng xóm tranh chấp về ranh giới giữa hai khu vườn."
+  },
+  {
+   "word": "confession",
+   "topic": "Communication",
+   "def": "A statement in which someone admits doing something wrong.",
+   "vi": "lời thú nhận, lời thú tội",
+   "example": "The suspect made a full confession after seeing the video evidence.",
+   "exampleVi": "Nghi phạm đã thú nhận toàn bộ sự việc sau khi xem đoạn video làm bằng chứng."
+  },
+  {
+   "word": "obey",
+   "topic": "Society",
+   "def": "To do what a person, rule or law tells you to do.",
+   "vi": "tuân theo, tuân thủ, vâng lời",
+   "example": "All drivers must obey traffic laws to keep the roads safe.",
+   "exampleVi": "Mọi người lái xe đều phải tuân thủ luật giao thông để bảo đảm an toàn đường bộ."
+  },
+  {
+   "word": "interfere",
+   "topic": "Society",
+   "def": "To get involved in someone else's affairs in a way that causes problems.",
+   "vi": "can thiệp, xen vào",
+   "example": "My parents try not to interfere in my personal relationships.",
+   "exampleVi": "Bố mẹ tôi cố gắng không can thiệp vào các mối quan hệ riêng tư của tôi."
+  },
+  {
+   "word": "breakdown",
+   "topic": "Technology",
+   "def": "A failure that causes a machine or vehicle to stop working.",
+   "vi": "sự hỏng hóc, sự cố kỹ thuật",
+   "example": "A mechanical breakdown left our bus stranded on the motorway.",
+   "exampleVi": "Một sự cố máy móc khiến xe buýt của chúng tôi bị mắc kẹt trên đường cao tốc."
+  },
+  {
+   "word": "dash",
+   "topic": "Communication",
+   "def": "A horizontal line used in writing to separate parts of a sentence.",
+   "vi": "dấu gạch ngang",
+   "example": "The writer used a dash to introduce a surprising detail.",
+   "exampleVi": "Tác giả dùng dấu gạch ngang để đưa vào một chi tiết bất ngờ."
+  },
+  {
+   "word": "educated",
+   "topic": "Education",
+   "def": "Having gained considerable knowledge through formal study.",
+   "vi": "có học thức, được đào tạo bài bản",
+   "example": "The town attracts highly educated workers with degrees in engineering and science.",
+   "exampleVi": "Thị trấn thu hút những lao động có trình độ học vấn cao với bằng cấp về kỹ thuật và khoa học."
+  },
+  {
+   "word": "cocktail",
+   "topic": "Culture",
+   "def": "An alcoholic drink made by mixing several ingredients.",
+   "vi": "rượu cocktail, đồ uống pha chế có cồn",
+   "example": "She ordered a cocktail made with rum, lime juice and fresh mint.",
+   "exampleVi": "Cô ấy gọi một ly cocktail pha từ rượu rum, nước cốt chanh và bạc hà tươi."
+  },
+  {
+   "word": "implement",
+   "topic": "General",
+   "def": "A tool or instrument used to perform a particular task.",
+   "vi": "dụng cụ, công cụ",
+   "example": "A hoe is a useful gardening implement for removing weeds.",
+   "exampleVi": "Cuốc là một dụng cụ làm vườn hữu ích để loại bỏ cỏ dại."
+  },
+  {
+   "word": "whip",
+   "topic": "General",
+   "def": "To beat food quickly to mix air into it.",
+   "vi": "đánh bông",
+   "example": "Whip the cream until it forms soft peaks.",
+   "exampleVi": "Đánh bông kem đến khi kem tạo thành những chóp mềm."
+  },
+  {
+   "word": "pastor",
+   "topic": "Culture",
+   "def": "A religious leader who guides and cares for a Christian church community.",
+   "vi": "mục sư",
+   "example": "The local pastor visits elderly members of his church every week.",
+   "exampleVi": "Vị mục sư địa phương đến thăm các tín hữu cao tuổi trong hội thánh mỗi tuần."
+  },
+  {
+   "word": "conventional",
+   "topic": "General",
+   "def": "Following methods or customs that most people accept and use.",
+   "vi": "thông thường, truyền thống",
+   "example": "Many students prefer online courses to conventional classroom teaching.",
+   "exampleVi": "Nhiều học sinh thích các khóa học trực tuyến hơn hình thức dạy học truyền thống trên lớp."
+  },
+  {
+   "word": "peer",
+   "topic": "Society",
+   "def": "Someone who is about the same age as another person.",
+   "vi": "người đồng trang lứa, bạn cùng lứa",
+   "example": "Teenagers often feel pressure to dress like their peers.",
+   "exampleVi": "Thanh thiếu niên thường cảm thấy áp lực phải ăn mặc giống bạn bè cùng trang lứa."
+  },
+  {
+   "word": "audit",
+   "topic": "Business",
+   "def": "An official examination of an organisation's financial records to check their accuracy.",
+   "vi": "cuộc kiểm toán, việc kiểm toán",
+   "example": "An independent audit revealed several errors in the company's financial records.",
+   "exampleVi": "Một cuộc kiểm toán độc lập đã phát hiện một số sai sót trong sổ sách tài chính của công ty."
+  },
+  {
+   "word": "prevention",
+   "topic": "Health",
+   "def": "The act of stopping something harmful from happening.",
+   "vi": "sự phòng ngừa, việc ngăn chặn",
+   "example": "Regular exercise plays an important role in the prevention of heart disease.",
+   "exampleVi": "Tập thể dục thường xuyên đóng vai trò quan trọng trong việc phòng ngừa bệnh tim."
+  },
+  {
+   "word": "hybrid",
+   "topic": "Technology",
+   "def": "Using both a fuel engine and an electric motor to operate.",
+   "vi": "chạy bằng cả nhiên liệu và điện, sử dụng động cơ lai",
+   "example": "Her hybrid car switches between petrol and electric power automatically.",
+   "exampleVi": "Chiếc xe lai của cô ấy tự động chuyển đổi giữa chế độ chạy bằng xăng và chạy bằng điện."
+  },
+  {
+   "word": "paperwork",
+   "topic": "Work",
+   "def": "Routine work involving filling in forms and preparing or organising documents.",
+   "vi": "công việc giấy tờ, thủ tục giấy tờ",
+   "example": "The nurse spends an hour completing paperwork after each shift.",
+   "exampleVi": "Sau mỗi ca trực, điều dưỡng viên dành một giờ để hoàn tất công việc giấy tờ."
+  },
+  {
+   "word": "squeeze",
+   "topic": "General",
+   "def": "To press something firmly from two or more sides.",
+   "vi": "bóp, ép, vắt",
+   "example": "Squeeze the lemon over the fish to add some flavour.",
+   "exampleVi": "Vắt chanh lên cá để tăng thêm hương vị."
+  },
+  {
+   "word": "coward",
+   "topic": "Psychology",
+   "def": "Someone who lacks the courage to face danger or difficulty.",
+   "vi": "kẻ hèn nhát, người nhát gan",
+   "example": "He felt like a coward for leaving his friend in danger.",
+   "exampleVi": "Anh ấy cảm thấy mình là kẻ hèn nhát vì đã bỏ bạn lại trong lúc nguy hiểm."
+  },
+  {
+   "word": "humble",
+   "topic": "Psychology",
+   "def": "Modest and unwilling to act as if you are better than others.",
+   "vi": "khiêm tốn, khiêm nhường",
+   "example": "Despite winning several international awards, she remains humble about her achievements.",
+   "exampleVi": "Dù đã giành nhiều giải thưởng quốc tế, cô ấy vẫn khiêm tốn về những thành tích của mình."
+  },
+  {
+   "word": "digest",
+   "topic": "Communication",
+   "def": "A collection of short summaries of news, articles or other information.",
+   "vi": "bản tin tổng hợp, bản tóm lược",
+   "example": "I receive a weekly digest of the latest research by email.",
+   "exampleVi": "Mỗi tuần tôi nhận được một bản tin tổng hợp các nghiên cứu mới nhất qua email."
+  },
+  {
+   "word": "thesis",
+   "topic": "Education",
+   "def": "A long piece of academic writing based on research, usually required for a university degree.",
+   "vi": "luận văn, luận án",
+   "example": "She is writing her master's thesis on urban air pollution.",
+   "exampleVi": "Cô ấy đang viết luận văn thạc sĩ về ô nhiễm không khí đô thị."
+  },
+  {
+   "word": "significantly",
+   "topic": "General",
+   "def": "By an amount large enough to be important or noticeable.",
+   "vi": "đáng kể, rõ rệt",
+   "example": "The number of international students increased significantly over the past decade.",
+   "exampleVi": "Số lượng sinh viên quốc tế đã tăng đáng kể trong thập kỷ qua."
+  },
+  {
+   "word": "earnings",
+   "topic": "Business",
+   "def": "The money a person receives for doing work.",
+   "vi": "thu nhập, tiền công",
+   "example": "Her monthly earnings doubled after she started working full time.",
+   "exampleVi": "Thu nhập hằng tháng của cô ấy tăng gấp đôi sau khi cô bắt đầu làm việc toàn thời gian."
+  },
+  {
+   "word": "smash",
+   "topic": "General",
+   "def": "To break something into pieces by hitting it with great force.",
+   "vi": "đập vỡ, đập tan",
+   "example": "The firefighters smashed a window to rescue the trapped family.",
+   "exampleVi": "Lính cứu hỏa đã đập vỡ một cửa sổ để cứu gia đình bị mắc kẹt."
+  },
+  {
+   "word": "vitamin",
+   "topic": "Health",
+   "def": "A substance needed in small amounts for the body to grow and stay healthy.",
+   "vi": "vitamin",
+   "example": "Oranges are a good source of vitamin C.",
+   "exampleVi": "Cam là nguồn cung cấp vitamin C dồi dào."
+  },
+  {
+   "word": "microwave",
+   "topic": "Technology",
+   "def": "An electric oven that uses electromagnetic waves to heat food quickly.",
+   "vi": "lò vi sóng",
+   "example": "I heated last night's soup in the microwave for two minutes.",
+   "exampleVi": "Tôi hâm lại món súp tối qua trong lò vi sóng trong hai phút."
+  },
+  {
+   "word": "superb",
+   "topic": "General",
+   "def": "Extremely good or of very high quality.",
+   "vi": "tuyệt vời, xuất sắc, tuyệt hảo",
+   "example": "The hotel offers superb views of the mountains and the lake.",
+   "exampleVi": "Từ khách sạn có thể ngắm khung cảnh núi non và hồ nước tuyệt đẹp."
+  },
+  {
+   "word": "attendance",
+   "topic": "Education",
+   "def": "The act of being present at a class, meeting or event.",
+   "vi": "sự có mặt, sự tham dự",
+   "example": "Attendance at all laboratory sessions is compulsory for first-year students.",
+   "exampleVi": "Sinh viên năm nhất bắt buộc phải có mặt trong tất cả các buổi thực hành ở phòng thí nghiệm."
+  },
+  {
+   "word": "carnival",
+   "topic": "Culture",
+   "def": "A public festival with colourful costumes, street parades, music and dancing.",
+   "vi": "lễ hội hóa trang, lễ hội đường phố",
+   "example": "Thousands of dancers filled the streets during the annual carnival.",
+   "exampleVi": "Hàng nghìn vũ công đổ ra đường trong lễ hội hóa trang thường niên."
+  },
+  {
+   "word": "innovation",
+   "topic": "Technology",
+   "def": "The introduction of new ideas, methods or products.",
+   "vi": "sự đổi mới, sự cải tiến",
+   "example": "Investment in research encourages innovation in the renewable energy industry.",
+   "exampleVi": "Đầu tư vào nghiên cứu thúc đẩy sự đổi mới trong ngành năng lượng tái tạo."
+  },
+  {
+   "word": "criticism",
+   "topic": "Communication",
+   "def": "The expression of disapproval by pointing out faults or mistakes.",
+   "vi": "sự chỉ trích, lời phê bình",
+   "example": "The government faced widespread criticism for cutting funding for public schools.",
+   "exampleVi": "Chính phủ vấp phải làn sóng chỉ trích vì cắt giảm ngân sách cho các trường công lập."
+  },
+  {
+   "word": "petty",
+   "topic": "General",
+   "def": "Too minor or unimportant to deserve much attention.",
+   "vi": "nhỏ nhặt, vụn vặt, tầm thường",
+   "example": "They often argue over petty issues like whose turn it is to wash up.",
+   "exampleVi": "Họ thường tranh cãi về những chuyện nhỏ nhặt như đến lượt ai rửa bát."
+  },
+  {
+   "word": "battlefield",
+   "topic": "History",
+   "def": "The area of land where opposing armies fight.",
+   "vi": "chiến trường, chiến địa",
+   "example": "The museum displays weapons recovered from a nearby battlefield.",
+   "exampleVi": "Bảo tàng trưng bày những vũ khí được tìm thấy tại một chiến trường gần đó."
+  },
+  {
+   "word": "alter",
+   "topic": "General",
+   "def": "To change something, often slightly, to make it different.",
+   "vi": "thay đổi, điều chỉnh, sửa đổi",
+   "example": "We had to alter our travel plans because of the storm.",
+   "exampleVi": "Chúng tôi phải thay đổi kế hoạch đi lại vì cơn bão."
+  },
+  {
+   "word": "completion",
+   "topic": "Work",
+   "def": "The act of finishing something or the state of being finished.",
+   "vi": "sự hoàn thành, việc hoàn tất",
+   "example": "Heavy rain delayed the completion of the bridge by three months.",
+   "exampleVi": "Mưa lớn khiến việc hoàn thành cây cầu chậm ba tháng."
+  },
+  {
+   "word": "catering",
+   "topic": "Business",
+   "def": "The business of preparing and providing food and drinks for events.",
+   "vi": "dịch vụ ăn uống, dịch vụ đặt tiệc",
+   "example": "We hired a local company to handle the catering for our wedding.",
+   "exampleVi": "Chúng tôi thuê một công ty địa phương lo phần tiệc cưới."
+  },
+  {
+   "word": "clause",
+   "topic": "Education",
+   "def": "A group of words containing a subject and a verb, forming part or all of a sentence.",
+   "vi": "mệnh đề, vế câu",
+   "example": "The teacher asked us to identify the main clause in each sentence.",
+   "exampleVi": "Giáo viên yêu cầu chúng tôi xác định mệnh đề chính trong mỗi câu."
+  },
+  {
+   "word": "chop",
+   "topic": "General",
+   "def": "To cut something into pieces with quick, firm downward movements.",
+   "vi": "chặt, thái, băm",
+   "example": "Chop the onions into small pieces before adding them to the pan.",
+   "exampleVi": "Thái hành tây thành miếng nhỏ trước khi cho vào chảo."
+  },
+  {
+   "word": "width",
+   "topic": "General",
+   "def": "The distance from one side of something to the other.",
+   "vi": "chiều rộng, bề ngang",
+   "example": "Measure the width of the doorway before buying a new sofa.",
+   "exampleVi": "Hãy đo chiều rộng của cửa ra vào trước khi mua ghế sofa mới."
+  },
+  {
+   "word": "lame",
+   "topic": "Communication",
+   "def": "Unconvincing and unlikely to be believed.",
+   "vi": "thiếu thuyết phục, khó tin",
+   "example": "He gave a lame excuse for missing the important meeting.",
+   "exampleVi": "Anh ấy đưa ra một lý do thiếu thuyết phục để giải thích vì sao mình vắng mặt trong cuộc họp quan trọng."
+  },
+  {
+   "word": "arch",
+   "topic": "General",
+   "def": "A curved structure that supports the weight above an opening in a building or bridge.",
+   "vi": "vòm, kết cấu vòm",
+   "example": "A stone arch supports the bridge above the narrow river.",
+   "exampleVi": "Một vòm đá nâng đỡ cây cầu bắc qua dòng sông hẹp."
+  },
+  {
+   "word": "ethnic",
+   "topic": "Society",
+   "def": "Relating to a group of people who share a common culture, history or ancestry.",
+   "vi": "thuộc về dân tộc, thuộc về sắc tộc",
+   "example": "The city is home to people from many different ethnic groups.",
+   "exampleVi": "Thành phố là nơi sinh sống của người dân thuộc nhiều dân tộc khác nhau."
+  },
+  {
+   "word": "pose",
+   "topic": "General",
+   "def": "A particular position of the body, especially when being photographed or painted.",
+   "vi": "tư thế, dáng",
+   "example": "The photographer asked the model to hold the pose for a few seconds.",
+   "exampleVi": "Nhiếp ảnh gia yêu cầu người mẫu giữ nguyên tư thế trong vài giây."
+  },
+  {
+   "word": "interactive",
+   "topic": "Technology",
+   "def": "Allowing users to take part and receive responses to their actions.",
+   "vi": "có tính tương tác, có khả năng tương tác",
+   "example": "The interactive map lets visitors explore each neighbourhood by clicking on it.",
+   "exampleVi": "Bản đồ tương tác cho phép du khách khám phá từng khu phố bằng cách nhấp vào khu vực đó."
+  },
+  {
+   "word": "adequate",
+   "topic": "General",
+   "def": "Enough in quantity or quality for a particular purpose or need.",
+   "vi": "đủ, đầy đủ, thỏa đáng",
+   "example": "Many rural communities still lack adequate access to clean drinking water.",
+   "exampleVi": "Nhiều cộng đồng ở nông thôn vẫn chưa được tiếp cận đầy đủ với nguồn nước uống sạch."
+  },
+  {
+   "word": "triangle",
+   "topic": "Education",
+   "def": "A flat shape with three straight sides and three angles.",
+   "vi": "hình tam giác, tam giác",
+   "example": "Draw a triangle with all three sides of equal length.",
+   "exampleVi": "Hãy vẽ một hình tam giác có ba cạnh dài bằng nhau."
+  },
+  {
+   "word": "spite",
+   "topic": "Emotions",
+   "def": "A desire to hurt or upset someone because you feel angry with them.",
+   "vi": "lòng ác ý, sự hằn học",
+   "example": "She deliberately left him off the guest list out of spite.",
+   "exampleVi": "Vì muốn chọc tức anh ấy, cô đã cố tình gạch tên anh khỏi danh sách khách mời."
+  },
+  {
+   "word": "superintendent",
+   "topic": "Work",
+   "def": "A person responsible for managing an organisation, department or particular activity.",
+   "vi": "người quản lý, người giám sát",
+   "example": "The school superintendent oversees all public schools in the district.",
+   "exampleVi": "Giám đốc học khu phụ trách quản lý tất cả các trường công lập trong khu vực."
+  },
+  {
+   "word": "pirate",
+   "topic": "Society",
+   "def": "A person who attacks ships at sea to steal goods or money.",
+   "vi": "cướp biển, hải tặc",
+   "example": "Pirates attacked the cargo ship and stole valuable goods from its containers.",
+   "exampleVi": "Cướp biển tấn công tàu chở hàng và lấy đi nhiều hàng hóa có giá trị trong các container."
+  },
+  {
+   "word": "sneak",
+   "topic": "General",
+   "def": "To move quietly and secretly to avoid being noticed.",
+   "vi": "lẻn, rón rén đi",
+   "example": "He tried to sneak out of the house without waking his parents.",
+   "exampleVi": "Cậu ấy cố lẻn ra khỏi nhà mà không đánh thức bố mẹ."
+  }
+ ]
+}

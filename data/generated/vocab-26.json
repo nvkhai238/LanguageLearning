@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "apprentice",
+   "topic": "Work",
+   "def": "A person who learns a skilled job by working with an experienced worker.",
+   "vi": "người học nghề, thợ học việc",
+   "example": "The apprentice learned how to repair engines under an experienced mechanic.",
+   "exampleVi": "Người thợ học việc học cách sửa động cơ dưới sự hướng dẫn của một thợ máy giàu kinh nghiệm."
+  },
+  {
+   "word": "remotely",
+   "topic": "Work",
+   "def": "From a distance, without being physically present at a particular place.",
+   "vi": "từ xa",
+   "example": "Many employees now work remotely from home three days a week.",
+   "exampleVi": "Hiện nay, nhiều nhân viên làm việc từ xa tại nhà ba ngày mỗi tuần."
+  },
+  {
+   "word": "fatigue",
+   "topic": "Health",
+   "def": "Extreme tiredness caused by physical or mental effort.",
+   "vi": "sự mệt mỏi, tình trạng kiệt sức",
+   "example": "The long hours of driving left him suffering from severe fatigue.",
+   "exampleVi": "Việc lái xe suốt nhiều giờ khiến anh ấy vô cùng mệt mỏi."
+  },
+  {
+   "word": "geological",
+   "topic": "Science",
+   "def": "Relating to the Earth's rocks, structure, history and the processes that shape it.",
+   "vi": "thuộc về địa chất",
+   "example": "Geological evidence suggests that this desert was once covered by water.",
+   "exampleVi": "Các bằng chứng địa chất cho thấy sa mạc này từng bị nước bao phủ."
+  },
+  {
+   "word": "atmospheric",
+   "topic": "Environment",
+   "def": "Relating to the layer of gases surrounding the Earth.",
+   "vi": "thuộc khí quyển",
+   "example": "Scientists monitor atmospheric pressure to predict changes in the weather.",
+   "exampleVi": "Các nhà khoa học theo dõi áp suất khí quyển để dự báo những thay đổi của thời tiết."
+  },
+  {
+   "word": "spontaneous",
+   "topic": "General",
+   "def": "Happening naturally without being planned or arranged in advance.",
+   "vi": "tự phát, ngẫu hứng",
+   "example": "We made a spontaneous decision to spend the weekend by the sea.",
+   "exampleVi": "Chúng tôi ngẫu hứng quyết định đi nghỉ cuối tuần ở biển."
+  },
+  {
+   "word": "stretching",
+   "topic": "Health",
+   "def": "Physical exercise that lengthens muscles to improve flexibility and ease tension.",
+   "vi": "việc giãn cơ, bài tập giãn cơ",
+   "example": "She spends ten minutes on gentle stretching after each run.",
+   "exampleVi": "Cô ấy dành mười phút để giãn cơ nhẹ nhàng sau mỗi lần chạy bộ."
+  },
+  {
+   "word": "suburban",
+   "topic": "Society",
+   "def": "Located in or typical of a residential area on the edge of a city.",
+   "vi": "thuộc vùng ngoại ô, ở ngoại ô",
+   "example": "They moved from the busy city centre to a quiet suburban neighbourhood.",
+   "exampleVi": "Họ chuyển từ trung tâm thành phố nhộn nhịp đến một khu dân cư yên tĩnh ở ngoại ô."
+  },
+  {
+   "word": "irony",
+   "topic": "General",
+   "def": "A situation in which what happens is surprisingly different from what people expect.",
+   "vi": "sự trớ trêu, điều trớ trêu",
+   "example": "The irony was that the fire station itself had caught fire.",
+   "exampleVi": "Điều trớ trêu là chính trạm cứu hỏa lại bị cháy."
+  },
+  {
+   "word": "acre",
+   "topic": "General",
+   "def": "A unit of land area equal to about 4,047 square metres.",
+   "vi": "mẫu Anh",
+   "example": "The family owns five acres of farmland near the river.",
+   "exampleVi": "Gia đình này sở hữu năm mẫu Anh đất nông nghiệp gần sông."
+  },
+  {
+   "word": "injustice",
+   "topic": "Society",
+   "def": "A situation in which people are treated unfairly or denied their rights.",
+   "vi": "sự bất công, điều bất công",
+   "example": "The protesters demanded action against racial injustice in the legal system.",
+   "exampleVi": "Những người biểu tình yêu cầu có biện pháp giải quyết tình trạng bất công về chủng tộc trong hệ thống pháp luật."
+  },
+  {
+   "word": "invoice",
+   "topic": "Business",
+   "def": "A document listing goods or services provided and the amount the customer must pay.",
+   "vi": "hóa đơn",
+   "example": "The supplier sent us an invoice for the office furniture we ordered.",
+   "exampleVi": "Nhà cung cấp gửi cho chúng tôi hóa đơn cho số đồ nội thất văn phòng đã đặt mua."
+  },
+  {
+   "word": "offspring",
+   "topic": "Animals",
+   "def": "The young produced by an animal or plant.",
+   "vi": "con non, con cái",
+   "example": "Female elephants protect their offspring from predators for several years.",
+   "exampleVi": "Voi mẹ bảo vệ con non khỏi những loài săn mồi trong nhiều năm."
+  },
+  {
+   "word": "saloon",
+   "topic": "Travel",
+   "def": "A car with a separate enclosed space at the back for luggage.",
+   "vi": "xe sedan, xe ô tô ba khoang",
+   "example": "They rented a four-door saloon with enough boot space for their suitcases.",
+   "exampleVi": "Họ thuê một chiếc xe sedan bốn cửa có cốp đủ rộng để chứa hành lý."
+  },
+  {
+   "word": "speculation",
+   "topic": "Communication",
+   "def": "Ideas or guesses about something when there is not enough evidence to be certain.",
+   "vi": "sự suy đoán, lời đồn đoán",
+   "example": "Her sudden resignation led to widespread speculation about the company's future.",
+   "exampleVi": "Việc cô ấy đột ngột từ chức khiến nhiều người đồn đoán về tương lai của công ty."
+  },
+  {
+   "word": "preacher",
+   "topic": "Culture",
+   "def": "A person who gives religious talks, especially in a Christian church.",
+   "vi": "người giảng đạo, nhà truyền đạo",
+   "example": "The preacher encouraged everyone in the church to help families in need.",
+   "exampleVi": "Người giảng đạo khuyến khích mọi người trong nhà thờ giúp đỡ những gia đình gặp khó khăn."
+  },
+  {
+   "word": "stray",
+   "topic": "Travel",
+   "def": "To move away from the correct route, a group or a particular area.",
+   "vi": "đi lạc, đi chệch hướng",
+   "example": "The guide warned us not to stray from the marked trail.",
+   "exampleVi": "Hướng dẫn viên nhắc chúng tôi đừng đi chệch khỏi đường mòn đã được đánh dấu."
+  },
+  {
+   "word": "meaningless",
+   "topic": "General",
+   "def": "Having no clear sense, purpose or value.",
+   "vi": "vô nghĩa, không có giá trị",
+   "example": "These statistics are meaningless without information about how the data was collected.",
+   "exampleVi": "Những số liệu thống kê này trở nên vô nghĩa nếu không có thông tin về cách thu thập dữ liệu."
+  },
+  {
+   "word": "vegetation",
+   "topic": "Environment",
+   "def": "All the plants growing in a particular area.",
+   "vi": "thảm thực vật, cây cỏ",
+   "example": "Dense vegetation along the river provides shelter for many species of birds.",
+   "exampleVi": "Thảm thực vật rậm rạp ven sông là nơi trú ẩn của nhiều loài chim."
+  },
+  {
+   "word": "slack",
+   "topic": "Work",
+   "def": "To put less effort into work than you should.",
+   "vi": "chểnh mảng, lười biếng",
+   "example": "Some team members started to slack off as the project neared completion.",
+   "exampleVi": "Một số thành viên trong nhóm bắt đầu chểnh mảng khi dự án sắp hoàn thành."
+  },
+  {
+   "word": "purity",
+   "topic": "Science",
+   "def": "The degree to which a substance is free from other substances or harmful materials.",
+   "vi": "độ tinh khiết, sự tinh khiết",
+   "example": "The laboratory tests the purity of water from local wells.",
+   "exampleVi": "Phòng thí nghiệm kiểm tra độ tinh khiết của nước lấy từ các giếng trong vùng."
+  },
+  {
+   "word": "genome",
+   "topic": "Science",
+   "def": "The complete set of genetic information in a living organism.",
+   "vi": "bộ gen",
+   "example": "Scientists are studying the human genome to understand how certain diseases develop.",
+   "exampleVi": "Các nhà khoa học đang nghiên cứu bộ gen người để tìm hiểu cơ chế phát triển của một số bệnh."
+  },
+  {
+   "word": "robust",
+   "topic": "General",
+   "def": "Strong enough to continue working well even under difficult conditions.",
+   "vi": "bền chắc, vững chắc, có sức chống chịu tốt",
+   "example": "The equipment must be robust enough to withstand extreme temperatures.",
+   "exampleVi": "Thiết bị phải đủ bền để chịu được nhiệt độ khắc nghiệt."
+  },
+  {
+   "word": "citation",
+   "topic": "Education",
+   "def": "A reference identifying the source of information used in a piece of writing.",
+   "vi": "phần trích dẫn nguồn, nguồn trích dẫn",
+   "example": "Each citation in your essay should clearly identify the original source.",
+   "exampleVi": "Mỗi phần dẫn nguồn trong bài luận của bạn cần nêu rõ tài liệu gốc."
+  },
+  {
+   "word": "alignment",
+   "topic": "General",
+   "def": "The arrangement of things in a straight line or in the correct relative positions.",
+   "vi": "sự thẳng hàng, sự căn chỉnh",
+   "example": "The mechanic checked the alignment of the wheels after replacing the tyres.",
+   "exampleVi": "Thợ máy kiểm tra xem các bánh xe đã được căn chỉnh đúng chưa sau khi thay lốp."
+  },
+  {
+   "word": "immense",
+   "topic": "General",
+   "def": "Extremely large in size, amount or degree.",
+   "vi": "khổng lồ, to lớn, vô cùng lớn",
+   "example": "Building a railway through the mountains presented an immense engineering challenge.",
+   "exampleVi": "Việc xây dựng một tuyến đường sắt xuyên núi đặt ra thách thức kỹ thuật vô cùng lớn."
+  },
+  {
+   "word": "integral",
+   "topic": "General",
+   "def": "Essential to something and necessary for it to be complete or work properly.",
+   "vi": "không thể thiếu, thiết yếu",
+   "example": "Practical experience is an integral part of medical training.",
+   "exampleVi": "Kinh nghiệm thực tế là một phần không thể thiếu trong quá trình đào tạo ngành y."
+  },
+  {
+   "word": "flick",
+   "topic": "General",
+   "def": "To move or hit something with a short, quick movement.",
+   "vi": "búng, gạt nhẹ, hất nhẹ",
+   "example": "She flicked a small insect off her sleeve with one finger.",
+   "exampleVi": "Cô ấy dùng một ngón tay búng con côn trùng nhỏ khỏi tay áo."
+  },
+  {
+   "word": "manipulation",
+   "topic": "Psychology",
+   "def": "The act of controlling someone's behaviour unfairly or secretly for your own benefit.",
+   "vi": "sự thao túng, sự điều khiển tâm lý",
+   "example": "Making someone feel guilty to get your way is a form of manipulation.",
+   "exampleVi": "Khiến người khác cảm thấy có lỗi để họ làm theo ý mình là một hình thức thao túng."
+  },
+  {
+   "word": "canoe",
+   "topic": "Travel",
+   "def": "A long, narrow boat with pointed ends that people move using paddles.",
+   "vi": "xuồng chèo, thuyền độc mộc",
+   "example": "We hired a canoe and paddled across the lake before sunset.",
+   "exampleVi": "Chúng tôi thuê một chiếc xuồng và chèo qua hồ trước khi mặt trời lặn."
+  },
+  {
+   "word": "mythology",
+   "topic": "Culture",
+   "def": "A collection of traditional stories about the gods, heroes and origins of a particular culture.",
+   "vi": "thần thoại, hệ thống thần thoại",
+   "example": "In Greek mythology, Poseidon was the god of the sea.",
+   "exampleVi": "Trong thần thoại Hy Lạp, Poseidon là vị thần biển cả."
+  },
+  {
+   "word": "sentimental",
+   "topic": "Emotions",
+   "def": "Strongly influenced by tender feelings or emotional memories.",
+   "vi": "đa cảm, nặng tình cảm, dễ xúc động",
+   "example": "My father gets sentimental whenever he looks at our old family photographs.",
+   "exampleVi": "Bố tôi thường xúc động mỗi khi xem lại những bức ảnh gia đình ngày trước."
+  },
+  {
+   "word": "appliance",
+   "topic": "Technology",
+   "def": "A machine, usually powered by electricity, that performs a particular household task.",
+   "vi": "thiết bị gia dụng, đồ điện gia dụng",
+   "example": "A washing machine is an essential household appliance for many families.",
+   "exampleVi": "Máy giặt là thiết bị gia dụng thiết yếu đối với nhiều gia đình."
+  },
+  {
+   "word": "aqua",
+   "topic": "General",
+   "def": "Having a light blue colour with a slightly green shade.",
+   "vi": "màu xanh ngọc nhạt, màu xanh nước biển pha lục",
+   "example": "The bathroom has pale aqua walls and white floor tiles.",
+   "exampleVi": "Phòng tắm có tường màu xanh ngọc nhạt và sàn lát gạch trắng."
+  },
+  {
+   "word": "screenplay",
+   "topic": "Culture",
+   "def": "A written script containing the dialogue and action for a film.",
+   "vi": "kịch bản phim, kịch bản điện ảnh",
+   "example": "She adapted her bestselling novel into a screenplay for an independent film.",
+   "exampleVi": "Cô ấy chuyển thể cuốn tiểu thuyết bán chạy của mình thành kịch bản cho một bộ phim độc lập."
+  },
+  {
+   "word": "simplicity",
+   "topic": "General",
+   "def": "The quality of having few parts or being easy to understand or use.",
+   "vi": "sự đơn giản, tính đơn giản",
+   "example": "Users appreciate the simplicity of the app's design and navigation.",
+   "exampleVi": "Người dùng đánh giá cao sự đơn giản trong thiết kế và cách điều hướng của ứng dụng."
+  },
+  {
+   "word": "complimentary",
+   "topic": "Business",
+   "def": "Provided free of charge, usually as an extra benefit or gesture of goodwill.",
+   "vi": "miễn phí, được tặng kèm",
+   "example": "The hotel offers a complimentary breakfast to all overnight guests.",
+   "exampleVi": "Khách sạn phục vụ bữa sáng miễn phí cho tất cả khách lưu trú qua đêm."
+  },
+  {
+   "word": "ventilation",
+   "topic": "Health",
+   "def": "The process of bringing fresh air into a space and removing stale air.",
+   "vi": "sự thông gió, sự lưu thông không khí",
+   "example": "Opening windows on opposite sides of the room improves ventilation.",
+   "exampleVi": "Mở cửa sổ ở hai phía đối diện của căn phòng giúp không khí lưu thông tốt hơn."
+  },
+  {
+   "word": "plaque",
+   "topic": "History",
+   "def": "A flat plate with writing on it that commemorates a person or event.",
+   "vi": "tấm biển tưởng niệm, bia kỷ niệm",
+   "example": "A bronze plaque marks the building where the famous poet was born.",
+   "exampleVi": "Một tấm biển bằng đồng đánh dấu ngôi nhà nơi nhà thơ nổi tiếng chào đời."
+  },
+  {
+   "word": "orchard",
+   "topic": "Environment",
+   "def": "An area of land where fruit or nut trees are grown.",
+   "vi": "vườn cây ăn quả, vườn cây ăn trái",
+   "example": "We spent the afternoon picking ripe apples in my grandfather's orchard.",
+   "exampleVi": "Chúng tôi dành cả buổi chiều hái táo chín trong vườn cây ăn quả của ông tôi."
+  },
+  {
+   "word": "endorsement",
+   "topic": "Business",
+   "def": "A public statement of support or approval, often from a famous or influential person.",
+   "vi": "sự ủng hộ công khai, sự tán thành",
+   "example": "The brand gained popularity after receiving an endorsement from a famous athlete.",
+   "exampleVi": "Thương hiệu này được biết đến rộng rãi hơn sau khi được một vận động viên nổi tiếng công khai ủng hộ."
+  },
+  {
+   "word": "obscure",
+   "topic": "General",
+   "def": "To make something difficult to see or understand clearly.",
+   "vi": "che khuất, làm lu mờ, làm khó hiểu",
+   "example": "Thick clouds obscured the mountain peaks for most of the morning.",
+   "exampleVi": "Mây dày che khuất các đỉnh núi suốt phần lớn buổi sáng."
+  },
+  {
+   "word": "traumatic",
+   "topic": "Psychology",
+   "def": "Causing severe emotional distress that may have lasting effects.",
+   "vi": "gây sang chấn tâm lý, gây tổn thương tinh thần",
+   "example": "Losing their home in the flood was a traumatic experience for the children.",
+   "exampleVi": "Việc mất nhà trong trận lũ là một trải nghiệm gây sang chấn tâm lý cho bọn trẻ."
+  },
+  {
+   "word": "continuity",
+   "topic": "General",
+   "def": "The state of continuing over time without interruption or major change.",
+   "vi": "tính liên tục, sự tiếp nối",
+   "example": "Keeping the same teacher throughout the year provides continuity for young children.",
+   "exampleVi": "Việc duy trì cùng một giáo viên suốt năm học giúp trẻ nhỏ học tập một cách liên tục và ổn định."
+  },
+  {
+   "word": "peasant",
+   "topic": "History",
+   "def": "A poor farmer or farm worker of low social status, especially in the past.",
+   "vi": "nông dân nghèo, tá điền",
+   "example": "Medieval peasants often paid rent to landowners with part of their harvest.",
+   "exampleVi": "Nông dân thời trung cổ thường dùng một phần hoa lợi để trả tiền thuê đất cho địa chủ."
+  },
+  {
+   "word": "salvage",
+   "topic": "General",
+   "def": "To save something useful or valuable from damage, destruction or loss.",
+   "vi": "cứu vớt, cứu lấy, vớt vát",
+   "example": "The family managed to salvage some photographs from their flooded home.",
+   "exampleVi": "Gia đình ấy đã cứu được một số bức ảnh trong căn nhà bị ngập nước."
+  },
+  {
+   "word": "domination",
+   "topic": "Society",
+   "def": "A situation in which someone has great power or control over others.",
+   "vi": "sự thống trị, sự chi phối",
+   "example": "The country gained independence after decades of foreign domination.",
+   "exampleVi": "Đất nước này giành được độc lập sau nhiều thập kỷ chịu sự thống trị của nước ngoài."
+  },
+  {
+   "word": "sentiment",
+   "topic": "Society",
+   "def": "A feeling or opinion about something, especially one shared by many people.",
+   "vi": "tâm lý, quan điểm, tình cảm",
+   "example": "Public sentiment turned against the proposal after its full cost became clear.",
+   "exampleVi": "Dư luận chuyển sang phản đối đề xuất này sau khi toàn bộ chi phí được công bố rõ ràng."
+  },
+  {
+   "word": "likelihood",
+   "topic": "General",
+   "def": "The chance that something will happen or be true.",
+   "vi": "khả năng xảy ra, xác suất",
+   "example": "Regular practice increases the likelihood of achieving a high exam score.",
+   "exampleVi": "Việc luyện tập thường xuyên làm tăng khả năng đạt điểm cao trong kỳ thi."
+  },
+  {
+   "word": "maternal",
+   "topic": "Health",
+   "def": "Relating to a mother or to the experience of being a mother.",
+   "vi": "thuộc về người mẹ, của mẹ",
+   "example": "The programme aims to improve maternal health during pregnancy and after childbirth.",
+   "exampleVi": "Chương trình nhằm cải thiện sức khỏe của người mẹ trong thai kỳ và sau khi sinh."
+  },
+  {
+   "word": "cavity",
+   "topic": "Health",
+   "def": "A hole in a tooth caused by decay.",
+   "vi": "lỗ sâu răng",
+   "example": "The dentist found a small cavity in one of my back teeth.",
+   "exampleVi": "Nha sĩ phát hiện một lỗ sâu nhỏ ở một chiếc răng hàm của tôi."
+  },
+  {
+   "word": "credible",
+   "topic": "Communication",
+   "def": "Convincing enough to be believed or trusted.",
+   "vi": "đáng tin cậy, có sức thuyết phục",
+   "example": "The journalist checked several credible sources before publishing the story.",
+   "exampleVi": "Nhà báo đã kiểm tra nhiều nguồn tin đáng tin cậy trước khi đăng bài."
+  },
+  {
+   "word": "tract",
+   "topic": "Environment",
+   "def": "A large area of land, often with particular features or a specific use.",
+   "vi": "vùng đất, khu đất rộng",
+   "example": "Large tracts of forest have been cleared to make way for farmland.",
+   "exampleVi": "Nhiều vùng rừng rộng lớn đã bị phát quang để lấy đất canh tác."
+  },
+  {
+   "word": "voluntarily",
+   "topic": "General",
+   "def": "By your own choice, without being forced or required to do something.",
+   "vi": "một cách tự nguyện, tự nguyện",
+   "example": "Several residents voluntarily gave up their weekends to clean the local park.",
+   "exampleVi": "Một số cư dân tự nguyện dành những ngày cuối tuần để dọn dẹp công viên trong khu vực."
+  },
+  {
+   "word": "quarry",
+   "topic": "Environment",
+   "def": "A large open pit where stone is dug out of the ground.",
+   "vi": "mỏ đá",
+   "example": "The limestone used to build the bridge came from a nearby quarry.",
+   "exampleVi": "Đá vôi dùng để xây cầu được lấy từ một mỏ đá gần đó."
+  },
+  {
+   "word": "adrenaline",
+   "topic": "Health",
+   "def": "A hormone that prepares the body to react quickly to danger or excitement.",
+   "vi": "hoóc môn adrenaline, adrenaline",
+   "example": "I felt a rush of adrenaline as the roller coaster began to drop.",
+   "exampleVi": "Tôi cảm thấy adrenaline trào dâng khi tàu lượn bắt đầu lao xuống."
+  },
+  {
+   "word": "intuition",
+   "topic": "Psychology",
+   "def": "The ability to understand or know something immediately without consciously reasoning about it.",
+   "vi": "trực giác",
+   "example": "Her intuition told her that something was wrong despite his reassuring words.",
+   "exampleVi": "Trực giác mách bảo cô rằng có điều gì đó không ổn dù anh ấy đã lên tiếng trấn an."
+  },
+  {
+   "word": "exploitation",
+   "topic": "Society",
+   "def": "The unfair treatment of people to gain an advantage or profit from their work.",
+   "vi": "sự bóc lột, sự lợi dụng",
+   "example": "Stronger labour laws could protect migrant workers from exploitation by employers.",
+   "exampleVi": "Luật lao động chặt chẽ hơn có thể bảo vệ người lao động nhập cư khỏi bị chủ sử dụng lao động bóc lột."
+  },
+  {
+   "word": "isolate",
+   "topic": "Society",
+   "def": "To separate someone or something from other people or things.",
+   "vi": "cô lập, tách biệt",
+   "example": "Heavy snowfall can isolate remote villages from the rest of the region.",
+   "exampleVi": "Tuyết rơi dày có thể khiến các ngôi làng hẻo lánh bị cô lập với phần còn lại của khu vực."
+  },
+  {
+   "word": "wrench",
+   "topic": "General",
+   "def": "To pull or twist something suddenly and with great force.",
+   "vi": "giật mạnh, vặn mạnh",
+   "example": "He managed to wrench the rusty gate open with both hands.",
+   "exampleVi": "Anh ấy dùng cả hai tay giật mạnh và mở được cánh cổng gỉ sét."
+  },
+  {
+   "word": "elevation",
+   "topic": "Travel",
+   "def": "The height of a place above sea level.",
+   "vi": "độ cao so với mực nước biển, cao độ",
+   "example": "The mountain village lies at an elevation of 2,000 metres.",
+   "exampleVi": "Ngôi làng miền núi nằm ở độ cao 2.000 mét so với mực nước biển."
+  },
+  {
+   "word": "waterfront",
+   "topic": "Travel",
+   "def": "The area of land along the edge of a river, lake or sea.",
+   "vi": "khu vực ven sông, khu vực ven hồ, khu vực ven biển",
+   "example": "We walked along the waterfront and watched fishing boats return to the harbour.",
+   "exampleVi": "Chúng tôi đi dạo dọc bờ biển và ngắm những chiếc thuyền đánh cá trở về cảng."
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+  "title": "The Linguist in the Room",
+  "topic": "Society",
+  "level": "C2",
+  "paragraphs": [
+    "Ask why two people who share a language do not speak it alike, and the answer soon leads beyond grammar. Sociolinguistics, the descriptive and scientific study of how language is shaped by society and used within it, looks for that answer in the groups to which speakers belong and the norms, expectations and contexts that surround them. Geography is part of the explanation: a mountain range, a desert or a river can divide one variety from another. So, however, can less visible barriers, among them ethnicity, religion, status, gender, age and level of education. The traffic, moreover, runs in both directions. Differences in the way people talk, and in what they believe about talk, do not merely reflect social classes; they help to produce them. Variation also plays a role in the way languages change. In pursuing these matters, the discipline has had to confront an awkward fact: people may alter their speech precisely because someone is listening.",
+    "The origins of the field are more scattered than its best-known names might suggest. The study of the social motives behind language change rests on the wave model of the late nineteenth century, and forerunners in Denmark and Switzerland were examining the social side of language around the turn of the twentieth. In the 1930s linguists in India and Japan took up the subject in its modern sense. None of this work attracted much attention in the West until considerably later, and it is telling that the first attested use of the word 'sociolinguistics' should occur in the title of an article about India, published by Thomas Callan Hodson in 1939. American dialectologists such as Hans Kurath and Raven I. McDavid Jr. had, it is true, initiated large-scale surveys of dialect regions early in the century. It was left to figures such as Charles A. Ferguson and William Labov in the United States and Basil Bernstein in Britain, however, to pioneer sociolinguistics proper in the West.",
+    "There is no single way of doing sociolinguistics. Dialectologists question speakers and turn the results into maps. Ethnographers, among them Dell Hymes and those whom Hymes taught, have often lived alongside the people under study; Hymes also developed the SPEAKING method, which analyses a speech event in its cultural context through such elements as setting, participants and norms. Conversation analysts record natural encounters and then scrutinise the tapes in detail. Matched-guise tests turn to the audience instead, inviting listeners to share their evaluations of the linguistic features they hear. The variationist school, of which Labov is often regarded as the founder, favours quantitative analysis, an emphasis credited with making sociolinguistics a scientific discipline. The subfields differ in their goals as well as their methods. What their practitioners tend to have in common is an awareness that the act of interviewing might itself affect the answers they are given.",
+    "Nowhere is that awareness more necessary than in the sociolinguistic interview, the foundational means of collecting data in the field. It takes the form of a long, loosely structured conversation, yet its principal aim is quite specific: to elicit the vernacular, the style in which people chat casually every day. Hence the so-called observer's paradox, whereby the researcher seeks the very kind of speech that would be used if no researcher were present. Various stratagems are employed to loosen its grip. Subjects may be invited to recount memorable episodes, such as a fight or a brush with death, in the belief that emotional involvement will distract them from the formality of the occasion. Alternatively, several subjects may be interviewed together, so that they can converse more casually with one another than they would with the interviewer alone. The guarded manner that people adopt when they are conscious of the setting is not discarded as worthless, however. Set beside their more relaxed speech, it enables researchers to study the effects of shifting from one style to another.",
+    "If the way we speak depends so heavily on circumstances, sharing a language with others must involve more than sharing its words. Sociolinguists use the term 'speech community' for a distinct set of people whose use of language is both peculiar to them and mutually accepted. The label may be applied to the members of a profession, to high school students or hip hop fans, or even to a close-knit family, and those concerned will often develop slang or jargon that serves their own priorities, as the lingo of sports teams illustrates. Membership rests on communicative competence, the ability to use language in a manner appropriate to the situation. Such competence need not be limited to a single language, and it is not acquired in isolation: the influence of the family is great, but it is reinforced by schools, teams and religion. Speech communities may in turn exist within a larger 'community of practice', a concept that allows researchers to examine how competence, socialisation and identity are related.",
+    "The implications extend well beyond the interview room. On the scale of nations, the theory of pluricentric languages, whose basic concepts were introduced by William Stewart and Heinz Kloss in the 1960s, describes how the standard varieties of a language such as English or German differ from one country to another. On the scale of a single document, translators face a related problem. According to one framework based on sociolinguistics, a version that is linguistically appropriate may still fall short of the communicative effect of the original unless it also incorporates the social practices and cultural norms of the target language. Because such norms lie beyond the level of vocabulary and syntax, the framework requires translations to be tested on a sample population by such methods as cognitive interviewing. Linguistic correctness is only part of the story; to discover the rest, one must consult the speakers themselves, while remembering that the very act of asking may colour the reply."
+  ],
+  "questions": [
+    {
+      "type": "heading",
+      "prompt": "Paragraph A",
+      "options": [
+        "Coaxing natural speech from people who feel observed",
+        "Mapping the dialect regions of the United States",
+        "Early research that was slow to gain recognition",
+        "From national standards to the translated page",
+        "Divisions that speech both mirrors and creates",
+        "The role of sports teams in language change",
+        "Shared habits and the conditions of belonging"
+      ],
+      "answer": ["Divisions that speech both mirrors and creates"],
+      "evidence": "Differences in the way people talk, and in what they believe about talk, do not merely reflect social classes; they help to produce them.",
+      "explanation": "Đoạn A giải thích những ranh giới địa lý và xã hội tạo nên khác biệt trong lời nói, đồng thời chỉ ra chính lời nói cũng góp phần tạo ra các tầng lớp xã hội."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph B",
+      "options": [
+        "Coaxing natural speech from people who feel observed",
+        "Mapping the dialect regions of the United States",
+        "Early research that was slow to gain recognition",
+        "From national standards to the translated page",
+        "Divisions that speech both mirrors and creates",
+        "The role of sports teams in language change",
+        "Shared habits and the conditions of belonging"
+      ],
+      "answer": ["Early research that was slow to gain recognition"],
+      "evidence": "None of this work attracted much attention in the West until considerably later",
+      "explanation": "Đoạn B kể về những nghiên cứu ban đầu ở Đan Mạch, Thụy Sĩ, Ấn Độ và Nhật Bản vốn bị phương Tây bỏ qua khá lâu. Các cuộc khảo sát phương ngữ ở Mỹ chỉ là một chi tiết trong đoạn."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph D",
+      "options": [
+        "Coaxing natural speech from people who feel observed",
+        "Mapping the dialect regions of the United States",
+        "Early research that was slow to gain recognition",
+        "From national standards to the translated page",
+        "Divisions that speech both mirrors and creates",
+        "The role of sports teams in language change",
+        "Shared habits and the conditions of belonging"
+      ],
+      "answer": ["Coaxing natural speech from people who feel observed"],
+      "evidence": "Hence the so-called observer's paradox, whereby the researcher seeks the very kind of speech that would be used if no researcher were present.",
+      "explanation": "Đoạn D nói về nghịch lý người quan sát và những cách giúp người được phỏng vấn nói năng tự nhiên dù biết mình đang bị theo dõi."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph E",
+      "options": [
+        "Coaxing natural speech from people who feel observed",
+        "Mapping the dialect regions of the United States",
+        "Early research that was slow to gain recognition",
+        "From national standards to the translated page",
+        "Divisions that speech both mirrors and creates",
+        "The role of sports teams in language change",
+        "Shared habits and the conditions of belonging"
+      ],
+      "answer": ["Shared habits and the conditions of belonging"],
+      "evidence": "Membership rests on communicative competence, the ability to use language in a manner appropriate to the situation.",
+      "explanation": "Đoạn E định nghĩa cộng đồng ngôn ngữ qua thói quen nói năng chung và nêu điều kiện để trở thành thành viên. Đội thể thao chỉ là ví dụ về tiếng lóng, không liên quan đến sự biến đổi của ngôn ngữ."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph F",
+      "options": [
+        "Coaxing natural speech from people who feel observed",
+        "Mapping the dialect regions of the United States",
+        "Early research that was slow to gain recognition",
+        "From national standards to the translated page",
+        "Divisions that speech both mirrors and creates",
+        "The role of sports teams in language change",
+        "Shared habits and the conditions of belonging"
+      ],
+      "answer": ["From national standards to the translated page"],
+      "evidence": "On the scale of a single document, translators face a related problem.",
+      "explanation": "Đoạn F áp dụng ngôn ngữ học xã hội ở hai cấp độ: các biến thể chuẩn của một ngôn ngữ giữa các quốc gia và việc dịch một văn bản cụ thể."
+    },
+    {
+      "type": "tfng",
+      "prompt": "Western scholars were quick to take an interest in the work done by Indian and Japanese linguists in the 1930s.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["FALSE"],
+      "evidence": "None of this work attracted much attention in the West until considerably later",
+      "explanation": "Bài đọc nói các nghiên cứu này mãi về sau mới được phương Tây chú ý, trái ngược với ý \"quick to take an interest\"."
+    },
+    {
+      "type": "tfng",
+      "prompt": "Matched-guise tests are concerned with how people judge what they hear.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["TRUE"],
+      "evidence": "Matched-guise tests turn to the audience instead, inviting listeners to share their evaluations of the linguistic features they hear.",
+      "explanation": "Trong loại bài kiểm tra này, người nghe đưa ra đánh giá về các đặc điểm ngôn ngữ mà họ nghe được, đúng với nội dung câu hỏi."
+    },
+    {
+      "type": "tfng",
+      "prompt": "Interviewing subjects in groups yields more natural speech than asking them to describe dramatic experiences.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["NOT GIVEN"],
+      "evidence": "",
+      "explanation": "Bài đọc nêu cả hai cách để giảm bớt sự gượng gạo nhưng không so sánh cách nào hiệu quả hơn."
+    },
+    {
+      "type": "tfng",
+      "prompt": "A speaker can have communicative competence in only one language.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["FALSE"],
+      "evidence": "Such competence need not be limited to a single language",
+      "explanation": "Năng lực giao tiếp không nhất thiết bó hẹp trong một ngôn ngữ, nên một người có thể có năng lực này ở nhiều ngôn ngữ."
+    },
+    {
+      "type": "gap",
+      "prompt": "Stories about dramatic events are useful because the speaker's ____ is thought to draw attention away from the formal setting.",
+      "options": [],
+      "answer": ["emotional involvement"],
+      "evidence": "in the belief that emotional involvement will distract them from the formality of the occasion",
+      "explanation": "Khi kể lại chuyện đáng nhớ, người nói bị cuốn theo cảm xúc nên bớt để ý đến tính trang trọng của buổi phỏng vấn."
+    },
+    {
+      "type": "gap",
+      "prompt": "One way of finding out how a translated text is received is to use ____ with a group of people.",
+      "options": [],
+      "answer": ["cognitive interviewing"],
+      "evidence": "the framework requires translations to be tested on a sample population by such methods as cognitive interviewing",
+      "explanation": "Khung lý thuyết này yêu cầu thử bản dịch trên một nhóm người mẫu, chẳng hạn bằng phương pháp phỏng vấn nhận thức (cognitive interviewing)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What does the writer say about the careful speech that some interview subjects produce?",
+      "options": [
+        "It is the style that the interviews are chiefly designed to obtain.",
+        "It is left out of the analysis because it is regarded as artificial.",
+        "It is most noticeable when several subjects are talking together.",
+        "It is of value when compared with the way they talk informally."
+      ],
+      "answer": ["It is of value when compared with the way they talk informally."],
+      "evidence": "Set beside their more relaxed speech, it enables researchers to study the effects of shifting from one style to another.",
+      "explanation": "Lời nói dè dặt vẫn có ích vì khi đặt cạnh lời nói thoải mái, nó giúp nghiên cứu sự chuyển đổi phong cách. Phương án nói nó bị loại bỏ trái với cụm \"not discarded as worthless\"."
+    },
+    {
+      "type": "mcq",
+      "prompt": "According to the framework in the final paragraph, why might an apparently sound translation fail?",
+      "options": [
+        "It may neglect the customs associated with the target language.",
+        "It may depart too freely from the vocabulary of the original.",
+        "It may give too much weight to the views of sample readers.",
+        "It may combine several national standards of one language."
+      ],
+      "answer": ["It may neglect the customs associated with the target language."],
+      "evidence": "a version that is linguistically appropriate may still fall short of the communicative effect of the original unless it also incorporates the social practices and cultural norms of the target language",
+      "explanation": "Bản dịch đúng về ngôn ngữ vẫn có thể không đạt hiệu quả nếu bỏ qua tập quán và chuẩn mực văn hóa của ngôn ngữ đích. Việc hỏi ý kiến nhóm người mẫu là cách kiểm tra được khuyến nghị, không phải nguyên nhân thất bại."
+    }
+  ]
+}

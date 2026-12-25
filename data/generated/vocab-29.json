@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "faction",
+   "topic": "Society",
+   "def": "A small group inside a larger organization, especially in politics, whose opinions differ from the rest.",
+   "vi": "phe phái, bè phái",
+   "example": "One faction of the party openly refused to support the new leader.",
+   "exampleVi": "Một phe trong đảng đã công khai từ chối ủng hộ vị lãnh đạo mới."
+  },
+  {
+   "word": "roundup",
+   "topic": "Communication",
+   "def": "A short summary of the main news, events or results.",
+   "vi": "bản tin tổng hợp, bản điểm tin",
+   "example": "Every Friday, the website publishes a roundup of the week's most important technology news.",
+   "exampleVi": "Thứ Sáu hằng tuần, trang web đăng bản tổng hợp những tin công nghệ quan trọng nhất trong tuần."
+  },
+  {
+   "word": "sarcasm",
+   "topic": "Communication",
+   "def": "Saying the opposite of what you mean in order to mock or criticize someone.",
+   "vi": "sự mỉa mai, lời châm biếm",
+   "example": "\"Great job,\" she said with heavy sarcasm when he dropped the plates.",
+   "exampleVi": "\"Giỏi quá nhỉ\", cô ấy nói đầy mỉa mai khi anh làm rơi chồng đĩa."
+  },
+  {
+   "word": "spartan",
+   "topic": "General",
+   "def": "Very simple and plain, without any comfort or luxury.",
+   "vi": "đơn sơ, khắc khổ, thiếu tiện nghi",
+   "example": "His spartan room contained only a narrow bed, a desk and a wooden chair.",
+   "exampleVi": "Căn phòng đơn sơ của anh chỉ có một chiếc giường hẹp, một cái bàn và một chiếc ghế gỗ."
+  },
+  {
+   "word": "silhouette",
+   "topic": "General",
+   "def": "The dark outline of a person or thing seen against a lighter background.",
+   "vi": "bóng, hình bóng",
+   "example": "We could see the silhouette of a fisherman against the orange evening sky.",
+   "exampleVi": "Chúng tôi nhìn thấy bóng một người đánh cá in trên nền trời chiều màu cam."
+  },
+  {
+   "word": "stoke",
+   "topic": "Emotions",
+   "def": "To make a feeling, such as fear or anger, stronger in many people.",
+   "vi": "khơi dậy, kích động, thổi bùng",
+   "example": "Critics say the politician's speeches stoke fear and anger towards immigrants.",
+   "exampleVi": "Giới chỉ trích cho rằng các bài phát biểu của chính trị gia này kích động nỗi sợ và sự phẫn nộ đối với người nhập cư."
+  },
+  {
+   "word": "panorama",
+   "topic": "Travel",
+   "def": "A wide, unbroken view of a large area.",
+   "vi": "toàn cảnh, bức tranh toàn cảnh",
+   "example": "From the top of the tower, visitors enjoy a stunning panorama of the whole city.",
+   "exampleVi": "Từ đỉnh tháp, du khách được ngắm toàn cảnh tuyệt đẹp của cả thành phố."
+  },
+  {
+   "word": "recharge",
+   "topic": "Technology",
+   "def": "To fill a battery with electricity again after its power has been used.",
+   "vi": "sạc lại, nạp lại điện",
+   "example": "It takes about an hour to recharge the battery of this electric scooter.",
+   "exampleVi": "Mất khoảng một tiếng để sạc lại pin cho chiếc xe máy điện này."
+  },
+  {
+   "word": "psyche",
+   "topic": "Psychology",
+   "def": "The human mind, including a person's deepest thoughts, feelings and attitudes.",
+   "vi": "tâm lý, tâm trí, tâm hồn",
+   "example": "The war left deep scars on the national psyche that lasted for decades.",
+   "exampleVi": "Cuộc chiến để lại những vết sẹo sâu trong tâm lý dân tộc suốt nhiều thập kỷ."
+  },
+  {
+   "word": "otter",
+   "topic": "Animals",
+   "def": "A furry animal with a long body that swims well and eats fish.",
+   "vi": "rái cá",
+   "example": "We watched an otter dive into the river and come up with a fish.",
+   "exampleVi": "Chúng tôi nhìn một con rái cá lặn xuống sông rồi ngoi lên với một con cá."
+  },
+  {
+   "word": "flask",
+   "topic": "Science",
+   "def": "A glass container with a narrow neck and wide base, used in laboratories.",
+   "vi": "bình thí nghiệm, bình cổ hẹp",
+   "example": "The student poured the liquid into a glass flask and heated it gently.",
+   "exampleVi": "Cậu sinh viên rót chất lỏng vào bình thủy tinh cổ hẹp rồi đun nhẹ."
+  },
+  {
+   "word": "vitality",
+   "topic": "Health",
+   "def": "Great energy, strength and liveliness.",
+   "vi": "sức sống, sinh lực",
+   "example": "Despite being eighty, my grandmother is still full of vitality and dances every morning.",
+   "exampleVi": "Dù đã tám mươi, bà tôi vẫn tràn đầy sức sống và sáng nào cũng khiêu vũ."
+  },
+  {
+   "word": "appalling",
+   "topic": "Emotions",
+   "def": "Extremely bad and shocking.",
+   "vi": "kinh khủng, tồi tệ, gây phẫn nộ",
+   "example": "The prisoners were kept in appalling conditions, without clean water or enough food.",
+   "exampleVi": "Các tù nhân bị giam trong điều kiện tồi tệ, không có nước sạch và không đủ thức ăn."
+  },
+  {
+   "word": "insightful",
+   "topic": "Communication",
+   "def": "Showing a clear and deep understanding of a person, situation or subject.",
+   "vi": "sâu sắc, thấu đáo",
+   "example": "Her insightful comments helped us understand why the previous campaign had failed.",
+   "exampleVi": "Những nhận xét sâu sắc của cô ấy giúp chúng tôi hiểu vì sao chiến dịch trước thất bại."
+  },
+  {
+   "word": "provocative",
+   "topic": "Communication",
+   "def": "Intended to make people angry, upset or eager to argue.",
+   "vi": "khiêu khích, gây tranh cãi",
+   "example": "The journalist asked a provocative question, and the minister angrily left the room.",
+   "exampleVi": "Nhà báo đặt một câu hỏi khiêu khích, khiến vị bộ trưởng tức giận bỏ ra khỏi phòng."
+  },
+  {
+   "word": "deprivation",
+   "topic": "Society",
+   "def": "The state of not having things that are necessary for a normal, comfortable life.",
+   "vi": "sự thiếu thốn, sự thiếu hụt",
+   "example": "Long-term sleep deprivation can seriously damage your memory and your immune system.",
+   "exampleVi": "Tình trạng thiếu ngủ kéo dài có thể gây hại nghiêm trọng cho trí nhớ và hệ miễn dịch."
+  },
+  {
+   "word": "billiards",
+   "topic": "Culture",
+   "def": "A game in which players use long sticks to hit balls on a cloth-covered table.",
+   "vi": "bi-a, môn bi-a",
+   "example": "After work, the two friends often play billiards at a club near the office.",
+   "exampleVi": "Sau giờ làm, hai người bạn thường chơi bi-a ở một câu lạc bộ gần cơ quan."
+  },
+  {
+   "word": "fanatic",
+   "topic": "Society",
+   "def": "A person whose enthusiasm for an activity or belief is extreme.",
+   "vi": "người cuồng nhiệt, kẻ cuồng tín",
+   "example": "My brother is a football fanatic who never misses a single match on television.",
+   "exampleVi": "Anh trai tôi là người cuồng bóng đá, không bao giờ bỏ lỡ một trận nào trên tivi."
+  },
+  {
+   "word": "forfeit",
+   "topic": "Society",
+   "def": "To lose a right, advantage or possession because you broke a rule or agreement.",
+   "vi": "bị mất, bị tước (quyền lợi)",
+   "example": "If you cancel the booking today, you will forfeit your entire deposit.",
+   "exampleVi": "Nếu hủy đặt chỗ hôm nay, bạn sẽ mất toàn bộ tiền đặt cọc."
+  },
+  {
+   "word": "grapefruit",
+   "topic": "General",
+   "def": "A large, round yellow citrus with juicy flesh and a slightly bitter, sour taste.",
+   "vi": "bưởi chùm, bưởi đắng",
+   "example": "She eats half a grapefruit for breakfast, although she finds it rather sour.",
+   "exampleVi": "Cô ấy ăn nửa quả bưởi chùm vào bữa sáng, dù thấy nó khá chua."
+  },
+  {
+   "word": "conserve",
+   "topic": "Environment",
+   "def": "To protect something or use it carefully so that it is not wasted or destroyed.",
+   "vi": "bảo tồn, tiết kiệm, giữ gìn",
+   "example": "Farmers are installing new irrigation systems to conserve water during the dry season.",
+   "exampleVi": "Nông dân đang lắp đặt hệ thống tưới mới để tiết kiệm nước trong mùa khô."
+  },
+  {
+   "word": "subordinate",
+   "topic": "Work",
+   "def": "A person who has a lower position than someone else in an organization.",
+   "vi": "cấp dưới, thuộc cấp",
+   "example": "A good manager listens to every subordinate before making an important decision.",
+   "exampleVi": "Một người quản lý giỏi lắng nghe từng cấp dưới trước khi đưa ra quyết định quan trọng."
+  },
+  {
+   "word": "ordinarily",
+   "topic": "General",
+   "def": "In most cases; usually.",
+   "vi": "thông thường, thường thì",
+   "example": "Ordinarily, the library closes at six, but it stays open later during exams.",
+   "exampleVi": "Thông thường thư viện đóng cửa lúc sáu giờ, nhưng vào mùa thi thì mở muộn hơn."
+  },
+  {
+   "word": "lapse",
+   "topic": "General",
+   "def": "A small mistake or a short failure to concentrate, remember or behave well.",
+   "vi": "sự sơ suất, sự lơ đãng, sai sót nhỏ",
+   "example": "A brief lapse in concentration caused the driver to miss the red light.",
+   "exampleVi": "Một thoáng lơ đãng đã khiến người lái xe không để ý đèn đỏ."
+  },
+  {
+   "word": "profoundly",
+   "topic": "General",
+   "def": "In a very deep or strong way.",
+   "vi": "sâu sắc, hết sức",
+   "example": "The teacher's kindness profoundly influenced the way I treat other people.",
+   "exampleVi": "Lòng tốt của cô giáo đã ảnh hưởng sâu sắc đến cách tôi đối xử với mọi người."
+  },
+  {
+   "word": "professionalism",
+   "topic": "Work",
+   "def": "The high standard of skill and behaviour expected from someone trained for a job.",
+   "vi": "tính chuyên nghiệp, tác phong chuyên nghiệp",
+   "example": "The nurses were praised for their professionalism during the long and stressful emergency.",
+   "exampleVi": "Các y tá được khen ngợi vì tác phong chuyên nghiệp trong suốt ca cấp cứu dài và căng thẳng."
+  },
+  {
+   "word": "commend",
+   "topic": "Communication",
+   "def": "To praise someone formally or publicly for something they have done.",
+   "vi": "khen ngợi, biểu dương",
+   "example": "The mayor commended the firefighters for rescuing three children from the burning building.",
+   "exampleVi": "Thị trưởng biểu dương các lính cứu hỏa vì đã cứu ba em nhỏ khỏi tòa nhà đang cháy."
+  },
+  {
+   "word": "munch",
+   "topic": "General",
+   "def": "To eat something steadily and often noisily, especially something crisp.",
+   "vi": "nhai rào rạo, nhai tóp tép",
+   "example": "The children munched on carrots and crackers while they watched the film.",
+   "exampleVi": "Bọn trẻ vừa xem phim vừa nhai rào rạo cà rốt và bánh quy giòn."
+  },
+  {
+   "word": "latent",
+   "topic": "General",
+   "def": "Present but not yet visible, active or developed.",
+   "vi": "tiềm ẩn, tiềm tàng, ngầm",
+   "example": "The course helps young people discover and develop their latent artistic talents.",
+   "exampleVi": "Khóa học giúp người trẻ khám phá và phát triển năng khiếu nghệ thuật tiềm ẩn của mình."
+  },
+  {
+   "word": "midwife",
+   "topic": "Health",
+   "def": "A person trained to care for women during pregnancy and help them give birth.",
+   "vi": "nữ hộ sinh, bà đỡ",
+   "example": "The midwife stayed with her all night until the baby was safely born.",
+   "exampleVi": "Cô hộ sinh ở bên chị suốt đêm cho đến khi em bé chào đời an toàn."
+  },
+  {
+   "word": "speculate",
+   "topic": "Communication",
+   "def": "To guess about something without knowing all the facts.",
+   "vi": "suy đoán, phỏng đoán",
+   "example": "Police refused to speculate about the cause of the crash before the investigation ended.",
+   "exampleVi": "Cảnh sát từ chối suy đoán về nguyên nhân vụ tai nạn khi cuộc điều tra chưa kết thúc."
+  },
+  {
+   "word": "farce",
+   "topic": "Society",
+   "def": "An event so badly organized or unfair that nobody can take it seriously.",
+   "vi": "trò hề, trò lố bịch",
+   "example": "The election was a complete farce, because only one candidate was allowed to stand.",
+   "exampleVi": "Cuộc bầu cử chỉ là một trò hề, vì chỉ có một ứng cử viên được phép tranh cử."
+  },
+  {
+   "word": "frosty",
+   "topic": "Environment",
+   "def": "Extremely cold, with a thin layer of white ice covering things.",
+   "vi": "băng giá, phủ sương giá, rét buốt",
+   "example": "On frosty mornings, drivers have to scrape the ice off their car windows.",
+   "exampleVi": "Vào những buổi sáng băng giá, tài xế phải cạo lớp băng bám trên kính xe."
+  },
+  {
+   "word": "blockbuster",
+   "topic": "Culture",
+   "def": "A film or book that is hugely popular and earns a lot of money.",
+   "vi": "bom tấn, phim bom tấn",
+   "example": "The studio's latest blockbuster earned over a billion dollars in just three weeks.",
+   "exampleVi": "Phim bom tấn mới nhất của hãng thu về hơn một tỷ đô la chỉ trong ba tuần."
+  },
+  {
+   "word": "complementary",
+   "topic": "General",
+   "def": "Different but combining well, so that each improves or completes the other.",
+   "vi": "bổ sung cho nhau, bổ trợ",
+   "example": "The two partners have complementary skills: one designs the products and the other sells them.",
+   "exampleVi": "Hai cộng sự có kỹ năng bổ sung cho nhau: một người thiết kế sản phẩm, người kia lo bán hàng."
+  },
+  {
+   "word": "adversary",
+   "topic": "Society",
+   "def": "A person, group or country that you are fighting or competing against.",
+   "vi": "đối thủ, địch thủ",
+   "example": "The champion defeated his old adversary in the final after a five-hour match.",
+   "exampleVi": "Nhà vô địch đánh bại đối thủ cũ trong trận chung kết sau năm giờ thi đấu."
+  },
+  {
+   "word": "quirky",
+   "topic": "Culture",
+   "def": "Unusual in an interesting, amusing or attractive way.",
+   "vi": "độc đáo, khác lạ, ngồ ngộ",
+   "example": "The café is famous for its quirky decorations, including a bicycle hanging from the ceiling.",
+   "exampleVi": "Quán cà phê nổi tiếng nhờ cách trang trí độc đáo, trong đó có một chiếc xe đạp treo trên trần."
+  },
+  {
+   "word": "hypocrite",
+   "topic": "Society",
+   "def": "Someone who claims to have certain moral beliefs but behaves in the opposite way.",
+   "vi": "kẻ đạo đức giả, kẻ giả nhân giả nghĩa",
+   "example": "He tells everyone to recycle but throws plastic everywhere; what a hypocrite!",
+   "exampleVi": "Anh ta bảo mọi người phải tái chế mà lại vứt đồ nhựa khắp nơi, đúng là kẻ đạo đức giả!"
+  },
+  {
+   "word": "immensely",
+   "topic": "General",
+   "def": "To a very great degree; extremely.",
+   "vi": "vô cùng, hết sức",
+   "example": "The singer was immensely popular in the nineties, selling millions of albums worldwide.",
+   "exampleVi": "Ca sĩ này vô cùng nổi tiếng vào thập niên chín mươi, bán được hàng triệu album trên toàn thế giới."
+  },
+  {
+   "word": "enormously",
+   "topic": "General",
+   "def": "Very much; to a very large extent.",
+   "vi": "rất nhiều, vô cùng, cực kỳ",
+   "example": "House prices vary enormously from one district of the city to another.",
+   "exampleVi": "Giá nhà chênh lệch rất nhiều giữa các quận trong thành phố."
+  },
+  {
+   "word": "deceit",
+   "topic": "Society",
+   "def": "Dishonest behaviour intended to make people believe something false.",
+   "vi": "sự lừa dối, sự gian dối",
+   "example": "Their marriage ended after years of lies and deceit about his gambling debts.",
+   "exampleVi": "Cuộc hôn nhân của họ tan vỡ sau nhiều năm dối trá, lừa gạt về những món nợ cờ bạc của anh ta."
+  },
+  {
+   "word": "startling",
+   "topic": "Emotions",
+   "def": "Very surprising and sometimes a little frightening.",
+   "vi": "gây sửng sốt, đáng kinh ngạc",
+   "example": "The study made a startling discovery: half of the lake's fish contained plastic.",
+   "exampleVi": "Nghiên cứu đưa ra một phát hiện gây sửng sốt: một nửa số cá trong hồ có chứa nhựa."
+  },
+  {
+   "word": "bearded",
+   "topic": "General",
+   "def": "Having hair growing on the chin and cheeks.",
+   "vi": "để râu, có râu",
+   "example": "A tall, bearded man in his forties opened the door and invited us in.",
+   "exampleVi": "Một người đàn ông cao, để râu, trạc bốn mươi tuổi mở cửa mời chúng tôi vào."
+  },
+  {
+   "word": "embark",
+   "topic": "General",
+   "def": "To start something new, important or difficult.",
+   "vi": "bắt đầu, bắt tay vào",
+   "example": "After graduating, she embarked on a career in international journalism.",
+   "exampleVi": "Sau khi tốt nghiệp, cô ấy bắt đầu sự nghiệp báo chí quốc tế."
+  },
+  {
+   "word": "extortion",
+   "topic": "Society",
+   "def": "The crime of getting money from someone by using force or threats.",
+   "vi": "sự tống tiền, tội tống tiền",
+   "example": "The gang was charged with extortion after threatening shop owners who refused to pay.",
+   "exampleVi": "Băng nhóm bị truy tố tội tống tiền sau khi đe dọa các chủ cửa hàng không chịu nộp tiền."
+  },
+  {
+   "word": "unison",
+   "topic": "Culture",
+   "def": "The situation in which people do or say the same thing at the same time.",
+   "vi": "sự đồng thanh, sự đồng loạt",
+   "example": "\"Good morning, teacher!\" the pupils shouted in unison as she entered the classroom.",
+   "exampleVi": "\"Chúng em chào cô ạ!\", học sinh đồng thanh hô to khi cô bước vào lớp."
+  },
+  {
+   "word": "fixture",
+   "topic": "General",
+   "def": "Something attached to a building and left there when the owner moves, like a bath.",
+   "vi": "thiết bị cố định, đồ đạc gắn cố định",
+   "example": "The price of the flat includes every bathroom fixture, such as the sink and shower.",
+   "exampleVi": "Giá căn hộ đã bao gồm mọi thiết bị cố định trong phòng tắm như bồn rửa và vòi sen."
+  },
+  {
+   "word": "flashback",
+   "topic": "Culture",
+   "def": "A part of a film or book that shows events from an earlier time.",
+   "vi": "cảnh hồi tưởng, đoạn hồi tưởng",
+   "example": "The film uses a long flashback to show the detective's unhappy childhood.",
+   "exampleVi": "Bộ phim dùng một cảnh hồi tưởng dài để tái hiện tuổi thơ bất hạnh của viên thám tử."
+  },
+  {
+   "word": "agreeable",
+   "topic": "Emotions",
+   "def": "Pleasant and enjoyable, or easy to like.",
+   "vi": "dễ chịu, thú vị, dễ mến",
+   "example": "We spent an agreeable afternoon chatting and drinking tea in her sunny garden.",
+   "exampleVi": "Chúng tôi có một buổi chiều dễ chịu, ngồi trò chuyện và uống trà trong khu vườn đầy nắng của cô ấy."
+  },
+  {
+   "word": "fiend",
+   "topic": "Society",
+   "def": "A very cruel or wicked person.",
+   "vi": "kẻ ác độc, ác quỷ",
+   "example": "The newspapers described the killer as a heartless fiend who felt no guilt.",
+   "exampleVi": "Báo chí mô tả kẻ sát nhân là một ác quỷ nhẫn tâm, không hề thấy tội lỗi."
+  },
+  {
+   "word": "compel",
+   "topic": "Society",
+   "def": "To force someone to do something.",
+   "vi": "buộc, bắt buộc, ép buộc",
+   "example": "The new law will compel companies to publish the salaries of their directors.",
+   "exampleVi": "Luật mới sẽ buộc các công ty công khai mức lương của ban giám đốc."
+  },
+  {
+   "word": "manicure",
+   "topic": "Health",
+   "def": "A beauty treatment for the hands and fingernails.",
+   "vi": "việc làm móng tay, việc chăm sóc móng tay",
+   "example": "She had a manicure before the wedding and chose a pale pink nail polish.",
+   "exampleVi": "Cô ấy đi làm móng tay trước đám cưới và chọn màu sơn hồng nhạt."
+  },
+  {
+   "word": "bribery",
+   "topic": "Society",
+   "def": "The crime of giving or taking money in return for dishonest help.",
+   "vi": "sự hối lộ, tội đưa và nhận hối lộ",
+   "example": "The official was arrested for bribery after accepting cash from a construction company.",
+   "exampleVi": "Vị quan chức bị bắt vì tội nhận hối lộ sau khi nhận tiền mặt từ một công ty xây dựng."
+  },
+  {
+   "word": "relapse",
+   "topic": "Health",
+   "def": "To become ill again, or return to bad habits, after a period of improvement.",
+   "vi": "tái phát, tái nghiện",
+   "example": "Without proper support, many patients relapse within a year of leaving the clinic.",
+   "exampleVi": "Nếu không được hỗ trợ đúng mức, nhiều bệnh nhân tái phát trong vòng một năm sau khi rời phòng khám."
+  },
+  {
+   "word": "incision",
+   "topic": "Health",
+   "def": "A careful cut made into the body during a medical operation.",
+   "vi": "vết mổ, vết rạch, đường rạch",
+   "example": "The surgeon made a small incision just below the patient's left knee.",
+   "exampleVi": "Bác sĩ phẫu thuật rạch một đường nhỏ ngay dưới đầu gối trái của bệnh nhân."
+  },
+  {
+   "word": "constraint",
+   "topic": "General",
+   "def": "Something that limits what you are able or allowed to do.",
+   "vi": "sự hạn chế, sự ràng buộc, giới hạn",
+   "example": "Lack of money was the main constraint on the development of the project.",
+   "exampleVi": "Thiếu tiền là hạn chế lớn nhất đối với việc phát triển dự án."
+  },
+  {
+   "word": "astray",
+   "topic": "General",
+   "def": "Away from the correct path or from good and proper behaviour.",
+   "vi": "lạc lối, lạc đường, sai đường",
+   "example": "His parents worried that his new friends would lead him astray.",
+   "exampleVi": "Bố mẹ lo rằng đám bạn mới sẽ khiến cậu ấy lạc lối."
+  },
+  {
+   "word": "adjoining",
+   "topic": "General",
+   "def": "Next to and connected with another room, building or piece of land.",
+   "vi": "liền kề, sát vách, tiếp giáp",
+   "example": "We booked two adjoining rooms so that the children could sleep next door.",
+   "exampleVi": "Chúng tôi đặt hai phòng liền kề để bọn trẻ có thể ngủ ngay bên cạnh."
+  },
+  {
+   "word": "acoustics",
+   "topic": "Science",
+   "def": "The qualities of a room or hall that affect how sound is heard there.",
+   "vi": "chất lượng âm thanh (của khán phòng)",
+   "example": "The concert hall has excellent acoustics, so you can hear every instrument clearly.",
+   "exampleVi": "Phòng hòa nhạc có chất lượng âm thanh tuyệt vời nên bạn nghe rõ từng nhạc cụ."
+  },
+  {
+   "word": "degrading",
+   "topic": "Emotions",
+   "def": "Making a person feel that they have no value and are not respected.",
+   "vi": "hạ thấp nhân phẩm, làm nhục",
+   "example": "Workers complained about the degrading rule of asking permission to use the toilet.",
+   "exampleVi": "Công nhân phàn nàn về quy định hạ thấp nhân phẩm là phải xin phép mới được đi vệ sinh."
+  },
+  {
+   "word": "calorie",
+   "topic": "Health",
+   "def": "A unit used to measure how much energy a food gives you.",
+   "vi": "ca-lo, ca-lo-ri",
+   "example": "This soup is a good choice for dieters because it contains very few calories.",
+   "exampleVi": "Món súp này rất hợp với người ăn kiêng vì chứa rất ít ca-lo."
+  },
+  {
+   "word": "rapport",
+   "topic": "Communication",
+   "def": "A friendly relationship in which people understand and trust each other.",
+   "vi": "mối quan hệ hòa hợp, sự ăn ý, sự thấu hiểu",
+   "example": "The new teacher quickly built a good rapport with her students by learning their names.",
+   "exampleVi": "Cô giáo mới nhanh chóng tạo được mối quan hệ hòa hợp với học sinh nhờ nhớ tên từng em."
+  }
+ ]
+}

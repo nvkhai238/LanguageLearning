@@ -1,0 +1,109 @@
+{
+ "level": "B2",
+ "topic": "Education",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What did the Wake Forest team achieve after four days of competition?",
+   "options": [
+    "They qualified for the national tournament.",
+    "They won the national debate championship.",
+    "They finished second to the Michigan team.",
+    "They were knocked out before the final round."
+   ],
+   "answer": [
+    "They won the national debate championship."
+   ],
+   "evidence": "After 12 debates over four straight days, the Wake Forest team won the 2023 National Debate Tournament ( or NDT).",
+   "explanation": "Sau bốn ngày thi đấu với 12 lượt tranh biện, đội Wake Forest đã giành chức vô địch quốc gia. Phương án cho rằng họ về nhì sau đội Michigan sai vì chính họ đã đánh bại đội này trong trận chung kết."
+  },
+  {
+   "type": "mcq",
+   "prompt": "According to John Turner, how do debaters approach a research topic?",
+   "options": [
+    "They concentrate on a single academic field.",
+    "They study several subjects as separate issues.",
+    "They examine one issue from several academic perspectives.",
+    "They rely mainly on their knowledge of social sciences."
+   ],
+   "answer": [
+    "They examine one issue from several academic perspectives."
+   ],
+   "evidence": "we are bringing this full variety of perspectives to bear on a common point.",
+   "explanation": "Turner cho biết người tranh biện vận dụng nhiều góc nhìn từ các lĩnh vực khác nhau để xem xét cùng một vấn đề. Phương án nghiên cứu từng chủ đề riêng biệt sai vì các góc nhìn đều được dùng để phân tích một vấn đề chung."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How does Kelly Phil compare the research she does for her courses with the research she does for debate?",
+   "options": [
+    "Course research requires much less effort.",
+    "Course research is considerably more demanding.",
+    "Both kinds of research are equally challenging.",
+    "Both kinds of research are equally easy."
+   ],
+   "answer": [
+    "Course research requires much less effort."
+   ],
+   "evidence": "She said research for her classes seems “incredibly easy” compared to the research for debate.",
+   "explanation": "Phil thấy việc nghiên cứu cho các môn học dễ hơn rất nhiều so với việc nghiên cứu để tranh biện. Dù kiến thức từ tranh biện giúp ích cho việc học, cô không cho rằng hai loại nghiên cứu khó như nhau."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why does Mikaela Malsin value the practice of changing sides in a debate?",
+   "options": [
+    "It encourages students to defend their original views more strongly.",
+    "It teaches students to avoid arguments they disagree with.",
+    "It allows students to choose the position they prefer.",
+    "It pushes students to consider views different from their own."
+   ],
+   "answer": [
+    "It pushes students to consider views different from their own."
+   ],
+   "evidence": "She said debate helps students think about both sides of an issue and learn respect for others:",
+   "explanation": "Theo Malsin, việc đổi bên buộc sinh viên xem xét cả hai mặt của vấn đề và học cách tôn trọng người khác. Nếu chỉ chọn lập trường mình thích, họ sẽ không phải thử nhìn vấn đề từ phía đối lập."
+  },
+  {
+   "type": "gap",
+   "prompt": "Top debaters usually travel at ____ to take part in competitions.",
+   "options": [],
+   "answer": [
+    "weekends",
+    "the weekend"
+   ],
+   "evidence": "Like student-athletes, top debaters travel to competitions on weekends.",
+   "explanation": "Những sinh viên tranh biện hàng đầu thường đi thi đấu vào cuối tuần, giống như các sinh viên là vận động viên."
+  },
+  {
+   "type": "gap",
+   "prompt": "According to Davidson, a student who competes in debates could miss as many as ____ classes in one semester.",
+   "options": [],
+   "answer": [
+    "10",
+    "ten"
+   ],
+   "evidence": "Ari Davidson of Wake Forest said a debater might miss up to 10 classes each semester.",
+   "explanation": "Davidson cho biết mỗi học kỳ, một sinh viên tham gia tranh biện có thể phải nghỉ tới 10 buổi học. Đây là số buổi tối đa mà Davidson đề cập."
+  },
+  {
+   "type": "gap",
+   "prompt": "Davidson and Turner compare debate to a ____ where students can try out ideas.",
+   "options": [],
+   "answer": [
+    "laboratory",
+    "lab"
+   ],
+   "evidence": "Above all, Davidson and Turner said the activity acts as a laboratory for testing ideas and looking for solutions to big problems.",
+   "explanation": "Davidson và Turner ví hoạt động tranh biện với một phòng thí nghiệm vì sinh viên có thể thử nghiệm các ý tưởng và tìm giải pháp cho những vấn đề lớn."
+  },
+  {
+   "type": "gap",
+   "prompt": "Along with improving his English, Belmihoub gradually gained more ____.",
+   "options": [],
+   "answer": [
+    "confidence"
+   ],
+   "evidence": "Over time, Belmihoub increased his language skill and confidence.",
+   "explanation": "Theo thời gian, Belmihoub vừa tiến bộ về khả năng sử dụng tiếng Anh vừa trở nên tự tin hơn."
+  }
+ ]
+}

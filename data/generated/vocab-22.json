@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "ritual",
+   "topic": "Culture",
+   "def": "A set of actions performed in a fixed order, especially during a religious ceremony.",
+   "vi": "nghi lễ, nghi thức",
+   "example": "Lighting candles is an important ritual in many religious traditions.",
+   "exampleVi": "Thắp nến là một nghi thức quan trọng trong nhiều truyền thống tôn giáo."
+  },
+  {
+   "word": "reminder",
+   "topic": "General",
+   "def": "Something that helps you remember a fact or something you need to do.",
+   "vi": "lời nhắc, lời nhắc nhở",
+   "example": "I set a reminder on my phone to pay the electricity bill.",
+   "exampleVi": "Tôi đặt lời nhắc trên điện thoại để nhớ thanh toán tiền điện."
+  },
+  {
+   "word": "worrying",
+   "topic": "Emotions",
+   "def": "Making you feel anxious or concerned about something.",
+   "vi": "đáng lo ngại, đáng lo",
+   "example": "The recent rise in unemployment among young people is particularly worrying.",
+   "exampleVi": "Tình trạng thất nghiệp gia tăng gần đây ở người trẻ đặc biệt đáng lo ngại."
+  },
+  {
+   "word": "terrace",
+   "topic": "General",
+   "def": "A flat outdoor area next to a building where people can sit or eat.",
+   "vi": "sân hiên, hiên nhà",
+   "example": "We had breakfast on the hotel terrace overlooking the sea.",
+   "exampleVi": "Chúng tôi ăn sáng trên sân hiên của khách sạn nhìn ra biển."
+  },
+  {
+   "word": "pursuit",
+   "topic": "General",
+   "def": "The effort to achieve or obtain something you want.",
+   "vi": "sự theo đuổi, việc theo đuổi",
+   "example": "She moved abroad in pursuit of better career opportunities.",
+   "exampleVi": "Cô ấy ra nước ngoài để tìm kiếm những cơ hội nghề nghiệp tốt hơn."
+  },
+  {
+   "word": "testify",
+   "topic": "Society",
+   "def": "To give evidence in court after formally promising to tell the truth.",
+   "vi": "làm chứng, ra làm chứng",
+   "example": "Two witnesses agreed to testify in court about the accident.",
+   "exampleVi": "Hai nhân chứng đồng ý ra tòa làm chứng về vụ tai nạn."
+  },
+  {
+   "word": "sage",
+   "topic": "Culture",
+   "def": "A very wise person who is respected for their knowledge and advice.",
+   "vi": "nhà hiền triết, bậc hiền nhân",
+   "example": "In the story, a young prince seeks advice from an elderly sage.",
+   "exampleVi": "Trong câu chuyện, một hoàng tử trẻ tìm đến một nhà hiền triết cao tuổi để xin lời khuyên."
+  },
+  {
+   "word": "thoroughly",
+   "topic": "General",
+   "def": "Very carefully and completely, with attention to every detail.",
+   "vi": "kỹ lưỡng, cẩn thận, kỹ càng",
+   "example": "Please check your application thoroughly before sending it to the university.",
+   "exampleVi": "Hãy kiểm tra kỹ hồ sơ của bạn trước khi gửi đến trường đại học."
+  },
+  {
+   "word": "withdraw",
+   "topic": "General",
+   "def": "To take back something that you previously offered, requested or stated.",
+   "vi": "rút lại, thu hồi",
+   "example": "She decided to withdraw her application after accepting another job offer.",
+   "exampleVi": "Cô ấy quyết định rút đơn ứng tuyển sau khi nhận lời mời làm việc ở nơi khác."
+  },
+  {
+   "word": "trek",
+   "topic": "Travel",
+   "def": "A long and often difficult journey on foot.",
+   "vi": "chuyến đi bộ đường dài, chuyến đi bộ gian nan",
+   "example": "Our three-day trek through the mountains ended at a remote village.",
+   "exampleVi": "Chuyến đi bộ xuyên núi kéo dài ba ngày của chúng tôi kết thúc tại một ngôi làng hẻo lánh."
+  },
+  {
+   "word": "navigate",
+   "topic": "Travel",
+   "def": "To find and follow a route to a particular place.",
+   "vi": "tìm đường, xác định phương hướng",
+   "example": "We used a map to navigate the narrow streets of the old town.",
+   "exampleVi": "Chúng tôi dùng bản đồ để tìm đường qua những con phố hẹp trong khu phố cổ."
+  },
+  {
+   "word": "tomb",
+   "topic": "History",
+   "def": "A structure or underground room where a dead person is buried.",
+   "vi": "ngôi mộ, lăng mộ",
+   "example": "Archaeologists discovered an ancient tomb containing gold jewellery and pottery.",
+   "exampleVi": "Các nhà khảo cổ phát hiện một ngôi mộ cổ chứa đồ trang sức bằng vàng và đồ gốm."
+  },
+  {
+   "word": "distinguished",
+   "topic": "General",
+   "def": "Widely respected and admired because of important achievements.",
+   "vi": "lỗi lạc, xuất sắc, danh tiếng",
+   "example": "The university invited a distinguished scientist to speak about climate change.",
+   "exampleVi": "Trường đại học đã mời một nhà khoa học lỗi lạc đến nói chuyện về biến đổi khí hậu."
+  },
+  {
+   "word": "acute",
+   "topic": "General",
+   "def": "Very serious or severe, often requiring immediate attention.",
+   "vi": "nghiêm trọng, cấp bách, trầm trọng",
+   "example": "The region faces an acute shortage of clean drinking water.",
+   "exampleVi": "Khu vực này đang phải đối mặt với tình trạng thiếu nước uống sạch nghiêm trọng."
+  },
+  {
+   "word": "sweep",
+   "topic": "General",
+   "def": "To clean a surface by moving a brush or broom across it.",
+   "vi": "quét, quét dọn",
+   "example": "Could you sweep the kitchen floor after you finish cooking?",
+   "exampleVi": "Bạn có thể quét sàn bếp sau khi nấu ăn xong không?"
+  },
+  {
+   "word": "slap",
+   "topic": "General",
+   "def": "A quick hit with the flat part of an open hand.",
+   "vi": "cái tát, cú tát",
+   "example": "The actor received a slap across the face during the scene.",
+   "exampleVi": "Nam diễn viên bị tát vào mặt trong cảnh quay đó."
+  },
+  {
+   "word": "segment",
+   "topic": "General",
+   "def": "One of the parts into which something is divided.",
+   "vi": "phần, đoạn, phân đoạn",
+   "example": "The final segment of the programme focuses on renewable energy.",
+   "exampleVi": "Phần cuối của chương trình tập trung vào năng lượng tái tạo."
+  },
+  {
+   "word": "yacht",
+   "topic": "Travel",
+   "def": "A boat used for pleasure trips or racing, powered by sails or an engine.",
+   "vi": "du thuyền",
+   "example": "They rented a yacht to explore the islands along the coast.",
+   "exampleVi": "Họ thuê một chiếc du thuyền để khám phá các hòn đảo ven biển."
+  },
+  {
+   "word": "lawsuit",
+   "topic": "Society",
+   "def": "A legal case brought to court to settle a disagreement between people or organisations.",
+   "vi": "vụ kiện, vụ kiện dân sự",
+   "example": "Residents filed a lawsuit against the factory for polluting their river.",
+   "exampleVi": "Người dân đã đệ đơn kiện nhà máy vì gây ô nhiễm dòng sông ở địa phương."
+  },
+  {
+   "word": "mansion",
+   "topic": "General",
+   "def": "A very large and expensive house, usually owned by a wealthy person.",
+   "vi": "dinh thự, biệt thự sang trọng",
+   "example": "The family lives in a mansion with ten bedrooms and a private pool.",
+   "exampleVi": "Gia đình ấy sống trong một dinh thự có mười phòng ngủ và một hồ bơi riêng."
+  },
+  {
+   "word": "tuition",
+   "topic": "Education",
+   "def": "The money you pay for teaching at a school, college or university.",
+   "vi": "học phí, tiền học",
+   "example": "Her scholarship covers both tuition and living expenses for three years.",
+   "exampleVi": "Học bổng của cô ấy chi trả cả học phí lẫn sinh hoạt phí trong ba năm."
+  },
+  {
+   "word": "provision",
+   "topic": "Society",
+   "def": "The act of supplying something that people need.",
+   "vi": "việc cung cấp, sự cung ứng",
+   "example": "The government is responsible for the provision of basic healthcare services.",
+   "exampleVi": "Chính phủ chịu trách nhiệm cung cấp các dịch vụ chăm sóc sức khỏe cơ bản."
+  },
+  {
+   "word": "wilderness",
+   "topic": "Environment",
+   "def": "A large natural area where few people live and the land remains largely unchanged.",
+   "vi": "vùng hoang dã, vùng đất hoang sơ",
+   "example": "The national park protects a vast wilderness of forests and lakes.",
+   "exampleVi": "Vườn quốc gia bảo vệ một vùng hoang sơ rộng lớn với nhiều rừng và hồ."
+  },
+  {
+   "word": "hollow",
+   "topic": "General",
+   "def": "Having an empty space inside.",
+   "vi": "rỗng, rỗng ruột",
+   "example": "A family of birds built a nest inside a hollow tree.",
+   "exampleVi": "Một gia đình chim đã làm tổ bên trong một thân cây rỗng ruột."
+  },
+  {
+   "word": "coral",
+   "topic": "Environment",
+   "def": "A tiny sea animal that often lives in groups and builds a hard skeleton.",
+   "vi": "san hô",
+   "example": "Rising sea temperatures can cause coral to lose its colour and die.",
+   "exampleVi": "Nhiệt độ nước biển tăng có thể khiến san hô mất màu và chết."
+  },
+  {
+   "word": "threaten",
+   "topic": "General",
+   "def": "To put someone or something in danger of harm or damage.",
+   "vi": "đe dọa, gây nguy hiểm cho",
+   "example": "Rising sea levels threaten coastal communities around the world.",
+   "exampleVi": "Mực nước biển dâng đe dọa các cộng đồng ven biển trên khắp thế giới."
+  },
+  {
+   "word": "verse",
+   "topic": "Culture",
+   "def": "A group of lines in a song, usually sung to the same tune as other groups.",
+   "vi": "đoạn lời bài hát, phiên khúc",
+   "example": "I know the chorus but always forget the second verse.",
+   "exampleVi": "Tôi thuộc điệp khúc nhưng lúc nào cũng quên lời đoạn thứ hai."
+  },
+  {
+   "word": "cope",
+   "topic": "Psychology",
+   "def": "To deal successfully with a difficult situation or problem.",
+   "vi": "ứng phó, đương đầu, xoay xở",
+   "example": "Regular exercise helps many students cope with the pressure of exams.",
+   "exampleVi": "Tập thể dục thường xuyên giúp nhiều học sinh ứng phó với áp lực thi cử."
+  },
+  {
+   "word": "mixture",
+   "topic": "General",
+   "def": "A substance made by combining two or more different things.",
+   "vi": "hỗn hợp",
+   "example": "Pour the mixture of flour, eggs and milk into a baking tin.",
+   "exampleVi": "Đổ hỗn hợp bột mì, trứng và sữa vào khuôn nướng."
+  },
+  {
+   "word": "trophy",
+   "topic": "General",
+   "def": "An object, often a cup, given as a prize for winning a competition.",
+   "vi": "cúp, cúp chiến thắng",
+   "example": "The team captain proudly held up the trophy after the final match.",
+   "exampleVi": "Đội trưởng tự hào giơ cao chiếc cúp sau trận chung kết."
+  },
+  {
+   "word": "sack",
+   "topic": "Work",
+   "def": "To officially remove someone from their job.",
+   "vi": "sa thải, cho thôi việc",
+   "example": "The company sacked three employees for repeatedly ignoring safety rules.",
+   "exampleVi": "Công ty đã sa thải ba nhân viên vì nhiều lần phớt lờ các quy định an toàn."
+  },
+  {
+   "word": "subtle",
+   "topic": "General",
+   "def": "So slight or delicate that it is difficult to notice.",
+   "vi": "khó nhận thấy, tinh tế, rất nhẹ",
+   "example": "There was a subtle change in her voice when she mentioned him.",
+   "exampleVi": "Giọng cô ấy hơi thay đổi khi nhắc đến anh ấy."
+  },
+  {
+   "word": "demanding",
+   "topic": "Work",
+   "def": "Requiring a lot of effort, time, attention or patience.",
+   "vi": "đòi hỏi nhiều công sức, vất vả, khó khăn",
+   "example": "Working night shifts at a busy hospital can be physically demanding.",
+   "exampleVi": "Làm ca đêm tại một bệnh viện đông bệnh nhân có thể rất vất vả về thể chất."
+  },
+  {
+   "word": "relay",
+   "topic": "General",
+   "def": "A race in which team members take turns completing different sections of the course.",
+   "vi": "cuộc đua tiếp sức, cuộc thi tiếp sức",
+   "example": "Each swimmer completes two lengths of the pool in this relay.",
+   "exampleVi": "Trong cuộc thi tiếp sức này, mỗi vận động viên bơi hai lượt chiều dài hồ."
+  },
+  {
+   "word": "ally",
+   "topic": "Society",
+   "def": "A person, group or country that supports another in achieving a shared goal.",
+   "vi": "đồng minh, người ủng hộ, nước đồng minh",
+   "example": "The teachers found a powerful ally in their campaign for smaller classes.",
+   "exampleVi": "Các giáo viên đã tìm được một đồng minh có sức ảnh hưởng trong chiến dịch giảm sĩ số lớp học."
+  },
+  {
+   "word": "modest",
+   "topic": "Psychology",
+   "def": "Unwilling to talk proudly about your own abilities or achievements.",
+   "vi": "khiêm tốn, khiêm nhường",
+   "example": "He was too modest to mention that he had won the award twice.",
+   "exampleVi": "Anh ấy khiêm tốn đến mức không nhắc đến việc mình đã hai lần giành giải thưởng đó."
+  },
+  {
+   "word": "cooperative",
+   "topic": "Work",
+   "def": "Willing to work with others and help them achieve something.",
+   "vi": "sẵn sàng hợp tác, có tinh thần hợp tác",
+   "example": "The staff were very cooperative and answered all our questions.",
+   "exampleVi": "Các nhân viên rất nhiệt tình hợp tác và trả lời mọi câu hỏi của chúng tôi."
+  },
+  {
+   "word": "bolt",
+   "topic": "Technology",
+   "def": "A metal pin with a raised spiral around it, used with a nut to fasten things together.",
+   "vi": "bu lông",
+   "example": "The mechanic tightened each bolt to secure the wheel in place.",
+   "exampleVi": "Người thợ máy siết chặt từng chiếc bu lông để cố định bánh xe."
+  },
+  {
+   "word": "outlook",
+   "topic": "Psychology",
+   "def": "A person's general attitude towards life or a particular situation.",
+   "vi": "cách nhìn, quan điểm, cách nhìn nhận",
+   "example": "Travelling abroad changed her outlook on life in unexpected ways.",
+   "exampleVi": "Những chuyến đi nước ngoài đã thay đổi cách cô ấy nhìn nhận cuộc sống theo những cách không ngờ tới."
+  },
+  {
+   "word": "unlock",
+   "topic": "General",
+   "def": "To open something that has been secured with a key, code or similar device.",
+   "vi": "mở khóa",
+   "example": "You can unlock your phone using your fingerprint or a password.",
+   "exampleVi": "Bạn có thể mở khóa điện thoại bằng dấu vân tay hoặc mật khẩu."
+  },
+  {
+   "word": "royalty",
+   "topic": "Society",
+   "def": "Kings, queens and members of their families considered as a group.",
+   "vi": "hoàng tộc, hoàng gia",
+   "example": "The palace once welcomed royalty from several European countries.",
+   "exampleVi": "Cung điện này từng đón tiếp các thành viên hoàng gia đến từ nhiều nước châu Âu."
+  },
+  {
+   "word": "stiff",
+   "topic": "General",
+   "def": "Firm and difficult to bend or move.",
+   "vi": "cứng, cứng đơ, khó uốn",
+   "example": "The new leather shoes were too stiff to wear comfortably.",
+   "exampleVi": "Đôi giày da mới cứng quá nên đi không được thoải mái."
+  },
+  {
+   "word": "backyard",
+   "topic": "General",
+   "def": "An outdoor area directly behind a house.",
+   "vi": "sân sau, vườn sau nhà",
+   "example": "We grow tomatoes and fresh herbs in our backyard.",
+   "exampleVi": "Chúng tôi trồng cà chua và các loại rau thơm ở sân sau nhà."
+  },
+  {
+   "word": "veteran",
+   "topic": "Society",
+   "def": "Someone who has served in the armed forces, especially during a war.",
+   "vi": "cựu chiến binh, cựu quân nhân",
+   "example": "The war veteran shared his experiences with students at a local school.",
+   "exampleVi": "Người cựu chiến binh chia sẻ những trải nghiệm của mình với học sinh tại một trường ở địa phương."
+  },
+  {
+   "word": "expedition",
+   "topic": "Travel",
+   "def": "An organised journey made for a particular purpose, especially exploration or research.",
+   "vi": "chuyến thám hiểm, chuyến khảo sát",
+   "example": "The scientists joined an expedition to study wildlife in the Arctic.",
+   "exampleVi": "Các nhà khoa học tham gia một chuyến thám hiểm để nghiên cứu động vật hoang dã ở Bắc Cực."
+  },
+  {
+   "word": "assess",
+   "topic": "General",
+   "def": "To examine something carefully and judge its quality, importance or extent.",
+   "vi": "đánh giá, nhận định",
+   "example": "Engineers inspected the bridge to assess the damage caused by flooding.",
+   "exampleVi": "Các kỹ sư kiểm tra cây cầu để đánh giá mức độ thiệt hại do lũ lụt gây ra."
+  },
+  {
+   "word": "microphone",
+   "topic": "Technology",
+   "def": "A device that picks up sound so it can be recorded or made louder.",
+   "vi": "micrô, micro",
+   "example": "The speaker adjusted the microphone so everyone could hear her clearly.",
+   "exampleVi": "Diễn giả điều chỉnh micrô để mọi người có thể nghe rõ lời cô nói."
+  },
+  {
+   "word": "separately",
+   "topic": "General",
+   "def": "Individually or apart from other people or things.",
+   "vi": "riêng, riêng biệt, tách riêng",
+   "example": "The printer and the ink cartridges are sold separately.",
+   "exampleVi": "Máy in và hộp mực được bán riêng."
+  },
+  {
+   "word": "cooperate",
+   "topic": "Work",
+   "def": "To work together with others to achieve a common goal.",
+   "vi": "hợp tác, phối hợp, cộng tác",
+   "example": "Local schools cooperate with businesses to offer students practical work experience.",
+   "exampleVi": "Các trường học địa phương hợp tác với doanh nghiệp để giúp học sinh có trải nghiệm làm việc thực tế."
+  },
+  {
+   "word": "doom",
+   "topic": "General",
+   "def": "A terrible fate or disaster that seems impossible to avoid.",
+   "vi": "kết cục bi thảm, tai họa, sự diệt vong",
+   "example": "The loss of their main customer spelled doom for the small business.",
+   "exampleVi": "Việc mất khách hàng lớn nhất đã đẩy doanh nghiệp nhỏ ấy đến chỗ phá sản."
+  },
+  {
+   "word": "lick",
+   "topic": "General",
+   "def": "To move your tongue across the surface of something.",
+   "vi": "liếm",
+   "example": "The little boy tried to lick the chocolate off his fingers.",
+   "exampleVi": "Cậu bé cố liếm hết sô cô la dính trên các ngón tay."
+  },
+  {
+   "word": "coaching",
+   "topic": "Education",
+   "def": "Training or guidance that helps someone improve a particular skill.",
+   "vi": "sự huấn luyện, việc hướng dẫn, việc kèm cặp",
+   "example": "She received extra coaching to improve her public speaking skills.",
+   "exampleVi": "Cô ấy được hướng dẫn thêm để cải thiện kỹ năng nói trước đám đông."
+  },
+  {
+   "word": "entertaining",
+   "topic": "Culture",
+   "def": "Interesting or amusing in a way that gives people pleasure.",
+   "vi": "thú vị, vui nhộn, hấp dẫn",
+   "example": "The documentary was surprisingly entertaining, even for viewers unfamiliar with science.",
+   "exampleVi": "Bộ phim tài liệu thú vị đến bất ngờ, ngay cả với những khán giả không am hiểu khoa học."
+  },
+  {
+   "word": "striking",
+   "topic": "General",
+   "def": "Very noticeable and likely to make a strong impression.",
+   "vi": "nổi bật, ấn tượng, dễ nhận thấy",
+   "example": "There is a striking contrast between the old buildings and modern skyscrapers.",
+   "exampleVi": "Những tòa nhà cổ và các cao ốc hiện đại tạo nên sự tương phản rõ rệt."
+  },
+  {
+   "word": "skilled",
+   "topic": "Work",
+   "def": "Having the training and experience needed to do something well.",
+   "vi": "lành nghề, có tay nghề, thành thạo",
+   "example": "The factory needs skilled workers to operate its new machinery.",
+   "exampleVi": "Nhà máy cần công nhân lành nghề để vận hành máy móc mới."
+  },
+  {
+   "word": "corridor",
+   "topic": "General",
+   "def": "A long, narrow passage inside a building with doors leading to rooms.",
+   "vi": "hành lang",
+   "example": "The library is at the end of the corridor on your left.",
+   "exampleVi": "Thư viện nằm ở cuối hành lang, phía bên tay trái của bạn."
+  },
+  {
+   "word": "legendary",
+   "topic": "Culture",
+   "def": "Extremely famous and admired for remarkable qualities or achievements.",
+   "vi": "huyền thoại, lừng danh",
+   "example": "The legendary footballer inspired generations of young players around the world.",
+   "exampleVi": "Cầu thủ bóng đá huyền thoại ấy đã truyền cảm hứng cho nhiều thế hệ cầu thủ trẻ trên khắp thế giới."
+  },
+  {
+   "word": "melody",
+   "topic": "Culture",
+   "def": "A series of musical notes that form a tune.",
+   "vi": "giai điệu",
+   "example": "The song has a simple melody that children can easily remember.",
+   "exampleVi": "Bài hát có giai điệu đơn giản mà trẻ em có thể dễ dàng ghi nhớ."
+  },
+  {
+   "word": "passionate",
+   "topic": "Emotions",
+   "def": "Having or showing very strong enthusiasm for something.",
+   "vi": "đam mê, say mê, nhiệt huyết",
+   "example": "She is passionate about protecting endangered animals and their natural habitats.",
+   "exampleVi": "Cô ấy rất tâm huyết với việc bảo vệ các loài động vật có nguy cơ tuyệt chủng và môi trường sống tự nhiên của chúng."
+  },
+  {
+   "word": "evaluate",
+   "topic": "General",
+   "def": "To examine information carefully to judge how good, useful or effective something is.",
+   "vi": "đánh giá, thẩm định",
+   "example": "Researchers will evaluate the effectiveness of the new teaching method.",
+   "exampleVi": "Các nhà nghiên cứu sẽ đánh giá hiệu quả của phương pháp giảng dạy mới."
+  },
+  {
+   "word": "spark",
+   "topic": "General",
+   "def": "A tiny piece of burning material that flies out of a fire.",
+   "vi": "tia lửa, đốm lửa",
+   "example": "A single spark from the campfire set the dry grass alight.",
+   "exampleVi": "Chỉ một tia lửa từ đống lửa trại đã khiến đám cỏ khô bốc cháy."
+  },
+  {
+   "word": "retrieve",
+   "topic": "General",
+   "def": "To find and get back something that was lost or left somewhere.",
+   "vi": "lấy lại, tìm lại",
+   "example": "I returned to the restaurant to retrieve the jacket I had left behind.",
+   "exampleVi": "Tôi quay lại nhà hàng để lấy chiếc áo khoác đã bỏ quên."
+  }
+ ]
+}

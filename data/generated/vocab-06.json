@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "detective",
+   "topic": "Society",
+   "def": "A police officer who investigates crimes and collects evidence to find out who committed them.",
+   "vi": "điều tra viên, cảnh sát hình sự",
+   "example": "The detective interviewed several witnesses to find out who stole the car.",
+   "exampleVi": "Điều tra viên đã hỏi chuyện một số nhân chứng để tìm ra người lấy trộm chiếc xe."
+  },
+  {
+   "word": "incredible",
+   "topic": "General",
+   "def": "Extremely impressive or surprising in a good way.",
+   "vi": "tuyệt vời, đáng kinh ngạc",
+   "example": "The view from the top of the mountain was absolutely incredible.",
+   "exampleVi": "Khung cảnh nhìn từ đỉnh núi xuống thật sự tuyệt đẹp."
+  },
+  {
+   "word": "personally",
+   "topic": "Communication",
+   "def": "Used to show that you are expressing your own opinion.",
+   "vi": "theo ý kiến cá nhân, về phần mình",
+   "example": "Personally, I think students should have more time for outdoor activities.",
+   "exampleVi": "Cá nhân tôi cho rằng học sinh nên có nhiều thời gian hơn cho các hoạt động ngoài trời."
+  },
+  {
+   "word": "confidence",
+   "topic": "Psychology",
+   "def": "The belief that you can do something well or deal with a situation successfully.",
+   "vi": "sự tự tin",
+   "example": "Speaking English every day helped her gain confidence in conversations.",
+   "exampleVi": "Việc nói tiếng Anh mỗi ngày giúp cô ấy tự tin hơn khi trò chuyện."
+  },
+  {
+   "word": "crash",
+   "topic": "Travel",
+   "def": "An accident in which a vehicle hits something or falls from the sky.",
+   "vi": "vụ va chạm, vụ tai nạn giao thông",
+   "example": "Two drivers were injured in a car crash near the bridge.",
+   "exampleVi": "Hai tài xế bị thương trong một vụ va chạm ô tô gần cây cầu."
+  },
+  {
+   "word": "mount",
+   "topic": "Travel",
+   "def": "A mountain, especially when used as part of its name.",
+   "vi": "núi",
+   "example": "Thousands of tourists climb Mount Fuji in Japan every summer.",
+   "exampleVi": "Mỗi mùa hè, hàng nghìn du khách leo núi Phú Sĩ ở Nhật Bản."
+  },
+  {
+   "word": "determine",
+   "topic": "Science",
+   "def": "To find out something by examining facts or studying information.",
+   "vi": "xác định, tìm ra",
+   "example": "Scientists tested the water to determine the cause of the pollution.",
+   "exampleVi": "Các nhà khoa học đã xét nghiệm nước để xác định nguyên nhân gây ô nhiễm."
+  },
+  {
+   "word": "desire",
+   "topic": "Emotions",
+   "def": "A strong feeling of wanting something or wanting to do something.",
+   "vi": "mong muốn, khát vọng",
+   "example": "Her desire to help others led her to study nursing.",
+   "exampleVi": "Mong muốn giúp đỡ người khác đã thôi thúc cô theo học ngành điều dưỡng."
+  },
+  {
+   "word": "shift",
+   "topic": "General",
+   "def": "To move something from one place or position to another.",
+   "vi": "di chuyển, dịch chuyển",
+   "example": "We shifted the sofa closer to the window to make more space.",
+   "exampleVi": "Chúng tôi dịch ghế sofa lại gần cửa sổ để có thêm chỗ trống."
+  },
+  {
+   "word": "minimum",
+   "topic": "General",
+   "def": "Being the smallest amount, number, or degree allowed or required.",
+   "vi": "tối thiểu, thấp nhất",
+   "example": "The minimum age for joining this sports club is twelve.",
+   "exampleVi": "Độ tuổi tối thiểu để tham gia câu lạc bộ thể thao này là mười hai tuổi."
+  },
+  {
+   "word": "stress",
+   "topic": "Health",
+   "def": "A feeling of worry or pressure caused by difficult situations.",
+   "vi": "sự căng thẳng, áp lực tâm lý",
+   "example": "Many students experience stress when preparing for important exams.",
+   "exampleVi": "Nhiều học sinh cảm thấy căng thẳng khi chuẩn bị cho các kỳ thi quan trọng."
+  },
+  {
+   "word": "tank",
+   "topic": "General",
+   "def": "A large container used for storing liquids or gases.",
+   "vi": "bồn chứa, bình chứa, bể chứa",
+   "example": "The family collects rainwater in a large tank behind their house.",
+   "exampleVi": "Gia đình đó hứng nước mưa vào một bồn chứa lớn phía sau nhà."
+  },
+  {
+   "word": "slightly",
+   "topic": "General",
+   "def": "To a small degree or by a small amount.",
+   "vi": "hơi, một chút",
+   "example": "The new apartment is slightly larger than our old one.",
+   "exampleVi": "Căn hộ mới rộng hơn căn hộ cũ của chúng tôi một chút."
+  },
+  {
+   "word": "suicide",
+   "topic": "Health",
+   "def": "The act of deliberately ending your own life.",
+   "vi": "hành vi tự tử, việc tự sát",
+   "example": "The school organised a workshop on mental health and suicide prevention.",
+   "exampleVi": "Nhà trường đã tổ chức một buổi hội thảo về sức khỏe tâm thần và phòng ngừa tự tử."
+  },
+  {
+   "word": "empire",
+   "topic": "History",
+   "def": "A group of countries or territories controlled by one ruler or government.",
+   "vi": "đế quốc, đế chế",
+   "example": "The Roman Empire once controlled much of Europe and North Africa.",
+   "exampleVi": "Đế chế La Mã từng kiểm soát phần lớn châu Âu và Bắc Phi."
+  },
+  {
+   "word": "marine",
+   "topic": "Environment",
+   "def": "Related to the sea or the plants and animals that live in it.",
+   "vi": "thuộc về biển, sống ở biển",
+   "example": "Plastic waste poses a serious threat to marine life.",
+   "exampleVi": "Rác thải nhựa đe dọa nghiêm trọng đến sinh vật biển."
+  },
+  {
+   "word": "breath",
+   "topic": "Health",
+   "def": "A single act of taking air into your lungs or letting it out.",
+   "vi": "hơi thở, nhịp thở",
+   "example": "She took a deep breath before starting her presentation.",
+   "exampleVi": "Cô ấy hít một hơi thật sâu trước khi bắt đầu bài thuyết trình."
+  },
+  {
+   "word": "victory",
+   "topic": "General",
+   "def": "Success in winning a competition, game, battle, or struggle.",
+   "vi": "chiến thắng, thắng lợi",
+   "example": "The team celebrated their victory after winning the final match.",
+   "exampleVi": "Cả đội ăn mừng chiến thắng sau khi thắng trận chung kết."
+  },
+  {
+   "word": "brief",
+   "topic": "General",
+   "def": "Lasting for only a short time.",
+   "vi": "ngắn, ngắn ngủi",
+   "example": "We took a brief break before continuing our discussion.",
+   "exampleVi": "Chúng tôi nghỉ một lát rồi tiếp tục thảo luận."
+  },
+  {
+   "word": "maintain",
+   "topic": "General",
+   "def": "To keep something at the same level or in the same condition.",
+   "vi": "duy trì, giữ vững",
+   "example": "Regular exercise helps people maintain a healthy weight.",
+   "exampleVi": "Tập thể dục đều đặn giúp mọi người duy trì cân nặng hợp lý."
+  },
+  {
+   "word": "trail",
+   "topic": "Travel",
+   "def": "A path through the countryside, mountains, or forests, often used for walking.",
+   "vi": "đường mòn, lối mòn",
+   "example": "We followed a narrow trail through the forest to a waterfall.",
+   "exampleVi": "Chúng tôi đi theo một con đường mòn nhỏ xuyên rừng để đến thác nước."
+  },
+  {
+   "word": "medium",
+   "topic": "General",
+   "def": "Between small and large in size, or between low and high in degree.",
+   "vi": "trung bình, vừa",
+   "example": "Cook the vegetables over medium heat for about five minutes.",
+   "exampleVi": "Nấu rau củ ở mức lửa vừa trong khoảng năm phút."
+  },
+  {
+   "word": "breast",
+   "topic": "Health",
+   "def": "Either of the two parts on a woman's chest that can produce milk.",
+   "vi": "vú, bầu ngực",
+   "example": "She visited her doctor after finding a lump in her left breast.",
+   "exampleVi": "Cô ấy đi khám sau khi phát hiện một khối u ở vú trái."
+  },
+  {
+   "word": "funeral",
+   "topic": "Culture",
+   "def": "A ceremony held to remember and honour someone who has died.",
+   "vi": "đám tang, lễ tang",
+   "example": "Friends and relatives travelled from different cities to attend her funeral.",
+   "exampleVi": "Bạn bè và người thân từ nhiều thành phố khác nhau đã đến dự lễ tang của bà."
+  },
+  {
+   "word": "capacity",
+   "topic": "General",
+   "def": "The largest amount or number that something can hold.",
+   "vi": "sức chứa, dung tích",
+   "example": "The new stadium has a seating capacity of fifty thousand people.",
+   "exampleVi": "Sân vận động mới có sức chứa năm mươi nghìn khán giả."
+  },
+  {
+   "word": "counter",
+   "topic": "General",
+   "def": "To take action to reduce or prevent the effects of something harmful.",
+   "vi": "đối phó với, chống lại",
+   "example": "The city planted more trees to counter the effects of extreme heat.",
+   "exampleVi": "Thành phố đã trồng thêm cây xanh để giảm tác động của nắng nóng gay gắt."
+  },
+  {
+   "word": "minor",
+   "topic": "General",
+   "def": "Small in importance or degree and unlikely to cause serious problems.",
+   "vi": "nhỏ, không đáng kể, không nghiêm trọng",
+   "example": "The report contains a few minor errors that are easy to correct.",
+   "exampleVi": "Bản báo cáo có một vài lỗi nhỏ rất dễ sửa."
+  },
+  {
+   "word": "dealer",
+   "topic": "Business",
+   "def": "A person or business that buys and sells a particular type of goods.",
+   "vi": "người buôn bán, đại lý kinh doanh",
+   "example": "We bought our first car from a local used car dealer.",
+   "exampleVi": "Chúng tôi mua chiếc ô tô đầu tiên tại một đại lý xe cũ ở địa phương."
+  },
+  {
+   "word": "extreme",
+   "topic": "General",
+   "def": "Much greater or more severe than usual.",
+   "vi": "cực độ, khắc nghiệt, gay gắt",
+   "example": "Several schools closed because of the extreme heat last week.",
+   "exampleVi": "Tuần trước, một số trường học phải đóng cửa vì nắng nóng gay gắt."
+  },
+  {
+   "word": "capable",
+   "topic": "General",
+   "def": "Having the ability or skills needed to do something.",
+   "vi": "có khả năng, có năng lực",
+   "example": "She is capable of managing the entire project on her own.",
+   "exampleVi": "Cô ấy có khả năng tự mình quản lý toàn bộ dự án."
+  },
+  {
+   "word": "bound",
+   "topic": "General",
+   "def": "Required to do something because of a rule, promise, or duty.",
+   "vi": "có nghĩa vụ, buộc phải",
+   "example": "Doctors are bound by law to protect their patients' personal information.",
+   "exampleVi": "Theo quy định của pháp luật, bác sĩ có nghĩa vụ bảo vệ thông tin cá nhân của bệnh nhân."
+  },
+  {
+   "word": "nearby",
+   "topic": "General",
+   "def": "Located a short distance from a particular place.",
+   "vi": "gần đó, ở gần",
+   "example": "We stopped at a nearby café while waiting for the bus.",
+   "exampleVi": "Chúng tôi ghé vào một quán cà phê gần đó trong lúc chờ xe buýt."
+  },
+  {
+   "word": "fake",
+   "topic": "General",
+   "def": "Made to look real or genuine when it is not.",
+   "vi": "giả, giả mạo, nhái",
+   "example": "The shop was selling fake designer bags at very low prices.",
+   "exampleVi": "Cửa hàng đó bán túi xách nhái các thương hiệu nổi tiếng với giá rất rẻ."
+  },
+  {
+   "word": "normally",
+   "topic": "General",
+   "def": "Usually or under ordinary circumstances.",
+   "vi": "thường, thông thường",
+   "example": "I normally walk to work unless it rains heavily.",
+   "exampleVi": "Tôi thường đi bộ đến chỗ làm, trừ khi trời mưa to."
+  },
+  {
+   "word": "somehow",
+   "topic": "General",
+   "def": "In a way that is unknown or difficult to explain.",
+   "vi": "bằng cách nào đó, không hiểu sao",
+   "example": "Somehow, we managed to catch the train despite leaving home late.",
+   "exampleVi": "Không hiểu sao chúng tôi vẫn kịp chuyến tàu dù rời nhà muộn."
+  },
+  {
+   "word": "regional",
+   "topic": "Society",
+   "def": "Related to a particular area of a country or the world.",
+   "vi": "thuộc khu vực, thuộc vùng",
+   "example": "The government plans to improve regional transport links between smaller towns.",
+   "exampleVi": "Chính phủ dự định cải thiện hệ thống giao thông kết nối các thị trấn nhỏ trong vùng."
+  },
+  {
+   "word": "launch",
+   "topic": "Business",
+   "def": "To introduce a new product or service to the public.",
+   "vi": "ra mắt, tung ra thị trường",
+   "example": "The company plans to launch a new smartphone next month.",
+   "exampleVi": "Công ty dự định ra mắt một mẫu điện thoại thông minh mới vào tháng sau."
+  },
+  {
+   "word": "reasonable",
+   "topic": "General",
+   "def": "Fair and sensible in a particular situation.",
+   "vi": "hợp lý, phải chăng",
+   "example": "Two weeks seems like a reasonable time to complete this assignment.",
+   "exampleVi": "Hai tuần có vẻ là khoảng thời gian hợp lý để hoàn thành bài tập này."
+  },
+  {
+   "word": "jazz",
+   "topic": "Culture",
+   "def": "A style of music with strong rhythms in which musicians often invent tunes while playing.",
+   "vi": "nhạc jazz",
+   "example": "A local band plays live jazz at the café every Friday evening.",
+   "exampleVi": "Một ban nhạc địa phương biểu diễn nhạc jazz trực tiếp tại quán cà phê vào mỗi tối thứ Sáu."
+  },
+  {
+   "word": "avenue",
+   "topic": "Travel",
+   "def": "A wide street, often with trees along both sides.",
+   "vi": "đại lộ",
+   "example": "We walked along a wide avenue lined with tall trees.",
+   "exampleVi": "Chúng tôi đi bộ dọc theo một đại lộ rộng với hai hàng cây cao."
+  },
+  {
+   "word": "eastern",
+   "topic": "General",
+   "def": "Located in or towards the east of a place.",
+   "vi": "ở phía đông, thuộc miền đông",
+   "example": "Most of the island's fishing villages lie along its eastern coast.",
+   "exampleVi": "Hầu hết các làng chài trên đảo đều nằm dọc theo bờ biển phía đông."
+  },
+  {
+   "word": "academy",
+   "topic": "Education",
+   "def": "A school that provides training in a particular subject, skill, or profession.",
+   "vi": "học viện, trường đào tạo chuyên ngành",
+   "example": "She joined a music academy to improve her piano skills.",
+   "exampleVi": "Cô ấy vào học tại một học viện âm nhạc để nâng cao kỹ năng chơi đàn piano."
+  },
+  {
+   "word": "forgive",
+   "topic": "Emotions",
+   "def": "To stop feeling angry with someone for something wrong they have done.",
+   "vi": "tha thứ, bỏ qua",
+   "example": "It took me months to forgive him for breaking his promise.",
+   "exampleVi": "Tôi mất vài tháng mới có thể tha thứ cho anh ấy vì đã thất hứa."
+  },
+  {
+   "word": "plain",
+   "topic": "General",
+   "def": "Simple in appearance, without patterns or decoration.",
+   "vi": "trơn, giản dị, không có họa tiết",
+   "example": "He wore a plain white shirt and a pair of jeans.",
+   "exampleVi": "Anh ấy mặc một chiếc áo sơ mi trắng trơn và quần bò."
+  },
+  {
+   "word": "afford",
+   "topic": "Business",
+   "def": "To have enough money to buy something or pay for something.",
+   "vi": "có đủ tiền, có khả năng chi trả",
+   "example": "Many young people cannot afford to buy their own homes.",
+   "exampleVi": "Nhiều người trẻ không có đủ tiền để mua nhà riêng."
+  },
+  {
+   "word": "bond",
+   "topic": "Emotions",
+   "def": "A strong emotional connection between people.",
+   "vi": "mối gắn bó, tình cảm gắn kết",
+   "example": "Working together for years created a strong bond between the two friends.",
+   "exampleVi": "Nhiều năm làm việc cùng nhau đã tạo nên sự gắn bó sâu sắc giữa hai người bạn."
+  },
+  {
+   "word": "signature",
+   "topic": "Communication",
+   "def": "Your name written in your own way to show your identity or agreement.",
+   "vi": "chữ ký",
+   "example": "Please put your signature at the bottom of the form.",
+   "exampleVi": "Vui lòng ký tên ở cuối biểu mẫu."
+  },
+  {
+   "word": "measure",
+   "topic": "General",
+   "def": "A standard used to judge the quality, value, or success of something.",
+   "vi": "thước đo, tiêu chí đánh giá",
+   "example": "Exam results are not always a reliable measure of intelligence.",
+   "exampleVi": "Kết quả thi không phải lúc nào cũng là thước đo đáng tin cậy về trí thông minh."
+  },
+  {
+   "word": "concept",
+   "topic": "Education",
+   "def": "A general idea that helps you understand or explain something.",
+   "vi": "khái niệm, ý niệm",
+   "example": "The teacher used a simple diagram to explain the concept of gravity.",
+   "exampleVi": "Giáo viên dùng một sơ đồ đơn giản để giải thích khái niệm trọng lực."
+  },
+  {
+   "word": "exit",
+   "topic": "General",
+   "def": "A door or passage that allows you to leave a place.",
+   "vi": "lối ra, cửa ra",
+   "example": "Green signs show passengers the way to the nearest exit.",
+   "exampleVi": "Các biển báo màu xanh lá cây chỉ đường cho hành khách đến lối ra gần nhất."
+  },
+  {
+   "word": "maintenance",
+   "topic": "Technology",
+   "def": "Work done to keep equipment, buildings, or systems in good condition.",
+   "vi": "việc bảo trì, việc bảo dưỡng",
+   "example": "Regular maintenance helps keep the factory's machines running smoothly.",
+   "exampleVi": "Việc bảo dưỡng định kỳ giúp máy móc trong nhà máy hoạt động trơn tru."
+  },
+  {
+   "word": "distribution",
+   "topic": "Business",
+   "def": "The process of getting goods from producers to shops or customers.",
+   "vi": "sự phân phối, việc phân phối hàng hóa",
+   "example": "Better roads have improved the distribution of fresh food to rural areas.",
+   "exampleVi": "Đường sá tốt hơn đã giúp việc phân phối thực phẩm tươi sống đến các vùng nông thôn thuận lợi hơn."
+  },
+  {
+   "word": "rescue",
+   "topic": "Society",
+   "def": "An act of saving someone or something from a dangerous situation.",
+   "vi": "cuộc giải cứu, việc cứu hộ",
+   "example": "The rescue of the trapped miners took more than twelve hours.",
+   "exampleVi": "Cuộc giải cứu những thợ mỏ bị mắc kẹt kéo dài hơn mười hai tiếng."
+  },
+  {
+   "word": "hunt",
+   "topic": "Animals",
+   "def": "An activity in which people search for wild animals to catch or kill them.",
+   "vi": "cuộc đi săn, việc săn bắn",
+   "example": "The villagers set out on a hunt for wild boar at dawn.",
+   "exampleVi": "Lúc bình minh, dân làng lên đường đi săn lợn rừng."
+  },
+  {
+   "word": "confirm",
+   "topic": "Communication",
+   "def": "To say or show that something is true or correct.",
+   "vi": "xác nhận",
+   "example": "Please confirm your email address before completing the registration form.",
+   "exampleVi": "Vui lòng xác nhận địa chỉ email trước khi hoàn tất biểu mẫu đăng ký."
+  },
+  {
+   "word": "loud",
+   "topic": "General",
+   "def": "Making a strong sound that is easy to hear.",
+   "vi": "to, lớn, ầm ĩ",
+   "example": "A loud noise from the kitchen woke everyone up.",
+   "exampleVi": "Một tiếng động lớn từ nhà bếp khiến mọi người thức giấc."
+  },
+  {
+   "word": "resort",
+   "topic": "Travel",
+   "def": "A place where people spend holidays and enjoy activities or facilities for relaxation.",
+   "vi": "khu nghỉ dưỡng",
+   "example": "We stayed at a beach resort with two swimming pools.",
+   "exampleVi": "Chúng tôi nghỉ tại một khu nghỉ dưỡng ven biển có hai hồ bơi."
+  },
+  {
+   "word": "massive",
+   "topic": "General",
+   "def": "Extremely large in size, amount, or extent.",
+   "vi": "khổng lồ, rất lớn, đồ sộ",
+   "example": "A massive tree fell across the road during the storm.",
+   "exampleVi": "Một cây khổng lồ đổ chắn ngang đường trong cơn bão."
+  },
+  {
+   "word": "literature",
+   "topic": "Culture",
+   "def": "Written works such as novels, poems, and plays, especially those with artistic value.",
+   "vi": "văn học, văn chương",
+   "example": "She developed a love of English literature after reading several classic novels.",
+   "exampleVi": "Cô ấy bắt đầu yêu thích văn học Anh sau khi đọc một số tiểu thuyết kinh điển."
+  },
+  {
+   "word": "injury",
+   "topic": "Health",
+   "def": "Physical damage to a person's or animal's body.",
+   "vi": "chấn thương, thương tích",
+   "example": "A knee injury prevented him from playing football for three months.",
+   "exampleVi": "Chấn thương đầu gối khiến anh ấy không thể chơi bóng đá trong ba tháng."
+  },
+  {
+   "word": "generally",
+   "topic": "General",
+   "def": "Usually or in most situations.",
+   "vi": "nhìn chung, thường, thông thường",
+   "example": "Public transport is generally cheaper than travelling by car.",
+   "exampleVi": "Nhìn chung, đi phương tiện công cộng rẻ hơn đi ô tô."
+  },
+  {
+   "word": "rough",
+   "topic": "General",
+   "def": "Having an uneven surface that does not feel smooth.",
+   "vi": "gồ ghề, thô ráp, sần sùi",
+   "example": "The rough surface of the road made cycling uncomfortable.",
+   "exampleVi": "Mặt đường gồ ghề khiến việc đi xe đạp khá khó chịu."
+  }
+ ]
+}

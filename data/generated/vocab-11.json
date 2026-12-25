@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "closely",
+   "topic": "General",
+   "def": "With careful attention to details.",
+   "vi": "kỹ lưỡng, chăm chú",
+   "example": "Look closely at the picture and you will notice a tiny bird.",
+   "exampleVi": "Hãy nhìn kỹ bức tranh, bạn sẽ thấy một chú chim nhỏ xíu."
+  },
+  {
+   "word": "radiation",
+   "topic": "Science",
+   "def": "Energy that travels through space in the form of waves or particles.",
+   "vi": "bức xạ",
+   "example": "The Earth's atmosphere protects us from harmful radiation from the sun.",
+   "exampleVi": "Bầu khí quyển của Trái Đất bảo vệ chúng ta khỏi bức xạ có hại từ Mặt Trời."
+  },
+  {
+   "word": "arrival",
+   "topic": "Travel",
+   "def": "The act of reaching a place at the end of a journey.",
+   "vi": "sự đến nơi, việc đến nơi",
+   "example": "Heavy rain delayed the arrival of our train by two hours.",
+   "exampleVi": "Mưa lớn khiến tàu của chúng tôi đến muộn hai tiếng."
+  },
+  {
+   "word": "tissue",
+   "topic": "General",
+   "def": "A piece of soft paper used for wiping your nose or face.",
+   "vi": "khăn giấy",
+   "example": "She took a tissue from her bag and wiped her nose.",
+   "exampleVi": "Cô ấy lấy một tờ khăn giấy trong túi ra lau mũi."
+  },
+  {
+   "word": "promote",
+   "topic": "Society",
+   "def": "To encourage something to develop or become more popular.",
+   "vi": "thúc đẩy, khuyến khích",
+   "example": "The school organizes sports events to promote a healthy lifestyle.",
+   "exampleVi": "Nhà trường tổ chức các sự kiện thể thao để khuyến khích lối sống lành mạnh."
+  },
+  {
+   "word": "trash",
+   "topic": "Environment",
+   "def": "Things that people throw away because they no longer need them.",
+   "vi": "rác, rác thải",
+   "example": "Volunteers collected several bags of trash from the beach yesterday.",
+   "exampleVi": "Hôm qua, các tình nguyện viên đã thu gom được vài túi rác trên bãi biển."
+  },
+  {
+   "word": "steady",
+   "topic": "General",
+   "def": "Continuing at a regular rate without sudden changes.",
+   "vi": "đều đặn, ổn định",
+   "example": "The city's population has grown at a steady rate for years.",
+   "exampleVi": "Dân số thành phố đã tăng với tốc độ ổn định trong nhiều năm qua."
+  },
+  {
+   "word": "obtain",
+   "topic": "General",
+   "def": "To get something, often by making an effort or following a process.",
+   "vi": "có được, thu được, lấy được",
+   "example": "Students must obtain permission before using the laboratory after school.",
+   "exampleVi": "Học sinh phải xin phép trước khi sử dụng phòng thí nghiệm sau giờ học."
+  },
+  {
+   "word": "dial",
+   "topic": "Technology",
+   "def": "A round control that you turn to change a setting on a device.",
+   "vi": "núm xoay, núm điều chỉnh",
+   "example": "Turn the dial to the right to increase the volume.",
+   "exampleVi": "Xoay núm điều chỉnh sang phải để tăng âm lượng."
+  },
+  {
+   "word": "participate",
+   "topic": "Society",
+   "def": "To take part in an activity or event.",
+   "vi": "tham gia",
+   "example": "More than fifty students participated in the school debate competition.",
+   "exampleVi": "Hơn năm mươi học sinh đã tham gia cuộc thi tranh biện của trường."
+  },
+  {
+   "word": "charm",
+   "topic": "General",
+   "def": "A quality that makes someone or something attractive or pleasant.",
+   "vi": "sức hút, nét duyên dáng, vẻ quyến rũ",
+   "example": "The narrow streets and old houses give the town its charm.",
+   "exampleVi": "Những con phố hẹp và những ngôi nhà cổ tạo nên nét duyên dáng của thị trấn."
+  },
+  {
+   "word": "guidance",
+   "topic": "Education",
+   "def": "Advice or help that shows someone what to do.",
+   "vi": "sự hướng dẫn, lời chỉ dẫn",
+   "example": "My teacher gave me useful guidance on choosing a university course.",
+   "exampleVi": "Giáo viên đã cho tôi những lời khuyên hữu ích về việc chọn ngành học ở đại học."
+  },
+  {
+   "word": "useless",
+   "topic": "General",
+   "def": "Unable to help you achieve what you want.",
+   "vi": "vô dụng, vô ích",
+   "example": "Without a signal, my phone was useless for making calls.",
+   "exampleVi": "Vì không có sóng nên điện thoại của tôi chẳng gọi được cho ai."
+  },
+  {
+   "word": "objective",
+   "topic": "General",
+   "def": "Something that you are trying to achieve.",
+   "vi": "mục tiêu, mục đích",
+   "example": "Our main objective is to reduce food waste in schools.",
+   "exampleVi": "Mục tiêu chính của chúng tôi là giảm tình trạng lãng phí thực phẩm trong trường học."
+  },
+  {
+   "word": "poison",
+   "topic": "Health",
+   "def": "A substance that can cause illness or death if it enters the body.",
+   "vi": "chất độc, thuốc độc",
+   "example": "Some wild mushrooms contain a poison that can cause serious illness.",
+   "exampleVi": "Một số loại nấm mọc hoang chứa chất độc có thể gây bệnh nặng."
+  },
+  {
+   "word": "principle",
+   "topic": "Society",
+   "def": "A basic belief or rule that guides how someone behaves or makes decisions.",
+   "vi": "nguyên tắc",
+   "example": "She follows the principle that everyone deserves a fair chance.",
+   "exampleVi": "Cô ấy luôn giữ vững nguyên tắc rằng ai cũng xứng đáng có cơ hội như nhau."
+  },
+  {
+   "word": "reliable",
+   "topic": "General",
+   "def": "Able to be trusted to do something well or provide correct information.",
+   "vi": "đáng tin cậy, đáng tin",
+   "example": "We need reliable information before we can make a decision.",
+   "exampleVi": "Chúng ta cần thông tin đáng tin cậy trước khi có thể đưa ra quyết định."
+  },
+  {
+   "word": "lodge",
+   "topic": "Travel",
+   "def": "A small hotel in the countryside, often near mountains or forests.",
+   "vi": "nhà nghỉ ở vùng quê, nhà nghỉ giữa thiên nhiên",
+   "example": "We stayed at a mountain lodge overlooking a beautiful lake.",
+   "exampleVi": "Chúng tôi ở tại một nhà nghỉ trên núi nhìn ra một hồ nước tuyệt đẹp."
+  },
+  {
+   "word": "extent",
+   "topic": "General",
+   "def": "The degree or amount of something, especially how large or serious it is.",
+   "vi": "mức độ, phạm vi",
+   "example": "The full extent of the damage became clear the next morning.",
+   "exampleVi": "Đến sáng hôm sau, người ta mới thấy rõ toàn bộ mức độ thiệt hại."
+  },
+  {
+   "word": "impression",
+   "topic": "Psychology",
+   "def": "An opinion or feeling you form about someone or something.",
+   "vi": "ấn tượng, cảm nhận",
+   "example": "Her friendly smile made a good impression on the interviewers.",
+   "exampleVi": "Nụ cười thân thiện của cô ấy đã tạo ấn tượng tốt với những người phỏng vấn."
+  },
+  {
+   "word": "thunder",
+   "topic": "Environment",
+   "def": "The loud sound you hear after lightning during a storm.",
+   "vi": "sấm, tiếng sấm",
+   "example": "A loud clap of thunder woke the children during the night.",
+   "exampleVi": "Một tiếng sấm lớn khiến bọn trẻ tỉnh giấc giữa đêm."
+  },
+  {
+   "word": "folk",
+   "topic": "Society",
+   "def": "People in general or people from a particular group or place.",
+   "vi": "người dân, mọi người",
+   "example": "Local folk often gather in the village square on weekends.",
+   "exampleVi": "Người dân địa phương thường tụ họp ở quảng trường làng vào cuối tuần."
+  },
+  {
+   "word": "deny",
+   "topic": "Communication",
+   "def": "To say that something is not true or that you did not do something.",
+   "vi": "phủ nhận, chối",
+   "example": "The company denied reports that it planned to close the factory.",
+   "exampleVi": "Công ty đã phủ nhận thông tin cho rằng họ dự định đóng cửa nhà máy."
+  },
+  {
+   "word": "frozen",
+   "topic": "General",
+   "def": "Made solid or very hard by extremely low temperatures.",
+   "vi": "đông lạnh, đông cứng, đóng băng",
+   "example": "We bought frozen vegetables because they last longer than fresh ones.",
+   "exampleVi": "Chúng tôi mua rau củ đông lạnh vì chúng để được lâu hơn rau củ tươi."
+  },
+  {
+   "word": "trigger",
+   "topic": "Psychology",
+   "def": "Something that causes an event or reaction to happen.",
+   "vi": "tác nhân gây ra, yếu tố khởi phát",
+   "example": "Lack of sleep is a common trigger for my headaches.",
+   "exampleVi": "Thiếu ngủ là một trong những nguyên nhân thường khiến tôi bị đau đầu."
+  },
+  {
+   "word": "nail",
+   "topic": "General",
+   "def": "A small, thin piece of metal with a sharp point used to fasten things together.",
+   "vi": "đinh, cây đinh",
+   "example": "He hammered a nail into the wall to hang a picture.",
+   "exampleVi": "Anh ấy đóng một cây đinh vào tường để treo tranh."
+  },
+  {
+   "word": "poverty",
+   "topic": "Society",
+   "def": "The state of having too little money to meet basic needs.",
+   "vi": "cảnh nghèo đói, tình trạng nghèo khó",
+   "example": "Access to education can help families escape poverty over time.",
+   "exampleVi": "Cơ hội tiếp cận giáo dục có thể giúp các gia đình dần thoát nghèo."
+  },
+  {
+   "word": "illness",
+   "topic": "Health",
+   "def": "A disease or condition that affects your physical or mental health.",
+   "vi": "bệnh, bệnh tật",
+   "example": "She missed two weeks of school because of a serious illness.",
+   "exampleVi": "Cô ấy phải nghỉ học hai tuần vì mắc bệnh nặng."
+  },
+  {
+   "word": "explosion",
+   "topic": "Science",
+   "def": "A sudden, violent release of energy that usually produces a loud noise.",
+   "vi": "vụ nổ, sự phát nổ",
+   "example": "A gas explosion damaged several houses on our street.",
+   "exampleVi": "Một vụ nổ khí gas đã làm hư hại nhiều ngôi nhà trên phố chúng tôi."
+  },
+  {
+   "word": "punishment",
+   "topic": "Society",
+   "def": "Something unpleasant that someone must experience because they have done something wrong.",
+   "vi": "hình phạt, sự trừng phạt",
+   "example": "As punishment for cheating, he had to take the test again.",
+   "exampleVi": "Vì gian lận, cậu ấy bị phạt phải làm lại bài kiểm tra."
+  },
+  {
+   "word": "motorcycle",
+   "topic": "Travel",
+   "def": "A vehicle with an engine and usually two wheels that you sit on to ride.",
+   "vi": "xe máy, xe mô tô",
+   "example": "My brother rides his motorcycle to work every morning.",
+   "exampleVi": "Anh trai tôi đi xe máy đến chỗ làm mỗi sáng."
+  },
+  {
+   "word": "infection",
+   "topic": "Health",
+   "def": "A condition in which harmful bacteria, viruses or other germs grow inside the body.",
+   "vi": "tình trạng nhiễm trùng, sự nhiễm khuẩn",
+   "example": "The doctor gave her medicine to treat an ear infection.",
+   "exampleVi": "Bác sĩ cho cô ấy thuốc để điều trị tình trạng nhiễm trùng tai."
+  },
+  {
+   "word": "cabin",
+   "topic": "Travel",
+   "def": "The part of an aircraft where passengers sit during a flight.",
+   "vi": "khoang hành khách, khoang máy bay",
+   "example": "The lights in the cabin went dark shortly after takeoff.",
+   "exampleVi": "Đèn trong khoang hành khách tắt ngay sau khi máy bay cất cánh."
+  },
+  {
+   "word": "announcement",
+   "topic": "Communication",
+   "def": "A public statement that gives people important information or news.",
+   "vi": "thông báo, lời thông báo",
+   "example": "The principal made an announcement about the school trip this morning.",
+   "exampleVi": "Sáng nay, hiệu trưởng đã thông báo về chuyến đi của trường."
+  },
+  {
+   "word": "efficient",
+   "topic": "Work",
+   "def": "Working well without wasting time, money or energy.",
+   "vi": "hiệu quả, có hiệu suất cao",
+   "example": "The new heating system is more efficient and uses less electricity.",
+   "exampleVi": "Hệ thống sưởi mới hoạt động hiệu quả hơn và tiêu thụ ít điện hơn."
+  },
+  {
+   "word": "genetic",
+   "topic": "Science",
+   "def": "Related to genes or features passed from parents to their children.",
+   "vi": "thuộc về gen, mang tính di truyền",
+   "example": "Genetic factors can influence a person's height and eye colour.",
+   "exampleVi": "Các yếu tố di truyền có thể ảnh hưởng đến chiều cao và màu mắt của một người."
+  },
+  {
+   "word": "arrange",
+   "topic": "General",
+   "def": "To make plans or preparations for something to happen.",
+   "vi": "sắp xếp, thu xếp, tổ chức",
+   "example": "Could you arrange a meeting with the manager for Friday?",
+   "exampleVi": "Bạn có thể sắp xếp một cuộc họp với quản lý vào thứ Sáu được không?"
+  },
+  {
+   "word": "cave",
+   "topic": "Environment",
+   "def": "A large natural hole in the ground or in the side of a hill.",
+   "vi": "hang, hang động",
+   "example": "We explored a dark cave with a guide and two torches.",
+   "exampleVi": "Chúng tôi cùng một hướng dẫn viên khám phá một hang động tối om với hai chiếc đèn pin."
+  },
+  {
+   "word": "shelter",
+   "topic": "Environment",
+   "def": "A place that protects people or animals from bad weather or danger.",
+   "vi": "chỗ trú, nơi trú ẩn",
+   "example": "The hikers found shelter in a cave during the storm.",
+   "exampleVi": "Những người đi bộ đường dài tìm được chỗ trú trong một hang động khi trời nổi bão."
+  },
+  {
+   "word": "vast",
+   "topic": "General",
+   "def": "Extremely large in size, area or amount.",
+   "vi": "rộng lớn, bao la, khổng lồ",
+   "example": "A vast forest stretches from the river to the mountains.",
+   "exampleVi": "Một khu rừng rộng lớn trải dài từ bờ sông đến tận dãy núi."
+  },
+  {
+   "word": "expand",
+   "topic": "Business",
+   "def": "To become larger or make something larger in size, number or range.",
+   "vi": "mở rộng, phát triển",
+   "example": "The company plans to expand its business into three more countries.",
+   "exampleVi": "Công ty dự định mở rộng hoạt động kinh doanh sang ba quốc gia nữa."
+  },
+  {
+   "word": "urgent",
+   "topic": "General",
+   "def": "Needing attention or action immediately.",
+   "vi": "khẩn cấp, cấp bách, gấp",
+   "example": "I received an urgent message asking me to call home immediately.",
+   "exampleVi": "Tôi nhận được một tin nhắn khẩn yêu cầu gọi về nhà ngay."
+  },
+  {
+   "word": "constantly",
+   "topic": "General",
+   "def": "All the time or very often, with few breaks.",
+   "vi": "liên tục, không ngừng, suốt ngày",
+   "example": "My phone was constantly ringing while I was trying to study.",
+   "exampleVi": "Điện thoại của tôi cứ đổ chuông liên tục trong lúc tôi cố tập trung học."
+  },
+  {
+   "word": "relation",
+   "topic": "General",
+   "def": "A connection between two or more things.",
+   "vi": "mối liên hệ, mối quan hệ",
+   "example": "Researchers studied the relation between sleep and academic performance.",
+   "exampleVi": "Các nhà nghiên cứu đã tìm hiểu mối liên hệ giữa giấc ngủ và kết quả học tập."
+  },
+  {
+   "word": "overnight",
+   "topic": "Travel",
+   "def": "Lasting for or taking place during the night.",
+   "vi": "qua đêm, diễn ra trong đêm",
+   "example": "We took an overnight train and arrived in Hanoi early the next morning.",
+   "exampleVi": "Chúng tôi đi tàu đêm và đến Hà Nội vào sáng sớm hôm sau."
+  },
+  {
+   "word": "examination",
+   "topic": "Education",
+   "def": "A formal test of someone's knowledge or ability in a subject.",
+   "vi": "kỳ thi, bài thi",
+   "example": "Students must pass a written examination to complete the course.",
+   "exampleVi": "Học viên phải vượt qua một kỳ thi viết để hoàn thành khóa học."
+  },
+  {
+   "word": "inspection",
+   "topic": "Work",
+   "def": "A careful check to make sure something is safe or meets certain standards.",
+   "vi": "việc kiểm tra, cuộc kiểm tra",
+   "example": "The restaurant passed its annual food safety inspection last week.",
+   "exampleVi": "Tuần trước, nhà hàng đã đạt yêu cầu trong đợt kiểm tra an toàn thực phẩm hằng năm."
+  },
+  {
+   "word": "outstanding",
+   "topic": "General",
+   "def": "Extremely good and much better than average.",
+   "vi": "xuất sắc, nổi bật, vượt trội",
+   "example": "She received an award for her outstanding performance in the competition.",
+   "exampleVi": "Cô ấy nhận được giải thưởng nhờ phần thi xuất sắc của mình."
+  },
+  {
+   "word": "passport",
+   "topic": "Travel",
+   "def": "An official document that proves your identity and nationality when you travel abroad.",
+   "vi": "hộ chiếu",
+   "example": "I need to renew my passport before travelling to Australia.",
+   "exampleVi": "Tôi cần làm lại hộ chiếu trước khi đi Úc."
+  },
+  {
+   "word": "emperor",
+   "topic": "History",
+   "def": "A man who rules an empire.",
+   "vi": "hoàng đế",
+   "example": "The emperor ordered his soldiers to protect the capital from attack.",
+   "exampleVi": "Hoàng đế ra lệnh cho binh lính bảo vệ kinh thành trước cuộc tấn công."
+  },
+  {
+   "word": "regard",
+   "topic": "General",
+   "def": "To think of someone or something in a particular way.",
+   "vi": "coi là, xem là",
+   "example": "Many students regard her as the best teacher in the school.",
+   "exampleVi": "Nhiều học sinh coi cô ấy là giáo viên giỏi nhất trường."
+  },
+  {
+   "word": "pharmacy",
+   "topic": "Health",
+   "def": "A shop where you can buy medicines or collect medicine prescribed by a doctor.",
+   "vi": "nhà thuốc, hiệu thuốc",
+   "example": "I stopped at the pharmacy to pick up my medicine.",
+   "exampleVi": "Tôi ghé qua nhà thuốc để lấy thuốc."
+  },
+  {
+   "word": "tale",
+   "topic": "Culture",
+   "def": "A story about real or imaginary events, often told for entertainment.",
+   "vi": "câu chuyện, truyện",
+   "example": "Grandma told us a tale about a dragon living under the sea.",
+   "exampleVi": "Bà kể cho chúng tôi nghe một câu chuyện về con rồng sống dưới biển."
+  },
+  {
+   "word": "necklace",
+   "topic": "General",
+   "def": "A piece of jewellery worn around the neck.",
+   "vi": "dây chuyền, vòng cổ",
+   "example": "She wore a silver necklace with a small heart on it.",
+   "exampleVi": "Cô ấy đeo một sợi dây chuyền bạc có mặt hình trái tim nhỏ."
+  },
+  {
+   "word": "competitive",
+   "topic": "Business",
+   "def": "Involving people or businesses trying hard to be more successful than others.",
+   "vi": "có tính cạnh tranh, cạnh tranh gay gắt",
+   "example": "The job market is highly competitive for recent university graduates.",
+   "exampleVi": "Thị trường việc làm có mức độ cạnh tranh rất cao đối với sinh viên mới tốt nghiệp đại học."
+  },
+  {
+   "word": "frequently",
+   "topic": "General",
+   "def": "Often or many times within a period of time.",
+   "vi": "thường xuyên, hay",
+   "example": "Buses run frequently between the airport and the city centre.",
+   "exampleVi": "Xe buýt chạy thường xuyên giữa sân bay và trung tâm thành phố."
+  },
+  {
+   "word": "scratch",
+   "topic": "General",
+   "def": "A thin mark or shallow cut made by something sharp.",
+   "vi": "vết xước, vết trầy, vết cào",
+   "example": "I noticed a long scratch on my phone screen this morning.",
+   "exampleVi": "Sáng nay, tôi phát hiện một vết xước dài trên màn hình điện thoại."
+  },
+  {
+   "word": "warrior",
+   "topic": "History",
+   "def": "A person who fights in battles, especially in the past.",
+   "vi": "chiến binh, chiến sĩ",
+   "example": "The ancient warriors carried shields and swords into battle.",
+   "exampleVi": "Các chiến binh thời cổ đại mang khiên và kiếm ra trận."
+  },
+  {
+   "word": "intend",
+   "topic": "General",
+   "def": "To have a plan or purpose to do something.",
+   "vi": "định, dự định, có ý định",
+   "example": "I intend to study abroad after I finish high school.",
+   "exampleVi": "Tôi dự định đi du học sau khi tốt nghiệp trung học phổ thông."
+  },
+  {
+   "word": "silk",
+   "topic": "Culture",
+   "def": "A soft, smooth fabric made from the fine threads produced by silkworms.",
+   "vi": "lụa, vải lụa",
+   "example": "My mother bought a scarf made of pure silk in Hoi An.",
+   "exampleVi": "Mẹ tôi mua một chiếc khăn làm bằng lụa nguyên chất ở Hội An."
+  },
+  {
+   "word": "terror",
+   "topic": "Emotions",
+   "def": "A feeling of extremely strong fear.",
+   "vi": "nỗi kinh hoàng, sự khiếp sợ",
+   "example": "The children screamed in terror when the ground began to shake.",
+   "exampleVi": "Bọn trẻ hét lên vì kinh hãi khi mặt đất bắt đầu rung chuyển."
+  },
+  {
+   "word": "consideration",
+   "topic": "General",
+   "def": "Careful thought about something before making a decision.",
+   "vi": "sự cân nhắc, sự xem xét",
+   "example": "After careful consideration, we decided to accept the job offer.",
+   "exampleVi": "Sau khi cân nhắc kỹ lưỡng, chúng tôi quyết định nhận lời mời làm việc."
+  }
+ ]
+}

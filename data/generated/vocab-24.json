@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "torch",
+   "topic": "General",
+   "def": "A small electric light that you can carry in your hand.",
+   "vi": "đèn pin",
+   "example": "I always carry a torch when walking home after dark.",
+   "exampleVi": "Tôi luôn mang theo đèn pin khi đi bộ về nhà lúc trời tối."
+  },
+  {
+   "word": "capability",
+   "topic": "General",
+   "def": "The ability or power to do something successfully.",
+   "vi": "khả năng, năng lực",
+   "example": "The new system has the capability to process thousands of requests simultaneously.",
+   "exampleVi": "Hệ thống mới có khả năng xử lý hàng nghìn yêu cầu cùng lúc."
+  },
+  {
+   "word": "sensible",
+   "topic": "General",
+   "def": "Showing good judgement and making reasonable, practical decisions.",
+   "vi": "hợp lý, sáng suốt",
+   "example": "Taking an umbrella seemed like a sensible decision given the dark clouds.",
+   "exampleVi": "Thấy mây đen kéo đến, tôi nghĩ mang theo ô là một quyết định sáng suốt."
+  },
+  {
+   "word": "bind",
+   "topic": "General",
+   "def": "To tie things firmly together using rope, string or similar material.",
+   "vi": "buộc chặt, bó lại",
+   "example": "Farmers use strong rope to bind the branches together.",
+   "exampleVi": "Nông dân dùng dây thừng chắc để bó các cành cây lại với nhau."
+  },
+  {
+   "word": "donkey",
+   "topic": "Animals",
+   "def": "An animal similar to a small horse, with long ears, often used to carry loads.",
+   "vi": "con lừa",
+   "example": "The farmer used a donkey to carry vegetables to the market.",
+   "exampleVi": "Người nông dân dùng một con lừa để chở rau ra chợ."
+  },
+  {
+   "word": "reckon",
+   "topic": "Communication",
+   "def": "To think or believe that something is true or likely.",
+   "vi": "nghĩ rằng, cho rằng",
+   "example": "I reckon we have enough time to catch the next train.",
+   "exampleVi": "Tôi nghĩ chúng ta vẫn còn đủ thời gian để bắt chuyến tàu tiếp theo."
+  },
+  {
+   "word": "explosive",
+   "topic": "Science",
+   "def": "Likely to burst suddenly and violently, releasing a large amount of energy.",
+   "vi": "dễ nổ, có thể phát nổ",
+   "example": "Workers must keep explosive materials away from heat and open flames.",
+   "exampleVi": "Công nhân phải để các vật liệu dễ nổ tránh xa nguồn nhiệt và ngọn lửa."
+  },
+  {
+   "word": "rehearsal",
+   "topic": "Culture",
+   "def": "A practice session before a public performance.",
+   "vi": "buổi tập, buổi diễn tập",
+   "example": "The actors attended their final rehearsal before the opening night.",
+   "exampleVi": "Các diễn viên tham gia buổi tập cuối cùng trước đêm công diễn đầu tiên."
+  },
+  {
+   "word": "risky",
+   "topic": "General",
+   "def": "Involving the possibility of danger, loss or failure.",
+   "vi": "mạo hiểm, nhiều rủi ro",
+   "example": "Driving through the mountains at night can be quite risky.",
+   "exampleVi": "Lái xe qua vùng núi vào ban đêm có thể khá nguy hiểm."
+  },
+  {
+   "word": "frontier",
+   "topic": "Travel",
+   "def": "The area along the border between two countries.",
+   "vi": "vùng biên giới, vùng biên cương",
+   "example": "Several small villages lie along the frontier between the two countries.",
+   "exampleVi": "Một số ngôi làng nhỏ nằm dọc vùng biên giới giữa hai nước."
+  },
+  {
+   "word": "starving",
+   "topic": "General",
+   "def": "Feeling extremely hungry.",
+   "vi": "đói lả, đói ngấu",
+   "example": "We were starving after hiking all morning without breakfast.",
+   "exampleVi": "Chúng tôi đói lả sau cả buổi sáng đi bộ đường dài mà chưa ăn sáng."
+  },
+  {
+   "word": "marathon",
+   "topic": "Health",
+   "def": "A long-distance running race of just over 42 kilometres.",
+   "vi": "cuộc thi chạy marathon",
+   "example": "She trained for six months before running her first marathon.",
+   "exampleVi": "Cô ấy tập luyện suốt sáu tháng trước khi tham gia cuộc thi chạy marathon đầu tiên."
+  },
+  {
+   "word": "cube",
+   "topic": "Science",
+   "def": "A solid shape with six equal square faces.",
+   "vi": "hình lập phương, khối lập phương",
+   "example": "The teacher showed us how to make a cube from cardboard.",
+   "exampleVi": "Giáo viên hướng dẫn chúng tôi cách làm một khối lập phương bằng bìa cứng."
+  },
+  {
+   "word": "excessive",
+   "topic": "General",
+   "def": "Greater than what is necessary, reasonable or acceptable.",
+   "vi": "quá mức, quá nhiều",
+   "example": "Excessive noise from nearby construction has disturbed local residents for weeks.",
+   "exampleVi": "Tiếng ồn quá mức từ công trường gần đó đã làm phiền người dân địa phương suốt nhiều tuần."
+  },
+  {
+   "word": "amateur",
+   "topic": "General",
+   "def": "Someone who does an activity for pleasure rather than as a paid profession.",
+   "vi": "người nghiệp dư",
+   "example": "The photography competition is open to both amateurs and professionals.",
+   "exampleVi": "Cuộc thi nhiếp ảnh dành cho cả người nghiệp dư lẫn nhiếp ảnh gia chuyên nghiệp."
+  },
+  {
+   "word": "coverage",
+   "topic": "Communication",
+   "def": "The attention that newspapers, television or other media give to a subject or event.",
+   "vi": "sự đưa tin, mức độ đưa tin",
+   "example": "The election received extensive media coverage throughout the campaign.",
+   "exampleVi": "Cuộc bầu cử được truyền thông đưa tin rộng rãi trong suốt thời gian vận động tranh cử."
+  },
+  {
+   "word": "clinical",
+   "topic": "Health",
+   "def": "Relating to the examination and treatment of patients.",
+   "vi": "thuộc lâm sàng, về lâm sàng",
+   "example": "Medical students gain clinical experience by working directly with patients.",
+   "exampleVi": "Sinh viên y khoa tích lũy kinh nghiệm lâm sàng bằng cách trực tiếp làm việc với bệnh nhân."
+  },
+  {
+   "word": "grounds",
+   "topic": "General",
+   "def": "Reasons or facts that justify a decision, belief or action.",
+   "vi": "căn cứ, cơ sở, lý do",
+   "example": "The committee found no grounds for rejecting her application.",
+   "exampleVi": "Hội đồng không tìm thấy căn cứ nào để từ chối đơn của cô ấy."
+  },
+  {
+   "word": "sacrifice",
+   "topic": "Society",
+   "def": "The act of giving up something valuable to achieve something more important.",
+   "vi": "sự hy sinh",
+   "example": "Her parents made great sacrifices to pay for her university education.",
+   "exampleVi": "Cha mẹ cô ấy đã hy sinh rất nhiều để lo cho cô học đại học."
+  },
+  {
+   "word": "magnetic",
+   "topic": "Science",
+   "def": "Having the power to attract iron and certain other metals.",
+   "vi": "có từ tính",
+   "example": "The magnetic strip holds metal kitchen knives securely against the wall.",
+   "exampleVi": "Thanh có từ tính giữ chắc những con dao bếp bằng kim loại trên tường."
+  },
+  {
+   "word": "carrier",
+   "topic": "Business",
+   "def": "A person or company that transports goods for payment.",
+   "vi": "đơn vị vận chuyển, hãng vận tải",
+   "example": "The carrier promised to deliver the goods within three working days.",
+   "exampleVi": "Đơn vị vận chuyển cam kết giao hàng trong vòng ba ngày làm việc."
+  },
+  {
+   "word": "portable",
+   "topic": "Technology",
+   "def": "Light or small enough to be carried or moved easily.",
+   "vi": "di động, dễ mang theo",
+   "example": "A portable charger is useful when travelling without access to electricity.",
+   "exampleVi": "Sạc dự phòng rất hữu ích khi đi du lịch ở những nơi không có điện."
+  },
+  {
+   "word": "quest",
+   "topic": "General",
+   "def": "A long and determined effort to find or achieve something important.",
+   "vi": "hành trình tìm kiếm, sự theo đuổi",
+   "example": "Her quest for answers took her to libraries across the country.",
+   "exampleVi": "Hành trình tìm kiếm câu trả lời đã đưa cô đến các thư viện trên khắp cả nước."
+  },
+  {
+   "word": "legacy",
+   "topic": "History",
+   "def": "Something from the past that continues to influence the present.",
+   "vi": "di sản, dấu ấn để lại",
+   "example": "The railway network is a lasting legacy of the industrial revolution.",
+   "exampleVi": "Mạng lưới đường sắt là một di sản lâu dài của cuộc cách mạng công nghiệp."
+  },
+  {
+   "word": "hence",
+   "topic": "General",
+   "def": "For this reason or as a result of this.",
+   "vi": "do đó, vì thế, vì vậy",
+   "example": "The roads were flooded, hence the delay in delivering supplies.",
+   "exampleVi": "Đường sá bị ngập nên việc vận chuyển hàng tiếp tế bị chậm trễ."
+  },
+  {
+   "word": "corps",
+   "topic": "Society",
+   "def": "An organised group of people who work together for a particular purpose.",
+   "vi": "đoàn, đội ngũ, lực lượng",
+   "example": "A corps of volunteers helped families rebuild their homes after the flood.",
+   "exampleVi": "Một đội tình nguyện viên đã giúp các gia đình xây lại nhà sau trận lũ."
+  },
+  {
+   "word": "mechanism",
+   "topic": "Science",
+   "def": "A process through which something happens or produces a particular effect.",
+   "vi": "cơ chế",
+   "example": "Sweating is a natural mechanism for controlling body temperature.",
+   "exampleVi": "Đổ mồ hôi là một cơ chế tự nhiên giúp điều hòa thân nhiệt."
+  },
+  {
+   "word": "contractor",
+   "topic": "Work",
+   "def": "A person or company hired to build, repair or improve a structure.",
+   "vi": "nhà thầu xây dựng, nhà thầu",
+   "example": "We hired a local contractor to repair the damaged roof.",
+   "exampleVi": "Chúng tôi thuê một nhà thầu địa phương sửa lại mái nhà bị hư hỏng."
+  },
+  {
+   "word": "clan",
+   "topic": "Society",
+   "def": "A group of families who share or believe they share a common ancestor.",
+   "vi": "thị tộc, dòng họ",
+   "example": "Members of the clan gather annually to honour their ancestors.",
+   "exampleVi": "Các thành viên trong dòng họ tụ họp hằng năm để tưởng nhớ tổ tiên."
+  },
+  {
+   "word": "chill",
+   "topic": "General",
+   "def": "To make something cold, especially by putting it in a refrigerator.",
+   "vi": "làm lạnh, ướp lạnh",
+   "example": "Chill the dessert for two hours before serving it to guests.",
+   "exampleVi": "Hãy để món tráng miệng trong tủ lạnh hai tiếng trước khi mời khách."
+  },
+  {
+   "word": "demo",
+   "topic": "Technology",
+   "def": "A presentation that shows how a product or system works.",
+   "vi": "buổi trình diễn, phần giới thiệu cách sử dụng",
+   "example": "The salesperson gave us a quick demo of the new software.",
+   "exampleVi": "Nhân viên bán hàng đã giới thiệu nhanh cho chúng tôi cách sử dụng phần mềm mới."
+  },
+  {
+   "word": "transit",
+   "topic": "Travel",
+   "def": "The movement of people or goods from one place to another.",
+   "vi": "sự vận chuyển, quá trình vận chuyển",
+   "example": "Several fragile items were damaged in transit despite the protective packaging.",
+   "exampleVi": "Một số món đồ dễ vỡ bị hư hỏng trong quá trình vận chuyển dù đã được đóng gói cẩn thận."
+  },
+  {
+   "word": "trauma",
+   "topic": "Psychology",
+   "def": "Lasting emotional harm caused by a deeply upsetting or frightening experience.",
+   "vi": "sang chấn tâm lý, tổn thương tâm lý",
+   "example": "Many survivors needed support to cope with the trauma of the earthquake.",
+   "exampleVi": "Nhiều người sống sót cần được hỗ trợ để vượt qua sang chấn tâm lý do trận động đất gây ra."
+  },
+  {
+   "word": "facial",
+   "topic": "Communication",
+   "def": "Relating to a person's face.",
+   "vi": "thuộc khuôn mặt, trên mặt",
+   "example": "Facial expressions often reveal emotions that people struggle to put into words.",
+   "exampleVi": "Nét mặt thường bộc lộ những cảm xúc mà người ta khó diễn tả thành lời."
+  },
+  {
+   "word": "scenario",
+   "topic": "General",
+   "def": "A description of how a situation might develop in the future.",
+   "vi": "kịch bản, tình huống giả định",
+   "example": "We considered several possible scenarios before deciding how to respond.",
+   "exampleVi": "Chúng tôi đã cân nhắc một số kịch bản có thể xảy ra trước khi quyết định cách ứng phó."
+  },
+  {
+   "word": "criteria",
+   "topic": "General",
+   "def": "Standards used to judge something or make a decision.",
+   "vi": "các tiêu chí, các tiêu chuẩn",
+   "example": "Applicants must meet several criteria to qualify for the scholarship.",
+   "exampleVi": "Ứng viên phải đáp ứng một số tiêu chí để đủ điều kiện nhận học bổng."
+  },
+  {
+   "word": "isolated",
+   "topic": "Travel",
+   "def": "Far away from other places or people and often difficult to reach.",
+   "vi": "biệt lập, hẻo lánh, cách biệt",
+   "example": "The isolated village is accessible only by boat during the rainy season.",
+   "exampleVi": "Vào mùa mưa, người ta chỉ có thể đến ngôi làng biệt lập này bằng thuyền."
+  },
+  {
+   "word": "charter",
+   "topic": "Travel",
+   "def": "To hire a whole vehicle, boat or aircraft for a particular journey.",
+   "vi": "thuê trọn, thuê bao",
+   "example": "The team chartered a plane to travel to the international tournament.",
+   "exampleVi": "Đội tuyển đã thuê trọn một chiếc máy bay để đến dự giải đấu quốc tế."
+  },
+  {
+   "word": "premier",
+   "topic": "General",
+   "def": "Considered the best or most important of its kind.",
+   "vi": "hàng đầu, nổi bật nhất",
+   "example": "The city hosts one of Europe's premier international film festivals.",
+   "exampleVi": "Thành phố này tổ chức một trong những liên hoan phim quốc tế hàng đầu châu Âu."
+  },
+  {
+   "word": "jurisdiction",
+   "topic": "Society",
+   "def": "The legal authority to make decisions and enforce laws in a particular area.",
+   "vi": "thẩm quyền pháp lý, quyền tài phán",
+   "example": "The court has no jurisdiction over disputes arising in another country.",
+   "exampleVi": "Tòa án này không có thẩm quyền xét xử các tranh chấp phát sinh ở quốc gia khác."
+  },
+  {
+   "word": "bulk",
+   "topic": "General",
+   "def": "The largest or main part of something.",
+   "vi": "phần lớn, phần chủ yếu",
+   "example": "Rent accounts for the bulk of my monthly expenses.",
+   "exampleVi": "Tiền thuê nhà chiếm phần lớn chi phí hằng tháng của tôi."
+  },
+  {
+   "word": "suspension",
+   "topic": "General",
+   "def": "A temporary stop to an activity, service or process.",
+   "vi": "sự tạm ngừng, sự đình chỉ",
+   "example": "Heavy snowfall led to the temporary suspension of train services.",
+   "exampleVi": "Tuyết rơi dày khiến các dịch vụ đường sắt phải tạm ngừng hoạt động."
+  },
+  {
+   "word": "hack",
+   "topic": "Technology",
+   "def": "To get into a computer system or account without permission.",
+   "vi": "xâm nhập trái phép (hệ thống máy tính), hack",
+   "example": "Someone hacked the company's website and stole customers' personal data.",
+   "exampleVi": "Có kẻ đã xâm nhập trái phép vào trang web của công ty và đánh cắp dữ liệu cá nhân của khách hàng."
+  },
+  {
+   "word": "duration",
+   "topic": "General",
+   "def": "The length of time that something lasts.",
+   "vi": "thời lượng, khoảng thời gian kéo dài",
+   "example": "The average duration of each interview was about forty minutes.",
+   "exampleVi": "Mỗi cuộc phỏng vấn kéo dài trung bình khoảng bốn mươi phút."
+  },
+  {
+   "word": "premises",
+   "topic": "Business",
+   "def": "The buildings and land used by a business or organisation.",
+   "vi": "cơ sở, khuôn viên, mặt bằng",
+   "example": "The company moved to larger premises as its workforce grew.",
+   "exampleVi": "Công ty chuyển đến cơ sở rộng hơn khi số lượng nhân viên tăng lên."
+  },
+  {
+   "word": "vertical",
+   "topic": "Science",
+   "def": "Going straight up or down, at a right angle to a horizontal surface.",
+   "vi": "thẳng đứng, theo chiều dọc",
+   "example": "The vertical axis on the graph represents the number of students.",
+   "exampleVi": "Trục tung trên biểu đồ biểu thị số lượng học sinh."
+  },
+  {
+   "word": "strap",
+   "topic": "General",
+   "def": "A narrow strip of material used to carry, fasten or secure something.",
+   "vi": "dây đeo, dây buộc, quai",
+   "example": "She adjusted the shoulder strap of her bag for greater comfort.",
+   "exampleVi": "Cô ấy chỉnh lại quai đeo vai của túi cho thoải mái hơn."
+  },
+  {
+   "word": "compliance",
+   "topic": "Business",
+   "def": "The act of following a rule, law or official requirement.",
+   "vi": "sự tuân thủ, việc chấp hành",
+   "example": "Regular inspections help ensure compliance with workplace safety regulations.",
+   "exampleVi": "Các đợt kiểm tra định kỳ giúp đảm bảo việc tuân thủ các quy định về an toàn lao động."
+  },
+  {
+   "word": "juvenile",
+   "topic": "Society",
+   "def": "A young person who is legally considered too young to be an adult.",
+   "vi": "người chưa thành niên, người vị thành niên",
+   "example": "The programme helps juveniles return to school after leaving detention centres.",
+   "exampleVi": "Chương trình giúp người chưa thành niên trở lại trường học sau khi rời cơ sở giam giữ."
+  },
+  {
+   "word": "precision",
+   "topic": "Science",
+   "def": "The quality of being exact and accurate.",
+   "vi": "độ chính xác, sự chính xác",
+   "example": "The surgeon guided the tiny instrument with remarkable precision.",
+   "exampleVi": "Bác sĩ phẫu thuật điều khiển dụng cụ nhỏ xíu với độ chính xác đáng kinh ngạc."
+  },
+  {
+   "word": "diversity",
+   "topic": "Society",
+   "def": "The presence of many different types of people or things within a group.",
+   "vi": "sự đa dạng, tính đa dạng",
+   "example": "The festival celebrates the cultural diversity of the local community.",
+   "exampleVi": "Lễ hội tôn vinh sự đa dạng văn hóa của cộng đồng địa phương."
+  },
+  {
+   "word": "gourmet",
+   "topic": "Culture",
+   "def": "Of exceptionally high quality, especially when describing food or cooking.",
+   "vi": "cao cấp, hảo hạng",
+   "example": "The restaurant serves gourmet meals prepared with fresh local ingredients.",
+   "exampleVi": "Nhà hàng phục vụ các món ăn cao cấp được chế biến từ nguyên liệu tươi ngon của địa phương."
+  },
+  {
+   "word": "swap",
+   "topic": "General",
+   "def": "To give something to someone and receive something else in return.",
+   "vi": "trao đổi, đổi cho nhau",
+   "example": "We swapped seats so that she could sit by the window.",
+   "exampleVi": "Chúng tôi đổi chỗ cho nhau để cô ấy có thể ngồi cạnh cửa sổ."
+  },
+  {
+   "word": "consultation",
+   "topic": "Health",
+   "def": "A meeting with a professional to discuss a problem and receive advice.",
+   "vi": "buổi tư vấn, buổi khám bệnh",
+   "example": "During the consultation, the doctor explained the available treatment options.",
+   "exampleVi": "Trong buổi khám, bác sĩ giải thích các phương án điều trị hiện có."
+  },
+  {
+   "word": "collaboration",
+   "topic": "Work",
+   "def": "The act of working together to achieve a shared goal.",
+   "vi": "sự hợp tác, sự phối hợp",
+   "example": "The project required close collaboration between engineers and environmental scientists.",
+   "exampleVi": "Dự án đòi hỏi sự hợp tác chặt chẽ giữa các kỹ sư và các nhà khoa học môi trường."
+  },
+  {
+   "word": "salvation",
+   "topic": "General",
+   "def": "Something that saves someone or something from danger, failure or a serious problem.",
+   "vi": "cứu cánh, sự cứu nguy",
+   "example": "The unexpected donation proved to be the struggling charity's salvation.",
+   "exampleVi": "Khoản quyên góp bất ngờ đã trở thành cứu cánh cho tổ chức từ thiện đang gặp khó khăn."
+  },
+  {
+   "word": "goose",
+   "topic": "Animals",
+   "def": "A large water bird with a long neck and feet adapted for swimming.",
+   "vi": "con ngỗng",
+   "example": "A white goose was swimming across the pond with its young.",
+   "exampleVi": "Một con ngỗng trắng đang bơi qua ao cùng đàn con."
+  },
+  {
+   "word": "pioneer",
+   "topic": "General",
+   "def": "To develop or introduce something new that others later adopt.",
+   "vi": "đi tiên phong trong, mở đường cho",
+   "example": "The university pioneered a new approach to teaching foreign languages.",
+   "exampleVi": "Trường đại học này đã đi tiên phong trong việc áp dụng một phương pháp dạy ngoại ngữ mới."
+  },
+  {
+   "word": "conviction",
+   "topic": "Psychology",
+   "def": "A strong belief that something is true or right.",
+   "vi": "niềm tin vững chắc, sự tin tưởng sâu sắc",
+   "example": "She holds a firm conviction that education should be accessible to everyone.",
+   "exampleVi": "Cô ấy tin chắc rằng mọi người đều phải có cơ hội tiếp cận giáo dục."
+  },
+  {
+   "word": "fusion",
+   "topic": "Culture",
+   "def": "The combination of two or more different things into a single whole.",
+   "vi": "sự kết hợp, sự hòa quyện",
+   "example": "The building represents a fusion of traditional design and modern architecture.",
+   "exampleVi": "Tòa nhà thể hiện sự hòa quyện giữa thiết kế truyền thống và kiến trúc hiện đại."
+  },
+  {
+   "word": "comply",
+   "topic": "Society",
+   "def": "To do what a rule, law or request requires.",
+   "vi": "tuân thủ, chấp hành, làm theo",
+   "example": "All visitors must comply with the museum's safety rules.",
+   "exampleVi": "Tất cả khách tham quan phải tuân thủ các quy định an toàn của bảo tàng."
+  },
+  {
+   "word": "linear",
+   "topic": "General",
+   "def": "Following a clear sequence of steps from beginning to end.",
+   "vi": "tuyến tính, theo trình tự",
+   "example": "The story follows a linear structure, presenting events in chronological order.",
+   "exampleVi": "Câu chuyện có kết cấu tuyến tính, trình bày các sự kiện theo trình tự thời gian."
+  }
+ ]
+}

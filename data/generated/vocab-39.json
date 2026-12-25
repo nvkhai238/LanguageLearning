@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "painstaking",
+   "topic": "Work",
+   "def": "Done with great care, effort and attention to detail.",
+   "vi": "tỉ mỉ, công phu, kỳ công",
+   "example": "It took five years of painstaking work to restore the damaged painting.",
+   "exampleVi": "Phải mất năm năm làm việc tỉ mỉ mới phục chế được bức tranh bị hư hại."
+  },
+  {
+   "word": "headmistress",
+   "topic": "Education",
+   "def": "A woman who is in charge of a school.",
+   "vi": "cô hiệu trưởng, nữ hiệu trưởng",
+   "example": "The headmistress welcomed new pupils and their parents at the school gate.",
+   "exampleVi": "Cô hiệu trưởng đón học sinh mới cùng phụ huynh ngay tại cổng trường."
+  },
+  {
+   "word": "conciliation",
+   "topic": "Society",
+   "def": "The process of ending a disagreement by helping both sides become friendly again.",
+   "vi": "sự hòa giải",
+   "example": "The workers and managers settled their dispute through conciliation instead of going to court.",
+   "exampleVi": "Công nhân và ban quản lý giải quyết tranh chấp bằng hòa giải thay vì đưa nhau ra tòa."
+  },
+  {
+   "word": "extant",
+   "topic": "History",
+   "def": "Still existing, even though very old.",
+   "vi": "còn tồn tại, còn lưu giữ được",
+   "example": "There are only two extant copies of the medieval map, and both are in London.",
+   "exampleVi": "Tấm bản đồ thời trung cổ này chỉ còn lưu giữ được hai bản, cả hai đều ở London."
+  },
+  {
+   "word": "counterproductive",
+   "topic": "General",
+   "def": "Having the opposite effect to the one that you want.",
+   "vi": "phản tác dụng, lợi bất cập hại",
+   "example": "Studying all night before an exam is often counterproductive because tired brains forget easily.",
+   "exampleVi": "Thức trắng đêm học trước ngày thi thường phản tác dụng vì não mệt mỏi rất dễ quên."
+  },
+  {
+   "word": "bereft",
+   "topic": "Emotions",
+   "def": "Completely without something important that you once had or need.",
+   "vi": "bị mất hết, thiếu hẳn, không còn chút nào",
+   "example": "After three failed attempts, the team was tired and bereft of new ideas.",
+   "exampleVi": "Sau ba lần thất bại, cả nhóm mệt mỏi và không còn chút ý tưởng mới nào."
+  },
+  {
+   "word": "confrontational",
+   "topic": "Communication",
+   "def": "Behaving in an angry or aggressive way that is likely to cause an argument.",
+   "vi": "mang tính đối đầu, thích gây hấn",
+   "example": "His confrontational tone made the customers angry instead of solving their problem.",
+   "exampleVi": "Giọng điệu gây hấn của anh ta khiến khách hàng nổi giận chứ chẳng giải quyết được vấn đề."
+  },
+  {
+   "word": "euphoric",
+   "topic": "Emotions",
+   "def": "Feeling extremely happy and excited, usually for a short time.",
+   "vi": "sung sướng tột độ, phấn khích ngây ngất",
+   "example": "Fans were euphoric after their country won the World Cup for the first time.",
+   "exampleVi": "Người hâm mộ sung sướng tột độ khi đất nước họ lần đầu vô địch World Cup."
+  },
+  {
+   "word": "intrinsically",
+   "topic": "General",
+   "def": "In a way that is part of the basic nature of something.",
+   "vi": "về bản chất, tự thân, vốn dĩ",
+   "example": "Computer games are not intrinsically harmful; the problem is how long children play them.",
+   "exampleVi": "Trò chơi điện tử về bản chất không có hại, vấn đề nằm ở chỗ trẻ chơi bao lâu."
+  },
+  {
+   "word": "primeval",
+   "topic": "Environment",
+   "def": "Extremely old, belonging to the earliest period of the earth.",
+   "vi": "nguyên sinh, nguyên thủy, thuở hồng hoang",
+   "example": "This primeval forest has remained almost untouched by humans for thousands of years.",
+   "exampleVi": "Khu rừng nguyên sinh này hầu như chưa bị con người đụng tới suốt hàng nghìn năm."
+  },
+  {
+   "word": "maelstrom",
+   "topic": "General",
+   "def": "A situation full of confusion, violent change or strong emotion that is hard to control.",
+   "vi": "vòng xoáy hỗn loạn, cơn lốc, tình trạng rối ren",
+   "example": "The young reporter was thrown into the maelstrom of war with no training.",
+   "exampleVi": "Phóng viên trẻ bị ném vào vòng xoáy hỗn loạn của chiến tranh khi chưa hề được đào tạo."
+  },
+  {
+   "word": "austerity",
+   "topic": "Society",
+   "def": "A government policy of spending less public money, especially during economic problems.",
+   "vi": "chính sách thắt lưng buộc bụng, sự cắt giảm chi tiêu công",
+   "example": "Under the government's austerity programme, dozens of libraries and clinics were closed.",
+   "exampleVi": "Theo chương trình thắt lưng buộc bụng của chính phủ, hàng chục thư viện và phòng khám đã phải đóng cửa."
+  },
+  {
+   "word": "fluctuate",
+   "topic": "Business",
+   "def": "To keep changing in level or amount, going up and down irregularly.",
+   "vi": "dao động, biến động, lên xuống thất thường",
+   "example": "Vegetable prices fluctuate throughout the year, rising in winter and falling in summer.",
+   "exampleVi": "Giá rau dao động quanh năm, tăng vào mùa đông và giảm vào mùa hè."
+  },
+  {
+   "word": "allot",
+   "topic": "Work",
+   "def": "To give someone a particular share of time, money or space for a purpose.",
+   "vi": "phân bổ, chia phần, dành cho",
+   "example": "Each speaker is allotted ten minutes to present and five minutes for questions.",
+   "exampleVi": "Mỗi diễn giả được dành mười phút để trình bày và năm phút để trả lời câu hỏi."
+  },
+  {
+   "word": "tacit",
+   "topic": "Communication",
+   "def": "Understood or agreed to without being said directly.",
+   "vi": "ngầm, ngầm hiểu, không nói ra",
+   "example": "We had a tacit agreement never to mention money at family dinners.",
+   "exampleVi": "Chúng tôi có thỏa thuận ngầm là không bao giờ nhắc chuyện tiền nong trong bữa cơm gia đình."
+  },
+  {
+   "word": "dampen",
+   "topic": "Emotions",
+   "def": "To make a feeling or activity less strong or lively.",
+   "vi": "làm giảm bớt, làm nhụt, làm lắng xuống",
+   "example": "Even the heavy rain could not dampen the crowd's enthusiasm for the parade.",
+   "exampleVi": "Ngay cả cơn mưa lớn cũng không làm giảm sự háo hức của đám đông với buổi diễu hành."
+  },
+  {
+   "word": "pyre",
+   "topic": "Culture",
+   "def": "A large pile of wood on which a dead body is burned at a funeral.",
+   "vi": "giàn hỏa thiêu, giàn thiêu",
+   "example": "Relatives placed flowers on the wooden pyre before the eldest son lit it.",
+   "exampleVi": "Người thân đặt hoa lên giàn hỏa thiêu trước khi con trai trưởng châm lửa."
+  },
+  {
+   "word": "edifice",
+   "topic": "Culture",
+   "def": "A large and impressive building.",
+   "vi": "tòa nhà đồ sộ, công trình nguy nga",
+   "example": "The parliament is a grand stone edifice with tall columns and a golden dome.",
+   "exampleVi": "Tòa nhà quốc hội là một công trình đá nguy nga với những hàng cột cao và mái vòm vàng."
+  },
+  {
+   "word": "ferocity",
+   "topic": "General",
+   "def": "The quality of being very violent, fierce or intense.",
+   "vi": "sự dữ dội, sự hung dữ, sự ác liệt",
+   "example": "Residents were shocked by the ferocity of the storm, which tore roofs off houses.",
+   "exampleVi": "Người dân bàng hoàng trước sự dữ dội của cơn bão đã giật tung mái nhiều ngôi nhà."
+  },
+  {
+   "word": "plumage",
+   "topic": "Animals",
+   "def": "All the feathers that cover a bird's body.",
+   "vi": "bộ lông (chim), lông vũ",
+   "example": "The male bird uses its bright blue plumage to attract a mate.",
+   "exampleVi": "Chim trống dùng bộ lông xanh rực rỡ của mình để thu hút bạn tình."
+  },
+  {
+   "word": "unnerving",
+   "topic": "Emotions",
+   "def": "Making you feel nervous, frightened or less confident.",
+   "vi": "gây bất an, làm rợn người, đáng sợ",
+   "example": "Walking home alone, she found the complete silence of the street deeply unnerving.",
+   "exampleVi": "Đi bộ về nhà một mình, cô thấy sự im lặng tuyệt đối trên phố thật rợn người."
+  },
+  {
+   "word": "thicket",
+   "topic": "Environment",
+   "def": "A group of bushes or small trees growing very close together.",
+   "vi": "bụi rậm, lùm cây",
+   "example": "The frightened rabbit ran into a thicket where the dogs could not follow.",
+   "exampleVi": "Con thỏ hoảng sợ chạy vào bụi rậm, nơi lũ chó không thể đuổi theo."
+  },
+  {
+   "word": "banishment",
+   "topic": "History",
+   "def": "The punishment of being sent away from a place and not allowed to return.",
+   "vi": "sự trục xuất, sự lưu đày, sự đày ải",
+   "example": "The king chose banishment over death, and the prince never saw his homeland again.",
+   "exampleVi": "Nhà vua chọn hình phạt lưu đày thay vì xử tử, và hoàng tử không bao giờ được thấy lại quê hương."
+  },
+  {
+   "word": "prescriptive",
+   "topic": "Education",
+   "def": "Telling people exactly what they should do or how something must be done.",
+   "vi": "mang tính áp đặt, quy định cứng nhắc",
+   "example": "Teachers complained that the new curriculum was too prescriptive and left no room for creativity.",
+   "exampleVi": "Giáo viên phàn nàn rằng chương trình mới quá áp đặt, không còn chỗ cho sự sáng tạo."
+  },
+  {
+   "word": "irrevocably",
+   "topic": "General",
+   "def": "In a way that can never be changed back to how it was.",
+   "vi": "không thể đảo ngược, vĩnh viễn, không thể cứu vãn",
+   "example": "The arrival of the smartphone irrevocably changed the way we communicate.",
+   "exampleVi": "Sự ra đời của điện thoại thông minh đã vĩnh viễn thay đổi cách chúng ta giao tiếp."
+  },
+  {
+   "word": "topographical",
+   "topic": "Science",
+   "def": "Relating to the shape and physical features of an area of land.",
+   "vi": "thuộc về địa hình",
+   "example": "Hikers rely on topographical maps that show hills, valleys and rivers in detail.",
+   "exampleVi": "Người leo núi dựa vào bản đồ địa hình có thể hiện chi tiết đồi núi, thung lũng và sông suối."
+  },
+  {
+   "word": "attuned",
+   "topic": "Psychology",
+   "def": "Familiar with something and able to understand or react to it well.",
+   "vi": "nhạy bén với, thấu hiểu, hòa hợp với",
+   "example": "Good nurses are attuned to their patients' needs and notice small changes quickly.",
+   "exampleVi": "Y tá giỏi rất nhạy bén với nhu cầu của bệnh nhân và nhanh chóng nhận ra những thay đổi nhỏ."
+  },
+  {
+   "word": "painstakingly",
+   "topic": "Work",
+   "def": "With great care, effort and attention to every detail.",
+   "vi": "một cách tỉ mỉ, kỳ công, cẩn thận từng li từng tí",
+   "example": "Volunteers painstakingly glued the broken vase together, piece by tiny piece.",
+   "exampleVi": "Các tình nguyện viên tỉ mỉ dán lại chiếc bình vỡ, từng mảnh nhỏ một."
+  },
+  {
+   "word": "declination",
+   "topic": "Science",
+   "def": "The angle between the north shown by a compass and true north.",
+   "vi": "độ từ thiên, độ lệch từ",
+   "example": "Sailors must correct their compass for magnetic declination, or they will drift off course.",
+   "exampleVi": "Thủy thủ phải hiệu chỉnh la bàn theo độ từ thiên, nếu không tàu sẽ đi chệch hướng."
+  },
+  {
+   "word": "detract",
+   "topic": "General",
+   "def": "To make something seem less good, valuable or impressive.",
+   "vi": "làm giảm giá trị, làm giảm đi, làm kém đi",
+   "example": "A few spelling mistakes do not detract from the quality of her research.",
+   "exampleVi": "Vài lỗi chính tả không làm giảm giá trị nghiên cứu của cô ấy."
+  },
+  {
+   "word": "salivary",
+   "topic": "Health",
+   "def": "Connected with the liquid produced in your mouth.",
+   "vi": "thuộc về nước bọt",
+   "example": "The smell of food makes the salivary glands in your mouth produce more liquid.",
+   "exampleVi": "Mùi thức ăn khiến các tuyến nước bọt trong miệng tiết ra nhiều nước bọt hơn."
+  },
+  {
+   "word": "indiscretion",
+   "topic": "Society",
+   "def": "Something you do or say that shows bad judgement or a lack of care.",
+   "vi": "sự thiếu thận trọng, hành động khinh suất, lỗi hớ hênh",
+   "example": "One youthful indiscretion, a photo posted online, almost cost him his career.",
+   "exampleVi": "Một phút khinh suất thời trẻ, một tấm ảnh đăng lên mạng, suýt khiến anh mất cả sự nghiệp."
+  },
+  {
+   "word": "opulent",
+   "topic": "General",
+   "def": "Expensive, luxurious and richly decorated.",
+   "vi": "xa hoa, lộng lẫy, sang trọng",
+   "example": "The billionaire lives in an opulent mansion with marble floors and gold taps.",
+   "exampleVi": "Vị tỷ phú sống trong một dinh thự xa hoa lát sàn đá cẩm thạch và dùng vòi nước mạ vàng."
+  },
+  {
+   "word": "unequivocal",
+   "topic": "Communication",
+   "def": "Completely clear and definite, leaving no doubt.",
+   "vi": "dứt khoát, rõ ràng, không mập mờ",
+   "example": "The minister gave an unequivocal answer: there would be no new taxes this year.",
+   "exampleVi": "Bộ trưởng trả lời dứt khoát: năm nay sẽ không có thêm loại thuế mới nào."
+  },
+  {
+   "word": "lurid",
+   "topic": "Communication",
+   "def": "Deliberately shocking, with many violent or sexual details.",
+   "vi": "giật gân, rùng rợn",
+   "example": "Tabloid newspapers printed lurid details of the murder to attract more readers.",
+   "exampleVi": "Báo lá cải đăng những chi tiết rùng rợn của vụ giết người để câu khách."
+  },
+  {
+   "word": "curate",
+   "topic": "Culture",
+   "def": "To choose and organize items carefully for a museum, exhibition, website or collection.",
+   "vi": "tuyển chọn và sắp xếp, giám tuyển",
+   "example": "She curated an exhibition of photographs taken by young artists from Hue.",
+   "exampleVi": "Cô ấy giám tuyển một cuộc triển lãm ảnh của các nghệ sĩ trẻ đến từ Huế."
+  },
+  {
+   "word": "slither",
+   "topic": "Animals",
+   "def": "To move smoothly over a surface by twisting from side to side, like a snake.",
+   "vi": "trườn, bò trườn",
+   "example": "A long green snake slithered across the path and disappeared into the grass.",
+   "exampleVi": "Một con rắn dài màu xanh trườn ngang lối đi rồi biến mất trong đám cỏ."
+  },
+  {
+   "word": "malleable",
+   "topic": "Psychology",
+   "def": "Easily influenced, trained or changed.",
+   "vi": "dễ uốn nắn, dễ bị ảnh hưởng",
+   "example": "Young children's minds are malleable, so early habits can shape their whole lives.",
+   "exampleVi": "Trí óc trẻ nhỏ rất dễ uốn nắn, nên thói quen hình thành sớm có thể định hình cả cuộc đời các em."
+  },
+  {
+   "word": "sterility",
+   "topic": "Health",
+   "def": "The condition of being unable to have babies or produce young.",
+   "vi": "sự vô sinh, tình trạng vô sinh",
+   "example": "Doctors warned that the infection could cause sterility if it was not treated early.",
+   "exampleVi": "Bác sĩ cảnh báo rằng bệnh nhiễm trùng này có thể gây vô sinh nếu không được chữa sớm."
+  },
+  {
+   "word": "wane",
+   "topic": "General",
+   "def": "To become gradually weaker, smaller or less important.",
+   "vi": "suy yếu, giảm dần, phai nhạt",
+   "example": "Public interest in the scandal waned after a few weeks, and newspapers moved on.",
+   "exampleVi": "Sự quan tâm của công chúng với vụ bê bối giảm dần sau vài tuần và báo chí chuyển sang đề tài khác."
+  },
+  {
+   "word": "buccaneer",
+   "topic": "History",
+   "def": "To attack and rob ships at sea, as pirates do.",
+   "vi": "làm cướp biển, cướp phá trên biển",
+   "example": "He spent ten years buccaneering in the Caribbean, robbing Spanish ships of their gold.",
+   "exampleVi": "Hắn làm cướp biển mười năm ở vùng Caribe, chuyên cướp vàng trên tàu Tây Ban Nha."
+  },
+  {
+   "word": "blubber",
+   "topic": "Animals",
+   "def": "The thick layer of fat under the skin of whales, seals and similar sea animals.",
+   "vi": "lớp mỡ dày (của cá voi, hải cẩu)",
+   "example": "A thick layer of blubber keeps whales warm in freezing Arctic waters.",
+   "exampleVi": "Lớp mỡ dày dưới da giữ ấm cho cá voi trong làn nước lạnh giá ở Bắc Cực."
+  },
+  {
+   "word": "nascent",
+   "topic": "Business",
+   "def": "Just beginning to exist or develop.",
+   "vi": "non trẻ, mới hình thành, mới ra đời",
+   "example": "The country's nascent space industry has only three companies and a handful of engineers.",
+   "exampleVi": "Ngành công nghiệp vũ trụ còn non trẻ của nước này mới chỉ có ba công ty và vỏn vẹn vài kỹ sư."
+  },
+  {
+   "word": "idiosyncratic",
+   "topic": "Psychology",
+   "def": "Unusual in a way that belongs only to one particular person or thing.",
+   "vi": "mang nét riêng, khác người, độc đáo",
+   "example": "His idiosyncratic handwriting is so unusual that only his wife can read it.",
+   "exampleVi": "Nét chữ chẳng giống ai của ông ấy lạ đến mức chỉ có vợ ông mới đọc được."
+  },
+  {
+   "word": "locomotion",
+   "topic": "Science",
+   "def": "Movement from one place to another, or the ability to move in this way.",
+   "vi": "sự di chuyển, sự vận động, khả năng di chuyển",
+   "example": "Fish use their tails for locomotion, while birds depend mainly on their wings.",
+   "exampleVi": "Cá dùng đuôi để di chuyển, còn chim chủ yếu dựa vào đôi cánh."
+  },
+  {
+   "word": "menial",
+   "topic": "Work",
+   "def": "Needing little skill and considered boring or unimportant, used about work.",
+   "vi": "(công việc) chân tay, tầm thường, thấp kém",
+   "example": "Despite his degree, he could find only menial jobs such as washing dishes.",
+   "exampleVi": "Dù có bằng đại học, anh chỉ tìm được những việc chân tay như rửa bát."
+  },
+  {
+   "word": "brevity",
+   "topic": "Communication",
+   "def": "The use of few words in speaking or writing.",
+   "vi": "sự ngắn gọn, sự súc tích",
+   "example": "The audience appreciated the brevity of his speech, which lasted only three minutes.",
+   "exampleVi": "Khán giả đánh giá cao sự ngắn gọn trong bài phát biểu chỉ kéo dài ba phút của ông."
+  },
+  {
+   "word": "recumbent",
+   "topic": "General",
+   "def": "Lying down on the back, front or side.",
+   "vi": "nằm, ở tư thế nằm",
+   "example": "Tourists photographed the huge recumbent Buddha, which lies on its side inside the temple.",
+   "exampleVi": "Du khách chụp ảnh pho tượng Phật nằm khổng lồ, nghiêng mình bên trong ngôi chùa."
+  },
+  {
+   "word": "flagging",
+   "topic": "General",
+   "def": "Becoming weaker, more tired or less enthusiastic.",
+   "vi": "suy giảm, đuối dần, sa sút",
+   "example": "A strong cup of coffee revived her flagging energy during the long afternoon meeting.",
+   "exampleVi": "Một tách cà phê đậm giúp cô lấy lại sức lực đang đuối dần trong buổi họp chiều kéo dài."
+  },
+  {
+   "word": "commode",
+   "topic": "Health",
+   "def": "A chair with a hidden pot, used as a toilet by sick or old people.",
+   "vi": "ghế bô, ghế vệ sinh (cho người bệnh)",
+   "example": "The nurse placed a commode beside the bed because the patient could not walk.",
+   "exampleVi": "Y tá đặt một chiếc ghế bô cạnh giường vì bệnh nhân không đi lại được."
+  },
+  {
+   "word": "vindication",
+   "topic": "Society",
+   "def": "Proof that someone was right or not guilty, after others doubted or blamed them.",
+   "vi": "sự minh oan, sự chứng minh là đúng",
+   "example": "The new DNA evidence was a complete vindication for the man wrongly jailed for years.",
+   "exampleVi": "Bằng chứng ADN mới đã minh oan hoàn toàn cho người đàn ông bị bỏ tù oan nhiều năm."
+  },
+  {
+   "word": "utilitarian",
+   "topic": "General",
+   "def": "Designed to be useful and practical rather than attractive.",
+   "vi": "thiết thực, thiên về công năng, thực dụng",
+   "example": "The office furniture was plain and utilitarian, chosen for its strength rather than its looks.",
+   "exampleVi": "Nội thất văn phòng đơn giản, thiên về công năng, được chọn vì độ bền chứ không phải vẻ ngoài."
+  },
+  {
+   "word": "insular",
+   "topic": "Society",
+   "def": "Not interested in people, ideas or cultures outside your own group.",
+   "vi": "hẹp hòi, khép kín, thiển cận",
+   "example": "The insular community distrusted strangers and rarely showed interest in the outside world.",
+   "exampleVi": "Cộng đồng khép kín ấy không tin người lạ và hiếm khi quan tâm đến thế giới bên ngoài."
+  },
+  {
+   "word": "abhor",
+   "topic": "Emotions",
+   "def": "To hate something very strongly, especially because you think it is morally wrong.",
+   "vi": "ghê tởm, căm ghét, ghét cay ghét đắng",
+   "example": "She abhors cruelty to animals and refuses to buy any product tested on them.",
+   "exampleVi": "Cô ấy căm ghét hành vi ngược đãi động vật và không mua bất cứ sản phẩm nào thử nghiệm trên chúng."
+  },
+  {
+   "word": "cogent",
+   "topic": "Communication",
+   "def": "Clear, logical and convincing, used about an argument or a reason.",
+   "vi": "thuyết phục, chặt chẽ, vững chắc",
+   "example": "She presented such cogent arguments that even her strongest critics changed their minds.",
+   "exampleVi": "Cô đưa ra những lập luận thuyết phục đến mức cả những người phản đối gay gắt nhất cũng đổi ý."
+  },
+  {
+   "word": "resuscitate",
+   "topic": "Health",
+   "def": "To make someone start breathing or become conscious again.",
+   "vi": "hồi sức, cứu tỉnh, làm sống lại",
+   "example": "Lifeguards managed to resuscitate the boy after pulling him unconscious from the pool.",
+   "exampleVi": "Nhân viên cứu hộ đã cứu tỉnh cậu bé sau khi kéo em lên khỏi hồ bơi trong tình trạng bất tỉnh."
+  },
+  {
+   "word": "jarring",
+   "topic": "General",
+   "def": "Unpleasant or surprising because it does not fit with everything around it.",
+   "vi": "chói, lạc lõng, gây khó chịu",
+   "example": "The bright plastic sign looks jarring among the old wooden houses of the quarter.",
+   "exampleVi": "Tấm biển nhựa sặc sỡ trông thật lạc lõng giữa những ngôi nhà gỗ cổ của khu phố."
+  },
+  {
+   "word": "surrealist",
+   "topic": "Culture",
+   "def": "An artist or writer whose work shows strange, dreamlike scenes.",
+   "vi": "họa sĩ siêu thực, nghệ sĩ theo chủ nghĩa siêu thực",
+   "example": "Like other surrealists, Magritte painted ordinary objects in strange, dreamlike situations.",
+   "exampleVi": "Giống các họa sĩ siêu thực khác, Magritte vẽ những đồ vật bình thường trong bối cảnh kỳ lạ như mơ."
+  },
+  {
+   "word": "portraiture",
+   "topic": "Culture",
+   "def": "The art of painting, drawing or photographing people.",
+   "vi": "nghệ thuật vẽ chân dung, nghệ thuật chân dung",
+   "example": "He specializes in portraiture and has painted several presidents and famous actors.",
+   "exampleVi": "Ông chuyên về nghệ thuật chân dung và từng vẽ nhiều tổng thống cùng diễn viên nổi tiếng."
+  },
+  {
+   "word": "haphazard",
+   "topic": "General",
+   "def": "Without any plan, order or careful organization.",
+   "vi": "bừa bãi, lộn xộn, tùy tiện",
+   "example": "Files were stored in such a haphazard way that nobody could find anything.",
+   "exampleVi": "Hồ sơ được cất lộn xộn đến mức chẳng ai tìm được thứ gì."
+  },
+  {
+   "word": "enabler",
+   "topic": "Technology",
+   "def": "A person or thing that makes it possible for something to happen.",
+   "vi": "yếu tố thúc đẩy, tác nhân tạo điều kiện",
+   "example": "Cheap internet access has been a key enabler of online learning in rural areas.",
+   "exampleVi": "Internet giá rẻ là yếu tố then chốt thúc đẩy việc học trực tuyến ở nông thôn."
+  },
+  {
+   "word": "inscrutable",
+   "topic": "Psychology",
+   "def": "Impossible to understand, especially because someone shows no sign of what they think.",
+   "vi": "khó hiểu, bí hiểm, khó dò",
+   "example": "His inscrutable smile gave us no clue about whether he liked the plan.",
+   "exampleVi": "Nụ cười bí hiểm của ông không cho chúng tôi biết ông có thích kế hoạch hay không."
+  }
+ ]
+}

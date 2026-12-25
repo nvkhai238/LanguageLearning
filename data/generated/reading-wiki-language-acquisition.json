@@ -1,0 +1,120 @@
+{
+ "level": "B1",
+ "title": "The Puzzle of a Child's First Words",
+ "topic": "Psychology",
+ "paragraphs": [
+  "Human language is a kind of magic trick. Our ability has limits, but we can say and understand an almost endless number of sentences. Children build this skill in their first language one step at a time. They begin by hearing the difference between single sounds, and they always understand speech before they produce it. The first language can be spoken or signed, and some babies learn two languages at the same time. But how do they do it? People have looked for the answer for a very long time.",
+  "In ancient Greece, Plato believed that people are born with some knowledge of what words mean. Experts in Sanskrit argued about the same question for more than twelve centuries. Some thought this ability was a gift from the gods. Others said that children learn from older speakers. For example, a child learns the word for 'cow' by listening to people they trust. In 1957, B. F. Skinner gave a different answer. He suggested that children learn through rewards. Imagine a child who says 'up' and is then picked up. The word has worked, so the child will probably use it again in a similar situation.",
+  "Two years later, Noam Chomsky strongly attacked Skinner's idea. One argument against it comes from the mistakes that children make. A child may first use the correct word 'gave', but later start to say 'gived'. In the end, the child usually goes back to 'gave'. If children learned only through rewards, they would probably not lose a correct word in this way. Children also often ignore adults who correct them. In Chomsky's view, Skinner had not explained the important part that grammar plays in language.",
+  "Grammar also seems to separate us from other animals. Many animals send signals to each other, but they cannot combine them to make completely new messages. Herbert Terrace studied this question with a chimpanzee called Nim Chimpsky. He tried to teach Nim American Sign Language. Nim learned some signs, but he never learned grammar and could not put signs together in a meaningful way. Researchers also noticed that some signs were not really Nim's own idea, because his teachers had given him hints. Terrace believed that animals and humans have different reasons for learning. Nim only wanted a physical reward, while humans want to create a new way to communicate. A small child who makes a new sentence is already doing something that Nim could not do."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What does the text say about children and their first language?",
+   "options": [
+    "Their listening develops before their speaking.",
+    "They learn whole sentences before single sounds.",
+    "They can learn only one language at a time.",
+    "Their first language has to be a spoken one."
+   ],
+   "answer": [
+    "Their listening develops before their speaking."
+   ],
+   "evidence": "They begin by hearing the difference between single sounds, and they always understand speech before they produce it.",
+   "explanation": "Trẻ luôn hiểu lời nói trước khi tự nói được, nghĩa là kỹ năng nghe phát triển trước. Phương án nói trẻ học cả câu trước là sai, vì trẻ bắt đầu bằng việc phân biệt từng âm riêng lẻ."
+  },
+  {
+   "type": "mcq",
+   "prompt": "According to Skinner, why does a child use a word again?",
+   "options": [
+    "The child was born with the meaning of the word.",
+    "The child has learned the grammar of the language.",
+    "The child got a good result from using it before.",
+    "The child was given the word by the gods."
+   ],
+   "answer": [
+    "The child got a good result from using it before."
+   ],
+   "evidence": "The word has worked, so the child will probably use it again in a similar situation.",
+   "explanation": "Theo Skinner, trẻ dùng lại một từ vì lần trước từ đó đem lại điều trẻ muốn, giống như một phần thưởng. Ý cho rằng con người sinh ra đã biết phần nào nghĩa của từ là của Plato, không phải của Skinner."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What did Terrace believe about Nim?",
+   "options": [
+    "He was not able to learn any signs.",
+    "He was interested only in a reward.",
+    "He understood the rules of grammar.",
+    "He wanted a new way to communicate."
+   ],
+   "answer": [
+    "He was interested only in a reward."
+   ],
+   "evidence": "Nim only wanted a physical reward, while humans want to create a new way to communicate.",
+   "explanation": "Terrace cho rằng Nim chỉ muốn được thưởng. Mong muốn tạo ra một cách giao tiếp mới là động lực của con người, không phải của Nim."
+  },
+  {
+   "type": "tfng",
+   "prompt": "The experts in Sanskrit had studied the ideas of Plato.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "NOT GIVEN"
+   ],
+   "evidence": "",
+   "explanation": "Bài cho biết Plato và các học giả tiếng Phạn cùng quan tâm đến một câu hỏi, nhưng không nói các học giả này có tìm hiểu tư tưởng của Plato hay không."
+  },
+  {
+   "type": "tfng",
+   "prompt": "A child may start to make a mistake with a word that they used correctly before.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "A child may first use the correct word 'gave', but later start to say 'gived'.",
+   "explanation": "Ví dụ về \"gave\" và \"gived\" cho thấy trẻ có thể dùng đúng lúc đầu rồi sau đó lại dùng sai."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Animals are able to join their signals together to create new messages.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "Many animals send signals to each other, but they cannot combine them to make completely new messages.",
+   "explanation": "Bài khẳng định động vật không thể kết hợp các tín hiệu để tạo ra thông điệp hoàn toàn mới, trái với câu hỏi."
+  },
+  {
+   "type": "gap",
+   "prompt": "Chomsky thought that Skinner's theory did not explain the role of ____.",
+   "options": [],
+   "answer": [
+    "grammar"
+   ],
+   "evidence": "In Chomsky's view, Skinner had not explained the important part that grammar plays in language.",
+   "explanation": "Chomsky cho rằng Skinner chưa giải thích được vai trò quan trọng của ngữ pháp. \"Role\" diễn đạt lại ý \"part ... plays\"."
+  },
+  {
+   "type": "gap",
+   "prompt": "Nim used some signs only after he got help from his ____.",
+   "options": [],
+   "answer": [
+    "teachers"
+   ],
+   "evidence": "Researchers also noticed that some signs were not really Nim's own idea, because his teachers had given him hints.",
+   "explanation": "Một số ký hiệu không phải do Nim tự nghĩ ra mà do các giáo viên đã gợi ý. \"Help\" diễn đạt lại ý \"hints\"."
+  }
+ ]
+}

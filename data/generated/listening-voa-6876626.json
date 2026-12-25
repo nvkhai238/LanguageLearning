@@ -1,0 +1,109 @@
+{
+ "level": "B2",
+ "topic": "Education",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What did Vinay realize after a student questioned the purpose of studying math?",
+   "options": [
+    "Students should know how to use what they learn at some point.",
+    "Students should choose which math topics they want to study.",
+    "Students should be able to apply every new idea immediately.",
+    "Students should spend more time learning mathematical theory."
+   ],
+   "answer": [
+    "Students should know how to use what they learn at some point."
+   ],
+   "evidence": "Or at least, down the line, it should be applicable.",
+   "explanation": "Vinay nhận ra rằng kiến thức học được cần có ích vào một thời điểm nào đó. Cụm “down the line” cho thấy người học có thể vận dụng kiến thức sau này, chứ không nhất thiết phải áp dụng ngay."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What opportunity did Vinay gain by moving to Southern Mississippi?",
+   "options": [
+    "He could complete his first degree in mathematics.",
+    "He could investigate better ways of teaching math.",
+    "He could train students for careers in engineering.",
+    "He could focus entirely on solving advanced math problems."
+   ],
+   "answer": [
+    "He could investigate better ways of teaching math."
+   ],
+   "evidence": "He was able to explore and develop ways of improving mathematics instruction.",
+   "explanation": "Tại Southern Mississippi, Vinay có cơ hội nghiên cứu và phát triển các phương pháp dạy toán hiệu quả hơn. Phương án cho rằng ông chỉ tập trung giải các bài toán nâng cao trái với mục đích nghiên cứu về giảng dạy của ông."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How do students learn in an inquiry-based class, according to the story?",
+   "options": [
+    "They listen to the teacher explain each solution in detail.",
+    "They solve problems alone without any help from the teacher.",
+    "They work in groups while the teacher gives some guidance.",
+    "They take turns explaining the teacher’s answers to the class."
+   ],
+   "answer": [
+    "They work in groups while the teacher gives some guidance."
+   ],
+   "evidence": "Inquiry-based means students work together to answer questions with some help from a teacher rather than only listening to a teacher’s explanation.",
+   "explanation": "Học sinh cùng nhau tìm câu trả lời và được giáo viên hướng dẫn khi cần. Phương án tự giải bài mà không có sự hỗ trợ của giáo viên bỏ qua cả vai trò của giáo viên lẫn sự hợp tác giữa các học sinh."
+  },
+  {
+   "type": "mcq",
+   "prompt": "According to Vinay, what adds to the pressure of studying math in India?",
+   "options": [
+    "The belief that a successful career requires studying abroad.",
+    "The belief that only two professions can lead to success.",
+    "The belief that every student should become a math teacher.",
+    "The belief that success depends on choosing a career early."
+   ],
+   "answer": [
+    "The belief that only two professions can lead to success."
+   ],
+   "evidence": "Many people in India think that becoming an engineer or a doctor are the only ways to find career success.",
+   "explanation": "Nhiều người ở Ấn Độ cho rằng chỉ có thể thành công nếu làm kỹ sư hoặc bác sĩ. Vinay từng du học, nhưng ông không cho rằng áp lực này xuất phát từ quan niệm phải ra nước ngoài học mới thành công."
+  },
+  {
+   "type": "gap",
+   "prompt": "A typical class at Vinay’s institute has around ____ students.",
+   "options": [],
+   "answer": [
+    "20",
+    "twenty"
+   ],
+   "evidence": "First, he teaches smaller groups of students—about 20 in a class—compared to normal classes with 60 to 100 students.",
+   "explanation": "Mỗi lớp tại viện của Vinay có khoảng 20 học sinh. Con số từ 60 đến 100 là sĩ số của các lớp học thông thường."
+  },
+  {
+   "type": "gap",
+   "prompt": "In the US, Vinay can give individual students more attention because his classes are ____.",
+   "options": [],
+   "answer": [
+    "smaller",
+    "small"
+   ],
+   "evidence": "And smaller class size in the U.S. means Vinay could give his students more one-on-one help.",
+   "explanation": "Các lớp ở Mỹ có ít học sinh hơn nên Vinay có thể dành nhiều thời gian hơn để hỗ trợ từng em."
+  },
+  {
+   "type": "gap",
+   "prompt": "Vinay hopes to develop ____ that will make it easier for high school teachers to prepare math lessons.",
+   "options": [],
+   "answer": [
+    "software"
+   ],
+   "evidence": "He also hopes to create software to help high school math teachers with preparing teaching materials.",
+   "explanation": "Vinay muốn phát triển phần mềm để giúp giáo viên toán ở bậc trung học phổ thông chuẩn bị tài liệu giảng dạy."
+  },
+  {
+   "type": "gap",
+   "prompt": "Training at a community college usually takes no more than ____ years.",
+   "options": [],
+   "answer": [
+    "two",
+    "2"
+   ],
+   "evidence": "Students usually need two years of study or less to complete their training.",
+   "explanation": "Người học thường hoàn thành chương trình đào tạo trong hai năm hoặc ít hơn. Cụm “no more than” trong câu hỏi diễn đạt đúng giới hạn thời gian này."
+  }
+ ]
+}

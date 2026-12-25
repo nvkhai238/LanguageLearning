@@ -1,0 +1,115 @@
+{
+ "level": "B2",
+ "topic": "Science",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "Why did scientists develop this new method of growing plants?",
+   "options": [
+    "To help meet the growing global need for food.",
+    "To reduce the amount of food people consume.",
+    "To increase the sunlight available to crops.",
+    "To improve the taste of common food crops."
+   ],
+   "answer": [
+    "To help meet the growing global need for food."
+   ],
+   "evidence": "The process is designed to provide a new way to produce food as worldwide demand grows.",
+   "explanation": "Các nhà khoa học muốn tìm thêm cách sản xuất thực phẩm để đáp ứng nhu cầu ngày càng tăng trên thế giới. Phương pháp này giúp cây phát triển trong bóng tối nên mục tiêu không phải là tăng lượng ánh sáng cây nhận được."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What did scientists estimate about crops grown for food under natural conditions?",
+   "options": [
+    "They capture roughly half of the sun’s energy.",
+    "They capture only around one percent of the sun’s energy.",
+    "They capture nearly eighteen percent of the sun’s energy.",
+    "They capture about a quarter of the sun’s energy."
+   ],
+   "answer": [
+    "They capture only around one percent of the sun’s energy."
+   ],
+   "evidence": "But scientists have estimated that only about 1 percent of energy from the sun is actually captured by plants that produce food.",
+   "explanation": "Cây trồng dùng làm thực phẩm chỉ hấp thụ được khoảng 1% năng lượng mặt trời. Con số 18 cho biết hiệu quả của phương pháp mới có thể cao gấp bao nhiêu lần, chứ không phải tỉ lệ năng lượng cây hấp thụ."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How did the researchers use the acetate mixture they produced?",
+   "options": [
+    "They used it to supply electricity to their equipment.",
+    "They used it to make vinegar for household use.",
+    "They used it to feed plants kept away from light.",
+    "They used it to remove carbon from the water."
+   ],
+   "answer": [
+    "They used it to feed plants kept away from light."
+   ],
+   "evidence": "The resulting acetate mixture was then used as food to grow plants in the dark.",
+   "explanation": "Nhóm nghiên cứu dùng hỗn hợp axetat làm nguồn dinh dưỡng cho cây trong bóng tối. Giấm được nhắc đến vì có chứa axetat, chứ nhóm nghiên cứu không dùng hỗn hợp này để sản xuất giấm."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What did the nine types of plants in the experiment have in common?",
+   "options": [
+    "They all grew at exactly the same rate.",
+    "They all absorbed carbon from the substance provided.",
+    "They all needed sunlight to use the mixture.",
+    "They all produced better results than lettuce."
+   ],
+   "answer": [
+    "They all absorbed carbon from the substance provided."
+   ],
+   "evidence": "The team reported that all these plants were able to take in carbon from the acetate.",
+   "explanation": "Cả chín loại cây đều có thể hấp thụ cacbon từ axetat. Khả năng này không có nghĩa là chúng phát triển với tốc độ như nhau, và bài nghe cũng không đưa ra kết luận đó."
+  },
+  {
+   "type": "gap",
+   "prompt": "The usual method of producing yeast relies on sugar obtained from ____.",
+   "options": [],
+   "answer": [
+    "corn"
+   ],
+   "evidence": "And yeast production was 18 times more efficient than the usual process involving sugar collected from corn.",
+   "explanation": "Phương pháp sản xuất nấm men thông thường sử dụng đường lấy từ ngô. Từ cần điền là “corn”, chỉ nguồn cung cấp đường."
+  },
+  {
+   "type": "gap",
+   "prompt": "Of the crops in the study, ____ responded best to the new method.",
+   "options": [],
+   "answer": [
+    "lettuce"
+   ],
+   "evidence": "Lettuce produced the best results from artificial photosynthesis out of all the food crops tested.",
+   "explanation": "Trong số các cây trồng được thử nghiệm, rau diếp cho kết quả tốt nhất khi áp dụng phương pháp quang hợp nhân tạo."
+  },
+  {
+   "type": "gap",
+   "prompt": "With a solar cell powering the equipment, producing the same quantity of food took just ____ of the energy needed for natural photosynthesis.",
+   "options": [],
+   "answer": [
+    "one-fourth",
+    "one fourth",
+    "1/4",
+    "a quarter",
+    "one quarter",
+    "25%",
+    "a fourth",
+    "25 percent"
+   ],
+   "evidence": "When used together with a solar cell to power the electrolyzer, the method required just one-fourth the energy to grow the same amount of food created by sunlight and natural photosynthesis.",
+   "explanation": "Khi dùng pin mặt trời để vận hành thiết bị, phương pháp mới chỉ cần một phần tư lượng năng lượng mà quá trình quang hợp tự nhiên cần để tạo ra cùng một lượng thực phẩm."
+  },
+  {
+   "type": "gap",
+   "prompt": "According to Professor Jinkerson, solar power could help farmers produce more food or animal feed without needing extra ____.",
+   "options": [],
+   "answer": [
+    "land",
+    "agricultural land",
+    "agricultural lands"
+   ],
+   "evidence": "“Using solar energy to power our process could allow for more food or animal feed to be produced on a given area of land,” Jinkerson said.",
+   "explanation": "Giáo sư Jinkerson cho biết có thể sản xuất nhiều thực phẩm hoặc thức ăn chăn nuôi hơn trên cùng một diện tích đất. Vì vậy, người nông dân sẽ không cần thêm đất để tăng sản lượng."
+  }
+ ]
+}

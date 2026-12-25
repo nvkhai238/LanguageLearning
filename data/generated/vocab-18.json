@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "ceiling",
+   "topic": "General",
+   "def": "The inside surface that forms the top of a room.",
+   "vi": "trần nhà",
+   "example": "We painted the ceiling white to make the room look brighter.",
+   "exampleVi": "Chúng tôi sơn trần nhà màu trắng để căn phòng trông sáng hơn."
+  },
+  {
+   "word": "fabulous",
+   "topic": "General",
+   "def": "Extremely good or enjoyable.",
+   "vi": "tuyệt vời, tuyệt đẹp",
+   "example": "We had a fabulous time exploring the island by bicycle.",
+   "exampleVi": "Chúng tôi đã có khoảng thời gian tuyệt vời khi đạp xe khám phá hòn đảo."
+  },
+  {
+   "word": "flip",
+   "topic": "General",
+   "def": "To turn something over quickly so that the other side faces up.",
+   "vi": "lật, lật ngược",
+   "example": "Flip the pancake when small bubbles appear on its surface.",
+   "exampleVi": "Hãy lật bánh kếp khi thấy những bọt khí nhỏ xuất hiện trên mặt bánh."
+  },
+  {
+   "word": "divided",
+   "topic": "Society",
+   "def": "Having different opinions about something, especially within a group.",
+   "vi": "chia rẽ, bất đồng ý kiến",
+   "example": "Residents remain divided over plans to build a new airport.",
+   "exampleVi": "Người dân vẫn còn bất đồng ý kiến về kế hoạch xây dựng sân bay mới."
+  },
+  {
+   "word": "merchandise",
+   "topic": "Business",
+   "def": "Goods that are available for sale.",
+   "vi": "hàng hóa",
+   "example": "The store offers a full refund for damaged merchandise.",
+   "exampleVi": "Cửa hàng hoàn lại toàn bộ tiền cho khách nếu hàng hóa bị hư hỏng."
+  },
+  {
+   "word": "parade",
+   "topic": "Culture",
+   "def": "A public celebration in which people move together through the streets.",
+   "vi": "cuộc diễu hành, đoàn diễu hành",
+   "example": "Thousands of people lined the streets to watch the festival parade.",
+   "exampleVi": "Hàng nghìn người đứng dọc hai bên đường để xem đoàn diễu hành trong lễ hội."
+  },
+  {
+   "word": "formation",
+   "topic": "Science",
+   "def": "The process by which something develops or comes into existence.",
+   "vi": "sự hình thành, quá trình hình thành",
+   "example": "Scientists are studying the formation of clouds over tropical oceans.",
+   "exampleVi": "Các nhà khoa học đang nghiên cứu quá trình hình thành mây trên các vùng biển nhiệt đới."
+  },
+  {
+   "word": "icon",
+   "topic": "Technology",
+   "def": "A small picture on a screen that represents a program, file or function.",
+   "vi": "biểu tượng",
+   "example": "Tap the camera icon to take a photo.",
+   "exampleVi": "Nhấn vào biểu tượng máy ảnh để chụp ảnh."
+  },
+  {
+   "word": "fluid",
+   "topic": "General",
+   "def": "Likely to change, especially when circumstances are uncertain.",
+   "vi": "dễ thay đổi, chưa ổn định",
+   "example": "The situation remains fluid, so our travel plans may change.",
+   "exampleVi": "Tình hình vẫn chưa ổn định nên kế hoạch đi lại của chúng tôi có thể thay đổi."
+  },
+  {
+   "word": "strictly",
+   "topic": "General",
+   "def": "In a way that requires rules to be followed exactly.",
+   "vi": "nghiêm ngặt, nghiêm khắc",
+   "example": "The school strictly enforces its rules on mobile phone use.",
+   "exampleVi": "Nhà trường thực thi nghiêm ngặt các quy định về việc sử dụng điện thoại di động."
+  },
+  {
+   "word": "eligible",
+   "topic": "General",
+   "def": "Meeting the conditions required to do or receive something.",
+   "vi": "đủ điều kiện, đủ tiêu chuẩn",
+   "example": "Students from low-income families are eligible for free school meals.",
+   "exampleVi": "Học sinh thuộc các gia đình có thu nhập thấp đủ điều kiện được ăn miễn phí tại trường."
+  },
+  {
+   "word": "madame",
+   "topic": "Communication",
+   "def": "A polite title used when addressing a woman, especially in French-speaking countries.",
+   "vi": "bà, thưa bà",
+   "example": "Would you like a table by the window, madame?",
+   "exampleVi": "Thưa bà, bà có muốn ngồi ở bàn cạnh cửa sổ không ạ?"
+  },
+  {
+   "word": "naughty",
+   "topic": "General",
+   "def": "Behaving badly or refusing to obey, especially as a child.",
+   "vi": "nghịch ngợm, hư",
+   "example": "The naughty children hid their grandfather's glasses under a cushion.",
+   "exampleVi": "Lũ trẻ nghịch ngợm giấu kính của ông dưới một chiếc đệm ghế."
+  },
+  {
+   "word": "exhibit",
+   "topic": "Culture",
+   "def": "To show objects or works of art to the public.",
+   "vi": "trưng bày, triển lãm",
+   "example": "The gallery will exhibit paintings by young local artists next month.",
+   "exampleVi": "Phòng tranh sẽ trưng bày tác phẩm của các họa sĩ trẻ địa phương vào tháng tới."
+  },
+  {
+   "word": "invisible",
+   "topic": "Science",
+   "def": "Impossible to see, especially with the human eye.",
+   "vi": "vô hình, không thể nhìn thấy",
+   "example": "Most bacteria are invisible to the naked eye.",
+   "exampleVi": "Hầu hết vi khuẩn đều không thể nhìn thấy bằng mắt thường."
+  },
+  {
+   "word": "deer",
+   "topic": "Animals",
+   "def": "A plant-eating animal with long legs and hooves, whose males usually grow antlers.",
+   "vi": "hươu, nai",
+   "example": "We spotted three deer feeding quietly at the edge of the forest.",
+   "exampleVi": "Chúng tôi nhìn thấy ba con hươu đang lặng lẽ kiếm ăn ở bìa rừng."
+  },
+  {
+   "word": "rack",
+   "topic": "General",
+   "def": "A frame or set of shelves used for holding or storing things.",
+   "vi": "giá, kệ",
+   "example": "Please leave your shoes on the rack by the door.",
+   "exampleVi": "Vui lòng để giày lên kệ cạnh cửa ra vào."
+  },
+  {
+   "word": "pension",
+   "topic": "Business",
+   "def": "Money paid regularly to someone after they retire from work.",
+   "vi": "lương hưu",
+   "example": "My grandfather receives a monthly pension after thirty years of teaching.",
+   "exampleVi": "Ông tôi nhận lương hưu hằng tháng sau ba mươi năm dạy học."
+  },
+  {
+   "word": "recommendation",
+   "topic": "Communication",
+   "def": "A suggestion about what someone should do or choose.",
+   "vi": "lời khuyên, khuyến nghị, đề xuất",
+   "example": "The committee made several recommendations for improving road safety.",
+   "exampleVi": "Ủy ban đã đưa ra một số khuyến nghị nhằm cải thiện an toàn giao thông đường bộ."
+  },
+  {
+   "word": "transition",
+   "topic": "General",
+   "def": "The process of changing from one state or situation to another.",
+   "vi": "sự chuyển đổi, giai đoạn chuyển tiếp",
+   "example": "Starting university can be a difficult transition for many students.",
+   "exampleVi": "Bắt đầu học đại học có thể là một giai đoạn chuyển tiếp khó khăn đối với nhiều sinh viên."
+  },
+  {
+   "word": "venture",
+   "topic": "Business",
+   "def": "A new activity or business that involves some risk.",
+   "vi": "dự án mạo hiểm, hoạt động kinh doanh đầy rủi ro",
+   "example": "Their first business venture was a small café near the university.",
+   "exampleVi": "Dự án kinh doanh đầu tiên của họ là một quán cà phê nhỏ gần trường đại học."
+  },
+  {
+   "word": "stake",
+   "topic": "Business",
+   "def": "A share in a business that gives someone a financial interest in its success.",
+   "vi": "cổ phần, phần vốn góp",
+   "example": "The investor bought a twenty percent stake in the company.",
+   "exampleVi": "Nhà đầu tư đã mua 20% cổ phần của công ty."
+  },
+  {
+   "word": "disorder",
+   "topic": "Health",
+   "def": "A condition that affects the normal functioning of the body or mind.",
+   "vi": "chứng rối loạn",
+   "example": "A sleep disorder can make it difficult to concentrate during the day.",
+   "exampleVi": "Chứng rối loạn giấc ngủ có thể khiến người bệnh khó tập trung vào ban ngày."
+  },
+  {
+   "word": "pine",
+   "topic": "Environment",
+   "def": "An evergreen tree with thin leaves like needles and hard cones.",
+   "vi": "cây thông",
+   "example": "Tall pine trees lined the narrow road leading to the lake.",
+   "exampleVi": "Những cây thông cao mọc dọc hai bên con đường hẹp dẫn ra hồ."
+  },
+  {
+   "word": "extensive",
+   "topic": "General",
+   "def": "Covering a large area or involving a great amount of something.",
+   "vi": "rộng lớn, trên diện rộng, sâu rộng",
+   "example": "The storm caused extensive damage to homes along the coast.",
+   "exampleVi": "Cơn bão đã gây thiệt hại trên diện rộng cho nhà cửa ven biển."
+  },
+  {
+   "word": "infected",
+   "topic": "Health",
+   "def": "Containing harmful bacteria, viruses or other organisms that cause disease.",
+   "vi": "bị nhiễm trùng, bị nhiễm bệnh",
+   "example": "The cut became infected and the surrounding skin turned red.",
+   "exampleVi": "Vết cắt bị nhiễm trùng và vùng da xung quanh đỏ lên."
+  },
+  {
+   "word": "flame",
+   "topic": "General",
+   "def": "The bright, hot part of a fire that rises from something burning.",
+   "vi": "ngọn lửa",
+   "example": "A sudden breeze blew out the candle's tiny flame.",
+   "exampleVi": "Một cơn gió nhẹ bất chợt thổi tắt ngọn lửa nhỏ trên cây nến."
+  },
+  {
+   "word": "consultant",
+   "topic": "Work",
+   "def": "A professional who gives expert advice in a particular field.",
+   "vi": "chuyên gia tư vấn",
+   "example": "The company hired a consultant to help reduce its energy costs.",
+   "exampleVi": "Công ty đã thuê một chuyên gia tư vấn để giúp giảm chi phí năng lượng."
+  },
+  {
+   "word": "ultimately",
+   "topic": "General",
+   "def": "In the end, after considering everything or after a series of events.",
+   "vi": "cuối cùng, rốt cuộc",
+   "example": "We considered several locations but ultimately chose the city centre.",
+   "exampleVi": "Chúng tôi đã cân nhắc nhiều địa điểm nhưng cuối cùng chọn trung tâm thành phố."
+  },
+  {
+   "word": "servant",
+   "topic": "Work",
+   "def": "A person employed to do household tasks for someone else.",
+   "vi": "người hầu, người giúp việc",
+   "example": "The wealthy family employed several servants to maintain their large house.",
+   "exampleVi": "Gia đình giàu có ấy thuê nhiều người giúp việc để trông nom ngôi nhà lớn của họ."
+  },
+  {
+   "word": "canon",
+   "topic": "Culture",
+   "def": "A collection of works widely considered important and representative of a particular literary tradition.",
+   "vi": "tập hợp các tác phẩm kinh điển",
+   "example": "Her novels are now part of the English literary canon.",
+   "exampleVi": "Các tiểu thuyết của bà hiện được xếp vào hàng tác phẩm kinh điển của văn học Anh."
+  },
+  {
+   "word": "helicopter",
+   "topic": "Travel",
+   "def": "An aircraft with long spinning blades that allow it to stay in one place in the air.",
+   "vi": "máy bay trực thăng, trực thăng",
+   "example": "A rescue helicopter landed near the injured climbers.",
+   "exampleVi": "Một chiếc trực thăng cứu hộ đã hạ cánh gần những người leo núi bị thương."
+  },
+  {
+   "word": "lawn",
+   "topic": "General",
+   "def": "An area of grass that is regularly cut short, usually near a house.",
+   "vi": "bãi cỏ, thảm cỏ",
+   "example": "The children played football on the lawn behind the house.",
+   "exampleVi": "Bọn trẻ chơi bóng đá trên bãi cỏ sau nhà."
+  },
+  {
+   "word": "contemporary",
+   "topic": "Culture",
+   "def": "Belonging to the present time or reflecting modern ideas and styles.",
+   "vi": "đương đại, hiện đại",
+   "example": "The museum has a large collection of contemporary Vietnamese art.",
+   "exampleVi": "Bảo tàng có một bộ sưu tập lớn về nghệ thuật đương đại Việt Nam."
+  },
+  {
+   "word": "practically",
+   "topic": "General",
+   "def": "Almost completely or very nearly.",
+   "vi": "gần như, hầu như",
+   "example": "The streets were practically empty by ten o'clock that evening.",
+   "exampleVi": "Đến mười giờ tối hôm ấy, đường phố gần như vắng tanh."
+  },
+  {
+   "word": "outcome",
+   "topic": "General",
+   "def": "The final result of an action, event or process.",
+   "vi": "kết quả, kết cục",
+   "example": "It is too early to predict the outcome of the negotiations.",
+   "exampleVi": "Vẫn còn quá sớm để dự đoán kết quả của các cuộc đàm phán."
+  },
+  {
+   "word": "tender",
+   "topic": "General",
+   "def": "Soft and easy to cut or chew, especially when cooked.",
+   "vi": "mềm, mềm nhừ",
+   "example": "Cook the beef slowly until it becomes tender.",
+   "exampleVi": "Hãy ninh thịt bò trên lửa nhỏ cho đến khi thịt mềm."
+  },
+  {
+   "word": "elite",
+   "topic": "Society",
+   "def": "A small group of people with great power, wealth or influence in society.",
+   "vi": "giới tinh hoa, tầng lớp thượng lưu",
+   "example": "For decades, a small political elite controlled the country's resources.",
+   "exampleVi": "Trong nhiều thập kỷ, một nhóm nhỏ thuộc giới tinh hoa chính trị đã kiểm soát tài nguyên của đất nước."
+  },
+  {
+   "word": "dimension",
+   "topic": "General",
+   "def": "One particular aspect of a situation, problem or subject.",
+   "vi": "khía cạnh, phương diện",
+   "example": "The report also examines the social dimension of climate change.",
+   "exampleVi": "Báo cáo cũng xem xét khía cạnh xã hội của biến đổi khí hậu."
+  },
+  {
+   "word": "courtesy",
+   "topic": "Communication",
+   "def": "Polite behaviour that shows respect and consideration for other people.",
+   "vi": "sự lịch sự, phép lịch sự, sự nhã nhặn",
+   "example": "It is common courtesy to let others finish speaking.",
+   "exampleVi": "Để người khác nói hết lời là phép lịch sự tối thiểu."
+  },
+  {
+   "word": "surrender",
+   "topic": "History",
+   "def": "To stop fighting and accept the control of an opponent.",
+   "vi": "đầu hàng, chịu khuất phục",
+   "example": "The soldiers surrendered after running out of food and ammunition.",
+   "exampleVi": "Những người lính đã đầu hàng sau khi cạn lương thực và đạn dược."
+  },
+  {
+   "word": "bearing",
+   "topic": "General",
+   "def": "A connection with or influence on a particular situation or decision.",
+   "vi": "sự liên quan, ảnh hưởng",
+   "example": "Your age has no bearing on your ability to learn a language.",
+   "exampleVi": "Tuổi tác không ảnh hưởng đến khả năng học ngoại ngữ của bạn."
+  },
+  {
+   "word": "ambassador",
+   "topic": "Society",
+   "def": "A senior official who represents their country in another country.",
+   "vi": "đại sứ",
+   "example": "The French ambassador met local officials to discuss educational cooperation.",
+   "exampleVi": "Đại sứ Pháp đã gặp các quan chức địa phương để thảo luận về hợp tác giáo dục."
+  },
+  {
+   "word": "fundamental",
+   "topic": "General",
+   "def": "Extremely important because other things depend on it.",
+   "vi": "cơ bản, nền tảng, thiết yếu",
+   "example": "Trust is fundamental to any successful working relationship.",
+   "exampleVi": "Lòng tin là yếu tố nền tảng của mọi mối quan hệ hợp tác thành công."
+  },
+  {
+   "word": "donate",
+   "topic": "Society",
+   "def": "To give money or goods freely to help a person or support a cause.",
+   "vi": "quyên góp, ủng hộ, hiến tặng",
+   "example": "Local businesses donated blankets and food to families affected by the floods.",
+   "exampleVi": "Các doanh nghiệp địa phương đã quyên góp chăn và thực phẩm cho những gia đình bị ảnh hưởng bởi lũ lụt."
+  },
+  {
+   "word": "supervisor",
+   "topic": "Work",
+   "def": "A person responsible for directing and checking the work of others.",
+   "vi": "người giám sát, quản lý trực tiếp",
+   "example": "My supervisor checks my reports before I send them to clients.",
+   "exampleVi": "Quản lý trực tiếp của tôi kiểm tra các báo cáo trước khi tôi gửi cho khách hàng."
+  },
+  {
+   "word": "postal",
+   "topic": "Communication",
+   "def": "Relating to the collection and delivery of letters and parcels.",
+   "vi": "thuộc về bưu chính, qua đường bưu điện",
+   "example": "The postal service delivers letters to remote villages twice a week.",
+   "exampleVi": "Dịch vụ bưu chính chuyển thư đến các làng vùng sâu vùng xa hai lần mỗi tuần."
+  },
+  {
+   "word": "obligation",
+   "topic": "Society",
+   "def": "Something you must do because of a law, promise or moral duty.",
+   "vi": "nghĩa vụ, bổn phận",
+   "example": "Employers have a legal obligation to provide a safe workplace.",
+   "exampleVi": "Người sử dụng lao động có nghĩa vụ pháp lý phải bảo đảm nơi làm việc an toàn."
+  },
+  {
+   "word": "import",
+   "topic": "Business",
+   "def": "To bring goods into a country from abroad, usually to sell them.",
+   "vi": "nhập khẩu",
+   "example": "The company imports coffee beans from several countries in South America.",
+   "exampleVi": "Công ty nhập khẩu hạt cà phê từ một số nước ở Nam Mỹ."
+  },
+  {
+   "word": "grip",
+   "topic": "General",
+   "def": "A firm hold on something, especially with your hand.",
+   "vi": "cái nắm, cách cầm, lực nắm",
+   "example": "She tightened her grip on the rope as the boat moved away.",
+   "exampleVi": "Cô ấy siết chặt tay nắm sợi dây khi con thuyền trôi ra xa."
+  },
+  {
+   "word": "badge",
+   "topic": "General",
+   "def": "A small sign worn on clothing to show membership, rank or identity.",
+   "vi": "huy hiệu, phù hiệu",
+   "example": "Each club member wore a badge with the club's logo.",
+   "exampleVi": "Mỗi thành viên đều đeo một chiếc huy hiệu có biểu tượng của câu lạc bộ."
+  },
+  {
+   "word": "embassy",
+   "topic": "Travel",
+   "def": "The official office that represents a country's government in another country.",
+   "vi": "đại sứ quán",
+   "example": "I contacted the embassy after losing my passport abroad.",
+   "exampleVi": "Tôi đã liên hệ với đại sứ quán sau khi làm mất hộ chiếu ở nước ngoài."
+  },
+  {
+   "word": "elegant",
+   "topic": "General",
+   "def": "Attractive and graceful in a simple, stylish way.",
+   "vi": "thanh lịch, tao nhã, trang nhã",
+   "example": "She wore an elegant black dress to the awards ceremony.",
+   "exampleVi": "Cô ấy mặc một chiếc váy đen thanh lịch đến dự lễ trao giải."
+  },
+  {
+   "word": "compatible",
+   "topic": "Technology",
+   "def": "Able to work together without causing problems.",
+   "vi": "tương thích",
+   "example": "This printer is compatible with most modern operating systems.",
+   "exampleVi": "Máy in này tương thích với hầu hết các hệ điều hành hiện đại."
+  },
+  {
+   "word": "cottage",
+   "topic": "General",
+   "def": "A small house, usually in the countryside.",
+   "vi": "nhà nhỏ ở nông thôn",
+   "example": "We rented a small cottage beside a lake in the countryside.",
+   "exampleVi": "Chúng tôi thuê một căn nhà nhỏ bên hồ ở vùng quê."
+  },
+  {
+   "word": "involvement",
+   "topic": "General",
+   "def": "The act of taking part in an activity or situation.",
+   "vi": "sự tham gia, sự góp mặt",
+   "example": "Parental involvement can improve children's performance at school.",
+   "exampleVi": "Sự tham gia của cha mẹ có thể giúp cải thiện kết quả học tập của con cái."
+  },
+  {
+   "word": "editorial",
+   "topic": "Communication",
+   "def": "An article expressing the official opinion of a newspaper or magazine on an issue.",
+   "vi": "bài xã luận",
+   "example": "The newspaper published an editorial calling for better public transport.",
+   "exampleVi": "Tờ báo đã đăng một bài xã luận kêu gọi cải thiện giao thông công cộng."
+  },
+  {
+   "word": "liberal",
+   "topic": "Society",
+   "def": "Open to new ideas and willing to accept different ways of living.",
+   "vi": "cởi mở, phóng khoáng",
+   "example": "Her parents have liberal views about marriage and family life.",
+   "exampleVi": "Cha mẹ cô ấy có quan điểm cởi mở về hôn nhân và cuộc sống gia đình."
+  },
+  {
+   "word": "barn",
+   "topic": "General",
+   "def": "A large farm building used to store crops or keep animals.",
+   "vi": "nhà kho nông trại, chuồng gia súc",
+   "example": "The farmer stored the hay in a barn for winter.",
+   "exampleVi": "Người nông dân cất cỏ khô trong nhà kho để dành cho mùa đông."
+  },
+  {
+   "word": "outfit",
+   "topic": "General",
+   "def": "A set of clothes worn together, often for a particular occasion.",
+   "vi": "bộ trang phục, bộ quần áo",
+   "example": "I bought a new outfit for my first job interview.",
+   "exampleVi": "Tôi đã mua một bộ trang phục mới cho buổi phỏng vấn xin việc đầu tiên."
+  },
+  {
+   "word": "arena",
+   "topic": "General",
+   "def": "A large enclosed space where people watch sports, concerts or other public events.",
+   "vi": "nhà thi đấu, đấu trường",
+   "example": "Thousands of fans filled the arena for the basketball final.",
+   "exampleVi": "Hàng nghìn người hâm mộ đã ngồi kín nhà thi đấu để xem trận chung kết bóng rổ."
+  },
+  {
+   "word": "crucial",
+   "topic": "General",
+   "def": "Extremely important because it can determine whether something succeeds or fails.",
+   "vi": "then chốt, có tính quyết định, vô cùng quan trọng",
+   "example": "Access to clean water is crucial for preventing the spread of disease.",
+   "exampleVi": "Việc tiếp cận nguồn nước sạch đóng vai trò then chốt trong việc ngăn ngừa dịch bệnh lây lan."
+  }
+ ]
+}

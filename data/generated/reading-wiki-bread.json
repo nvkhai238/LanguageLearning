@@ -1,0 +1,169 @@
+{
+  "level": "C2",
+  "title": "Time, the Unlisted Ingredient",
+  "topic": "Science",
+  "paragraphs": [
+    "List the ingredients of bread and the exercise is soon over: flour, water and, in many cases, yeast. From these modest materials comes the staple of Europe, the Middle East, Central Asia and North Africa, as well as of European-derived cultures in the Americas, Australia and Southern Africa; common wheat, the grain most often used to make it, contributes more to the world's food supply than any other food. Bread has also acquired a significance that exceeds nutrition, playing an essential part in religious ritual and secular culture alike. Yet the list omits something on which most loaves have always depended. Dough, if it is to rise naturally, must be given time. How much time, and whether the answer matters to anyone but the manufacturer, is a question that links the oldest breads we know of with the mass-produced ones of today.",
+    "In its most primitive form, bread may be older than agriculture. Starch residue on rocks used for pounding plants in Europe and Australia some 30,000 years ago raises the possibility that extract from the roots of cattails or ferns was spread on a flat stone, placed over a fire and cooked into a crude flatbread. The inference is plausible rather than proven. Firmer ground is reached in the north-eastern desert of Jordan, where a Natufian site 14,500 years old has yielded the oldest evidence of bread-making. Only around 10,000 BC, as farming spread, did grains become the mainstay of the baker's art. With the grain came the means of leavening it, because yeast spores are everywhere, including on the surface of cereals. Any dough left to rest will therefore rise of its own accord. Nobody needed to invent leavening from scratch; it was enough to wait.",
+    "Waiting was in due course refined into method. A leavened bread was being baked in southern Mesopotamia as early as 6000 BC, and the Sumerians, whose civilisation had its cradle there, may have passed their knowledge on to the Egyptians around 3000 BC. The Egyptians in turn refined the process and started adding yeast to the flour. Elsewhere, bakers exploited whatever ferments their surroundings offered, and local drinking habits left their mark. The Gauls and Iberians, according to Pliny the Elder, used the foam skimmed from beer and obtained a lighter bread than other peoples. Where wine was drunk instead, the starting point might be a paste of flour and grape juice that had begun to ferment, or wheat bran steeped in wine. Uncooked dough could also be left exposed to the air. Commonest of all was the habit of keeping back a piece of the previous day's dough to start the next. Varied as they were, these techniques had one thing in common: each recruited living organisms, and living organisms work at their own pace.",
+    "What those organisms contribute is, quite literally, gas. As yeast ferments, it gives off carbon dioxide and ethanol vapours, which create the air pockets in a loaf. Something must hold those pockets in place, however, and here wheat has an advantage in its high levels of gluten, which make dough spongy and elastic. Two proteins play complementary roles. Glutenin forms interconnected networks that enable bread to regain its shape after being deformed; gliadin, more weakly bound, accounts for the opposite tendency, the irreversible change that follows once a certain force has been applied. The result is, in structural terms, an elastic-plastic foam, just like styrofoam. Substitutes for wheat struggle to match it. Rye excepted, other cereals are usually combined with wheat flour because they contain less gluten, while gluten-free doughs made from rice, beans or cassava may lose their shape as they rise and produce a dense crumb. Eggs, corn starch or various gums are used to compensate.",
+    "For millennia the baker's timetable was set largely by biology. In 1961 it was rewritten. The Chorleywood process, developed in that year, replaces much of the waiting with work: dough is subjected to intense mechanical mixing, which dramatically reduces the fermentation period and with it the time taken to produce a loaf. The high energy involved has a further attraction, in that it allows the use of grain with a lower protein content. Large factories around the world have embraced it. Bread can be made very quickly and at low cost, to the benefit of consumers as well as manufacturers. In many countries, mass-produced loaves also contain additives intended to improve anything from flavour and colour to shelf life and ease of production. Nevertheless, there has been criticism of the effect on nutritional value, and there is reason to believe that the hours removed from the schedule had been doing something useful.",
+    "The reason comes from a study by the University of Hohenheim, which examined whole-grain yeast doughs after different rising times. Its concern was with FODMAPs, carbohydrates that are difficult to digest and cause flatulence, a particular problem for people with irritable bowel syndrome. Their level was highest after one hour, which is often all the time that industrial dough is allowed; thereafter it fell, and a rise of four hours could break down 90 per cent of the FODMAPs responsible for discomfort. The finding is awkward for those who credit older cereals such as spelt, emmer and einkorn with being inherently gentler. Their flours do contain fewer FODMAPs, but the difference between grains is only one or two per cent by weight. If bread made from them is better tolerated, the explanation is that such cereals are generally baked by traditional, artisanal techniques, which include a long dough process. A long rise had other benefits too: it broke down undesirable phytates more effectively, allowed flavours to develop better and made more trace elements available to the body. Time, it appears, belongs on the list of ingredients after all, and leaving it out carries a cost that the price of a loaf does not reveal."
+  ],
+  "questions": [
+    {
+      "type": "heading",
+      "prompt": "Paragraph B",
+      "options": [
+        "Exchanging patience for mechanical power",
+        "Local answers to a common need",
+        "Beer foam as the finest source of yeast",
+        "Method, not grain, as the deciding factor",
+        "Beginnings that may predate the farmer",
+        "Spelt as the healthiest choice of flour",
+        "The hidden framework inside a loaf"
+      ],
+      "answer": ["Beginnings that may predate the farmer"],
+      "evidence": "In its most primitive form, bread may be older than agriculture.",
+      "explanation": "Câu đầu đoạn nêu ý chính: bánh mì ở dạng sơ khai có thể có trước cả nông nghiệp. Các dấu vết 30.000 năm và 14.500 năm tuổi đều phục vụ ý này."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph C",
+      "options": [
+        "Exchanging patience for mechanical power",
+        "Local answers to a common need",
+        "Beer foam as the finest source of yeast",
+        "Method, not grain, as the deciding factor",
+        "Beginnings that may predate the farmer",
+        "Spelt as the healthiest choice of flour",
+        "The hidden framework inside a loaf"
+      ],
+      "answer": ["Local answers to a common need"],
+      "evidence": "Elsewhere, bakers exploited whatever ferments their surroundings offered, and local drinking habits left their mark.",
+      "explanation": "Đoạn kể mỗi vùng có cách riêng để làm bột nở: bọt bia, nước nho lên men, cám ngâm rượu, bột để dành từ hôm trước. Bọt bia chỉ là một trong số đó nên không thể làm tiêu đề cho cả đoạn."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph D",
+      "options": [
+        "Exchanging patience for mechanical power",
+        "Local answers to a common need",
+        "Beer foam as the finest source of yeast",
+        "Method, not grain, as the deciding factor",
+        "Beginnings that may predate the farmer",
+        "Spelt as the healthiest choice of flour",
+        "The hidden framework inside a loaf"
+      ],
+      "answer": ["The hidden framework inside a loaf"],
+      "evidence": "Something must hold those pockets in place, however, and here wheat has an advantage in its high levels of gluten, which make dough spongy and elastic.",
+      "explanation": "Đoạn giải thích cấu trúc bên trong ổ bánh: gluten cùng hai protein glutenin và gliadin giữ các túi khí lại. Đó chính là “bộ khung ẩn” mà tiêu đề nói tới."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph E",
+      "options": [
+        "Exchanging patience for mechanical power",
+        "Local answers to a common need",
+        "Beer foam as the finest source of yeast",
+        "Method, not grain, as the deciding factor",
+        "Beginnings that may predate the farmer",
+        "Spelt as the healthiest choice of flour",
+        "The hidden framework inside a loaf"
+      ],
+      "answer": ["Exchanging patience for mechanical power"],
+      "evidence": "The Chorleywood process, developed in that year, replaces much of the waiting with work: dough is subjected to intense mechanical mixing",
+      "explanation": "Quy trình Chorleywood dùng máy nhào cường độ cao để rút ngắn thời gian ủ bột, tức là lấy sức máy thay cho sự chờ đợi."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph F",
+      "options": [
+        "Exchanging patience for mechanical power",
+        "Local answers to a common need",
+        "Beer foam as the finest source of yeast",
+        "Method, not grain, as the deciding factor",
+        "Beginnings that may predate the farmer",
+        "Spelt as the healthiest choice of flour",
+        "The hidden framework inside a loaf"
+      ],
+      "answer": ["Method, not grain, as the deciding factor"],
+      "evidence": "If bread made from them is better tolerated, the explanation is that such cereals are generally baked by traditional, artisanal techniques, which include a long dough process.",
+      "explanation": "Nghiên cứu cho thấy bánh dễ tiêu hay không là do cách làm, cụ thể là thời gian ủ, chứ không phải do loại ngũ cốc. Tiêu đề về spelt sai vì chênh lệch giữa các loại hạt chỉ 1 đến 2 phần trăm."
+    },
+    {
+      "type": "tfng",
+      "prompt": "It has been firmly established that flatbread was being cooked 30,000 years ago.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["FALSE"],
+      "evidence": "The inference is plausible rather than proven.",
+      "explanation": "Tinh bột còn sót trên đá chỉ gợi ra khả năng người xưa đã nướng bánh dẹt. Tác giả nói rõ suy luận này hợp lý nhưng chưa được chứng minh, trái với “firmly established”."
+    },
+    {
+      "type": "tfng",
+      "prompt": "The Egyptians produced a wider variety of breads than the Sumerians did.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["NOT GIVEN"],
+      "evidence": "",
+      "explanation": "Bài chỉ cho biết người Ai Cập cải tiến quy trình và bắt đầu cho men vào bột, không hề so sánh số loại bánh của hai nền văn minh."
+    },
+    {
+      "type": "tfng",
+      "prompt": "Rye differs from other non-wheat cereals in not usually needing to be mixed with wheat flour.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["TRUE"],
+      "evidence": "Rye excepted, other cereals are usually combined with wheat flour because they contain less gluten",
+      "explanation": "“Rye excepted” nghĩa là trừ lúa mạch đen ra. Các ngũ cốc khác thường phải trộn với bột mì, còn lúa mạch đen là ngoại lệ, nên nhận định này đúng."
+    },
+    {
+      "type": "tfng",
+      "prompt": "The Chorleywood process can only be carried out with grain that is rich in protein.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["FALSE"],
+      "evidence": "it allows the use of grain with a lower protein content",
+      "explanation": "Một ưu điểm của quy trình này là dùng được cả loại hạt ít protein hơn, trái ngược với nhận định trong đề."
+    },
+    {
+      "type": "gap",
+      "prompt": "From a structural point of view, bread belongs to the same category of material as ____.",
+      "options": [],
+      "answer": ["styrofoam"],
+      "evidence": "The result is, in structural terms, an elastic-plastic foam, just like styrofoam.",
+      "explanation": "“From a structural point of view” ứng với “in structural terms”. Bài ví bánh mì với mút xốp (styrofoam) vì cả hai đều là một dạng bọt vừa đàn hồi vừa dẻo."
+    },
+    {
+      "type": "gap",
+      "prompt": "Besides reducing carbohydrates that are hard to digest, a lengthy rise is better at getting rid of ____.",
+      "options": [],
+      "answer": ["phytates", "undesirable phytates"],
+      "evidence": "it broke down undesirable phytates more effectively",
+      "explanation": "Vế đầu câu hỏi nói về FODMAP, nên chỗ trống phải là lợi ích khác được nêu sau “other benefits too”: phân giải phytate hiệu quả hơn."
+    },
+    {
+      "type": "mcq",
+      "prompt": "According to the writer, what did the early leavening techniques have in common?",
+      "options": [
+        "They were passed on by the Egyptians.",
+        "They made use of living organisms.",
+        "They required a drink made from grapes.",
+        "They removed the need to let dough rest."
+      ],
+      "answer": ["They made use of living organisms."],
+      "evidence": "Varied as they were, these techniques had one thing in common: each recruited living organisms, and living organisms work at their own pace.",
+      "explanation": "Tác giả nói thẳng điểm chung của các cách này là đều nhờ đến sinh vật sống. Phương án về nho chỉ đúng với vùng uống rượu vang, còn người Gaul và người Iberia lại dùng bọt bia."
+    },
+    {
+      "type": "mcq",
+      "prompt": "How does the writer explain the better tolerance of bread made from spelt or einkorn?",
+      "options": [
+        "Such grains are by their nature far gentler on the digestive system.",
+        "Such dough is normally mixed by powerful high-energy machinery.",
+        "Such flour is usually enriched with additional trace elements.",
+        "Such bread is generally made by methods that take more time."
+      ],
+      "answer": ["Such bread is generally made by methods that take more time."],
+      "evidence": "such cereals are generally baked by traditional, artisanal techniques, which include a long dough process",
+      "explanation": "Bánh làm từ các loại hạt cổ dễ tiêu hơn vì thường được làm thủ công với thời gian ủ dài. Phương án cho rằng bản thân hạt đã dễ tiêu hơn chính là cách hiểu mà nghiên cứu bác bỏ, vì lượng FODMAP giữa các loại hạt chỉ chênh 1 đến 2 phần trăm."
+    }
+  ]
+}

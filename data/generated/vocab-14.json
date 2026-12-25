@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "procedure",
+   "topic": "Work",
+   "def": "A series of steps followed to complete a particular task.",
+   "vi": "quy trình, thủ tục",
+   "example": "All employees must follow the correct procedure for reporting workplace accidents.",
+   "exampleVi": "Tất cả nhân viên phải tuân thủ đúng quy trình báo cáo tai nạn lao động."
+  },
+  {
+   "word": "overall",
+   "topic": "General",
+   "def": "Considering all parts or aspects of something together.",
+   "vi": "tổng thể, chung, toàn diện",
+   "example": "Despite a few minor problems, the overall quality of the course was excellent.",
+   "exampleVi": "Dù có một vài vấn đề nhỏ, chất lượng tổng thể của khóa học vẫn rất tốt."
+  },
+  {
+   "word": "patch",
+   "topic": "Environment",
+   "def": "A small area of land that differs from the area around it.",
+   "vi": "khoảnh đất, mảnh đất, khoảng đất",
+   "example": "We planted vegetables in a small patch of land behind our house.",
+   "exampleVi": "Chúng tôi trồng rau trên một mảnh đất nhỏ phía sau nhà."
+  },
+  {
+   "word": "phase",
+   "topic": "General",
+   "def": "A particular stage in a process or period of change.",
+   "vi": "giai đoạn, thời kỳ",
+   "example": "The first phase of the project involves interviewing local residents.",
+   "exampleVi": "Giai đoạn đầu của dự án bao gồm việc phỏng vấn người dân địa phương."
+  },
+  {
+   "word": "abuse",
+   "topic": "Society",
+   "def": "Cruel or violent treatment of a person or animal.",
+   "vi": "sự ngược đãi, sự bạo hành",
+   "example": "The charity provides shelter for children who have experienced physical abuse.",
+   "exampleVi": "Tổ chức từ thiện này cung cấp nơi ở cho những trẻ em từng bị bạo hành thể chất."
+  },
+  {
+   "word": "commander",
+   "topic": "Society",
+   "def": "An officer who is in charge of a military group.",
+   "vi": "người chỉ huy, chỉ huy trưởng",
+   "example": "The commander ordered the soldiers to return to their base before dark.",
+   "exampleVi": "Người chỉ huy ra lệnh cho binh lính trở về căn cứ trước khi trời tối."
+  },
+  {
+   "word": "hunting",
+   "topic": "Animals",
+   "def": "The activity of chasing and killing wild animals for food or sport.",
+   "vi": "việc săn bắt, hoạt động săn bắn",
+   "example": "Illegal hunting has greatly reduced the number of elephants in the region.",
+   "exampleVi": "Nạn săn bắt trái phép đã khiến số lượng voi trong khu vực giảm đáng kể."
+  },
+  {
+   "word": "proposed",
+   "topic": "General",
+   "def": "Suggested or planned but not yet approved or put into action.",
+   "vi": "được đề xuất, dự kiến",
+   "example": "Residents are concerned about the proposed construction of a new airport.",
+   "exampleVi": "Người dân lo ngại về đề xuất xây dựng một sân bay mới."
+  },
+  {
+   "word": "sector",
+   "topic": "Business",
+   "def": "A part of the economy involving a particular type of business or activity.",
+   "vi": "ngành, lĩnh vực, khu vực kinh tế",
+   "example": "The tourism sector provides thousands of jobs for local residents.",
+   "exampleVi": "Ngành du lịch tạo ra hàng nghìn việc làm cho người dân địa phương."
+  },
+  {
+   "word": "divorce",
+   "topic": "Society",
+   "def": "The legal ending of a marriage.",
+   "vi": "việc ly hôn, sự ly hôn",
+   "example": "After their divorce, both parents continued to share responsibility for their children.",
+   "exampleVi": "Sau khi ly hôn, cả cha lẫn mẹ vẫn cùng nhau chăm lo cho các con."
+  },
+  {
+   "word": "profit",
+   "topic": "Business",
+   "def": "The money left after a business pays all its costs.",
+   "vi": "lợi nhuận, tiền lãi",
+   "example": "The shop made a small profit during its first year of business.",
+   "exampleVi": "Cửa hàng thu được một khoản lợi nhuận nhỏ trong năm đầu kinh doanh."
+  },
+  {
+   "word": "facilities",
+   "topic": "General",
+   "def": "Buildings, equipment, or services provided for a particular purpose.",
+   "vi": "cơ sở vật chất, tiện nghi",
+   "example": "The university has excellent sports facilities, including an indoor swimming pool.",
+   "exampleVi": "Trường đại học có cơ sở vật chất thể thao rất tốt, bao gồm cả bể bơi trong nhà."
+  },
+  {
+   "word": "crack",
+   "topic": "General",
+   "def": "A thin line where something solid has partly broken.",
+   "vi": "vết nứt, khe nứt",
+   "example": "A long crack appeared in the wall after the earthquake.",
+   "exampleVi": "Một vết nứt dài xuất hiện trên tường sau trận động đất."
+  },
+  {
+   "word": "panel",
+   "topic": "Communication",
+   "def": "A group of people chosen to discuss, judge, or make decisions about something.",
+   "vi": "hội đồng, ban giám khảo, nhóm chuyên gia",
+   "example": "A panel of experts discussed ways to reduce air pollution in cities.",
+   "exampleVi": "Một nhóm chuyên gia đã thảo luận về các biện pháp giảm ô nhiễm không khí ở các thành phố."
+  },
+  {
+   "word": "rental",
+   "topic": "Travel",
+   "def": "The act of paying to use something for a limited period.",
+   "vi": "việc thuê, dịch vụ cho thuê",
+   "example": "Car rental is often cheaper if you book several weeks in advance.",
+   "exampleVi": "Chi phí thuê ô tô thường thấp hơn nếu bạn đặt trước vài tuần."
+  },
+  {
+   "word": "certificate",
+   "topic": "Education",
+   "def": "An official document showing that someone has completed a course or passed an exam.",
+   "vi": "chứng chỉ, giấy chứng nhận",
+   "example": "Students receive a certificate after successfully completing the training course.",
+   "exampleVi": "Học viên nhận được chứng chỉ sau khi hoàn thành khóa đào tạo."
+  },
+  {
+   "word": "bloody",
+   "topic": "Health",
+   "def": "Covered or stained with blood.",
+   "vi": "dính máu, đẫm máu",
+   "example": "The nurse carefully removed the bloody bandage from his injured arm.",
+   "exampleVi": "Y tá cẩn thận tháo miếng băng đẫm máu khỏi cánh tay bị thương của anh ấy."
+  },
+  {
+   "word": "navy",
+   "topic": "Society",
+   "def": "The part of a country's armed forces that operates at sea.",
+   "vi": "hải quân, lực lượng hải quân",
+   "example": "Her brother joined the navy and spent several years serving at sea.",
+   "exampleVi": "Anh trai cô ấy gia nhập hải quân và có vài năm phục vụ trên biển."
+  },
+  {
+   "word": "manual",
+   "topic": "Work",
+   "def": "Done by hand or using physical effort.",
+   "vi": "thủ công, bằng tay, chân tay",
+   "example": "Modern farming equipment has reduced the need for manual labour.",
+   "exampleVi": "Thiết bị nông nghiệp hiện đại đã làm giảm nhu cầu sử dụng lao động chân tay."
+  },
+  {
+   "word": "relief",
+   "topic": "Emotions",
+   "def": "A feeling of comfort when something unpleasant or worrying ends.",
+   "vi": "sự nhẹ nhõm, cảm giác nhẹ lòng",
+   "example": "She felt a great sense of relief when her son returned home safely.",
+   "exampleVi": "Cô ấy cảm thấy vô cùng nhẹ nhõm khi con trai trở về nhà an toàn."
+  },
+  {
+   "word": "edit",
+   "topic": "Communication",
+   "def": "A change made to a piece of writing to improve or correct it.",
+   "vi": "chỗ chỉnh sửa, lần chỉnh sửa",
+   "example": "My teacher suggested a few edits to make my essay clearer.",
+   "exampleVi": "Giáo viên đề xuất chỉnh sửa vài chỗ để bài luận của tôi rõ ràng hơn."
+  },
+  {
+   "word": "revolution",
+   "topic": "History",
+   "def": "A major political change in which people replace an existing government or political system.",
+   "vi": "cuộc cách mạng",
+   "example": "The revolution ended centuries of royal rule and established a republic.",
+   "exampleVi": "Cuộc cách mạng đã chấm dứt chế độ quân chủ kéo dài hàng thế kỷ và thành lập một nước cộng hòa."
+  },
+  {
+   "word": "gambling",
+   "topic": "Society",
+   "def": "The activity of risking money on games or events with uncertain results.",
+   "vi": "cờ bạc, việc đánh bạc, hoạt động cá cược",
+   "example": "His gambling caused serious financial problems for the entire family.",
+   "exampleVi": "Thói cờ bạc của anh ấy khiến cả gia đình gặp khó khăn nghiêm trọng về tài chính."
+  },
+  {
+   "word": "backup",
+   "topic": "Technology",
+   "def": "An extra copy of data kept in case the original is lost or damaged.",
+   "vi": "bản sao lưu, bản dự phòng",
+   "example": "Always keep a backup of important files on a separate device.",
+   "exampleVi": "Hãy luôn giữ một bản sao lưu các tệp quan trọng trên một thiết bị khác."
+  },
+  {
+   "word": "ultimate",
+   "topic": "General",
+   "def": "Final or most important in a series of aims or events.",
+   "vi": "cuối cùng, tối thượng",
+   "example": "Her ultimate goal is to become a doctor and serve her community.",
+   "exampleVi": "Mục tiêu cuối cùng của cô ấy là trở thành bác sĩ và phục vụ cộng đồng."
+  },
+  {
+   "word": "priority",
+   "topic": "General",
+   "def": "Something considered more important than other things and given attention first.",
+   "vi": "việc ưu tiên, điều ưu tiên, ưu tiên hàng đầu",
+   "example": "Improving public transport should be a priority for the city government.",
+   "exampleVi": "Cải thiện giao thông công cộng nên là một trong những ưu tiên của chính quyền thành phố."
+  },
+  {
+   "word": "sensitive",
+   "topic": "Emotions",
+   "def": "Easily upset or hurt by what other people say or do.",
+   "vi": "nhạy cảm, dễ tổn thương",
+   "example": "He is particularly sensitive to criticism about his appearance.",
+   "exampleVi": "Anh ấy đặc biệt nhạy cảm với những lời chê bai về ngoại hình của mình."
+  },
+  {
+   "word": "label",
+   "topic": "General",
+   "def": "A small piece of material attached to something to give information about it.",
+   "vi": "nhãn, nhãn mác",
+   "example": "Check the label on the bottle for information about the ingredients.",
+   "exampleVi": "Hãy xem nhãn trên chai để biết thông tin về thành phần."
+  },
+  {
+   "word": "inspector",
+   "topic": "Work",
+   "def": "Someone whose job is to check that rules or safety standards are being followed.",
+   "vi": "thanh tra viên, kiểm tra viên",
+   "example": "A health inspector visited the restaurant to check its kitchen hygiene.",
+   "exampleVi": "Một thanh tra viên y tế đã đến nhà hàng để kiểm tra vệ sinh khu vực bếp."
+  },
+  {
+   "word": "spare",
+   "topic": "General",
+   "def": "Kept ready for use if something else is lost, broken, or unavailable.",
+   "vi": "dự phòng, để dành",
+   "example": "I keep a spare key in case I lose the original.",
+   "exampleVi": "Tôi giữ một chiếc chìa khóa dự phòng phòng khi làm mất chìa khóa chính."
+  },
+  {
+   "word": "serial",
+   "topic": "General",
+   "def": "Doing the same thing repeatedly, especially something wrong or illegal.",
+   "vi": "liên tiếp, hàng loạt",
+   "example": "Police caught a serial thief who had robbed several local shops.",
+   "exampleVi": "Cảnh sát đã bắt được tên trộm chuyên gây ra hàng loạt vụ trộm tại các cửa hàng địa phương."
+  },
+  {
+   "word": "personnel",
+   "topic": "Work",
+   "def": "The people who work for a company, organization, or military force.",
+   "vi": "nhân viên, nhân sự, cán bộ",
+   "example": "Only trained personnel are allowed to operate this equipment.",
+   "exampleVi": "Chỉ những nhân viên đã qua đào tạo mới được phép vận hành thiết bị này."
+  },
+  {
+   "word": "relevant",
+   "topic": "General",
+   "def": "Directly connected with the subject or situation being considered.",
+   "vi": "có liên quan, phù hợp",
+   "example": "Please include any relevant work experience in your application.",
+   "exampleVi": "Vui lòng ghi rõ những kinh nghiệm làm việc có liên quan trong hồ sơ ứng tuyển."
+  },
+  {
+   "word": "anonymous",
+   "topic": "Communication",
+   "def": "Having a name that is unknown or deliberately kept secret.",
+   "vi": "ẩn danh, giấu tên, vô danh",
+   "example": "The donor wished to remain anonymous after giving money to the hospital.",
+   "exampleVi": "Người quyên góp muốn được giấu tên sau khi ủng hộ tiền cho bệnh viện."
+  },
+  {
+   "word": "territory",
+   "topic": "Society",
+   "def": "An area of land controlled by a particular country or government.",
+   "vi": "lãnh thổ, vùng lãnh thổ",
+   "example": "The two countries have disagreed over this territory for decades.",
+   "exampleVi": "Hai quốc gia đã tranh chấp vùng lãnh thổ này suốt nhiều thập kỷ."
+  },
+  {
+   "word": "dawn",
+   "topic": "Environment",
+   "def": "The time early in the morning when daylight first appears.",
+   "vi": "bình minh, rạng đông",
+   "example": "We woke up at dawn to watch the birds by the lake.",
+   "exampleVi": "Chúng tôi thức dậy lúc bình minh để ngắm chim bên hồ."
+  },
+  {
+   "word": "reaction",
+   "topic": "Psychology",
+   "def": "Something a person says, feels, or does in response to an event.",
+   "vi": "phản ứng, sự phản hồi",
+   "example": "Her first reaction to the unexpected news was complete disbelief.",
+   "exampleVi": "Phản ứng đầu tiên của cô ấy khi nghe tin bất ngờ đó là hoàn toàn không tin nổi."
+  },
+  {
+   "word": "chip",
+   "topic": "Technology",
+   "def": "A tiny electronic part containing circuits that process or store information.",
+   "vi": "chip điện tử, vi mạch",
+   "example": "The new chip allows smartphones to process images much faster.",
+   "exampleVi": "Con chip mới giúp điện thoại thông minh xử lý hình ảnh nhanh hơn nhiều."
+  },
+  {
+   "word": "statistics",
+   "topic": "Science",
+   "def": "Numbers collected and organized to show facts about a particular subject.",
+   "vi": "số liệu thống kê, dữ liệu thống kê",
+   "example": "Recent statistics show that more people are choosing to work from home.",
+   "exampleVi": "Số liệu thống kê gần đây cho thấy ngày càng nhiều người lựa chọn làm việc tại nhà."
+  },
+  {
+   "word": "wolf",
+   "topic": "Animals",
+   "def": "A large wild animal related to dogs that often lives and hunts in groups.",
+   "vi": "chó sói, sói",
+   "example": "We heard a wolf howling in the forest late at night.",
+   "exampleVi": "Đêm khuya, chúng tôi nghe thấy tiếng một con sói tru trong rừng."
+  },
+  {
+   "word": "acid",
+   "topic": "Science",
+   "def": "A chemical substance that releases hydrogen ions when dissolved in water.",
+   "vi": "axit",
+   "example": "Lemon juice contains citric acid, which gives it a sour taste.",
+   "exampleVi": "Nước chanh chứa axit citric nên có vị chua."
+  },
+  {
+   "word": "senator",
+   "topic": "Society",
+   "def": "A member of a lawmaking body called a senate.",
+   "vi": "thượng nghị sĩ",
+   "example": "The senator introduced a bill to improve access to affordable housing.",
+   "exampleVi": "Vị thượng nghị sĩ đã trình một dự luật nhằm giúp người dân dễ tiếp cận nhà ở giá phải chăng hơn."
+  },
+  {
+   "word": "factor",
+   "topic": "General",
+   "def": "One of the things that influence a situation or result.",
+   "vi": "yếu tố, nhân tố",
+   "example": "Cost is an important factor when students choose a university.",
+   "exampleVi": "Chi phí là một yếu tố quan trọng khi sinh viên chọn trường đại học."
+  },
+  {
+   "word": "jury",
+   "topic": "Society",
+   "def": "A group of ordinary people chosen to examine evidence and decide a court case.",
+   "vi": "bồi thẩm đoàn",
+   "example": "The jury found the defendant guilty after reviewing all the evidence.",
+   "exampleVi": "Sau khi xem xét toàn bộ chứng cứ, bồi thẩm đoàn kết luận bị cáo có tội."
+  },
+  {
+   "word": "legend",
+   "topic": "Culture",
+   "def": "A traditional story about past events that may not be entirely true.",
+   "vi": "truyền thuyết, huyền thoại",
+   "example": "According to local legend, a dragon once lived in this lake.",
+   "exampleVi": "Theo truyền thuyết địa phương, từng có một con rồng sống trong hồ này."
+  },
+  {
+   "word": "detailed",
+   "topic": "General",
+   "def": "Including a lot of information about the different parts of something.",
+   "vi": "chi tiết, tỉ mỉ, cụ thể",
+   "example": "The report provides a detailed explanation of the causes of unemployment.",
+   "exampleVi": "Báo cáo giải thích chi tiết các nguyên nhân gây thất nghiệp."
+  },
+  {
+   "word": "developing",
+   "topic": "Business",
+   "def": "Describing a country whose economy and industries are still growing towards more advanced levels.",
+   "vi": "đang phát triển",
+   "example": "Many developing countries are investing in renewable energy and public transport.",
+   "exampleVi": "Nhiều quốc gia đang phát triển đang đầu tư vào năng lượng tái tạo và giao thông công cộng."
+  },
+  {
+   "word": "creek",
+   "topic": "Environment",
+   "def": "A small, narrow stream of water.",
+   "vi": "con suối nhỏ, con lạch",
+   "example": "The children crossed a shallow creek on their way to school.",
+   "exampleVi": "Bọn trẻ băng qua một con suối cạn trên đường đến trường."
+  },
+  {
+   "word": "domestic",
+   "topic": "Business",
+   "def": "Happening or existing within a particular country.",
+   "vi": "trong nước, nội địa",
+   "example": "The airline offers domestic flights between several major cities.",
+   "exampleVi": "Hãng hàng không này khai thác các chuyến bay nội địa giữa một số thành phố lớn."
+  },
+  {
+   "word": "valid",
+   "topic": "General",
+   "def": "Officially accepted because it meets the rules and has not expired.",
+   "vi": "hợp lệ, còn hiệu lực",
+   "example": "You need a valid passport to travel to most foreign countries.",
+   "exampleVi": "Bạn cần có hộ chiếu còn hiệu lực để đến hầu hết các quốc gia khác."
+  },
+  {
+   "word": "laser",
+   "topic": "Technology",
+   "def": "A device that produces a very narrow, concentrated beam of light.",
+   "vi": "laser, tia laser, máy laser",
+   "example": "The factory uses a laser to cut metal with great precision.",
+   "exampleVi": "Nhà máy sử dụng máy phát laser để cắt kim loại với độ chính xác cao."
+  },
+  {
+   "word": "attached",
+   "topic": "Communication",
+   "def": "Included as a separate file with an email or electronic message.",
+   "vi": "đính kèm, gửi kèm",
+   "example": "Please read the attached document before replying to this email.",
+   "exampleVi": "Vui lòng đọc tài liệu đính kèm trước khi trả lời email này."
+  },
+  {
+   "word": "hook",
+   "topic": "General",
+   "def": "A curved piece of metal or plastic used for hanging or holding things.",
+   "vi": "cái móc, móc treo",
+   "example": "She hung her coat on a hook behind the door.",
+   "exampleVi": "Cô ấy treo áo khoác lên chiếc móc phía sau cửa."
+  },
+  {
+   "word": "gross",
+   "topic": "Business",
+   "def": "Describing a total amount before taxes, costs, or other payments are taken away.",
+   "vi": "gộp, trước khi khấu trừ",
+   "example": "His gross monthly salary is considerably higher than his take-home pay.",
+   "exampleVi": "Mức lương hằng tháng trước khi khấu trừ của anh ấy cao hơn đáng kể so với số tiền thực nhận."
+  },
+  {
+   "word": "assessment",
+   "topic": "Education",
+   "def": "The process of judging someone's ability, knowledge, or performance.",
+   "vi": "sự đánh giá, việc đánh giá",
+   "example": "The course includes regular assessment of students' speaking and writing skills.",
+   "exampleVi": "Khóa học có hoạt động đánh giá định kỳ kỹ năng nói và viết của học viên."
+  },
+  {
+   "word": "specifically",
+   "topic": "General",
+   "def": "For one particular purpose or group of people.",
+   "vi": "dành riêng, đặc biệt, riêng",
+   "example": "This course was designed specifically for students preparing for the IELTS exam.",
+   "exampleVi": "Khóa học này được thiết kế dành riêng cho học viên đang ôn thi IELTS."
+  },
+  {
+   "word": "suffering",
+   "topic": "Emotions",
+   "def": "The experience of physical pain or serious emotional distress.",
+   "vi": "sự đau khổ, nỗi đau, sự khổ sở",
+   "example": "The prolonged conflict caused immense suffering among the local population.",
+   "exampleVi": "Cuộc xung đột kéo dài đã gây ra biết bao đau khổ cho người dân địa phương."
+  },
+  {
+   "word": "deck",
+   "topic": "Travel",
+   "def": "A flat surface on a ship or boat where people can walk.",
+   "vi": "boong tàu, boong thuyền",
+   "example": "Passengers stood on the upper deck to enjoy the ocean view.",
+   "exampleVi": "Hành khách đứng trên boong tàu phía trên để ngắm cảnh biển."
+  },
+  {
+   "word": "laptop",
+   "topic": "Technology",
+   "def": "A portable computer with a keyboard and a screen that folds down.",
+   "vi": "máy tính xách tay",
+   "example": "I usually take my laptop to the library to work on assignments.",
+   "exampleVi": "Tôi thường mang máy tính xách tay đến thư viện để làm bài tập."
+  },
+  {
+   "word": "creation",
+   "topic": "General",
+   "def": "The act of bringing something new into existence.",
+   "vi": "sự tạo ra, việc thành lập, sự hình thành",
+   "example": "The new factory will contribute to the creation of hundreds of jobs.",
+   "exampleVi": "Nhà máy mới sẽ góp phần tạo ra hàng trăm việc làm."
+  },
+  {
+   "word": "pulse",
+   "topic": "Health",
+   "def": "The regular beat felt in an artery as the heart pumps blood.",
+   "vi": "mạch, nhịp mạch",
+   "example": "The nurse checked my pulse by placing two fingers on my wrist.",
+   "exampleVi": "Y tá đặt hai ngón tay lên cổ tay tôi để bắt mạch."
+  },
+  {
+   "word": "underground",
+   "topic": "General",
+   "def": "Located or happening below the surface of the ground.",
+   "vi": "ngầm, dưới lòng đất",
+   "example": "The city plans to build an underground railway to reduce traffic congestion.",
+   "exampleVi": "Thành phố dự định xây dựng một tuyến đường sắt ngầm để giảm ùn tắc giao thông."
+  }
+ ]
+}

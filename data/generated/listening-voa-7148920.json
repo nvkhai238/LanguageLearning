@@ -1,0 +1,113 @@
+{
+ "level": "B2",
+ "topic": "Environment",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What is the main purpose of the scientists’ work at the garden?",
+   "options": [
+    "To attract more tourists to the capital",
+    "To help American plant growers succeed economically",
+    "To preserve only plants native to America",
+    "To teach the public how to grow vegetables"
+   ],
+   "answer": [
+    "To help American plant growers succeed economically"
+   ],
+   "evidence": "Their main goal is to strengthen the U.S. economy by making sure an important kind of agriculture, called the nursery industry, continues to perform well.",
+   "explanation": "Mục tiêu chính là hỗ trợ ngành sản xuất cây giống phát triển, qua đó góp phần củng cố nền kinh tế Mỹ. Dù khu vườn mở cửa đón khách, thu hút khách du lịch không phải là mục tiêu chính của các nhà khoa học."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why does Olsen consider the nursery industry important to the national economy?",
+   "options": [
+    "It earns most of its income from exports.",
+    "It receives more funding than other industries.",
+    "It operates mainly in large American cities.",
+    "It involves agricultural activities throughout the country."
+   ],
+   "answer": [
+    "It involves agricultural activities throughout the country."
+   ],
+   "evidence": "all of that occurs in every county, in every state of the union.",
+   "explanation": "Olsen cho biết các hoạt động này diễn ra ở mọi hạt thuộc tất cả các bang của Mỹ. Vì vậy, nhận định rằng ngành này chủ yếu tập trung ở các thành phố lớn là sai."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How does Olsen describe the two roles of the arboretum?",
+   "options": [
+    "It conducts scientific studies and welcomes visitors.",
+    "It sells garden plants and trains farmers.",
+    "It stores agricultural records and runs a museum.",
+    "It manages public parks and supplies local shops."
+   ],
+   "answer": [
+    "It conducts scientific studies and welcomes visitors."
+   ],
+   "evidence": "Olsen called the arboretum a “science-based research facility and public garden.”",
+   "explanation": "Theo Olsen, đây vừa là cơ sở nghiên cứu khoa học vừa là khu vườn mở cửa cho công chúng. Việc hỗ trợ ngành cây giống không có nghĩa là khu vườn trực tiếp bán cây và đào tạo nông dân."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why do scientists collect seeds with different genetic characteristics from the same type of plant?",
+   "options": [
+    "To identify which plants sell for the highest prices",
+    "To replace foreign plants with local varieties",
+    "To help plants survive future threats",
+    "To produce plants that all look alike"
+   ],
+   "answer": [
+    "To help plants survive future threats"
+   ],
+   "evidence": "The reason for collecting that data is to protect plants from harmful situations like climate change, changed environments, or other new and possible risks.",
+   "explanation": "Việc thu thập hạt giống đa dạng về mặt di truyền giúp bảo vệ thực vật trước những nguy cơ như biến đổi khí hậu. Các nhà khoa học thu thập hạt của cả cây bản địa lẫn cây ngoại lai, nên mục đích không phải là thay thế cây ngoại lai bằng cây bản địa."
+  },
+  {
+   "type": "gap",
+   "prompt": "Annual sales of plants used for decoration and landscaping total $____ billion in the US.",
+   "options": [],
+   "answer": [
+    "13.8",
+    "thirteen point eight"
+   ],
+   "evidence": "the ornamental and landscape plant industry creates $13.8 billion in sales each year.",
+   "explanation": "Doanh số hằng năm của ngành cây cảnh và cây dùng trong thiết kế cảnh quan là 13,8 tỷ đô la Mỹ. Đề đã cho sẵn đơn vị tỷ đô la nên chỉ cần điền 13.8."
+  },
+  {
+   "type": "gap",
+   "prompt": "Congress set up the garden in ____.",
+   "options": [],
+   "answer": [
+    "1927",
+    "nineteen twenty-seven",
+    "nineteen twenty seven"
+   ],
+   "evidence": "The garden was established by Congress in 1927.",
+   "explanation": "Quốc hội Mỹ thành lập khu vườn vào năm 1927. Cụm “set up” trong câu hỏi có cùng nghĩa với “established” trong bài nghe."
+  },
+  {
+   "type": "gap",
+   "prompt": "The herbarium keeps approximately ____ seed samples.",
+   "options": [],
+   "answer": [
+    "700,000",
+    "700000",
+    "seven hundred thousand"
+   ],
+   "evidence": "The National Arboretum Herbarium houses around 700,000 example seeds.",
+   "explanation": "Nơi lưu giữ mẫu thực vật của khu vườn có khoảng 700.000 mẫu hạt giống. Từ “approximately” trong câu hỏi tương ứng với “around” trong bài nghe."
+  },
+  {
+   "type": "gap",
+   "prompt": "The gardens receive roughly ____ visitors a year.",
+   "options": [],
+   "answer": [
+    "600,000",
+    "600000",
+    "six hundred thousand"
+   ],
+   "evidence": "About 600,000 people visit the gardens each year.",
+   "explanation": "Mỗi năm có khoảng 600.000 người đến thăm khu vườn. Con số 25 triệu được nhắc đến sau đó là lượng khách đến khu National Mall."
+  }
+ ]
+}

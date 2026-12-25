@@ -1,0 +1,111 @@
+{
+ "level": "C1",
+ "title": "Common Ground: What Grows in a Community Garden",
+ "topic": "Society",
+ "paragraphs": [
+  "The phrase \"community garden\" suggests a single kind of place, but it covers a wide range. Normally the land is divided into plots, each tended by one gardener, to whom the produce belongs. In collective gardens there is no such division: the ground is worked together and the harvest belongs to everyone who takes part. Setting and size vary just as much. Gardens may lie close to housing, in the grounds of schools and hospitals, or up on balconies and rooftops. In the UK and the rest of Europe, allotments can measure hundreds of square metres each and be rented by the same family for generations. In the developing world, small gardens on commonly held land may function as market gardens, even in cities. What sets all of them apart from public parks is that the gardeners themselves manage the site, and that the planting is usually meant to be eaten rather than admired.",
+  "In North America, community gardens have developed in three major waves, each of them at a time of upheaval. The earliest coincided with the Industrial Revolution and the rapid growth of cities, when they were known as workers' gardens. The second belonged to the two world wars: \"Liberty Gardens\" were cultivated during the First and \"Victory Gardens\" during the Second. The most recent came in the 1970s, at the time of the OPEC crisis, and it began from below, as a grassroots movement sought available land with which to combat food insecurity. More generally, such gardens have served to provide food in wartime and in periods of economic depression. Today's examples are not all small vegetable patches. Some are large projects intended to preserve natural areas, and others produce far more than the gardeners can use themselves.",
+  "Food remains the most direct argument in their favour. In the urban neighbourhoods described as \"food deserts\", grocery stores are rare and residents may rely on processed food from convenience stores, petrol stations and fast-food restaurants; a garden can supply the fruit and vegetables that are missing. Some writers object to the term itself. They prefer \"food apartheid\", on the grounds that these neighbourhoods have been racially oppressed through segregation and limited access to land. Climate change may strengthen the case further, since it is expected to reduce agricultural output worldwide and to make fresh produce increasingly unaffordable. Advocates add that food grown nearby does not have to be transported from large agricultural areas, and so lessens a community's dependence on fossil fuels.",
+  "Yet the harvest is only part of what gardens are said to yield. Two forms of alienation trouble modern urban life, and gardening combats both: it reconnects people with the source of their food and, by fostering a sense of community, it reduces isolation. Many sites double as informal classrooms, where volunteers teach newcomers basic gardening skills and sustainable ways of growing. Gardens are also an increasingly popular means of altering the built environment in the interests of health. The surroundings in which people live, work and play affect them for better and for worse, and even influence their chances of becoming obese. It is because of their health and recreational benefits that gardens may be given a place in public parks, much as ball fields and playgrounds are.",
+  "None of this makes a garden secure. For gardeners worldwide, a major challenge is to gain access to land and to be sure of keeping it, since in most cases they neither own nor control the ground they cultivate. In North America, many begin with an abandoned lot that has to be cleaned up first. The other danger comes from the members themselves. Communal areas succeed in some gardens, but in others they fall victim to what is known as the tragedy of the commons: the workload is spread unevenly, and the outcome is sometimes demoralisation, neglect and the abandonment of the communal model. Some observers relate this to the largely unsuccessful history of collective farming. Many gardens settle for a mixture, with common areas maintained jointly alongside individual or family plots.",
+  "Location, too, is a critical factor in how often a garden is used and by whom. People are much more likely to come if they can walk or drive there than if they have to use public transport, and those who live within fifteen minutes of the site are likelier visitors than those who face a longer journey. Anyone planning a garden for a particular population should take such findings into account. Plants have requirements of their own. The condition of the soil needs to be considered, and most species do well with six to eight full hours of sunlight; ideally, a site has a fair amount of sun in the morning and shade in the afternoon. The best piece of ground, in other words, is one that suits both the growers and what they grow."
+ ],
+ "questions": [
+  {
+   "type": "heading",
+   "prompt": "Paragraph B",
+   "options": ["What gardens offer besides food", "Growth at times of crisis", "The commercial future of rooftop farming", "Finding a spot that suits people and plants", "Threats from outside and from within", "The declining appeal of public parks", "The case for growing food locally"],
+   "answer": ["Growth at times of crisis"],
+   "evidence": "In North America, community gardens have developed in three major waves, each of them at a time of upheaval.",
+   "explanation": "Ba làn sóng phát triển trong đoạn đều gắn với một giai đoạn biến động: Cách mạng Công nghiệp, hai cuộc thế chiến và khủng hoảng OPEC."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph C",
+   "options": ["What gardens offer besides food", "Growth at times of crisis", "The commercial future of rooftop farming", "Finding a spot that suits people and plants", "Threats from outside and from within", "The declining appeal of public parks", "The case for growing food locally"],
+   "answer": ["The case for growing food locally"],
+   "evidence": "Food remains the most direct argument in their favour.",
+   "explanation": "Đoạn đưa ra các lý lẽ ủng hộ việc trồng thực phẩm tại chỗ: bù đắp chỗ thiếu rau quả tươi, ứng phó với biến đổi khí hậu và giảm vận chuyển. Tiêu đề \"What gardens offer besides food\" nói về lợi ích ngoài thực phẩm nên thuộc đoạn sau."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph D",
+   "options": ["What gardens offer besides food", "Growth at times of crisis", "The commercial future of rooftop farming", "Finding a spot that suits people and plants", "Threats from outside and from within", "The declining appeal of public parks", "The case for growing food locally"],
+   "answer": ["What gardens offer besides food"],
+   "evidence": "Yet the harvest is only part of what gardens are said to yield.",
+   "explanation": "Câu mở đoạn báo trước rằng thu hoạch chỉ là một phần. Sau đó bài kể các lợi ích khác như gắn kết cộng đồng, truyền dạy kỹ năng và cải thiện sức khỏe."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph E",
+   "options": ["What gardens offer besides food", "Growth at times of crisis", "The commercial future of rooftop farming", "Finding a spot that suits people and plants", "Threats from outside and from within", "The declining appeal of public parks", "The case for growing food locally"],
+   "answer": ["Threats from outside and from within"],
+   "evidence": "The other danger comes from the members themselves.",
+   "explanation": "Đoạn nêu hai mối nguy: từ bên ngoài là không có quyền chắc chắn với đất, từ bên trong là các thành viên chia việc không đều khiến mô hình chung đổ vỡ."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph F",
+   "options": ["What gardens offer besides food", "Growth at times of crisis", "The commercial future of rooftop farming", "Finding a spot that suits people and plants", "Threats from outside and from within", "The declining appeal of public parks", "The case for growing food locally"],
+   "answer": ["Finding a spot that suits people and plants"],
+   "evidence": "The best piece of ground, in other words, is one that suits both the growers and what they grow.",
+   "explanation": "Nửa đầu đoạn bàn về việc đi lại của người dùng, nửa sau bàn về đất và ánh nắng cho cây. Câu cuối gộp cả hai: vị trí tốt phải hợp với cả người trồng lẫn cây trồng."
+  },
+  {
+   "type": "tfng",
+   "prompt": "A European allotment may stay in the hands of successive members of one family.",
+   "options": ["TRUE", "FALSE", "NOT GIVEN"],
+   "answer": ["TRUE"],
+   "evidence": "allotments can measure hundreds of square metres each and be rented by the same family for generations",
+   "explanation": "\"Rented by the same family for generations\" nghĩa là nhiều thế hệ trong một gia đình nối tiếp nhau thuê cùng mảnh đất, khớp với nhận định."
+  },
+  {
+   "type": "tfng",
+   "prompt": "The revival of the 1970s was initiated by national governments.",
+   "options": ["TRUE", "FALSE", "NOT GIVEN"],
+   "answer": ["FALSE"],
+   "evidence": "it began from below, as a grassroots movement sought available land with which to combat food insecurity",
+   "explanation": "Làn sóng thập niên 1970 xuất phát \"from below\", từ một phong trào của người dân, chứ không phải do chính phủ khởi xướng."
+  },
+  {
+   "type": "tfng",
+   "prompt": "In \"food deserts\", processed food is cheaper than fresh fruit and vegetables.",
+   "options": ["TRUE", "FALSE", "NOT GIVEN"],
+   "answer": ["NOT GIVEN"],
+   "evidence": "",
+   "explanation": "Bài chỉ nói cư dân ở đó có thể phải dựa vào đồ chế biến sẵn vì hiếm cửa hàng thực phẩm, không hề so sánh giá. Chi tiết rau quả ngày càng đắt là dự báo chung về biến đổi khí hậu."
+  },
+  {
+   "type": "tfng",
+   "prompt": "People with no experience of gardening can receive instruction at many sites.",
+   "options": ["TRUE", "FALSE", "NOT GIVEN"],
+   "answer": ["TRUE"],
+   "evidence": "Many sites double as informal classrooms, where volunteers teach newcomers basic gardening skills and sustainable ways of growing.",
+   "explanation": "Nhiều khu vườn đồng thời là lớp học không chính thức, nơi tình nguyện viên dạy người mới những kỹ năng làm vườn cơ bản."
+  },
+  {
+   "type": "gap",
+   "prompt": "Shared areas may be given up if the ____ is not divided fairly among the gardeners.",
+   "options": [],
+   "answer": ["workload"],
+   "evidence": "the workload is spread unevenly, and the outcome is sometimes demoralisation, neglect and the abandonment of the communal model",
+   "explanation": "\"Not divided fairly\" diễn đạt lại \"spread unevenly\". Thứ bị chia không đều là khối lượng công việc."
+  },
+  {
+   "type": "gap",
+   "prompt": "A garden is less likely to attract people who depend on ____ to reach it.",
+   "options": [],
+   "answer": ["public transport", "public transportation"],
+   "evidence": "People are much more likely to come if they can walk or drive there than if they have to use public transport",
+   "explanation": "Người đi bộ hoặc lái xe đến được thì dễ ghé vườn hơn nhiều, nên nhóm ít đến hơn là những người phải đi bằng phương tiện công cộng."
+  },
+  {
+   "type": "gap",
+   "prompt": "The perfect site is sunny early in the day but offers ____ later on.",
+   "options": [],
+   "answer": ["shade"],
+   "evidence": "ideally, a site has a fair amount of sun in the morning and shade in the afternoon",
+   "explanation": "\"Later on\" tương ứng với \"in the afternoon\". Buổi chiều, vị trí lý tưởng cần có bóng râm."
+  }
+ ]
+}

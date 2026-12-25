@@ -1,0 +1,399 @@
+{
+ "items": [
+  {
+   "title": "Who Should Shape Local Festivals?",
+   "level": "C1",
+   "topic": "Culture",
+   "task": "Task 2",
+   "prompt": "Some people believe that traditional festivals should be organised entirely by members of the local community. Others argue that professional event organisers should take charge so that these festivals can attract a wider audience.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "table": {
+    "caption": "",
+    "headers": [],
+    "rows": []
+   },
+   "minWords": 250,
+   "outline": [
+    "Mở bài bằng cách diễn đạt lại hai quan điểm và nêu lập trường ủng hộ việc để cộng đồng địa phương giữ quyền quyết định, đồng thời tận dụng chuyên môn của các đơn vị tổ chức sự kiện.",
+    "Phân tích lợi thế của người dân địa phương trong việc gìn giữ ý nghĩa của các nghi lễ và truyền lại phong tục cho thế hệ trẻ.",
+    "Giải thích cách các đơn vị chuyên nghiệp có thể thu hút du khách, quản lý đám đông và tạo thêm nguồn thu cho địa phương.",
+    "Chỉ ra nguy cơ thương mại hóa nếu ban tổ chức ưu tiên thị hiếu của du khách hơn giá trị văn hóa của lễ hội.",
+    "Đề xuất phân chia trách nhiệm cụ thể giữa cộng đồng và đơn vị chuyên nghiệp, sau đó khẳng định lại quan điểm."
+   ],
+   "phrases": [
+    {
+     "en": "preserve the cultural significance of a festival",
+     "vi": "gìn giữ ý nghĩa văn hóa của lễ hội"
+    },
+    {
+     "en": "pass traditions down through generations",
+     "vi": "truyền lại phong tục qua nhiều thế hệ"
+    },
+    {
+     "en": "retain control over important decisions",
+     "vi": "giữ quyền quyết định đối với những vấn đề quan trọng"
+    },
+    {
+     "en": "draw visitors from further afield",
+     "vi": "thu hút du khách từ những nơi xa hơn"
+    },
+    {
+     "en": "manage large crowds",
+     "vi": "quản lý đám đông tại các sự kiện lớn"
+    },
+    {
+     "en": "generate revenue for local businesses",
+     "vi": "tạo nguồn thu cho các cơ sở kinh doanh địa phương"
+    },
+    {
+     "en": "cater to tourist expectations",
+     "vi": "đáp ứng kỳ vọng của du khách"
+    },
+    {
+     "en": "strike a balance between tradition and accessibility",
+     "vi": "dung hòa việc gìn giữ truyền thống với việc tạo điều kiện cho công chúng tham gia"
+    },
+    {
+     "en": "draw on professional expertise",
+     "vi": "tận dụng kiến thức và kinh nghiệm chuyên môn"
+    }
+   ],
+   "sample": "As traditional festivals gain popularity beyond the communities in which they originated, the question of who should organise them becomes increasingly important. While professional organisers can make such occasions accessible to a wider public, I believe local residents should retain control over decisions that affect the character of their celebrations.\n\nThere are compelling reasons for entrusting festivals to the people who have grown up with them. Residents often understand the significance of customs that might appear unremarkable to outsiders. A procession that follows a particular route, for instance, may commemorate an event in the village's history. An external organiser might shorten the route for convenience, inadvertently depriving the ceremony of much of its meaning. Organising the festival also gives younger residents an opportunity to learn from their elders as they work together on preparations.\n\nProfessional involvement, however, offers considerable practical advantages. A festival that once attracted a few hundred neighbours may now receive thousands of visitors, placing demands on local infrastructure that volunteers have little experience of managing. Specialists can arrange temporary transport services, design effective crowd management plans and publicise the event in several languages. These measures can improve the experience of visitors and generate revenue for local businesses, some of which may struggle to survive outside the tourist season.\n\nIn my view, the strongest arrangement would give each group responsibility for the decisions it is best equipped to make. A committee of residents could determine which ceremonies should remain private, select performers and approve any proposed changes to the programme. Professional organisers could then handle publicity, ticketing and safety within those limits. For example, they might arrange additional performances of traditional music for visitors while leaving a religious ceremony undisturbed.\n\nUltimately, the people who sustain a cultural tradition should have the final say over how it is presented. With clearly defined responsibilities, professional organisers can help communities welcome more visitors without compromising the customs that make their festivals worth attending."
+  },
+  {
+   "title": "Should Scientists Repeat Earlier Studies?",
+   "level": "C1",
+   "topic": "Science",
+   "task": "Task 2",
+   "prompt": "Some people argue that organisations which fund scientific research should reserve a fixed proportion of their budgets for studies that repeat earlier experiments to check whether the results are reliable.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "table": {
+    "caption": "",
+    "headers": [],
+    "rows": []
+   },
+   "minWords": 250,
+   "outline": [
+    "Giới thiệu đề xuất dành một tỷ lệ ngân sách cố định cho nghiên cứu lặp lại và nêu quan điểm phần lớn đồng tình, với điều kiện tỷ lệ này được điều chỉnh theo từng lĩnh vực.",
+    "Giải thích vì sao kết quả của một thí nghiệm đơn lẻ có thể thiếu độ tin cậy và việc kiểm chứng độc lập giúp phát hiện sai lệch như thế nào.",
+    "Phân tích tác dụng của nguồn kinh phí được phân bổ riêng trong bối cảnh các nhà nghiên cứu thường có động lực theo đuổi những phát hiện mới.",
+    "Thừa nhận hạn chế của việc áp dụng cùng một tỷ lệ cho mọi ngành, lấy ví dụ về sự khác biệt giữa nghiên cứu trong phòng thí nghiệm và nghiên cứu các hiện tượng hiếm gặp.",
+    "Kết luận bằng đề xuất duy trì khoản ngân sách dành riêng cho việc kiểm chứng và định kỳ xem xét lại tỷ lệ phân bổ."
+   ],
+   "phrases": [
+    {
+     "en": "allocate a fixed proportion of the budget",
+     "vi": "phân bổ một tỷ lệ ngân sách cố định"
+    },
+    {
+     "en": "replicate earlier experiments",
+     "vi": "tiến hành lại các thí nghiệm trước đây để kiểm chứng kết quả"
+    },
+    {
+     "en": "assess the reliability of findings",
+     "vi": "đánh giá độ tin cậy của các kết quả nghiên cứu"
+    },
+    {
+     "en": "subject a claim to independent scrutiny",
+     "vi": "đưa một nhận định ra kiểm chứng độc lập"
+    },
+    {
+     "en": "rule out alternative explanations",
+     "vi": "loại trừ các cách lý giải khác"
+    },
+    {
+     "en": "build on flawed assumptions",
+     "vi": "phát triển nghiên cứu dựa trên những giả định sai lệch"
+    },
+    {
+     "en": "reward scientific novelty",
+     "vi": "ưu tiên ghi nhận tính mới trong nghiên cứu khoa học"
+    },
+    {
+     "en": "earmark funds for replication studies",
+     "vi": "dành riêng kinh phí cho các nghiên cứu lặp lại nhằm kiểm chứng kết quả"
+    },
+    {
+     "en": "reflect the needs of individual disciplines",
+     "vi": "phản ánh nhu cầu riêng của từng ngành khoa học"
+    }
+   ],
+   "sample": "Research funding bodies regularly face a choice between supporting new discoveries and establishing whether existing findings can be trusted. I largely agree that they should reserve a proportion of their budgets for replication studies, although the precise share should reflect the needs of individual scientific disciplines.\n\nThe strongest argument for this policy is that an apparently convincing result can be misleading. An experiment may involve an unusually small sample, or a feature of the laboratory environment may influence the outcome in ways that the original researchers fail to recognise. Suppose a team discovers that a particular fertiliser substantially increases crop yields. If independent researchers repeat the experiment using different batches of the same fertiliser under comparable conditions, they can establish whether the improvement is consistent. Such checks are especially valuable when farmers might otherwise invest considerable sums on the strength of a single study.\n\nReserving funds for replication would also address a weakness in the incentives facing scientists. Researchers hoping to secure academic positions have good reason to pursue original findings that are likely to attract attention. Even those who suspect that an influential experiment deserves closer examination may hesitate to devote months to repeating it if funding is uncertain. A dedicated source of financial support would make this work a more viable career choice and could prevent subsequent research from being built on flawed assumptions.\n\nNevertheless, a uniform funding requirement would be difficult to justify. In some branches of experimental psychology, a study can be repeated relatively cheaply with a new group of participants. Scientists investigating a rare volcanic eruption, by contrast, may have to wait decades for a comparable event. In such circumstances, funding an independent analysis of existing observations could be more productive than setting money aside for a direct repetition.\n\nI therefore support a guaranteed budget for checking scientific findings. Funding bodies should set the proportion in consultation with specialists in each field and review it periodically as research methods and priorities change."
+  },
+  {
+   "title": "Changing Sales Channels at a Retailer",
+   "level": "C1",
+   "topic": "Business",
+   "task": "Task 1",
+   "prompt": "The table below shows the annual sales revenue generated by five sales channels at a household goods retailer in four different years between 2012 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "table": {
+    "caption": "Annual sales revenue by channel, in millions of US dollars (illustrative data)",
+    "headers": [
+     "Sales channel",
+     "2012",
+     "2016",
+     "2020",
+     "2024"
+    ],
+    "rows": [
+     [
+      "Physical stores",
+      "84",
+      "88",
+      "72",
+      "68"
+     ],
+     [
+      "Company website",
+      "18",
+      "32",
+      "58",
+      "76"
+     ],
+     [
+      "Mobile app",
+      "2",
+      "10",
+      "34",
+      "60"
+     ],
+     [
+      "Third-party online marketplaces",
+      "6",
+      "14",
+      "26",
+      "38"
+     ],
+     [
+      "Telephone orders",
+      "20",
+      "16",
+      "10",
+      "6"
+     ]
+    ]
+   },
+   "minWords": 150,
+   "outline": [
+    "Mở bài bằng cách giới thiệu doanh thu hằng năm của nhà bán lẻ theo năm kênh bán hàng tại bốn mốc thời gian, kèm đơn vị triệu đô la Mỹ.",
+    "Trong phần tổng quan, nêu sự tăng trưởng của cả ba kênh trực tuyến và việc trang web công ty vượt các cửa hàng truyền thống để dẫn đầu vào năm 2024.",
+    "Nhóm số liệu của cửa hàng truyền thống và đơn hàng qua điện thoại để làm rõ sự khác biệt giữa mức tăng ban đầu của kênh thứ nhất và xu hướng giảm liên tục của kênh thứ hai.",
+    "So sánh doanh thu từ trang web và ứng dụng di động, nhấn mạnh hai kênh này đều tăng thêm 58 triệu đô la trong cả giai đoạn.",
+    "Mô tả sự tăng trưởng của các sàn thương mại điện tử bên thứ ba và đối chiếu tổng doanh thu năm đầu với năm cuối."
+   ],
+   "phrases": [
+    {
+     "en": "annual sales revenue",
+     "vi": "doanh thu bán hàng hằng năm"
+    },
+    {
+     "en": "overtake physical stores",
+     "vi": "vượt các cửa hàng truyền thống về doanh thu"
+    },
+    {
+     "en": "become the leading source of revenue",
+     "vi": "trở thành nguồn doanh thu lớn nhất"
+    },
+    {
+     "en": "peak at 88 million dollars",
+     "vi": "đạt đỉnh ở mức 88 triệu đô la"
+    },
+    {
+     "en": "decline at each successive time point",
+     "vi": "giảm qua từng mốc thời gian liên tiếp"
+    },
+    {
+     "en": "record identical absolute increases",
+     "vi": "ghi nhận mức tăng bằng nhau về giá trị tuyệt đối"
+    },
+    {
+     "en": "narrow the gap between two channels",
+     "vi": "thu hẹp khoảng cách giữa hai kênh bán hàng"
+    },
+    {
+     "en": "account for a growing share of sales",
+     "vi": "chiếm tỷ trọng ngày càng lớn trong tổng doanh số"
+    },
+    {
+     "en": "combined revenue across all channels",
+     "vi": "tổng doanh thu từ tất cả các kênh bán hàng"
+    }
+   ],
+   "sample": "The table compares the annual revenue that a household goods retailer earned through five sales channels in 2012, 2016, 2020 and 2024. Figures are expressed in millions of US dollars.\n\nOverall, revenue from all three online channels increased throughout the period, with the company's website eventually overtaking physical stores as the largest source of income. Telephone sales declined consistently, while revenue from stores rose initially before falling.\n\nPhysical stores generated $84 million in 2012, considerably more than the other four channels combined. This figure peaked at $88 million in 2016 before dropping to $72 million in 2020 and $68 million in 2024. Meanwhile, revenue from telephone orders fell from $20 million to $16 million, then to $10 million and finally to $6 million.\n\nThe company website and mobile app recorded identical absolute increases of $58 million over the period. Website sales climbed from $18 million in 2012 to $32 million in 2016 and $58 million in 2020, reaching $76 million in 2024. The corresponding figures for the app were $2 million, $10 million, $34 million and $60 million. Revenue from third-party marketplaces also grew steadily, rising from $6 million to $38 million. Across all five channels, total revenue increased from $130 million to $248 million."
+  },
+  {
+   "title": "Why Unfinished Tasks Stay on Our Minds",
+   "level": "C1",
+   "topic": "Psychology",
+   "task": "Task 2",
+   "prompt": "Many people find themselves thinking about unfinished work or study tasks even when they have set aside time to relax.\n\nWhy is it difficult for people to stop thinking about unfinished tasks? What can individuals do to prevent these thoughts from interfering with their leisure time?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "table": {
+    "caption": "",
+    "headers": [],
+    "rows": []
+   },
+   "minWords": 250,
+   "outline": [
+    "Giới thiệu hiện tượng người đi làm và người học vẫn bận tâm về công việc còn dang dở trong thời gian nghỉ ngơi.",
+    "Phân tích vai trò của cảm giác bất định khi một người chưa xác định được bước tiếp theo hoặc lo mình sẽ quên một việc quan trọng.",
+    "Giải thích vì sao áp lực phải luôn sẵn sàng phản hồi và các thông báo trên thiết bị điện tử khiến suy nghĩ về công việc liên tục quay trở lại.",
+    "Đề xuất thói quen ghi lại bước tiếp theo và ấn định thời gian thực hiện trước khi kết thúc ngày làm việc hoặc học tập.",
+    "Trình bày cách thiết lập giới hạn liên lạc và lựa chọn hoạt động giải trí đòi hỏi sự tập trung, sau đó tóm lược câu trả lời cho cả hai câu hỏi."
+   ],
+   "phrases": [
+    {
+     "en": "mentally switch off from work",
+     "vi": "tạm gác những suy nghĩ về công việc để đầu óc được nghỉ ngơi"
+    },
+    {
+     "en": "leave a task unresolved",
+     "vi": "để một công việc còn dang dở"
+    },
+    {
+     "en": "occupy mental space",
+     "vi": "chiếm lấy tâm trí"
+    },
+    {
+     "en": "rehearse possible solutions",
+     "vi": "hình dung và cân nhắc các phương án giải quyết"
+    },
+    {
+     "en": "feel obliged to respond immediately",
+     "vi": "cảm thấy mình phải phản hồi ngay lập tức"
+    },
+    {
+     "en": "intrude on leisure time",
+     "vi": "làm ảnh hưởng đến thời gian nghỉ ngơi"
+    },
+    {
+     "en": "identify the next concrete step",
+     "vi": "xác định bước cụ thể tiếp theo"
+    },
+    {
+     "en": "set clear boundaries around working hours",
+     "vi": "đặt ra giới hạn rõ ràng về giờ làm việc"
+    },
+    {
+     "en": "engage in an absorbing activity",
+     "vi": "tham gia một hoạt động khiến bản thân hoàn toàn tập trung"
+    },
+    {
+     "en": "break the cycle of repetitive thinking",
+     "vi": "thoát khỏi vòng luẩn quẩn của những suy nghĩ lặp đi lặp lại"
+    }
+   ],
+   "sample": "An evening away from a desk does not necessarily bring relief from the demands of work or study. People often continue to consider problems they had intended to put aside until the following day. Uncertainty about how to proceed and the expectation of constant availability help explain this experience, and both can be addressed through relatively simple changes in routine.\n\nOne reason unfinished tasks occupy so much mental space is that people fear losing track of something important. A student who has yet to decide how to structure an essay may spend much of dinner mentally rearranging arguments. Each time a promising idea occurs to her, she has an incentive to keep thinking about it in case she forgets it. The absence of a clear plan can therefore make it difficult to direct her attention elsewhere.\n\nExternal reminders compound this difficulty. In workplaces where colleagues regularly exchange messages in the evening, employees may feel obliged to respond immediately. Even a brief glance at a notification can bring an unresolved issue back to mind. An employee who reads a client's question shortly before watching a film, for example, may spend the opening scenes rehearsing possible replies.\n\nA useful first step is to devote the last few minutes of the working day to recording outstanding commitments. For each substantial task, individuals can identify the next concrete step and decide when to take it. The student mentioned earlier might write down two possible essay structures and schedule half an hour the following morning to compare them. She can then return to her ideas without having to keep them in mind all evening.\n\nPeople can also agree on reasonable response times with colleagues and silence routine notifications outside working hours. Choosing an absorbing leisure activity, such as playing a team sport, can further help redirect attention. Together, these measures reduce the reminders that interrupt relaxation and give people confidence that unfinished business will receive attention at an appropriate time."
+  },
+  {
+   "title": "Neighbourhood Volunteering by Age",
+   "level": "C1",
+   "topic": "Society",
+   "task": "Task 1",
+   "prompt": "The table below compares the percentages of people in five age groups in a city who took part in three types of neighbourhood volunteering in 2010 and 2025. Individuals could participate in more than one type of activity.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "table": {
+    "caption": "Residents participating in neighbourhood volunteering, as a percentage of each age group (%) in each year (illustrative data)",
+    "headers": [
+     "Age group",
+     "Community gardening 2010",
+     "Community gardening 2025",
+     "Tutoring 2010",
+     "Tutoring 2025",
+     "Helping elderly neighbours 2010",
+     "Helping elderly neighbours 2025"
+    ],
+    "rows": [
+     [
+      "18–24",
+      "8",
+      "19",
+      "22",
+      "31",
+      "10",
+      "16"
+     ],
+     [
+      "25–34",
+      "12",
+      "24",
+      "18",
+      "27",
+      "14",
+      "21"
+     ],
+     [
+      "35–49",
+      "21",
+      "32",
+      "15",
+      "23",
+      "23",
+      "29"
+     ],
+     [
+      "50–64",
+      "30",
+      "38",
+      "9",
+      "15",
+      "35",
+      "40"
+     ],
+     [
+      "65 and over",
+      "34",
+      "42",
+      "6",
+      "12",
+      "28",
+      "33"
+     ]
+    ]
+   },
+   "minWords": 150,
+   "outline": [
+    "Giới thiệu bảng số liệu về tỷ lệ người dân thuộc năm nhóm tuổi tham gia ba hình thức tình nguyện tại khu dân cư vào năm 2010 và 2025.",
+    "Nêu đặc điểm tổng quát là tỷ lệ tham gia đều tăng ở cả ba hoạt động trong mọi nhóm tuổi, trong khi xu hướng theo độ tuổi của hoạt động làm vườn và dạy kèm trái ngược nhau.",
+    "So sánh tỷ lệ làm vườn của nhóm trẻ nhất và nhóm lớn tuổi nhất trong hai năm, đồng thời xác định nhóm có mức tăng lớn nhất.",
+    "Phân tích hoạt động dạy kèm bằng cách đối chiếu hai nhóm tuổi ở hai đầu bảng và nêu mức tăng tính bằng điểm phần trăm.",
+    "Nhấn mạnh nhóm 50–64 tuổi có tỷ lệ giúp đỡ hàng xóm cao tuổi cao nhất trong cả hai năm, rồi so sánh với nhóm từ 65 tuổi trở lên."
+   ],
+   "phrases": [
+    {
+     "en": "the proportion of residents in each age group",
+     "vi": "tỷ lệ người dân trong từng nhóm tuổi"
+    },
+    {
+     "en": "participation in neighbourhood volunteering",
+     "vi": "việc tham gia các hoạt động tình nguyện tại khu dân cư"
+    },
+    {
+     "en": "increase across all age groups",
+     "vi": "tăng ở tất cả các nhóm tuổi"
+    },
+    {
+     "en": "rise progressively with age",
+     "vi": "tăng dần theo độ tuổi"
+    },
+    {
+     "en": "display the opposite age pattern",
+     "vi": "thể hiện xu hướng ngược lại xét theo độ tuổi"
+    },
+    {
+     "en": "record the largest percentage-point increase",
+     "vi": "ghi nhận mức tăng lớn nhất tính bằng điểm phần trăm"
+    },
+    {
+     "en": "the youngest age bracket",
+     "vi": "nhóm tuổi trẻ nhất"
+    },
+    {
+     "en": "reach a peak among those aged 50 to 64",
+     "vi": "đạt mức cao nhất ở nhóm từ 50 đến 64 tuổi"
+    },
+    {
+     "en": "exceed the corresponding figure for older residents",
+     "vi": "cao hơn tỷ lệ tương ứng ở nhóm cư dân lớn tuổi hơn"
+    }
+   ],
+   "sample": "The table presents the percentages of residents in five age groups who participated in community gardening, tutoring and helping elderly neighbours in a city in 2010 and 2025.\n\nOverall, participation increased in every age group for all three activities. Gardening became progressively more popular with age in both years, whereas tutoring displayed the opposite pattern. Residents aged 50 to 64 were the most likely to help elderly neighbours.\n\nIn 2010, the proportion involved in community gardening ranged from 8% among 18-to-24-year-olds to 34% among those aged 65 and over. By 2025, these figures had risen to 19% and 42%, respectively. The largest increase occurred among residents aged 25 to 34, whose participation doubled from 12% to 24%.\n\nTutoring attracted 22% of the youngest group in 2010 and 31% in 2025. The corresponding proportions for the oldest residents were considerably lower, at 6% and 12%. Among those aged 35 to 49, the figure rose by 8 percentage points, from 15% to 23%.\n\nAs for helping elderly neighbours, participation among 50-to-64-year-olds climbed from 35% to 40%. In both years, this exceeded the figure for residents aged 65 and over by 7 percentage points. The youngest group recorded the lowest rates for this activity, at 10% and 16%, respectively."
+  }
+ ]
+}

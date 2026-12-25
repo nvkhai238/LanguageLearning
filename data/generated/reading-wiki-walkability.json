@@ -1,0 +1,145 @@
+{
+ "level": "B2",
+ "title": "Ten Minutes on Foot: What Makes a City Worth Walking In?",
+ "topic": "Society",
+ "paragraphs": [
+  "Before cars and bicycles were mass-produced, walking was the main way to get around. That began to change in the 1920s, when economic growth led to a rise in car manufacturing, and vehicles gradually became more affordable. Ideas about cities were changing too. According to the modernist vision of the early twentieth century, each zone of a city should have a single function. Today many planners are trying to move in the opposite direction. Their goal is walkability, which means having everyday amenities within a reasonable walking distance. Urban spaces, they argue, should be more than corridors designed to move the largest possible number of vehicles.",
+  "The roots of this thinking are often traced to a book published in 1961, The Death and Life of Great American Cities. Its author, Jane Jacobs, proposed rebuilding cities by making them denser, more varied and more dynamic, with people and activities crowded together. She never actually used the word ‘walkability’, yet her work helped to launch the movement known as New Urbanism. Evidence to support her vision came later. In 1994, Lawrence Frank and Gary Pivo provided some of the earliest measurements of the link between urban design and walking. Ten years after that, another widely quoted article connected walkability with obesity. The term became popular as its benefits for health, the economy and the environment were recognised.",
+  "So what makes a place walkable? Researchers point to three qualities that depend on one another: density, mix and access. Density matters because it brings more people and more destinations within walking distance. It is surprisingly difficult to measure, however, and is easily confused with the height of buildings. A ten-storey building that covers a tenth of its site has exactly the same floor area as a single-storey building that covers all of it. Counting the residents in each hectare is another common approach, but this ignores the people who only work in the area.",
+  "Mix refers to the variety of things that can be done in one neighbourhood. Where homes, schools and workplaces stand close together, distances shrink and walking becomes more attractive. In a walkable city, few areas are used only for living, only for working or only for visiting, and this kind of variety is easier to create where plots of land are small. Access, finally, is about the networks that people use, including public transport, since a bus or train journey generally involves a walk to the stop. If other factors are equal, people will mostly choose to walk for up to ten minutes when it is the quickest option. Walking also has a less obvious advantage: its duration is much more predictable. Drivers and passengers have to allow extra time for congestion, parking or poor service.",
+  "Smaller details influence the decision to walk as well. Good footpaths, safe crossings, clean air, street furniture and shade in the right season all play a part. So does protection from moving traffic, and planter strips, parked cars or bike lanes can all act as a buffer. None of this is easy to achieve in cities that already exist, and there are still many obstacles. In the United States, for example, the average journey to work actually grew from 25 minutes in 2006 to 27.6 minutes in 2019. Despite the recent push for more walkable cities, a great deal remains to be done before reliance on cars is reduced."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What did the modernist vision of the early twentieth century recommend?",
+   "options": [
+    "Placing homes and workplaces in the same area",
+    "Keeping amenities within walking distance of homes",
+    "Limiting the number of vehicles on city streets",
+    "Giving each part of a city one particular purpose"
+   ],
+   "answer": [
+    "Giving each part of a city one particular purpose"
+   ],
+   "evidence": "According to the modernist vision of the early twentieth century, each zone of a city should have a single function.",
+   "explanation": "“A single function” cho mỗi khu vực tương đương với “one particular purpose”. Phương án giữ tiện ích trong tầm đi bộ là mục tiêu của các nhà quy hoạch ngày nay, vốn đi theo hướng ngược lại."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What is true of Jane Jacobs’s 1961 book?",
+   "options": [
+    "It gave the first measurements of how much people walk.",
+    "It influenced a movement without naming walkability.",
+    "It argued that cities should become less crowded.",
+    "It showed that car use was connected with obesity."
+   ],
+   "answer": [
+    "It influenced a movement without naming walkability."
+   ],
+   "evidence": "She never actually used the word ‘walkability’, yet her work helped to launch the movement known as New Urbanism.",
+   "explanation": "Jacobs không hề dùng từ “walkability” nhưng cuốn sách của bà góp phần khởi xướng New Urbanism. Các số liệu đo lường là công trình của Frank và Pivo năm 1994, không phải của bà."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does the example of the ten-storey building show?",
+   "options": [
+    "Low buildings can never provide enough floor area.",
+    "Tall buildings usually cover a larger part of their site.",
+    "A building’s height alone does not tell us its floor area.",
+    "Density can be judged simply by looking at the skyline."
+   ],
+   "answer": [
+    "A building’s height alone does not tell us its floor area."
+   ],
+   "evidence": "A ten-storey building that covers a tenth of its site has exactly the same floor area as a single-storey building that covers all of it.",
+   "explanation": "Hai tòa nhà cao thấp khác hẳn nhau vẫn có diện tích sàn bằng nhau, nên chỉ nhìn chiều cao thì không thể biết diện tích sàn. Phương án chỉ cần nhìn các tòa nhà từ xa là biết mật độ cũng sai vì bài cảnh báo mật độ rất dễ bị nhầm với chiều cao."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Figures for residents per hectare include people who travel into an area for their jobs.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "Counting the residents in each hectare is another common approach, but this ignores the people who only work in the area.",
+   "explanation": "Cách đếm này bỏ qua (ignores) những người chỉ đến khu vực đó để làm việc, trái với từ “include” trong câu hỏi."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Small plots of land help to create neighbourhoods with several functions.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "this kind of variety is easier to create where plots of land are small",
+   "explanation": "“This kind of variety” chỉ việc một khu vực vừa để ở, vừa để làm việc, vừa để ghé thăm. Bài nói điều này dễ thực hiện hơn ở nơi có các lô đất nhỏ."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Most people would walk for longer than ten minutes if public transport were more expensive.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "NOT GIVEN"
+   ],
+   "evidence": "",
+   "explanation": "Bài có nhắc mốc mười phút đi bộ nhưng không bàn đến giá vé hay ảnh hưởng của giá vé tới quyết định đi bộ."
+  },
+  {
+   "type": "tfng",
+   "prompt": "On average, Americans took longer to get to work in 2019 than in 2006.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "the average journey to work actually grew from 25 minutes in 2006 to 27.6 minutes in 2019",
+   "explanation": "Thời gian đi làm trung bình tăng từ 25 phút lên 27,6 phút trong giai đoạn 2006–2019, nên nhận định trên là đúng."
+  },
+  {
+   "type": "gap",
+   "prompt": "Compared with other forms of transport, travelling on foot takes a more ____ amount of time.",
+   "options": [],
+   "answer": [
+    "predictable"
+   ],
+   "evidence": "Walking also has a less obvious advantage: its duration is much more predictable.",
+   "explanation": "“Amount of time” diễn đạt lại “duration”. Thời gian đi bộ dễ đoán trước hơn vì không bị ảnh hưởng bởi tắc đường, chỗ đỗ xe hay dịch vụ kém."
+  },
+  {
+   "type": "gap",
+   "prompt": "Plants or a lane for cyclists can form a ____ that separates walkers from vehicles.",
+   "options": [],
+   "answer": [
+    "buffer"
+   ],
+   "evidence": "planter strips, parked cars or bike lanes can all act as a buffer",
+   "explanation": "Dải cây xanh, xe đỗ ven đường hoặc làn xe đạp đóng vai trò như một vùng đệm (buffer) ngăn người đi bộ với dòng xe cộ."
+  },
+  {
+   "type": "gap",
+   "prompt": "The writer believes that much more work is needed to lower our ____ on cars.",
+   "options": [],
+   "answer": [
+    "reliance"
+   ],
+   "evidence": "a great deal remains to be done before reliance on cars is reduced",
+   "explanation": "“Lower” tương ứng với “is reduced”, còn “much more work is needed” diễn đạt lại “a great deal remains to be done”. Danh từ đi với “on cars” trong bài là “reliance” (sự phụ thuộc)."
+  }
+ ]
+}

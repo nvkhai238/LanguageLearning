@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "hitch",
+   "topic": "Travel",
+   "def": "To fasten one thing to another, especially something to be pulled by a vehicle or animal.",
+   "vi": "móc, buộc vào",
+   "example": "He hitched the caravan to the back of his car before setting off.",
+   "exampleVi": "Anh ấy móc chiếc nhà lưu động vào đuôi xe rồi mới lên đường."
+  },
+  {
+   "word": "legion",
+   "topic": "Society",
+   "def": "A very large number of people, especially people who share an interest.",
+   "vi": "đội quân đông đảo, vô số người",
+   "example": "The singer has a legion of devoted fans who travel to every concert.",
+   "exampleVi": "Nam ca sĩ có một đội quân người hâm mộ trung thành, đi theo anh đến mọi buổi diễn."
+  },
+  {
+   "word": "interrogation",
+   "topic": "Society",
+   "def": "The process of asking someone many questions in a forceful way, especially by police.",
+   "vi": "cuộc thẩm vấn, sự hỏi cung",
+   "example": "After six hours of interrogation by detectives, the suspect finally confessed to the robbery.",
+   "exampleVi": "Sau sáu tiếng bị các điều tra viên thẩm vấn, nghi phạm cuối cùng đã thú nhận vụ cướp."
+  },
+  {
+   "word": "annex",
+   "topic": "General",
+   "def": "A building joined to or near a main building, giving extra space.",
+   "vi": "nhà phụ, tòa nhà phụ, khu nhà mở rộng",
+   "example": "The museum's modern paintings are displayed in a new annex behind the main building.",
+   "exampleVi": "Tranh hiện đại của bảo tàng được trưng bày ở khu nhà phụ mới phía sau tòa nhà chính."
+  },
+  {
+   "word": "deviant",
+   "topic": "Society",
+   "def": "A person whose behaviour is very different from what society considers normal or acceptable.",
+   "vi": "kẻ lệch chuẩn, người có hành vi lệch lạc",
+   "example": "In that strict community, anyone who questioned the rules was treated as a deviant.",
+   "exampleVi": "Trong cộng đồng hà khắc đó, ai dám chất vấn luật lệ đều bị coi là kẻ lệch chuẩn."
+  },
+  {
+   "word": "spatial",
+   "topic": "Science",
+   "def": "Relating to the position, size and shape of things and how they fit together.",
+   "vi": "thuộc về không gian",
+   "example": "Playing with building blocks helps children develop spatial awareness and problem-solving skills.",
+   "exampleVi": "Chơi xếp hình giúp trẻ phát triển khả năng nhận thức không gian và kỹ năng giải quyết vấn đề."
+  },
+  {
+   "word": "solitary",
+   "topic": "General",
+   "def": "Done or living alone, without other people or animals.",
+   "vi": "đơn độc, một mình",
+   "example": "Unlike lions, tigers are solitary animals that usually hunt and live alone.",
+   "exampleVi": "Khác với sư tử, hổ là loài sống đơn độc, thường đi săn và sinh sống một mình."
+  },
+  {
+   "word": "methodology",
+   "topic": "Science",
+   "def": "The set of methods and principles used for a particular study or activity.",
+   "vi": "phương pháp luận, hệ phương pháp",
+   "example": "Reviewers criticised the study's methodology because the sample included only twelve people.",
+   "exampleVi": "Các nhà phản biện chỉ trích phương pháp nghiên cứu của công trình này vì mẫu khảo sát chỉ có mười hai người."
+  },
+  {
+   "word": "corpus",
+   "topic": "Communication",
+   "def": "A large collection of written or spoken texts used for studying language.",
+   "vi": "kho ngữ liệu, ngữ liệu",
+   "example": "The dictionary was based on a corpus of 100 million words from newspapers and conversations.",
+   "exampleVi": "Cuốn từ điển được biên soạn dựa trên kho ngữ liệu 100 triệu từ lấy từ báo chí và hội thoại."
+  },
+  {
+   "word": "accountability",
+   "topic": "Society",
+   "def": "The duty to explain your decisions or actions and accept responsibility for them.",
+   "vi": "trách nhiệm giải trình",
+   "example": "Voters are demanding greater accountability from politicians who waste public money.",
+   "exampleVi": "Cử tri đang đòi hỏi những chính trị gia lãng phí ngân sách phải có trách nhiệm giải trình cao hơn."
+  },
+  {
+   "word": "wholly",
+   "topic": "General",
+   "def": "Completely; in every way or to the fullest degree.",
+   "vi": "hoàn toàn, toàn bộ",
+   "example": "The committee was not wholly convinced by his explanation and asked for more evidence.",
+   "exampleVi": "Ủy ban không hoàn toàn bị thuyết phục bởi lời giải thích của anh ta nên yêu cầu thêm bằng chứng."
+  },
+  {
+   "word": "correlation",
+   "topic": "Science",
+   "def": "A connection between two things in which one changes as the other does.",
+   "vi": "mối tương quan, sự tương quan",
+   "example": "Researchers found a strong correlation between lack of sleep and poor exam results.",
+   "exampleVi": "Các nhà nghiên cứu nhận thấy mối tương quan chặt chẽ giữa việc thiếu ngủ và kết quả thi kém."
+  },
+  {
+   "word": "paramount",
+   "topic": "General",
+   "def": "More important than anything else.",
+   "vi": "quan trọng nhất, tối quan trọng",
+   "example": "When you are working at height, safety is of paramount importance.",
+   "exampleVi": "Khi làm việc trên cao, an toàn là điều quan trọng nhất."
+  },
+  {
+   "word": "prone",
+   "topic": "General",
+   "def": "Likely to suffer from or do something, usually something bad.",
+   "vi": "dễ bị, dễ mắc phải, có xu hướng",
+   "example": "People who sit at a desk all day are more prone to back pain.",
+   "exampleVi": "Những người ngồi bàn giấy cả ngày dễ bị đau lưng hơn."
+  },
+  {
+   "word": "residual",
+   "topic": "General",
+   "def": "Remaining after the main part of something has gone or finished.",
+   "vi": "còn sót lại, còn dư, tồn dư",
+   "example": "Wash the vegetables carefully to remove any residual pesticides from the leaves.",
+   "exampleVi": "Hãy rửa rau thật kỹ để loại bỏ thuốc trừ sâu còn sót lại trên lá."
+  },
+  {
+   "word": "bogus",
+   "topic": "Society",
+   "def": "Not real or true, although someone pretends that it is.",
+   "vi": "giả mạo, rởm",
+   "example": "The gang used bogus identity cards to open dozens of bank accounts.",
+   "exampleVi": "Băng nhóm này dùng thẻ căn cước giả để mở hàng chục tài khoản ngân hàng."
+  },
+  {
+   "word": "reconciliation",
+   "topic": "Society",
+   "def": "The return of friendly relations between people or groups after a disagreement.",
+   "vi": "sự hòa giải, sự làm lành",
+   "example": "After ten years of silence, a family wedding led to reconciliation between the two brothers.",
+   "exampleVi": "Sau mười năm không nói chuyện, một đám cưới trong nhà đã giúp hai anh em làm lành."
+  },
+  {
+   "word": "malicious",
+   "topic": "Communication",
+   "def": "Intended to hurt or upset someone or cause damage.",
+   "vi": "ác ý, hiểm độc, độc hại",
+   "example": "She was deeply hurt by the malicious rumours that a jealous colleague had spread.",
+   "exampleVi": "Cô ấy rất tổn thương vì những tin đồn ác ý do một đồng nghiệp ghen ghét tung ra."
+  },
+  {
+   "word": "equilibrium",
+   "topic": "Science",
+   "def": "A state of balance between opposing forces or influences.",
+   "vi": "trạng thái cân bằng, thế cân bằng",
+   "example": "Prices settle at equilibrium when supply is exactly equal to demand.",
+   "exampleVi": "Giá cả ổn định ở mức cân bằng khi cung vừa đúng bằng cầu."
+  },
+  {
+   "word": "utilize",
+   "topic": "General",
+   "def": "To make practical and effective use of something.",
+   "vi": "tận dụng, sử dụng",
+   "example": "The new system utilizes solar energy to heat water for the whole building.",
+   "exampleVi": "Hệ thống mới tận dụng năng lượng mặt trời để đun nước nóng cho cả tòa nhà."
+  },
+  {
+   "word": "menace",
+   "topic": "Society",
+   "def": "A person or thing that is likely to cause harm or danger.",
+   "vi": "mối đe dọa, mối nguy hại",
+   "example": "Drivers who text at the wheel are a menace to everyone on the road.",
+   "exampleVi": "Những tài xế vừa lái xe vừa nhắn tin là mối nguy hại cho tất cả mọi người trên đường."
+  },
+  {
+   "word": "helm",
+   "topic": "Business",
+   "def": "The position of being in control of an organization, company or country.",
+   "vi": "vị trí lãnh đạo, cương vị chèo lái",
+   "example": "With a new director at the helm, the company returned to profit within a year.",
+   "exampleVi": "Với một giám đốc mới chèo lái, công ty đã có lãi trở lại chỉ trong vòng một năm."
+  },
+  {
+   "word": "splinter",
+   "topic": "General",
+   "def": "To break, or make something break, into thin, sharp pieces.",
+   "vi": "vỡ thành mảnh vụn, nứt toác",
+   "example": "The old wooden door splintered when the firefighters struck it with an axe.",
+   "exampleVi": "Cánh cửa gỗ cũ vỡ toác thành từng mảnh khi lính cứu hỏa bổ rìu vào."
+  },
+  {
+   "word": "solitude",
+   "topic": "Emotions",
+   "def": "The state of being alone, especially when this is peaceful and pleasant.",
+   "vi": "sự cô tịch, cảnh một mình yên tĩnh",
+   "example": "The writer moved to a mountain cabin to enjoy the solitude and finish her novel.",
+   "exampleVi": "Nữ nhà văn chuyển đến một căn nhà gỗ trên núi để tận hưởng cảnh một mình yên tĩnh và viết nốt cuốn tiểu thuyết."
+  },
+  {
+   "word": "proprietary",
+   "topic": "Business",
+   "def": "Made, owned and controlled by one company, which others cannot freely use or copy.",
+   "vi": "độc quyền, thuộc sở hữu riêng",
+   "example": "The phone uses a proprietary charger, so cables from other brands will not fit.",
+   "exampleVi": "Chiếc điện thoại này dùng bộ sạc độc quyền nên cáp của hãng khác không cắm vừa."
+  },
+  {
+   "word": "vortex",
+   "topic": "Science",
+   "def": "A mass of air or water that spins fast and pulls things into its centre.",
+   "vi": "xoáy nước, luồng xoáy",
+   "example": "The small boat was dragged into a powerful vortex where the two currents met.",
+   "exampleVi": "Chiếc thuyền nhỏ bị cuốn vào một xoáy nước dữ dội ở nơi hai dòng chảy gặp nhau."
+  },
+  {
+   "word": "synthesis",
+   "topic": "Education",
+   "def": "The combining of different ideas, styles or information into one whole.",
+   "vi": "sự tổng hợp, sự kết hợp",
+   "example": "Her essay is a clever synthesis of ideas from economics, history and psychology.",
+   "exampleVi": "Bài luận của cô ấy là sự tổng hợp khéo léo các ý tưởng từ kinh tế học, lịch sử và tâm lý học."
+  },
+  {
+   "word": "brink",
+   "topic": "General",
+   "def": "The point just before something, usually something very bad or important, happens.",
+   "vi": "bờ vực, ngưỡng",
+   "example": "Years of overfishing have pushed several species to the brink of extinction.",
+   "exampleVi": "Nhiều năm đánh bắt quá mức đã đẩy một số loài đến bờ vực tuyệt chủng."
+  },
+  {
+   "word": "hysterical",
+   "topic": "Emotions",
+   "def": "Unable to control your emotions because you are extremely afraid, upset or excited.",
+   "vi": "mất kiểm soát, hoảng loạn, kích động",
+   "example": "The mother became hysterical when she could not find her child in the crowd.",
+   "exampleVi": "Người mẹ trở nên hoảng loạn khi không thấy con mình đâu giữa đám đông."
+  },
+  {
+   "word": "beneficiary",
+   "topic": "Society",
+   "def": "A person or group that gains an advantage or receives money from something.",
+   "vi": "người thụ hưởng, đối tượng hưởng lợi",
+   "example": "Low-income families will be the main beneficiaries of the new housing policy.",
+   "exampleVi": "Các gia đình thu nhập thấp sẽ là đối tượng hưởng lợi chính từ chính sách nhà ở mới."
+  },
+  {
+   "word": "induce",
+   "topic": "Health",
+   "def": "To cause something, especially a physical or mental state, to happen.",
+   "vi": "gây ra, dẫn đến",
+   "example": "Some cold medicines can induce sleep, so you should not drive after taking them.",
+   "exampleVi": "Một số thuốc cảm có thể gây buồn ngủ, vì vậy bạn không nên lái xe sau khi uống."
+  },
+  {
+   "word": "antidote",
+   "topic": "Health",
+   "def": "A substance that stops the harmful effects of a poison.",
+   "vi": "thuốc giải độc, chất giải độc",
+   "example": "Doctors gave him an antidote within an hour of the snake bite.",
+   "exampleVi": "Các bác sĩ đã cho anh ấy dùng thuốc giải độc trong vòng một giờ sau khi bị rắn cắn."
+  },
+  {
+   "word": "tactic",
+   "topic": "Business",
+   "def": "A particular method or action planned to achieve something.",
+   "vi": "chiến thuật, sách lược",
+   "example": "Offering a free trial is a common tactic for attracting new customers.",
+   "exampleVi": "Cho dùng thử miễn phí là một chiến thuật phổ biến để thu hút khách hàng mới."
+  },
+  {
+   "word": "combustion",
+   "topic": "Science",
+   "def": "The process of burning, or the chemical reaction that produces heat and light.",
+   "vi": "sự đốt cháy, quá trình cháy",
+   "example": "The combustion of coal releases large amounts of carbon dioxide into the air.",
+   "exampleVi": "Việc đốt cháy than đá thải ra không khí một lượng lớn khí carbon dioxide."
+  },
+  {
+   "word": "informant",
+   "topic": "Society",
+   "def": "A person who secretly tells the police about criminals and what they are doing.",
+   "vi": "người chỉ điểm, người cung cấp tin",
+   "example": "Acting on a tip from an informant, police seized drugs hidden in the warehouse.",
+   "exampleVi": "Nhờ tin báo của một người chỉ điểm, cảnh sát đã thu giữ số ma túy giấu trong nhà kho."
+  },
+  {
+   "word": "gravitational",
+   "topic": "Science",
+   "def": "Relating to the force that pulls objects towards each other or towards the ground.",
+   "vi": "thuộc về trọng lực, thuộc lực hấp dẫn",
+   "example": "Ocean tides are mainly caused by the gravitational pull of the moon.",
+   "exampleVi": "Thủy triều chủ yếu do lực hấp dẫn của mặt trăng gây ra."
+  },
+  {
+   "word": "secular",
+   "topic": "Society",
+   "def": "Not connected with religion or religious organizations.",
+   "vi": "thế tục, phi tôn giáo",
+   "example": "France has a secular education system, so religion is kept out of state schools.",
+   "exampleVi": "Pháp có hệ thống giáo dục thế tục nên tôn giáo không được đưa vào trường công."
+  },
+  {
+   "word": "slab",
+   "topic": "General",
+   "def": "A thick, flat piece of a hard material such as stone or concrete.",
+   "vi": "tấm, phiến",
+   "example": "Workers used a crane to lift each concrete slab into place.",
+   "exampleVi": "Công nhân dùng cần cẩu nhấc từng tấm bê tông đặt vào vị trí."
+  },
+  {
+   "word": "vocational",
+   "topic": "Education",
+   "def": "Teaching or relating to the skills needed for a particular job.",
+   "vi": "dạy nghề, thuộc về nghề nghiệp",
+   "example": "Instead of university, he chose vocational training to become an electrician.",
+   "exampleVi": "Thay vì học đại học, cậu ấy chọn học nghề để trở thành thợ điện."
+  },
+  {
+   "word": "artifact",
+   "topic": "History",
+   "def": "An object made by people in the past, especially one of historical interest.",
+   "vi": "hiện vật, cổ vật",
+   "example": "Archaeologists discovered pottery, coins and other artifacts beneath the ancient temple.",
+   "exampleVi": "Các nhà khảo cổ đã tìm thấy đồ gốm, tiền xu và nhiều hiện vật khác bên dưới ngôi đền cổ."
+  },
+  {
+   "word": "practitioner",
+   "topic": "Work",
+   "def": "A person who works in a skilled profession, especially medicine or law.",
+   "vi": "người hành nghề",
+   "example": "Always check that your acupuncture practitioner is licensed before you book a session.",
+   "exampleVi": "Hãy luôn kiểm tra xem người hành nghề châm cứu có giấy phép hay không trước khi đặt lịch."
+  },
+  {
+   "word": "blitz",
+   "topic": "History",
+   "def": "To attack a place suddenly and violently, especially with bombs from aircraft.",
+   "vi": "oanh tạc, tấn công chớp nhoáng",
+   "example": "Enemy aircraft blitzed the port for three nights, destroying most of its warehouses.",
+   "exampleVi": "Máy bay địch oanh tạc bến cảng suốt ba đêm, phá hủy phần lớn kho bãi."
+  },
+  {
+   "word": "seismic",
+   "topic": "Science",
+   "def": "Connected with or caused by earthquakes.",
+   "vi": "thuộc về địa chấn, do động đất",
+   "example": "Engineers design buildings in Japan to withstand strong seismic activity.",
+   "exampleVi": "Các kỹ sư thiết kế nhà cửa ở Nhật Bản sao cho chịu được các hoạt động địa chấn mạnh."
+  },
+  {
+   "word": "nostalgia",
+   "topic": "Emotions",
+   "def": "A feeling of sadness mixed with pleasure when you think of happy past times.",
+   "vi": "nỗi hoài niệm, sự hoài cổ",
+   "example": "Hearing the songs of his school days filled him with nostalgia.",
+   "exampleVi": "Nghe lại những bài hát thời đi học, lòng anh dâng đầy hoài niệm."
+  },
+  {
+   "word": "mediation",
+   "topic": "Society",
+   "def": "The process of helping two sides reach an agreement through a neutral person.",
+   "vi": "sự hòa giải, việc làm trung gian hòa giải",
+   "example": "The couple settled their divorce through mediation instead of going to court.",
+   "exampleVi": "Cặp vợ chồng giải quyết việc ly hôn thông qua hòa giải thay vì ra tòa."
+  },
+  {
+   "word": "rhetoric",
+   "topic": "Communication",
+   "def": "Language intended to persuade or impress people, often without being sincere or meaningful.",
+   "vi": "lời lẽ hoa mỹ, lời lẽ hùng biện",
+   "example": "Behind the minister's rhetoric about equality, there were no concrete plans.",
+   "exampleVi": "Đằng sau những lời lẽ hoa mỹ của vị bộ trưởng về bình đẳng là chẳng có kế hoạch cụ thể nào."
+  },
+  {
+   "word": "moor",
+   "topic": "Environment",
+   "def": "A wide, open area of high land covered with rough grass and low plants.",
+   "vi": "đồng hoang, vùng đất hoang trên cao",
+   "example": "We walked for hours across the windy moor without seeing a single tree.",
+   "exampleVi": "Chúng tôi đi bộ hàng giờ qua vùng đồng hoang lộng gió mà không thấy lấy một bóng cây."
+  },
+  {
+   "word": "melancholy",
+   "topic": "Emotions",
+   "def": "A deep feeling of sadness that lasts a long time, often without clear reason.",
+   "vi": "nỗi u sầu, nỗi buồn man mác",
+   "example": "A quiet melancholy settled over him as he looked at the empty house.",
+   "exampleVi": "Một nỗi u sầu lặng lẽ bao trùm lấy ông khi ông nhìn ngôi nhà trống vắng."
+  },
+  {
+   "word": "authenticity",
+   "topic": "Culture",
+   "def": "The quality of being real and not a copy or fake.",
+   "vi": "tính xác thực, tính chân thực",
+   "example": "Experts used chemical tests to confirm the authenticity of the painting.",
+   "exampleVi": "Các chuyên gia đã dùng phép phân tích hóa học để xác nhận tính xác thực của bức tranh."
+  },
+  {
+   "word": "eminent",
+   "topic": "Work",
+   "def": "Famous and highly respected in a particular profession.",
+   "vi": "lỗi lạc, kiệt xuất",
+   "example": "The lecture was given by an eminent scientist who has won a Nobel Prize.",
+   "exampleVi": "Bài giảng do một nhà khoa học lỗi lạc từng đoạt giải Nobel trình bày."
+  },
+  {
+   "word": "autonomous",
+   "topic": "Society",
+   "def": "Able to govern itself or make its own decisions without outside control.",
+   "vi": "tự trị, tự chủ",
+   "example": "The region became autonomous and now runs its own schools and hospitals.",
+   "exampleVi": "Vùng này đã trở thành khu tự trị và hiện tự quản lý trường học cùng bệnh viện của mình."
+  },
+  {
+   "word": "rift",
+   "topic": "Society",
+   "def": "A serious disagreement that damages the relationship between people or groups.",
+   "vi": "sự rạn nứt, mối bất hòa",
+   "example": "The argument over money caused a rift between the sisters that lasted for years.",
+   "exampleVi": "Cuộc cãi vã về tiền bạc đã gây ra rạn nứt kéo dài nhiều năm giữa hai chị em."
+  },
+  {
+   "word": "fabrication",
+   "topic": "Communication",
+   "def": "A false story or piece of information that someone has invented to deceive people.",
+   "vi": "điều bịa đặt, chuyện dựng lên",
+   "example": "The witness later admitted that his whole story was a complete fabrication.",
+   "exampleVi": "Sau đó nhân chứng thừa nhận toàn bộ câu chuyện của mình là bịa đặt hoàn toàn."
+  },
+  {
+   "word": "physiological",
+   "topic": "Health",
+   "def": "Relating to the way the bodies of living things work.",
+   "vi": "thuộc về sinh lý",
+   "example": "Stress causes physiological changes such as a faster heartbeat and higher blood pressure.",
+   "exampleVi": "Căng thẳng gây ra những thay đổi sinh lý như tim đập nhanh hơn và huyết áp tăng cao."
+  },
+  {
+   "word": "homestead",
+   "topic": "General",
+   "def": "A house, usually on a farm, together with its land and other buildings.",
+   "vi": "trang trại, nhà cửa ruộng vườn",
+   "example": "Four generations of the family have lived and farmed on the same homestead.",
+   "exampleVi": "Bốn thế hệ trong gia đình đã sinh sống và canh tác trên cùng một trang trại."
+  },
+  {
+   "word": "pedestal",
+   "topic": "Culture",
+   "def": "The base on which a statue or column stands.",
+   "vi": "bệ, đế",
+   "example": "The bronze statue stands on a marble pedestal in the middle of the square.",
+   "exampleVi": "Bức tượng đồng được đặt trên một bệ đá cẩm thạch ở giữa quảng trường."
+  },
+  {
+   "word": "maverick",
+   "topic": "Society",
+   "def": "A person who thinks and acts independently and does not follow the usual rules.",
+   "vi": "người thích làm theo ý mình, người không theo khuôn phép",
+   "example": "A maverick in the fashion world, she ignored trends and designed only what she loved.",
+   "exampleVi": "Là người đi ngược khuôn phép trong giới thời trang, bà phớt lờ xu hướng và chỉ thiết kế những gì mình thích."
+  },
+  {
+   "word": "conduit",
+   "topic": "Communication",
+   "def": "A person or thing that passes information, money or goods from one place to another.",
+   "vi": "kênh trung gian, cầu nối",
+   "example": "The charity acts as a conduit for donations from abroad to local schools.",
+   "exampleVi": "Tổ chức từ thiện này đóng vai trò cầu nối chuyển tiền quyên góp từ nước ngoài đến các trường học địa phương."
+  },
+  {
+   "word": "curator",
+   "topic": "Culture",
+   "def": "A person who is in charge of the objects in a museum or gallery.",
+   "vi": "giám tuyển, người phụ trách bảo tàng",
+   "example": "The curator spent two years choosing the works for the museum's new exhibition.",
+   "exampleVi": "Vị giám tuyển đã dành hai năm để chọn tác phẩm cho triển lãm mới của bảo tàng."
+  },
+  {
+   "word": "eminence",
+   "topic": "Work",
+   "def": "The state of being famous and respected, especially in a profession.",
+   "vi": "sự lỗi lạc, danh tiếng lẫy lừng",
+   "example": "Her eminence as a surgeon attracts patients from all over the world.",
+   "exampleVi": "Danh tiếng lẫy lừng của bà trong giới phẫu thuật thu hút bệnh nhân từ khắp nơi trên thế giới."
+  },
+  {
+   "word": "adhere",
+   "topic": "Work",
+   "def": "To follow a rule, belief or plan exactly.",
+   "vi": "tuân thủ, làm theo đúng",
+   "example": "All staff must strictly adhere to the safety rules inside the laboratory.",
+   "exampleVi": "Toàn thể nhân viên phải tuân thủ nghiêm ngặt các quy định an toàn trong phòng thí nghiệm."
+  },
+  {
+   "word": "palate",
+   "topic": "Culture",
+   "def": "A person's ability to recognize and enjoy different flavours of food or drink.",
+   "vi": "khẩu vị, vị giác",
+   "example": "The dish may be too spicy for a palate that is not used to chilli.",
+   "exampleVi": "Món này có thể quá cay với khẩu vị của người chưa quen ăn ớt."
+  }
+ ]
+}

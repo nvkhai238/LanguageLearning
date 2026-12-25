@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "defeat",
+   "topic": "General",
+   "def": "To win against someone in a competition, game, or battle.",
+   "vi": "đánh bại, chiến thắng",
+   "example": "Our team defeated the defending champions in the final match.",
+   "exampleVi": "Đội chúng tôi đã đánh bại đội đương kim vô địch trong trận chung kết."
+  },
+  {
+   "word": "strategic",
+   "topic": "Business",
+   "def": "Related to a carefully designed plan for achieving a long-term goal.",
+   "vi": "mang tính chiến lược, có tính chiến lược",
+   "example": "The company made a strategic decision to enter the Asian market.",
+   "exampleVi": "Công ty đã đưa ra quyết định mang tính chiến lược là thâm nhập thị trường châu Á."
+  },
+  {
+   "word": "basement",
+   "topic": "General",
+   "def": "A floor of a building that is partly or completely below ground level.",
+   "vi": "tầng hầm",
+   "example": "We keep our bicycles and old furniture in the basement.",
+   "exampleVi": "Chúng tôi để xe đạp và đồ nội thất cũ dưới tầng hầm."
+  },
+  {
+   "word": "depression",
+   "topic": "Health",
+   "def": "A mental health condition causing lasting sadness or loss of interest in everyday activities.",
+   "vi": "chứng trầm cảm, bệnh trầm cảm",
+   "example": "Depression can make it difficult to enjoy activities you once loved.",
+   "exampleVi": "Chứng trầm cảm có thể khiến bạn khó cảm thấy vui khi làm những việc mình từng yêu thích."
+  },
+  {
+   "word": "absence",
+   "topic": "General",
+   "def": "The state of being away from a place where you are expected to be.",
+   "vi": "sự vắng mặt",
+   "example": "The teacher asked me to explain my absence from class yesterday.",
+   "exampleVi": "Giáo viên yêu cầu tôi giải thích lý do vắng mặt trong buổi học hôm qua."
+  },
+  {
+   "word": "acceptance",
+   "topic": "Society",
+   "def": "Willingness to approve of someone or something or recognize them as suitable.",
+   "vi": "sự chấp nhận, sự công nhận",
+   "example": "The idea of working from home has gained wider acceptance among employers.",
+   "exampleVi": "Ý tưởng làm việc tại nhà ngày càng được nhiều nhà tuyển dụng chấp nhận."
+  },
+  {
+   "word": "pole",
+   "topic": "General",
+   "def": "A long, thin piece of wood or metal used to support something.",
+   "vi": "cột, cây sào, cọc",
+   "example": "We used a wooden pole to support the young tree.",
+   "exampleVi": "Chúng tôi dùng một chiếc cọc gỗ để chống đỡ cây non."
+  },
+  {
+   "word": "prisoner",
+   "topic": "Society",
+   "def": "A person kept in prison while awaiting trial or serving a punishment.",
+   "vi": "tù nhân, người bị giam giữ",
+   "example": "The prisoner was released after spending five years in jail.",
+   "exampleVi": "Người tù được trả tự do sau năm năm ngồi tù."
+  },
+  {
+   "word": "settlement",
+   "topic": "Society",
+   "def": "A place where people have formed a community and built homes.",
+   "vi": "khu dân cư, khu định cư",
+   "example": "A small fishing settlement grew into a busy coastal town.",
+   "exampleVi": "Một khu dân cư nhỏ sống bằng nghề đánh cá đã phát triển thành thị trấn ven biển nhộn nhịp."
+  },
+  {
+   "word": "theft",
+   "topic": "Society",
+   "def": "The crime of taking something that belongs to someone else without permission.",
+   "vi": "hành vi trộm cắp, vụ trộm",
+   "example": "She reported the theft of her bicycle to the police.",
+   "exampleVi": "Cô ấy đã trình báo với cảnh sát về việc chiếc xe đạp của mình bị đánh cắp."
+  },
+  {
+   "word": "satisfaction",
+   "topic": "Emotions",
+   "def": "The feeling of pleasure you get when you achieve something or receive what you want.",
+   "vi": "sự hài lòng, cảm giác thỏa mãn",
+   "example": "I felt a deep sense of satisfaction after finishing my first novel.",
+   "exampleVi": "Tôi cảm thấy vô cùng mãn nguyện sau khi hoàn thành cuốn tiểu thuyết đầu tay."
+  },
+  {
+   "word": "divine",
+   "topic": "Culture",
+   "def": "Connected with a god or believed to come from a god.",
+   "vi": "thuộc về thần linh, thiêng liêng",
+   "example": "Ancient farmers believed that rain was a divine gift.",
+   "exampleVi": "Người nông dân thời xưa tin rằng mưa là món quà của thần linh."
+  },
+  {
+   "word": "chaos",
+   "topic": "General",
+   "def": "A situation in which everything is confused and there is no order.",
+   "vi": "sự hỗn loạn, cảnh hỗn loạn",
+   "example": "The sudden cancellation of several flights caused chaos at the airport.",
+   "exampleVi": "Việc một số chuyến bay bất ngờ bị hủy đã gây ra cảnh hỗn loạn tại sân bay."
+  },
+  {
+   "word": "carpet",
+   "topic": "General",
+   "def": "A thick material used to cover the floor of a room.",
+   "vi": "thảm trải sàn",
+   "example": "We chose a soft grey carpet for the living room.",
+   "exampleVi": "Chúng tôi chọn một tấm thảm trải sàn mềm màu xám cho phòng khách."
+  },
+  {
+   "word": "applause",
+   "topic": "Culture",
+   "def": "The sound of people clapping their hands to show approval or enjoyment.",
+   "vi": "tiếng vỗ tay, tràng pháo tay",
+   "example": "The audience burst into applause when the singer finished her song.",
+   "exampleVi": "Khán giả vỗ tay vang dội khi nữ ca sĩ hát xong."
+  },
+  {
+   "word": "democratic",
+   "topic": "Society",
+   "def": "Based on a system in which people choose their government by voting.",
+   "vi": "dân chủ, mang tính dân chủ",
+   "example": "Free and fair elections are essential to a democratic society.",
+   "exampleVi": "Các cuộc bầu cử tự do và công bằng có vai trò thiết yếu đối với một xã hội dân chủ."
+  },
+  {
+   "word": "constitution",
+   "topic": "Society",
+   "def": "The basic set of laws and principles that determines how a country is governed.",
+   "vi": "hiến pháp",
+   "example": "The country's constitution protects the right to freedom of speech.",
+   "exampleVi": "Hiến pháp của quốc gia này bảo vệ quyền tự do ngôn luận."
+  },
+  {
+   "word": "puzzle",
+   "topic": "General",
+   "def": "A game or problem that tests your ability to think and find solutions.",
+   "vi": "câu đố, trò chơi trí tuệ",
+   "example": "It took me twenty minutes to solve the number puzzle.",
+   "exampleVi": "Tôi mất hai mươi phút để giải câu đố về các con số."
+  },
+  {
+   "word": "announce",
+   "topic": "Communication",
+   "def": "To make information known publicly, especially for the first time.",
+   "vi": "thông báo, công bố",
+   "example": "The school will announce the competition results on Friday.",
+   "exampleVi": "Nhà trường sẽ công bố kết quả cuộc thi vào thứ Sáu."
+  },
+  {
+   "word": "jungle",
+   "topic": "Environment",
+   "def": "A thick tropical forest with many trees and other plants.",
+   "vi": "rừng rậm nhiệt đới, rừng rậm",
+   "example": "Our guide led us through the dense jungle to a hidden waterfall.",
+   "exampleVi": "Hướng dẫn viên dẫn chúng tôi xuyên qua khu rừng rậm đến một thác nước ẩn sâu trong rừng."
+  },
+  {
+   "word": "officially",
+   "topic": "General",
+   "def": "In a way that is formally approved or recognized by someone in authority.",
+   "vi": "chính thức, một cách chính thức",
+   "example": "The new public library officially opened its doors last Monday.",
+   "exampleVi": "Thư viện công cộng mới đã chính thức mở cửa vào thứ Hai tuần trước."
+  },
+  {
+   "word": "locate",
+   "topic": "General",
+   "def": "To find the exact position of someone or something.",
+   "vi": "xác định vị trí, tìm ra",
+   "example": "Rescue workers used drones to locate the missing hikers.",
+   "exampleVi": "Nhân viên cứu hộ đã dùng thiết bị bay không người lái để xác định vị trí những người đi bộ đường dài bị mất tích."
+  },
+  {
+   "word": "steam",
+   "topic": "Science",
+   "def": "The hot gas that water produces when it boils.",
+   "vi": "hơi nước",
+   "example": "Steam rose from the pot as the water began to boil.",
+   "exampleVi": "Hơi nước bốc lên từ nồi khi nước bắt đầu sôi."
+  },
+  {
+   "word": "terminal",
+   "topic": "Travel",
+   "def": "An airport building where passengers arrive or prepare to board their flights.",
+   "vi": "nhà ga sân bay, nhà ga hành khách",
+   "example": "Our flight leaves from the international terminal at the airport.",
+   "exampleVi": "Chuyến bay của chúng tôi khởi hành từ nhà ga quốc tế của sân bay."
+  },
+  {
+   "word": "resident",
+   "topic": "Society",
+   "def": "Living in a particular place for a long period of time.",
+   "vi": "cư trú, sinh sống lâu dài",
+   "example": "She has been resident in Canada for over ten years.",
+   "exampleVi": "Cô ấy đã sinh sống ở Canada hơn mười năm."
+  },
+  {
+   "word": "mutual",
+   "topic": "Society",
+   "def": "Felt or shown by two or more people towards each other.",
+   "vi": "lẫn nhau, qua lại",
+   "example": "A strong friendship depends on mutual trust and respect.",
+   "exampleVi": "Một tình bạn bền chặt dựa trên sự tin tưởng và tôn trọng lẫn nhau."
+  },
+  {
+   "word": "burden",
+   "topic": "General",
+   "def": "A difficult responsibility or problem that causes worry or stress.",
+   "vi": "gánh nặng",
+   "example": "High housing costs place a heavy financial burden on young families.",
+   "exampleVi": "Chi phí nhà ở cao tạo ra gánh nặng tài chính lớn cho các gia đình trẻ."
+  },
+  {
+   "word": "mechanical",
+   "topic": "Technology",
+   "def": "Related to machines, their parts, or the way they work.",
+   "vi": "thuộc về máy móc, thuộc về cơ khí",
+   "example": "The flight was delayed because of a mechanical problem with the engine.",
+   "exampleVi": "Chuyến bay bị hoãn do động cơ gặp sự cố cơ khí."
+  },
+  {
+   "word": "possession",
+   "topic": "General",
+   "def": "Something that belongs to a person.",
+   "vi": "tài sản, đồ dùng cá nhân",
+   "example": "My grandfather's watch is my most treasured possession.",
+   "exampleVi": "Chiếc đồng hồ của ông tôi là món đồ mà tôi trân quý nhất."
+  },
+  {
+   "word": "intense",
+   "topic": "General",
+   "def": "Very strong or extreme in degree or force.",
+   "vi": "dữ dội, mãnh liệt, gay gắt",
+   "example": "The intense heat forced us to stay indoors all afternoon.",
+   "exampleVi": "Cái nóng gay gắt khiến chúng tôi phải ở trong nhà suốt buổi chiều."
+  },
+  {
+   "word": "preparation",
+   "topic": "General",
+   "def": "The process of getting ready for an activity or event.",
+   "vi": "sự chuẩn bị, công tác chuẩn bị",
+   "example": "Careful preparation helped me feel more confident during the interview.",
+   "exampleVi": "Việc chuẩn bị kỹ lưỡng giúp tôi cảm thấy tự tin hơn trong buổi phỏng vấn."
+  },
+  {
+   "word": "accent",
+   "topic": "Communication",
+   "def": "A way of pronouncing words that shows where someone comes from or their social background.",
+   "vi": "giọng nói, giọng địa phương",
+   "example": "I could tell from her accent that she came from Scotland.",
+   "exampleVi": "Nghe giọng nói của cô ấy, tôi nhận ra cô ấy đến từ Scotland."
+  },
+  {
+   "word": "biology",
+   "topic": "Science",
+   "def": "The scientific study of living things and how they function.",
+   "vi": "sinh học, sinh vật học",
+   "example": "In biology class, we learned how plants turn sunlight into food.",
+   "exampleVi": "Trong giờ sinh học, chúng tôi được học cách thực vật sử dụng ánh sáng mặt trời để tạo ra thức ăn."
+  },
+  {
+   "word": "visa",
+   "topic": "Travel",
+   "def": "An official document giving permission to enter or stay in a foreign country.",
+   "vi": "thị thực",
+   "example": "You need a student visa to study in this country.",
+   "exampleVi": "Bạn cần có thị thực du học để học tập tại quốc gia này."
+  },
+  {
+   "word": "arrow",
+   "topic": "General",
+   "def": "A symbol with a pointed end that shows which direction to follow.",
+   "vi": "mũi tên, dấu mũi tên",
+   "example": "Follow the green arrow to find the nearest exit.",
+   "exampleVi": "Hãy đi theo mũi tên màu xanh lá cây để tìm lối ra gần nhất."
+  },
+  {
+   "word": "invitation",
+   "topic": "Communication",
+   "def": "A written or spoken request for someone to attend an event or visit a place.",
+   "vi": "lời mời, thiệp mời, giấy mời",
+   "example": "I received an invitation to my cousin's wedding yesterday.",
+   "exampleVi": "Hôm qua tôi nhận được thiệp mời dự đám cưới của anh họ."
+  },
+  {
+   "word": "examine",
+   "topic": "General",
+   "def": "To look at something carefully to learn more about it.",
+   "vi": "xem xét kỹ, kiểm tra, nghiên cứu",
+   "example": "The researchers examined the samples closely under a microscope.",
+   "exampleVi": "Các nhà nghiên cứu đã quan sát kỹ các mẫu vật dưới kính hiển vi."
+  },
+  {
+   "word": "belief",
+   "topic": "Psychology",
+   "def": "An idea that you consider to be true.",
+   "vi": "niềm tin, quan niệm",
+   "example": "Many people share the belief that education can reduce poverty.",
+   "exampleVi": "Nhiều người cùng có niềm tin rằng giáo dục có thể giúp giảm nghèo."
+  },
+  {
+   "word": "data",
+   "topic": "Science",
+   "def": "Facts or figures collected for study, discussion, or calculation.",
+   "vi": "dữ liệu, số liệu",
+   "example": "Researchers collected data on the sleeping habits of university students.",
+   "exampleVi": "Các nhà nghiên cứu đã thu thập dữ liệu về thói quen ngủ của sinh viên đại học."
+  },
+  {
+   "word": "project",
+   "topic": "Work",
+   "def": "A planned piece of work with a specific goal, usually involving several stages.",
+   "vi": "dự án, đề án",
+   "example": "The city launched a project to improve public transport in rural areas.",
+   "exampleVi": "Chính quyền thành phố đã triển khai một dự án cải thiện giao thông công cộng ở các vùng nông thôn."
+  },
+  {
+   "word": "community",
+   "topic": "Society",
+   "def": "A group of people who live in the same area or share interests or traditions.",
+   "vi": "cộng đồng",
+   "example": "The local community raised money to build a new playground.",
+   "exampleVi": "Cộng đồng địa phương đã quyên góp tiền để xây dựng một sân chơi mới."
+  },
+  {
+   "word": "media",
+   "topic": "Communication",
+   "def": "Organizations and methods used to share news and information with the public.",
+   "vi": "các phương tiện truyền thông, giới truyền thông",
+   "example": "The media play an important role in shaping public opinion.",
+   "exampleVi": "Các phương tiện truyền thông đóng vai trò quan trọng trong việc định hình dư luận."
+  },
+  {
+   "word": "energy",
+   "topic": "Science",
+   "def": "The ability to do work or produce changes such as movement, heat, or light.",
+   "vi": "năng lượng",
+   "example": "Solar panels convert energy from sunlight into electricity.",
+   "exampleVi": "Các tấm pin mặt trời chuyển đổi năng lượng từ ánh sáng mặt trời thành điện năng."
+  },
+  {
+   "word": "master",
+   "topic": "General",
+   "def": "A person who has developed an extremely high level of skill in something.",
+   "vi": "bậc thầy, chuyên gia",
+   "example": "The young chef is already a master of traditional French cooking.",
+   "exampleVi": "Đầu bếp trẻ này đã là một bậc thầy về ẩm thực truyền thống Pháp."
+  },
+  {
+   "word": "version",
+   "topic": "General",
+   "def": "A particular form of something that differs from other forms of it.",
+   "vi": "phiên bản, bản",
+   "example": "The online version of the newspaper includes videos and interactive maps.",
+   "exampleVi": "Phiên bản trực tuyến của tờ báo có cả video và bản đồ tương tác."
+  },
+  {
+   "word": "stock",
+   "topic": "Business",
+   "def": "The supply of goods that a business has available for sale.",
+   "vi": "hàng tồn kho, lượng hàng có sẵn",
+   "example": "The shop ran out of stock during the holiday sale.",
+   "exampleVi": "Cửa hàng đã bán hết hàng trong đợt giảm giá dịp lễ."
+  },
+  {
+   "word": "estate",
+   "topic": "General",
+   "def": "A large area of land belonging to one owner, often including a house.",
+   "vi": "điền trang, khu đất rộng",
+   "example": "The family owns a large estate with forests and several lakes.",
+   "exampleVi": "Gia đình này sở hữu một điền trang rộng lớn có rừng và nhiều hồ nước."
+  },
+  {
+   "word": "planning",
+   "topic": "Work",
+   "def": "The process of deciding what to do and how to do it.",
+   "vi": "việc lập kế hoạch, công tác lập kế hoạch",
+   "example": "Organizing an international event requires months of careful planning.",
+   "exampleVi": "Việc tổ chức một sự kiện quốc tế đòi hỏi nhiều tháng lập kế hoạch kỹ lưỡng."
+  },
+  {
+   "word": "profile",
+   "topic": "Communication",
+   "def": "A short description containing important information about a person or organization.",
+   "vi": "hồ sơ, bài giới thiệu sơ lược",
+   "example": "The magazine published a detailed profile of the award-winning scientist.",
+   "exampleVi": "Tạp chí đã đăng một bài giới thiệu chi tiết về nhà khoa học đoạt giải."
+  },
+  {
+   "word": "client",
+   "topic": "Business",
+   "def": "A person or organization that pays a professional or company for services.",
+   "vi": "khách hàng, thân chủ",
+   "example": "The architect met her client to discuss the design of his new house.",
+   "exampleVi": "Nữ kiến trúc sư đã gặp khách hàng để thảo luận về thiết kế ngôi nhà mới của ông ấy."
+  },
+  {
+   "word": "grand",
+   "topic": "General",
+   "def": "Large and impressive in size, appearance, or style.",
+   "vi": "tráng lệ, nguy nga, hoành tráng",
+   "example": "A grand staircase led from the entrance hall to the upper floor.",
+   "exampleVi": "Một cầu thang tráng lệ dẫn từ sảnh chính lên tầng trên."
+  },
+  {
+   "word": "learning",
+   "topic": "Education",
+   "def": "The process of gaining knowledge or skills through study, experience, or practice.",
+   "vi": "việc học, quá trình học tập",
+   "example": "Regular feedback from teachers can make learning more effective.",
+   "exampleVi": "Việc giáo viên thường xuyên đưa ra nhận xét có thể giúp quá trình học tập hiệu quả hơn."
+  },
+  {
+   "word": "shipping",
+   "topic": "Business",
+   "def": "The process of transporting goods from one place to another.",
+   "vi": "việc vận chuyển hàng hóa, hoạt động giao hàng",
+   "example": "Bad weather disrupted the shipping of fresh produce to nearby islands.",
+   "exampleVi": "Thời tiết xấu đã làm gián đoạn việc vận chuyển nông sản tươi đến các đảo lân cận."
+  },
+  {
+   "word": "user",
+   "topic": "Technology",
+   "def": "A person who operates a computer, application, or other system.",
+   "vi": "người dùng, người sử dụng",
+   "example": "Each user can choose which notifications to receive from the app.",
+   "exampleVi": "Mỗi người dùng có thể chọn những thông báo mình muốn nhận từ ứng dụng."
+  },
+  {
+   "word": "conference",
+   "topic": "Work",
+   "def": "A formal event where people meet to discuss a subject and exchange ideas.",
+   "vi": "hội nghị, hội thảo",
+   "example": "Teachers from twelve countries attended a conference on language education.",
+   "exampleVi": "Giáo viên từ mười hai quốc gia đã tham dự một hội nghị về giáo dục ngôn ngữ."
+  },
+  {
+   "word": "trial",
+   "topic": "Science",
+   "def": "A test carried out to discover how well something works.",
+   "vi": "cuộc thử nghiệm, đợt thử nghiệm",
+   "example": "The city conducted a six-month trial of its new bus service.",
+   "exampleVi": "Thành phố đã tiến hành thử nghiệm dịch vụ xe buýt mới trong sáu tháng."
+  },
+  {
+   "word": "payment",
+   "topic": "Business",
+   "def": "An amount of money given in exchange for goods or services.",
+   "vi": "khoản thanh toán, khoản tiền phải trả",
+   "example": "The first payment for the course is due next week.",
+   "exampleVi": "Hạn thanh toán học phí đợt đầu của khóa học là vào tuần tới."
+  },
+  {
+   "word": "federal",
+   "topic": "Society",
+   "def": "Relating to the national government of a country made up of states or provinces.",
+   "vi": "thuộc liên bang, ở cấp liên bang",
+   "example": "The federal government provided funding for schools across all fifty states.",
+   "exampleVi": "Chính phủ liên bang đã cấp kinh phí cho các trường học trên toàn bộ năm mươi bang."
+  },
+  {
+   "word": "lower",
+   "topic": "General",
+   "def": "To reduce the amount, level, strength, or intensity of something.",
+   "vi": "giảm, hạ, làm giảm",
+   "example": "Better insulation can help households lower their electricity bills.",
+   "exampleVi": "Việc cải thiện khả năng cách nhiệt có thể giúp các hộ gia đình giảm tiền điện."
+  },
+  {
+   "word": "contract",
+   "topic": "Business",
+   "def": "A legally binding agreement between two or more people or organizations.",
+   "vi": "hợp đồng",
+   "example": "Both companies signed a contract to develop the new software together.",
+   "exampleVi": "Hai công ty đã ký hợp đồng cùng phát triển phần mềm mới."
+  },
+  {
+   "word": "particular",
+   "topic": "General",
+   "def": "Used to refer to one specific person, thing, or situation among several possible ones.",
+   "vi": "cụ thể, nhất định",
+   "example": "Is there a particular reason why you chose this university?",
+   "exampleVi": "Có lý do cụ thể nào khiến bạn chọn trường đại học này không?"
+  },
+  {
+   "word": "loan",
+   "topic": "Business",
+   "def": "An amount of money borrowed on the condition that it will be paid back.",
+   "vi": "khoản vay, khoản tiền vay",
+   "example": "She took out a bank loan to start her own business.",
+   "exampleVi": "Cô ấy đã vay một khoản tiền từ ngân hàng để tự kinh doanh."
+  }
+ ]
+}

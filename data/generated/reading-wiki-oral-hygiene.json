@@ -1,0 +1,169 @@
+{
+  "level": "C2",
+  "title": "Beyond the Bright Smile",
+  "topic": "Health",
+  "paragraphs": [
+    "White, straight teeth are sometimes taken as proof of a well-kept mouth. This is misleading. A hygienic mouth may contain teeth that are stained or crooked, and the whitening treatments and orthodontics to which people turn are means of improving appearance, which is a different matter from keeping disease at bay. Oral hygiene in the strict sense means keeping the mouth clean and free of disease and of other problems, such as bad breath, through regular brushing and other sound habits. Yet tooth decay is the most common disease in the world, and severe gum disease accounts for at least a third of the teeth that adults lose. If the remedy is so familiar, why is the ailment so widespread? The answer lies partly in our past, partly in the shape of the tooth itself, and partly in a handful of routines whose value turns out to be less certain than their popularity implies.",
+    "Decay has not always been humanity's companion. In the pre-Neolithic era, and among early hominins, both caries and periodontal disease were rare; today caries affects between 60 and 90 per cent of schoolchildren in industrialised countries. Some of the most telling evidence of what changed is preserved in ancient dental plaque, which has calcified and so left archaeologists a record to read. That record shows marked shifts in the community of microbes inhabiting the mouth, with decay-causing bacteria becoming dominant during the Industrial Revolution. Modern mouths also harbour a significantly less diverse population than those of the past. It would be easy to cast bacteria as invaders in this story, and one species, Streptococcus mutans, is indeed regarded as the most important in causing caries. But research suggests a subtler plot. Microbes that normally live with us peaceably can turn into opportunistic pathogens when their environment alters in complex ways, and it is the host, rather than the bacteria, that drives those alterations.",
+    "The damage is done gradually. Plaque, a sticky, yellow film made up of a wide range of bacteria, starts to reappear once a tooth has been cleaned. A diet rich in sugar encourages it, and the film converts that sugar into acid, which breaks down the adjacent tooth. Where plaque is left undisturbed beneath the gum line, a second process unfolds in parallel: the gums become irritated, red and swollen, and may bleed during brushing or flossing, all of which are signs of gingivitis. Time compounds the problem. The longer plaque remains, the harder it becomes and the more firmly it attaches itself, until it has turned into calculus, a mineral deposit containing live microorganisms, which has to be removed by a dental professional. If it is not, the inflammation leads to loss of bone, and eventually the affected teeth work loose.",
+    "Human beings have been fighting back since before recorded history. Excavations around the world have turned up chew sticks, tree twigs, bird feathers, animal bones and porcupine quills, all used for cleaning teeth. Some traditional implements were remarkably well conceived. In Ayurveda, the medicine of India, one end of a neem twig is chewed until it comes to resemble the bristles of a toothbrush, and is then used as one. The miswak, made from a twig or root and widely used in the Muslim world since the Islamic Golden Age, has antiseptic properties besides. Antiquity, however, is no guarantee of safety. Rubbing the teeth with baking soda or chalk was also common, yet the practice can leave both gums and teeth more sensitive. A method, it seems, deserves to be judged by its effects rather than by its pedigree, and that principle applies equally to the contemporary bathroom.",
+    "There the case for brushing is strong, though so are the reasons for not relying on it alone. Brushing is the principal means of preventing many oral diseases, and adults are generally advised to do it at least twice a day with a fluoride toothpaste, after breakfast and before going to sleep. Duration matters too. Two minutes a session is optimal and removes considerably more plaque than 45 seconds, but the average person stops after somewhere between 30 seconds and just over a minute. Powered brushes outperform manual ones in reducing plaque and gingivitis, although further evidence is needed to determine the clinical importance of that advantage. No brush, however, can get between the teeth. This is why brushing alone removes only about half the plaque on their surfaces, and why cleaning the gaps, whether with floss, tape or interdental brushes, is considered equally important. Nor can brushing dislodge food trapped in the fissures of the teeth, where more than 80 per cent of cavities occur. Here dentists can help, by applying sealants that keep food out.",
+    "Whether dentists need to be visited as often as is customary is another matter. In the UK, patients are commonly invited for a check-up every six months, yet recent research has shown this to be unnecessary for people at low risk of oral disease. The Australian Healthcare and Hospital Association suggests one visit every three years for adults and one every two years for children. Dental professionals frequently advise more, although the evidence favours either that schedule or one based on individual risk. Routine scaling and polishing has fared little better under scrutiny. In 1998 the American Dental Hygienists' Association stated that there was no evidence that such treatment had therapeutic value when confined to the area above the gums, and that cleaning should extend beneath them. The Cochrane Oral Health Group found only three studies that met its criteria, and little in them to support claims of benefit. None of this is an argument for avoiding the dentist. It is an argument for distinguishing what is habitual from what is proven, and for remembering that a gleaming smile may reveal less about a mouth than the unglamorous minutes spent each day looking after it."
+  ],
+  "questions": [
+    {
+      "type": "heading",
+      "prompt": "Paragraph B",
+      "options": [
+        "Professional customs that outrun the evidence",
+        "From sticky film to loosened teeth",
+        "Whitening as a route to healthier teeth",
+        "An affliction that grew with industrial society",
+        "The merits and blind spots of brushing",
+        "Porcupine quills as the ideal cleaning tool",
+        "Traditional methods judged on their results"
+      ],
+      "answer": ["An affliction that grew with industrial society"],
+      "evidence": "That record shows marked shifts in the community of microbes inhabiting the mouth, with decay-causing bacteria becoming dominant during the Industrial Revolution.",
+      "explanation": "Đoạn này so sánh thời tiền sử, khi sâu răng rất hiếm, với xã hội công nghiệp, khi vi khuẩn gây sâu răng chiếm ưu thế và đa số học sinh mắc bệnh."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph C",
+      "options": [
+        "Professional customs that outrun the evidence",
+        "From sticky film to loosened teeth",
+        "Whitening as a route to healthier teeth",
+        "An affliction that grew with industrial society",
+        "The merits and blind spots of brushing",
+        "Porcupine quills as the ideal cleaning tool",
+        "Traditional methods judged on their results"
+      ],
+      "answer": ["From sticky film to loosened teeth"],
+      "evidence": "If it is not, the inflammation leads to loss of bone, and eventually the affected teeth work loose.",
+      "explanation": "Đoạn mô tả trọn quá trình từ mảng bám dính trên răng, đến viêm nướu, cao răng, rồi tiêu xương và lung lay răng. Tiêu đề gói đúng điểm đầu và điểm cuối của quá trình đó."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph D",
+      "options": [
+        "Professional customs that outrun the evidence",
+        "From sticky film to loosened teeth",
+        "Whitening as a route to healthier teeth",
+        "An affliction that grew with industrial society",
+        "The merits and blind spots of brushing",
+        "Porcupine quills as the ideal cleaning tool",
+        "Traditional methods judged on their results"
+      ],
+      "answer": ["Traditional methods judged on their results"],
+      "evidence": "A method, it seems, deserves to be judged by its effects rather than by its pedigree",
+      "explanation": "Đoạn điểm qua các cách làm sạch răng xưa, có cách hay như cành neem hay miswak, có cách gây hại như chà phấn, rồi kết luận phải xét theo hiệu quả. Lông nhím chỉ là một hiện vật được kể tên, bài không hề coi đó là dụng cụ lý tưởng."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph E",
+      "options": [
+        "Professional customs that outrun the evidence",
+        "From sticky film to loosened teeth",
+        "Whitening as a route to healthier teeth",
+        "An affliction that grew with industrial society",
+        "The merits and blind spots of brushing",
+        "Porcupine quills as the ideal cleaning tool",
+        "Traditional methods judged on their results"
+      ],
+      "answer": ["The merits and blind spots of brushing"],
+      "evidence": "There the case for brushing is strong, though so are the reasons for not relying on it alone.",
+      "explanation": "Câu mở đoạn nêu cả hai mặt: đánh răng rất có ích, nhưng không thể chỉ dựa vào nó vì bàn chải không tới được kẽ răng và các rãnh răng."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph F",
+      "options": [
+        "Professional customs that outrun the evidence",
+        "From sticky film to loosened teeth",
+        "Whitening as a route to healthier teeth",
+        "An affliction that grew with industrial society",
+        "The merits and blind spots of brushing",
+        "Porcupine quills as the ideal cleaning tool",
+        "Traditional methods judged on their results"
+      ],
+      "answer": ["Professional customs that outrun the evidence"],
+      "evidence": "It is an argument for distinguishing what is habitual from what is proven",
+      "explanation": "Đoạn cuối xem lại những thông lệ của ngành nha như khám sáu tháng một lần, cạo vôi và đánh bóng, và cho thấy chúng chưa có đủ bằng chứng ủng hộ."
+    },
+    {
+      "type": "tfng",
+      "prompt": "The environmental changes that make mouth bacteria harmful are brought about by the bacteria themselves.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["FALSE"],
+      "evidence": "it is the host, rather than the bacteria, that drives those alterations",
+      "explanation": "Bài nói rõ chính vật chủ, tức con người, chứ không phải vi khuẩn, gây ra những thay đổi trong môi trường miệng. Nhận định trong đề nói ngược lại."
+    },
+    {
+      "type": "tfng",
+      "prompt": "The miswak removes plaque more thoroughly than a chewed neem twig does.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["NOT GIVEN"],
+      "evidence": "",
+      "explanation": "Bài chỉ nói miswak có tính sát khuẩn và cành neem khi nhai ra thì giống lông bàn chải, chứ không so sánh khả năng làm sạch mảng bám của hai loại."
+    },
+    {
+      "type": "tfng",
+      "prompt": "People typically spend less time brushing their teeth than would be ideal.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["TRUE"],
+      "evidence": "Two minutes a session is optimal and removes considerably more plaque than 45 seconds, but the average person stops after somewhere between 30 seconds and just over a minute.",
+      "explanation": "Mức tối ưu là hai phút, trong khi trung bình mọi người chỉ đánh răng từ 30 giây đến hơn một phút một chút, nên nhận định này đúng."
+    },
+    {
+      "type": "tfng",
+      "prompt": "The Australian Healthcare and Hospital Association believes children should be examined more often than adults.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["TRUE"],
+      "evidence": "The Australian Healthcare and Hospital Association suggests one visit every three years for adults and one every two years for children.",
+      "explanation": "Trẻ em được khuyên khám hai năm một lần, người lớn ba năm một lần, tức là trẻ em cần khám thường xuyên hơn."
+    },
+    {
+      "type": "gap",
+      "prompt": "Sugar is harmful because plaque turns it into ____, which gradually destroys the neighbouring tooth.",
+      "options": [],
+      "answer": ["acid"],
+      "evidence": "the film converts that sugar into acid, which breaks down the adjacent tooth",
+      "explanation": "“Turns it into” diễn đạt lại “converts ... into”, “neighbouring” ứng với “adjacent”. Mảng bám biến đường thành axit, và axit làm hỏng răng."
+    },
+    {
+      "type": "gap",
+      "prompt": "The great majority of cavities develop in the ____ of teeth, from which a toothbrush cannot remove leftover food.",
+      "options": [],
+      "answer": ["fissures"],
+      "evidence": "Nor can brushing dislodge food trapped in the fissures of the teeth, where more than 80 per cent of cavities occur.",
+      "explanation": "“The great majority” tương ứng với “more than 80 per cent”. Phần lớn lỗ sâu nằm trong các rãnh răng (fissures), nơi bàn chải không lấy được thức ăn mắc lại."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What does the writer say about powered toothbrushes?",
+      "options": [
+        "They do away with the need to clean between the teeth.",
+        "They are no better than manual ones at fighting gingivitis.",
+        "They have proved most effective when used for 45 seconds.",
+        "They work better, but how much this matters is still unclear."
+      ],
+      "answer": ["They work better, but how much this matters is still unclear."],
+      "evidence": "Powered brushes outperform manual ones in reducing plaque and gingivitis, although further evidence is needed to determine the clinical importance of that advantage.",
+      "explanation": "Bàn chải điện giảm mảng bám và viêm nướu tốt hơn, nhưng ý nghĩa lâm sàng của ưu thế đó còn cần thêm bằng chứng. Phương án nói không cần làm sạch kẽ răng là sai, vì bài khẳng định không loại bàn chải nào chui được vào giữa các răng."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What is the writer's position on professional dental care?",
+      "options": [
+        "People who brush thoroughly have no reason to seek it.",
+        "Some of its standard practices lack convincing support.",
+        "All patients should receive it at the same fixed intervals.",
+        "Its main benefit comes from polishing above the gums."
+      ],
+      "answer": ["Some of its standard practices lack convincing support."],
+      "evidence": "The Cochrane Oral Health Group found only three studies that met its criteria, and little in them to support claims of benefit.",
+      "explanation": "Tác giả cho thấy lịch khám sáu tháng và việc cạo vôi, đánh bóng định kỳ chưa được chứng minh đầy đủ. Phương án nói người đánh răng kỹ thì khỏi cần đi khám dễ gây nhầm, nhưng bài viết rõ đây không phải lý do để tránh nha sĩ."
+    }
+  ]
+}

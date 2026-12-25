@@ -1,0 +1,354 @@
+{
+ "items": [
+  {
+   "title": "The Right to Repair Digital Devices",
+   "level": "C2",
+   "topic": "Technology",
+   "task": "Task 2",
+   "prompt": "Manufacturers of digital devices should be required to make spare parts, repair manuals and diagnostic software available to the public for as long as their products remain in widespread use.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "table": {
+    "caption": "",
+    "headers": [],
+    "rows": []
+   },
+   "minWords": 250,
+   "outline": [
+    "Mở bài bằng cách diễn đạt lại đề và nêu quan điểm gần như hoàn toàn đồng ý, với một số ngoại lệ liên quan đến bảo mật và thời hạn cung cấp linh kiện.",
+    "Phân tích cách việc độc quyền sửa chữa khiến người tiêu dùng phải chịu chi phí cao và có thể buộc họ thay thiết bị sớm hơn cần thiết.",
+    "Dùng ví dụ về một chiếc máy tính bảng còn hoạt động tốt nhưng bị chai pin để làm rõ lợi ích kinh tế và môi trường của quyền sửa chữa.",
+    "Xem xét nguy cơ lộ thông tin bảo mật và gánh nặng duy trì kho linh kiện cho những dòng sản phẩm cũ.",
+    "Đề xuất thời hạn hỗ trợ tối thiểu và cơ chế cấp quyền truy cập có kiểm soát đối với các công cụ nhạy cảm, sau đó khẳng định lại lập trường."
+   ],
+   "phrases": [
+    {
+     "en": "a statutory right to repair",
+     "vi": "quyền sửa chữa được pháp luật bảo đảm"
+    },
+    {
+     "en": "restrict access to diagnostic tools",
+     "vi": "hạn chế quyền tiếp cận các công cụ chẩn đoán lỗi"
+    },
+    {
+     "en": "retain a monopoly over repairs",
+     "vi": "giữ thế độc quyền trong dịch vụ sửa chữa"
+    },
+    {
+     "en": "extend the useful life of a device",
+     "vi": "kéo dài thời gian sử dụng hữu ích của thiết bị"
+    },
+    {
+     "en": "premature replacement",
+     "vi": "việc thay mới khi chưa thực sự cần thiết"
+    },
+    {
+     "en": "commercially viable alternatives",
+     "vi": "các phương án thay thế khả thi về mặt kinh doanh"
+    },
+    {
+     "en": "compromise device security",
+     "vi": "làm suy giảm tính bảo mật của thiết bị"
+    },
+    {
+     "en": "a minimum support period",
+     "vi": "thời hạn hỗ trợ tối thiểu"
+    },
+    {
+     "en": "on fair and reasonable terms",
+     "vi": "với các điều kiện công bằng và hợp lý"
+    }
+   ],
+   "sample": "A person who buys a digital device may discover, several years later, that the manufacturer still has considerable control over what can be done with it. I strongly support a statutory right to repair, although I would qualify the proposed obligation where security is at stake and define its duration more precisely.\n\nThe strongest argument for compulsory disclosure is that manufacturers can otherwise retain a monopoly over repairs long after the initial sale. An independent technician may be perfectly capable of fitting a replacement battery yet unable to complete the job because the device requires proprietary software to recognise the new component. Under these circumstances, even a customer who has several repair shops nearby has little meaningful choice. Making the necessary tools available on fair and reasonable terms would allow those businesses to compete on price, convenience and workmanship.\n\nThere is also an environmental cost to restricting repairs. Consider a school whose tablets can still run every application its pupils need but can barely last through a morning lesson on a single charge. If the manufacturer's battery replacement service costs almost as much as a new tablet, the school has a compelling financial incentive to replace the entire collection. An affordable local repair service could keep hundreds of screens, processors and metal casings in use for several more years.\n\nNevertheless, unrestricted public access to certain diagnostic functions could compromise device security. A tool capable of disabling an anti-theft mechanism, for instance, could make stolen phones considerably easier to sell. Access to such functions could reasonably be confined to technicians who verify ownership and maintain records of their work. The phrase 'in widespread use' also leaves manufacturers uncertain about how long they must retain stocks of obscure components. A minimum support period, published at the point of sale and extended for models with a substantial active user base, would give both parties greater certainty.\n\nI therefore favour a broad legal entitlement to the resources needed for ordinary repairs. Carefully drawn security exceptions and a predictable timetable would make that entitlement considerably easier to enforce."
+  },
+  {
+   "title": "Who Should Shape University Courses?",
+   "level": "C2",
+   "topic": "Education",
+   "task": "Task 2",
+   "prompt": "Some people believe that employers should have a major role in deciding what universities teach. Others argue that university teachers and researchers should have sole responsibility for the content of degree courses.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "table": {
+    "caption": "",
+    "headers": [],
+    "rows": []
+   },
+   "minWords": 250,
+   "outline": [
+    "Giới thiệu hai quan điểm về quyền quyết định nội dung đào tạo và nêu ý kiến rằng doanh nghiệp nên có tiếng nói đáng kể, còn giới học thuật giữ quyền quyết định cuối cùng.",
+    "Trình bày lợi thế của nhà tuyển dụng trong việc phát hiện khoảng cách giữa kiến thức sinh viên được học và yêu cầu công việc thực tế.",
+    "Minh họa bằng một học phần kỹ thuật trong đó sinh viên phải xử lý các yêu cầu thiết kế chưa đầy đủ và những giới hạn về ngân sách.",
+    "Phân tích vì sao giảng viên và nhà nghiên cứu cần bảo vệ kiến thức nền tảng, quyền tự do học thuật và những lĩnh vực ít có giá trị thương mại trước mắt.",
+    "Đề xuất hội đồng tư vấn gồm nhiều nhóm nhà tuyển dụng và cơ chế để trường đại học đánh giá các đề xuất trước khi điều chỉnh chương trình."
+   ],
+   "phrases": [
+    {
+     "en": "shape the university curriculum",
+     "vi": "định hình chương trình đào tạo đại học"
+    },
+    {
+     "en": "bridge the gap between theory and practice",
+     "vi": "thu hẹp khoảng cách giữa lý thuyết và thực hành"
+    },
+    {
+     "en": "identify gaps in graduates' training",
+     "vi": "phát hiện những thiếu sót trong quá trình đào tạo sinh viên"
+    },
+    {
+     "en": "exercise professional judgement",
+     "vi": "vận dụng khả năng phán đoán chuyên môn"
+    },
+    {
+     "en": "short-term recruitment needs",
+     "vi": "nhu cầu tuyển dụng trước mắt"
+    },
+    {
+     "en": "preserve academic independence",
+     "vi": "duy trì tính độc lập trong học thuật"
+    },
+    {
+     "en": "a grounding in fundamental principles",
+     "vi": "nền tảng kiến thức về các nguyên lý cơ bản"
+    },
+    {
+     "en": "an industry advisory panel",
+     "vi": "hội đồng tư vấn gồm đại diện các doanh nghiệp trong ngành"
+    },
+    {
+     "en": "retain final authority over course content",
+     "vi": "giữ quyền quyết định cuối cùng về nội dung môn học"
+    }
+   ],
+   "sample": "Employers have a legitimate interest in what graduates know when they enter the workplace, while academics have a responsibility to consider what those graduates will need to understand decades later. In my view, employers deserve a substantial role in curriculum development, provided that universities retain final authority over course content.\n\nThose who favour extensive employer involvement can point to aspects of professional competence that are difficult to observe in a lecture theatre. A firm employing dozens of newly qualified engineers, for example, may find that they routinely produce accurate calculations yet struggle to establish what a client actually wants. Its staff are particularly well placed to identify this weakness because they see how graduates respond when a client's instructions are incomplete or contradictory. Working with lecturers, they could devise design assignments in which students have to clarify a brief, negotiate a budget and justify the compromises they make. Such experience would give students valuable opportunities to exercise professional judgement.\n\nThere are, however, good reasons for entrusting academics with the curriculum. Employers naturally attach considerable weight to their immediate recruitment needs, which may bear little relation to the demands graduates will face later in their careers. A software company might prefer recruits who are already proficient in its chosen development platform. A computer science lecturer may reasonably conclude that students would gain more from studying the principles that will enable them to master successive generations of software. Academic independence is especially important where a course invites scrutiny of the very industries likely to employ its graduates. Mining companies, for instance, should have no power to veto teaching on the environmental liabilities associated with abandoned mines.\n\nI would therefore give an industry advisory panel a formal opportunity to review each degree programme and require the university to respond to its recommendations. Including small businesses and public sector employers alongside large firms would help expose students to a wider range of professional demands. Academics should then decide which proposals have lasting educational value and explain their decisions publicly. This arrangement would give employers genuine influence while preserving the university's freedom to pursue uncomfortable questions."
+  },
+  {
+   "title": "Health Spending and Patient Outcomes",
+   "level": "C2",
+   "topic": "Health",
+   "task": "Task 1",
+   "prompt": "The table below compares annual healthcare spending per person and three health outcomes in six countries in 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "table": {
+    "caption": "Healthcare spending and health outcomes in 2024 (illustrative data). Annual spending per person is in US dollars adjusted for purchasing power, life expectancy at birth is in years, infant mortality is measured in deaths per 1,000 live births, and five-year breast cancer survival is expressed as a percentage of patients.",
+    "headers": [
+     "Country",
+     "Annual spending per person",
+     "Life expectancy at birth",
+     "Infant mortality",
+     "Five-year breast cancer survival"
+    ],
+    "rows": [
+     [
+      "Australia",
+      "6,800",
+      "83.5",
+      "3.1",
+      "92%"
+     ],
+     [
+      "Canada",
+      "6,500",
+      "82.2",
+      "4.3",
+      "89%"
+     ],
+     [
+      "Germany",
+      "8,100",
+      "81.4",
+      "3.2",
+      "88%"
+     ],
+     [
+      "Japan",
+      "5,400",
+      "84.6",
+      "1.8",
+      "90%"
+     ],
+     [
+      "Portugal",
+      "4,200",
+      "82.0",
+      "2.7",
+      "87%"
+     ],
+     [
+      "United States",
+      "12,600",
+      "78.8",
+      "5.5",
+      "91%"
+     ]
+    ]
+   },
+   "minWords": 150,
+   "outline": [
+    "Mở bài bằng cách giới thiệu sáu quốc gia, năm thống kê, mức chi tiêu bình quân đầu người và ba chỉ số sức khỏe.",
+    "Trong phần tổng quan, nhấn mạnh rằng các nước chi nhiều hơn không phải lúc nào cũng có kết quả tốt hơn, đặc biệt khi so sánh Hoa Kỳ với Nhật Bản.",
+    "So sánh mức chi cao nhất và thấp nhất, đồng thời chỉ ra rằng chi tiêu bình quân tại Hoa Kỳ gấp ba lần Bồ Đào Nha.",
+    "Đối chiếu tuổi thọ và tỷ lệ tử vong ở trẻ dưới một tuổi tại Nhật Bản, Hoa Kỳ và một số nước có mức chi trung bình.",
+    "Nhóm các số liệu về khả năng sống thêm năm năm sau chẩn đoán ung thư vú, lưu ý khoảng cách giữa hai mức cao nhất và thấp nhất chỉ là năm điểm phần trăm.",
+    "Chỉ mô tả mối liên hệ thể hiện trong bảng, tránh suy diễn rằng mức chi tiêu trực tiếp quyết định kết quả sức khỏe."
+   ],
+   "phrases": [
+    {
+     "en": "per capita healthcare expenditure",
+     "vi": "chi tiêu y tế bình quân đầu người"
+    },
+    {
+     "en": "adjusted for purchasing power",
+     "vi": "được điều chỉnh theo sức mua"
+    },
+    {
+     "en": "life expectancy at birth",
+     "vi": "tuổi thọ kỳ vọng khi sinh"
+    },
+    {
+     "en": "deaths per 1,000 live births",
+     "vi": "số ca tử vong trên 1.000 trẻ sinh sống"
+    },
+    {
+     "en": "the lowest infant mortality rate",
+     "vi": "tỷ lệ tử vong ở trẻ dưới một tuổi thấp nhất"
+    },
+    {
+     "en": "a threefold difference in spending",
+     "vi": "mức chênh lệch gấp ba lần về chi tiêu"
+    },
+    {
+     "en": "rank second in terms of survival",
+     "vi": "đứng thứ hai về tỷ lệ sống"
+    },
+    {
+     "en": "a relatively narrow range",
+     "vi": "một khoảng dao động tương đối hẹp"
+    },
+    {
+     "en": "a gap of five percentage points",
+     "vi": "mức chênh lệch năm điểm phần trăm"
+    }
+   ],
+   "sample": "The table presents per capita healthcare expenditure in six countries in 2024, alongside figures for life expectancy, infant mortality and survival five years after a breast cancer diagnosis.\n\nOverall, the highest levels of spending did not consistently coincide with the most favourable health outcomes. Japan led on both life expectancy and infant mortality despite having the second lowest expenditure, whereas the United States spent the most and ranked last on both measures. Cancer survival rates varied relatively little across the six countries.\n\nAnnual expenditure per person in the United States stood at $12,600, exactly three times the figure for Portugal ($4,200). Germany was the second highest spender at $8,100, followed by Australia and Canada at $6,800 and $6,500 respectively. Japan spent $5,400 per head.\n\nLife expectancy in Japan was 84.6 years, compared with 78.8 in the United States. The corresponding infant mortality figures were 1.8 and 5.5 deaths per 1,000 live births. Portugal recorded a lower infant mortality rate than Germany (2.7 versus 3.2), while its life expectancy was slightly higher, at 82.0 years compared with 81.4.\n\nAustralia had the highest five-year breast cancer survival rate, at 92%, closely followed by the United States at 91% and Japan at 90%. Canada and Germany recorded 89% and 88% respectively, leaving Portugal at the bottom of this relatively narrow range with 87%."
+  },
+  {
+   "title": "Making Room for Rivers",
+   "level": "C2",
+   "topic": "Environment",
+   "task": "Task 2",
+   "prompt": "In some towns, local authorities are buying properties on land that floods frequently and converting the land into wetlands where rivers can overflow safely.\n\nDo the advantages of this approach outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "table": {
+    "caption": "",
+    "headers": [],
+    "rows": []
+   },
+   "minWords": 250,
+   "outline": [
+    "Giới thiệu chính sách mua lại nhà đất ở vùng thường xuyên ngập lụt để khôi phục đất ngập nước và nêu quan điểm rằng lợi ích lớn hơn bất lợi nếu người dân được hỗ trợ thỏa đáng.",
+    "Phân tích chi phí mua đất, phá dỡ công trình và bố trí chỗ ở mới, đồng thời làm rõ những mất mát về quan hệ cộng đồng mà tiền bồi thường khó bù đắp.",
+    "Giải thích cơ chế vùng đất ngập nước tạm thời giữ nước và làm chậm dòng chảy, qua đó có thể giảm mức độ ngập ở hạ lưu.",
+    "So sánh khoản đầu tư ban đầu với chi phí sửa chữa nhà cửa và hạ tầng sau nhiều trận lũ, đồng thời đề cập đến lợi ích phục hồi sinh cảnh.",
+    "Cân nhắc tác động đến người thuê nhà và đề xuất hỗ trợ di dời trong cùng khu vực để củng cố kết luận."
+   ],
+   "phrases": [
+    {
+     "en": "restore a natural floodplain",
+     "vi": "khôi phục vùng ngập lũ tự nhiên ven sông"
+    },
+    {
+     "en": "a voluntary property buyout scheme",
+     "vi": "chương trình mua lại nhà đất trên cơ sở tự nguyện"
+    },
+    {
+     "en": "bear the upfront costs",
+     "vi": "chịu các chi phí ban đầu"
+    },
+    {
+     "en": "disrupt long-standing community ties",
+     "vi": "làm xáo trộn các mối quan hệ cộng đồng lâu năm"
+    },
+    {
+     "en": "provide temporary floodwater storage",
+     "vi": "tạo không gian tạm chứa nước lũ"
+    },
+    {
+     "en": "reduce peak flows downstream",
+     "vi": "giảm lưu lượng đỉnh lũ ở hạ lưu"
+    },
+    {
+     "en": "repeated exposure to flooding",
+     "vi": "tình trạng thường xuyên phải đối mặt với ngập lụt"
+    },
+    {
+     "en": "recurring repair costs",
+     "vi": "chi phí sửa chữa phát sinh nhiều lần"
+    },
+    {
+     "en": "secure comparable accommodation",
+     "vi": "tìm được chỗ ở có điều kiện tương đương"
+    },
+    {
+     "en": "restore wildlife habitats",
+     "vi": "khôi phục môi trường sống của các loài hoang dã"
+    }
+   ],
+   "sample": "Buying homes in flood-prone neighbourhoods and returning the land to the river entails a considerable sacrifice for the people who live there. Where flooding is frequent and the land can accommodate substantial volumes of water, I believe the lasting benefits justify the expense and disruption, provided residents have a genuine choice about relocation.\n\nThe most serious objection concerns what households stand to lose. Even a generous offer based on the market value of a property may leave its owners unable to afford a comparable home nearby, since the risk of flooding may already have depressed local prices. Moving further afield can cost a family access to grandparents who provide childcare or neighbours who look after an elderly relative. Tenants are particularly vulnerable because the payment for the property goes to the landlord, although they too must find somewhere else to live. A fair scheme would consequently be expensive even before demolition and wetland restoration began.\n\nThe case for accepting these costs rests largely on the protection that a restored floodplain can afford a much wider area. When a river rises, water can spread across the wetland and drain away gradually as levels subside. Where the site is sufficiently large and suitably located, this can reduce peak flows downstream. A town may therefore be able to protect a densely populated commercial district by purchasing a relatively small number of properties further upstream. The wetland can also provide breeding grounds for amphibians and feeding areas for waterbirds.\n\nThe financial comparison becomes particularly persuasive over several decades. Each time a residential street floods, public authorities may have to repair drains and road surfaces while households replace flooring, furniture and electrical fittings. Purchasing the most exposed properties brings much of that recurring expenditure to an end. Part of the anticipated savings could justify offering residents assistance with moving and priority access to housing within the same school district.\n\nOn balance, I favour voluntary buyouts wherever the likely reduction in flood damage is substantial. Their greatest merit is that a single investment can permanently remove some households from danger while reducing the risks faced by many others."
+  },
+  {
+   "title": "Historical Judgement and Modern Values",
+   "level": "C2",
+   "topic": "History",
+   "task": "Task 2",
+   "prompt": "When deciding which historical figures deserve public honours today, communities should judge these individuals entirely by the moral standards of the societies in which they lived.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "table": {
+    "caption": "",
+    "headers": [],
+    "rows": []
+   },
+   "minWords": 250,
+   "outline": [
+    "Phân biệt việc tìm hiểu hành động của một nhân vật trong bối cảnh lịch sử với việc quyết định có nên tiếp tục tôn vinh người đó ở hiện tại hay không.",
+    "Nêu lập trường không đồng ý với việc chỉ sử dụng chuẩn mực đạo đức đương thời, dù bối cảnh lịch sử vẫn rất quan trọng.",
+    "Giải thích nguy cơ đánh giá thiếu công bằng nếu bỏ qua những giới hạn về kiến thức, luật pháp và lựa chọn mà người xưa phải đối mặt.",
+    "Phản biện giả định rằng mỗi xã hội trong quá khứ đều có một hệ chuẩn mực thống nhất, lấy ví dụ từ các cuộc tranh luận về chế độ nô lệ.",
+    "Phân tích ý nghĩa hiện tại của việc đặt tên trường học hoặc dựng tượng, rồi đề xuất tiêu chí cân nhắc giữa đóng góp, hành vi gây hại và mục đích tôn vinh.",
+    "Kết luận rằng cộng đồng có thể thay đổi hình thức tưởng niệm mà vẫn bảo tồn tư liệu và tạo cơ hội tìm hiểu lịch sử."
+   ],
+   "phrases": [
+    {
+     "en": "confer a public honour on someone",
+     "vi": "dành cho ai đó một hình thức tôn vinh công khai"
+    },
+    {
+     "en": "prevailing moral standards",
+     "vi": "những chuẩn mực đạo đức phổ biến đương thời"
+    },
+    {
+     "en": "judge historical figures in context",
+     "vi": "đánh giá các nhân vật lịch sử trong bối cảnh thời đại của họ"
+    },
+    {
+     "en": "with the benefit of hindsight",
+     "vi": "với lợi thế của người nhìn lại khi đã biết kết quả"
+    },
+    {
+     "en": "contemporary accounts of dissent",
+     "vi": "những ghi chép đương thời về các ý kiến phản đối"
+    },
+    {
+     "en": "hold someone up as a role model",
+     "vi": "nêu gương ai đó để người khác noi theo"
+    },
+    {
+     "en": "weigh achievements against wrongdoing",
+     "vi": "cân nhắc những thành tựu bên cạnh các hành vi sai trái"
+    },
+    {
+     "en": "the purpose of commemoration",
+     "vi": "mục đích của việc tưởng niệm và tôn vinh"
+    },
+    {
+     "en": "preserve the historical record",
+     "vi": "gìn giữ tư liệu và bằng chứng lịch sử"
+    }
+   ],
+   "sample": "The moral conventions of an earlier age are indispensable to understanding the choices people made. I disagree, however, that those conventions should be decisive when a community considers whom to honour today. Naming a school or dedicating a civic monument involves a judgement about what deserves admiration in the present.\n\nThere is a compelling reason to judge historical figures in context. With the benefit of hindsight, it is easy to exaggerate both what individuals could reasonably have known and how much freedom they had to act. A public official confronting an epidemic before the means of transmission were understood might have endorsed measures that we now know were ineffective. It would be unfair to treat this failure as evidence of indifference to human suffering without examining the advice available at the time. The official's willingness to investigate alternatives and respond to new evidence might, in fact, warrant considerable admiration.\n\nThe difficulty with relying exclusively on prevailing moral standards is that societies have seldom spoken with one voice. During periods when slavery enjoyed legal protection, enslaved people resisted it and abolitionists publicly challenged its legitimacy. To describe slave ownership as acceptable by the standards of the day raises the question of whose standards count. Contemporary accounts of dissent may reveal that a prominent individual was well acquainted with objections to a practice and devoted considerable energy to suppressing them.\n\nUltimately, the purpose of commemoration should guide the decision. Suppose a benefactor endowed a local school with profits from an enterprise in which children endured appalling working conditions. The school has every reason to preserve records of the donation and teach pupils how the money was earned. Retaining the benefactor's name above the entrance, however, invites successive generations of children to regard that individual as an example of civic generosity. They and their families have a legitimate interest in deciding whether the honour remains appropriate.\n\nHistorical evidence should therefore inform any reassessment, including evidence that complicates a popular verdict. The final decision belongs to the community conferring the honour, whose own understanding of admirable conduct must carry considerable weight."
+  }
+ ]
+}

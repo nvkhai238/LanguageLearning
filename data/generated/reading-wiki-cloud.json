@@ -1,0 +1,192 @@
+{
+ "title": "How the Clouds Got Their Names",
+ "topic": "Science",
+ "paragraphs": [
+  "A hill or a mass of stone might seem an unlikely starting point for a description of something suspended in the air. Yet these were the meanings of the Old English words clud and clod, from which the English word ‘cloud’ derives. The resemblance between a mass of rock and the heaped outline of a cumulus cloud accounts for the transfer of the word from land to sky. Around the beginning of the 13th century, English speakers began to use it figuratively to refer to rain clouds. So complete was the eventual shift in meaning that the expression displaced weolcan, the Old English word that had originally served as the general term for clouds.",
+  "The vocabulary of cloud science has an even longer history. Around 340 BC, the Greek philosopher Aristotle brought together much of what was then known about the natural world in a work entitled Meteorologica. In it, both the clouds that produced precipitation and the precipitation itself were called meteors for the first time. The Greek word meteoros, meaning ‘high in the sky’, thus gave rise to the modern term meteorology. Aristotle drew on intuition and straightforward observation, and his approach fell short of what would now be regarded as the scientific method. Meteorologica nevertheless stands as the earliest known attempt to deal systematically with a wide range of weather phenomena, giving particular attention to the circulation of water in nature.",
+  "Centuries of speculation about how clouds formed and behaved came to an end with the first scientific studies in the early 19th century. In 1802, working independently in England and France respectively, Luke Howard and Jean-Baptiste Lamarck devised strikingly different ways of naming clouds. Lamarck distinguished 12 categories, among them clouds he described in French as hazy, dappled or resembling a broom. His unusually informal, descriptive phrases won little recognition even in France. Howard, a methodical observer who believed that changes in cloud form might hold the key to forecasting the weather, drew on his considerable knowledge of Latin. The widespread acceptance of that language helped his scheme gain ground rapidly upon publication in 1803. An indication of its popularity comes from the German poet and dramatist Johann Wolfgang von Goethe, who dedicated four poems about clouds to Howard.",
+  "An expanded version of Howard's scheme gained formal approval at the International Meteorological Conference in 1891. Its scope was confined to the troposphere, the layer of the atmosphere nearest the Earth's surface. In the modern international system, the ten basic cloud genera in this layer are derived by considering five physical forms in relation to the heights at which they occur. A cloud may resemble a sheet or veil, a heap, a series of rolls or ripples, a tower often topped with fibres, or a collection of wisps. For sheets and rolls, the prefix alto- indicates an intermediate altitude, while cirro- denotes a high one. Clouds extending through several levels carry no indication of altitude in their names. Their formal assignment to a low or intermediate level depends on the height at which they first develop.",
+  "The discovery of clouds above the troposphere in the late 19th century gave descriptive language of the kind favoured by Lamarck a fresh role in cloud science. Separate schemes devised for the stratosphere and mesosphere adopted common names for the principal cloud types. The World Meteorological Organization uses both these schemes and the Latin terminology of the troposphere. Despite the difference in vocabulary, the same combination of shape and altitude underlies classification throughout these layers. Indeed, an observer might recognise in the upper layers the familiar outlines of veils, wisps or bands seen closer to Earth, although heaps and towers are absent. Sightings of these upper clouds are rare and occur predominantly in the polar regions.",
+  "The distinctions drawn by observers between clouds at different heights and of different shapes have a bearing on the study of the Earth's climate. Together with thickness, these two characteristics largely determine how a cloud affects temperatures locally, both at the surface and in the atmosphere. A tropospheric cloud can cool the area beneath it by reflecting some of the sunlight that reaches it. It can also produce warming by trapping radiation of longer wavelengths travelling upwards from the Earth's surface. Clouds in the layers above the troposphere are too thin and too scarce to influence climate change. For all the precision with which observers can now classify the clouds of the troposphere, clouds remain the greatest source of uncertainty in estimates of climate sensitivity."
+ ],
+ "questions": [
+  {
+   "type": "heading",
+   "prompt": "Paragraph A",
+   "options": [
+    "The climatic significance of differences between clouds",
+    "A poet's tribute to a scientific achievement",
+    "How a comparison became an everyday word",
+    "The return of descriptive names at greater heights",
+    "Two rival proposals meet with different receptions",
+    "The water cycle in ancient Greek thought",
+    "Combining appearance and elevation in a naming system"
+   ],
+   "answer": [
+    "How a comparison became an everyday word"
+   ],
+   "evidence": "So complete was the eventual shift in meaning that the expression displaced weolcan, the Old English word that had originally served as the general term for clouds.",
+   "explanation": "Đoạn A giải thích vì sao người Anh dùng từ chỉ khối đá để ví với mây, rồi dần dùng từ này thay cho tên gọi thông thường trước đó của mây."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph C",
+   "options": [
+    "The climatic significance of differences between clouds",
+    "A poet's tribute to a scientific achievement",
+    "How a comparison became an everyday word",
+    "The return of descriptive names at greater heights",
+    "Two rival proposals meet with different receptions",
+    "The water cycle in ancient Greek thought",
+    "Combining appearance and elevation in a naming system"
+   ],
+   "answer": [
+    "Two rival proposals meet with different receptions"
+   ],
+   "evidence": "The widespread acceptance of that language helped his scheme gain ground rapidly upon publication in 1803.",
+   "explanation": "Đoạn C đối chiếu cách đặt tên ít được đón nhận của Lamarck với hệ thống dùng tiếng Latinh nhanh chóng trở nên phổ biến của Howard. Việc Goethe đề tặng thơ chỉ là một minh họa cho thành công của Howard."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph D",
+   "options": [
+    "The climatic significance of differences between clouds",
+    "A poet's tribute to a scientific achievement",
+    "How a comparison became an everyday word",
+    "The return of descriptive names at greater heights",
+    "Two rival proposals meet with different receptions",
+    "The water cycle in ancient Greek thought",
+    "Combining appearance and elevation in a naming system"
+   ],
+   "answer": [
+    "Combining appearance and elevation in a naming system"
+   ],
+   "evidence": "In the modern international system, the ten basic cloud genera in this layer are derived by considering five physical forms in relation to the heights at which they occur.",
+   "explanation": "Đoạn D trình bày cách kết hợp hình dạng và độ cao để phân loại mây trong tầng đối lưu, sau đó giải thích cách thể hiện độ cao qua tiền tố."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph E",
+   "options": [
+    "The climatic significance of differences between clouds",
+    "A poet's tribute to a scientific achievement",
+    "How a comparison became an everyday word",
+    "The return of descriptive names at greater heights",
+    "Two rival proposals meet with different receptions",
+    "The water cycle in ancient Greek thought",
+    "Combining appearance and elevation in a naming system"
+   ],
+   "answer": [
+    "The return of descriptive names at greater heights"
+   ],
+   "evidence": "The discovery of clouds above the troposphere in the late 19th century gave descriptive language of the kind favoured by Lamarck a fresh role in cloud science.",
+   "explanation": "Khi phát hiện mây ở các tầng cao hơn tầng đối lưu, giới khoa học lại dùng những tên gọi mang tính mô tả, tương tự cách Lamarck từng đề xuất."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph F",
+   "options": [
+    "The climatic significance of differences between clouds",
+    "A poet's tribute to a scientific achievement",
+    "How a comparison became an everyday word",
+    "The return of descriptive names at greater heights",
+    "Two rival proposals meet with different receptions",
+    "The water cycle in ancient Greek thought",
+    "Combining appearance and elevation in a naming system"
+   ],
+   "answer": [
+    "The climatic significance of differences between clouds"
+   ],
+   "evidence": "Together with thickness, these two characteristics largely determine how a cloud affects temperatures locally, both at the surface and in the atmosphere.",
+   "explanation": "Đoạn F giải thích vì sao độ cao, hình dạng và độ dày của mây có ý nghĩa đối với khí hậu, đặc biệt là tác động làm ấm hoặc làm mát tại chỗ."
+  },
+  {
+   "type": "tfng",
+   "prompt": "The figurative use of the word ‘cloud’ initially referred to clouds associated with rain.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "Around the beginning of the 13th century, English speakers began to use it figuratively to refer to rain clouds.",
+   "explanation": "Khi bắt đầu được dùng theo nghĩa bóng vào khoảng đầu thế kỷ XIII, từ này dùng để chỉ mây mưa."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Aristotle applied the term ‘meteors’ exclusively to the water that fell from clouds.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "In it, both the clouds that produced precipitation and the precipitation itself were called meteors for the first time.",
+   "explanation": "Aristotle dùng thuật ngữ này cho cả giáng thủy lẫn những đám mây tạo ra giáng thủy. Từ ‘exclusively’ khiến nhận định trái với bài đọc."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Howard and Lamarck consulted each other while developing their classifications.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "In 1802, working independently in England and France respectively, Luke Howard and Jean-Baptiste Lamarck devised strikingly different ways of naming clouds.",
+   "explanation": "Hai người xây dựng hệ thống đặt tên một cách độc lập, trái với nhận định rằng họ đã tham khảo ý kiến của nhau trong quá trình này."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Goethe had met Howard in person before dedicating his poems to him.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "NOT GIVEN"
+   ],
+   "evidence": "",
+   "explanation": "Bài đọc cho biết Goethe đề tặng Howard bốn bài thơ về mây nhưng không cho biết hai người có từng gặp trực tiếp trước đó hay không."
+  },
+  {
+   "type": "gap",
+   "prompt": "For a cloud spanning several atmospheric levels, its official category is determined by the ____ at which formation begins.",
+   "options": [],
+   "answer": [
+    "height",
+    "altitude"
+   ],
+   "evidence": "Their formal assignment to a low or intermediate level depends on the height at which they first develop.",
+   "explanation": "Mây trải rộng qua nhiều tầng được xếp loại dựa vào độ cao nơi mây bắt đầu hình thành. Từ ‘height’ diễn đạt đúng đại lượng này."
+  },
+  {
+   "type": "gap",
+   "prompt": "Most observations of clouds in the stratosphere and mesosphere are made in the ____.",
+   "options": [],
+   "answer": [
+    "polar regions"
+   ],
+   "evidence": "Sightings of these upper clouds are rare and occur predominantly in the polar regions.",
+   "explanation": "Cụm ‘occur predominantly’ cho biết phần lớn các lần quan sát được mây ở hai tầng này đều diễn ra tại các vùng cực."
+  },
+  {
+   "type": "gap",
+   "prompt": "In addition to a cloud's shape and altitude, its ____ plays a major part in determining its effect on local temperatures.",
+   "options": [],
+   "answer": [
+    "thickness"
+   ],
+   "evidence": "Together with thickness, these two characteristics largely determine how a cloud affects temperatures locally, both at the surface and in the atmosphere.",
+   "explanation": "Hai đặc điểm được nhắc đến ở câu trước là hình dạng và độ cao. Yếu tố thứ ba ảnh hưởng lớn đến nhiệt độ tại chỗ là độ dày của mây."
+  }
+ ],
+ "level": "C1"
+}

@@ -1,0 +1,90 @@
+{
+ "level": "B1",
+ "topic": "Psychology",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What is a memory palace?",
+   "options": [
+    "A method invented by the writers of a BBC series",
+    "A real place you picture in your mind to store information",
+    "A quiet room at home where you keep your study notes",
+    "A museum in Britain about the detective Sherlock Holmes"
+   ],
+   "answer": ["A real place you picture in your mind to store information"],
+   "evidence": "It is a real structure, such as a home or building, that you can picture in your head.",
+   "explanation": "Đó là một nơi có thật mà bạn hình dung trong đầu rồi “đặt” vào đó những điều cần nhớ. Phim của BBC chỉ dùng lại phương pháp này, vì nó đã có từ hàng nghìn năm trước."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What should you do if the place you choose has only one or two rooms?",
+   "options": [
+    "Choose a much larger building instead",
+    "Learn only one or two words at a time",
+    "Imagine extra rooms that are not there",
+    "Use fixed parts such as doors and steps too"
+   ],
+   "answer": ["Use fixed parts such as doors and steps too"],
+   "evidence": "You can also use things like doors, passageways, steps or other permanent places along the physical path.",
+   "explanation": "Người nói bảo bạn đừng lo, vì có thể dùng thêm cửa, lối đi, bậc thềm và những chỗ cố định khác. Không cần đổi sang một tòa nhà lớn hơn."
+  },
+  {
+   "type": "mcq",
+   "prompt": "In the pizza example, what happens in the kitchen?",
+   "options": [
+    "Two tomatoes run after each other and burst.",
+    "A talking plant asks to be picked.",
+    "A large spoon watches a cooking program.",
+    "Someone steps over a broken bag."
+   ],
+   "answer": ["Two tomatoes run after each other and burst."],
+   "evidence": "Fifth, you walk into the kitchen and see two tomatoes chasing each other around the room.",
+   "explanation": "Trong bếp, hai quả cà chua đuổi nhau rồi va vào nhau và nổ tung. Ba chi tiết còn lại đều có trong bài nhưng ở chỗ khác: cây húng quế ở ngoài sân sau, chiếc thìa ở phòng khách, túi bột ở cửa trước."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What do both experts say about the images you create?",
+   "options": [
+    "They should be as realistic as possible.",
+    "They should stay completely still.",
+    "They work better if they are funny or strange.",
+    "They work better with only one in each room."
+   ],
+   "answer": ["They work better if they are funny or strange."],
+   "evidence": "Both he and Metivier say imagining things in a humorous or crazy way improves your ability to remember them.",
+   "explanation": "Cả hai chuyên gia cho rằng hình ảnh hài hước hoặc kỳ quặc giúp nhớ tốt hơn. Họ còn khuyên gắn hình ảnh với chuyển động, và bài nghe nói mỗi phòng có thể đặt nhiều hơn một thứ."
+  },
+  {
+   "type": "gap",
+   "prompt": "In the TV show, Holmes becomes calmer after he finds the ____ he had as a boy.",
+   "options": [],
+   "answer": ["dog"],
+   "evidence": "In one room, he finds his childhood dog, and the memory helps calm the detective.",
+   "explanation": "Trong một căn phòng của cung điện ký ức, Holmes gặp lại chú chó thời thơ ấu và ký ức đó giúp ông bình tĩnh lại."
+  },
+  {
+   "type": "gap",
+   "prompt": "In the bedroom, you imagine a cup of ____ with an unusual shape.",
+   "options": [],
+   "answer": ["water"],
+   "evidence": "On top of your bed sits a cup of water.",
+   "explanation": "Trên giường có một cốc nước mang hình miếng pizza lộn ngược. Nước là nguyên liệu thứ hai cần nhớ."
+  },
+  {
+   "type": "gap",
+   "prompt": "Before learning a long list of words, Metivier advises making a simple ____ of the palace.",
+   "options": [],
+   "answer": ["map"],
+   "evidence": "For instance, if you want to remember a lot of words, memory trainer Anthony Metivier suggests first drawing a simple map of your memory palace.",
+   "explanation": "Metivier khuyên trước hết hãy vẽ một sơ đồ đơn giản của cung điện ký ức rồi đánh số các vị trí."
+  },
+  {
+   "type": "gap",
+   "prompt": "Teacher James says a strong memory palace needs emotion, links to permanent things, and ____.",
+   "options": [],
+   "answer": ["movement"],
+   "evidence": "They are: emotion, movement, and connections between the object and something permanent.",
+   "explanation": "Ba yếu tố thầy James nêu ra là cảm xúc, chuyển động và sự kết nối với một vật cố định. Câu hỏi đã nhắc hai yếu tố, còn thiếu “movement”."
+  }
+ ]
+}

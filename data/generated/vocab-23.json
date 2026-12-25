@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "mathematical",
+   "topic": "Education",
+   "def": "Related to the study of numbers, shapes, quantities, and their relationships.",
+   "vi": "thuộc về toán học",
+   "example": "Students need strong mathematical skills to solve these complex problems.",
+   "exampleVi": "Học sinh cần có kỹ năng toán học tốt để giải những bài toán phức tạp này."
+  },
+  {
+   "word": "polo",
+   "topic": "Culture",
+   "def": "A team sport in which players ride horses and hit a ball with long sticks.",
+   "vi": "môn mã cầu",
+   "example": "The players rode their horses across the field during the polo match.",
+   "exampleVi": "Các cầu thủ cưỡi ngựa chạy khắp sân trong trận mã cầu."
+  },
+  {
+   "word": "adjustment",
+   "topic": "General",
+   "def": "A small change made to improve something or make it more suitable.",
+   "vi": "sự điều chỉnh, thay đổi nhỏ",
+   "example": "A small adjustment to your chair can reduce back pain.",
+   "exampleVi": "Chỉ cần điều chỉnh ghế một chút là bạn có thể giảm đau lưng."
+  },
+  {
+   "word": "oath",
+   "topic": "Society",
+   "def": "A serious formal promise to tell the truth or do something.",
+   "vi": "lời thề, lời tuyên thệ",
+   "example": "Each witness took an oath to tell the truth in court.",
+   "exampleVi": "Mỗi nhân chứng đều tuyên thệ sẽ nói sự thật trước tòa."
+  },
+  {
+   "word": "perception",
+   "topic": "Psychology",
+   "def": "The way someone understands or thinks about something.",
+   "vi": "nhận thức, cách nhìn nhận",
+   "example": "Social media can influence our perception of beauty and success.",
+   "exampleVi": "Mạng xã hội có thể ảnh hưởng đến cách chúng ta nhìn nhận vẻ đẹp và sự thành công."
+  },
+  {
+   "word": "arctic",
+   "topic": "Environment",
+   "def": "Related to the region around the North Pole.",
+   "vi": "thuộc vùng Bắc Cực",
+   "example": "Many arctic animals have thick fur to survive the freezing winters.",
+   "exampleVi": "Nhiều loài động vật vùng Bắc Cực có bộ lông dày để sống sót qua mùa đông giá rét."
+  },
+  {
+   "word": "innovative",
+   "topic": "Technology",
+   "def": "Introducing or using new and original ideas or methods.",
+   "vi": "có tính đổi mới, sáng tạo",
+   "example": "The company developed an innovative way to turn food waste into fuel.",
+   "exampleVi": "Công ty đã phát triển một phương pháp sáng tạo để biến chất thải thực phẩm thành nhiên liệu."
+  },
+  {
+   "word": "scent",
+   "topic": "General",
+   "def": "A particular smell that is easy to recognize, especially a pleasant one.",
+   "vi": "mùi, hương thơm",
+   "example": "The sweet scent of fresh flowers filled the entire room.",
+   "exampleVi": "Hương thơm ngọt ngào của hoa tươi lan tỏa khắp căn phòng."
+  },
+  {
+   "word": "karaoke",
+   "topic": "Culture",
+   "def": "An activity where people sing along to recorded music while reading lyrics on a screen.",
+   "vi": "karaoke, việc hát karaoke",
+   "example": "We sang karaoke together at my sister's birthday party last night.",
+   "exampleVi": "Tối qua, chúng tôi cùng hát karaoke tại tiệc sinh nhật của chị tôi."
+  },
+  {
+   "word": "justify",
+   "topic": "Communication",
+   "def": "To give good reasons for a decision, action, or belief.",
+   "vi": "đưa ra lý do chính đáng cho, chứng minh tính hợp lý của",
+   "example": "The manager had to justify the decision to increase prices.",
+   "exampleVi": "Người quản lý phải giải thích vì sao quyết định tăng giá là hợp lý."
+  },
+  {
+   "word": "fiscal",
+   "topic": "Business",
+   "def": "Related to government spending, taxes, and income.",
+   "vi": "thuộc về tài khóa, thuộc về ngân sách nhà nước",
+   "example": "The government introduced new fiscal measures to reduce public debt.",
+   "exampleVi": "Chính phủ đã đưa ra các biện pháp tài khóa mới để giảm nợ công."
+  },
+  {
+   "word": "affordable",
+   "topic": "Business",
+   "def": "Cheap enough for someone to buy or pay for.",
+   "vi": "có giá phải chăng, vừa túi tiền",
+   "example": "Many young families struggle to find affordable housing in large cities.",
+   "exampleVi": "Nhiều gia đình trẻ gặp khó khăn khi tìm nhà ở vừa túi tiền tại các thành phố lớn."
+  },
+  {
+   "word": "insult",
+   "topic": "Communication",
+   "def": "A rude remark or action intended to hurt or offend someone.",
+   "vi": "lời xúc phạm, hành động xúc phạm",
+   "example": "She considered his rude comment about her appearance an insult.",
+   "exampleVi": "Cô ấy coi lời nhận xét khiếm nhã về ngoại hình của mình là một lời xúc phạm."
+  },
+  {
+   "word": "acquisition",
+   "topic": "Education",
+   "def": "The process of gaining knowledge, skills, or something else.",
+   "vi": "sự tiếp thu, sự lĩnh hội",
+   "example": "Regular conversation plays an important role in language acquisition.",
+   "exampleVi": "Việc trò chuyện thường xuyên đóng vai trò quan trọng trong quá trình tiếp thu ngôn ngữ."
+  },
+  {
+   "word": "glow",
+   "topic": "General",
+   "def": "A soft, steady light coming from something.",
+   "vi": "ánh sáng dịu, ánh sáng mờ",
+   "example": "The warm glow of the candles made the room feel cosy.",
+   "exampleVi": "Ánh nến ấm áp khiến căn phòng trở nên ấm cúng."
+  },
+  {
+   "word": "closure",
+   "topic": "Society",
+   "def": "The act of permanently or temporarily stopping the operation of a place or service.",
+   "vi": "việc đóng cửa, việc ngừng hoạt động",
+   "example": "The closure of the local factory left hundreds of people unemployed.",
+   "exampleVi": "Việc nhà máy địa phương đóng cửa khiến hàng trăm người mất việc."
+  },
+  {
+   "word": "rusty",
+   "topic": "General",
+   "def": "Covered with a reddish-brown substance that forms on metal exposed to air and moisture.",
+   "vi": "bị gỉ, hoen gỉ",
+   "example": "The old bicycle had a rusty chain that needed replacing.",
+   "exampleVi": "Chiếc xe đạp cũ có sợi xích bị gỉ cần được thay mới."
+  },
+  {
+   "word": "micro",
+   "topic": "Education",
+   "def": "An informal name for the study of how individuals and businesses make economic decisions.",
+   "vi": "môn kinh tế vi mô",
+   "example": "In micro, we study how consumers respond to changes in prices.",
+   "exampleVi": "Trong môn kinh tế vi mô, chúng tôi học cách người tiêu dùng phản ứng trước những thay đổi về giá cả."
+  },
+  {
+   "word": "herb",
+   "topic": "General",
+   "def": "A plant whose leaves are used to add flavour to food.",
+   "vi": "rau thơm, cây gia vị",
+   "example": "Basil is a popular herb used in many Italian dishes.",
+   "exampleVi": "Húng quế là một loại rau thơm phổ biến trong nhiều món ăn Ý."
+  },
+  {
+   "word": "wealthy",
+   "topic": "Society",
+   "def": "Having a lot of money, property, or other valuable things.",
+   "vi": "giàu có, giàu sang",
+   "example": "Several wealthy families donated money to build a new hospital.",
+   "exampleVi": "Một số gia đình giàu có đã quyên góp tiền để xây một bệnh viện mới."
+  },
+  {
+   "word": "particle",
+   "topic": "Science",
+   "def": "An extremely small piece of a substance.",
+   "vi": "hạt, phần tử nhỏ",
+   "example": "Tiny particles of dust were floating in the sunlight.",
+   "exampleVi": "Những hạt bụi li ti lơ lửng trong ánh nắng."
+  },
+  {
+   "word": "cease",
+   "topic": "General",
+   "def": "To stop happening or doing something.",
+   "vi": "ngừng, chấm dứt",
+   "example": "The factory will cease production at the end of this month.",
+   "exampleVi": "Nhà máy sẽ ngừng sản xuất vào cuối tháng này."
+  },
+  {
+   "word": "berry",
+   "topic": "General",
+   "def": "A small, soft, juicy fruit that often contains several seeds.",
+   "vi": "quả mọng",
+   "example": "She picked a ripe red berry from the bush.",
+   "exampleVi": "Cô ấy hái một quả mọng chín đỏ trên bụi cây."
+  },
+  {
+   "word": "hilarious",
+   "topic": "Emotions",
+   "def": "Extremely funny and likely to make people laugh a lot.",
+   "vi": "cực kỳ hài hước, rất buồn cười",
+   "example": "His hilarious story made everyone at the table laugh uncontrollably.",
+   "exampleVi": "Câu chuyện vô cùng hài hước của anh ấy khiến mọi người quanh bàn cười không ngớt."
+  },
+  {
+   "word": "query",
+   "topic": "Communication",
+   "def": "A question asked to get information or clear up a doubt.",
+   "vi": "câu hỏi, thắc mắc",
+   "example": "Please contact our support team if you have a query about your booking.",
+   "exampleVi": "Vui lòng liên hệ với bộ phận hỗ trợ nếu bạn có thắc mắc về việc đặt chỗ."
+  },
+  {
+   "word": "wreck",
+   "topic": "Travel",
+   "def": "The badly damaged remains of a vehicle, ship, or aircraft.",
+   "vi": "xác xe, xác tàu, xác máy bay",
+   "example": "Divers discovered the wreck of an old ship near the island.",
+   "exampleVi": "Các thợ lặn phát hiện xác một con tàu cũ gần hòn đảo."
+  },
+  {
+   "word": "sketch",
+   "topic": "Culture",
+   "def": "To make a quick, simple drawing without many details.",
+   "vi": "phác thảo, vẽ phác",
+   "example": "The artist stopped to sketch the mountains in her notebook.",
+   "exampleVi": "Nữ họa sĩ dừng lại để vẽ phác những ngọn núi vào sổ tay."
+  },
+  {
+   "word": "coalition",
+   "topic": "Society",
+   "def": "A group of organizations or political parties that work together towards a shared goal.",
+   "vi": "liên minh, liên hiệp",
+   "example": "Several political parties formed a coalition to establish a new government.",
+   "exampleVi": "Một số đảng chính trị đã thành lập liên minh để lập chính phủ mới."
+  },
+  {
+   "word": "tackle",
+   "topic": "General",
+   "def": "To make an effort to deal with a difficult problem or situation.",
+   "vi": "giải quyết, đối phó với",
+   "example": "The city needs better public transport to tackle traffic congestion.",
+   "exampleVi": "Thành phố cần cải thiện hệ thống giao thông công cộng để giải quyết tình trạng ùn tắc."
+  },
+  {
+   "word": "creepy",
+   "topic": "Emotions",
+   "def": "Making you feel nervous, uncomfortable, or slightly frightened.",
+   "vi": "rợn người, đáng sợ",
+   "example": "We heard a creepy noise coming from the empty house.",
+   "exampleVi": "Chúng tôi nghe thấy một âm thanh rợn người phát ra từ ngôi nhà bỏ trống."
+  },
+  {
+   "word": "swan",
+   "topic": "Animals",
+   "def": "A large water bird with a long neck and usually white feathers.",
+   "vi": "thiên nga",
+   "example": "A white swan glided slowly across the surface of the lake.",
+   "exampleVi": "Một con thiên nga trắng chậm rãi lướt trên mặt hồ."
+  },
+  {
+   "word": "waist",
+   "topic": "Health",
+   "def": "The part of your body between your ribs and hips.",
+   "vi": "eo, vòng eo",
+   "example": "The tailor measured my waist before making the trousers.",
+   "exampleVi": "Người thợ may đo vòng eo của tôi trước khi may quần."
+  },
+  {
+   "word": "virtue",
+   "topic": "Society",
+   "def": "A good moral quality in a person's character.",
+   "vi": "đức tính tốt, phẩm chất tốt đẹp",
+   "example": "Patience is an important virtue for anyone working with young children.",
+   "exampleVi": "Kiên nhẫn là một đức tính quan trọng đối với bất kỳ ai làm việc với trẻ nhỏ."
+  },
+  {
+   "word": "swift",
+   "topic": "General",
+   "def": "Happening or moving very quickly.",
+   "vi": "nhanh chóng, mau lẹ",
+   "example": "The firefighters' swift response prevented the fire from spreading further.",
+   "exampleVi": "Nhờ lực lượng cứu hỏa ứng phó nhanh chóng, đám cháy đã không lan rộng thêm."
+  },
+  {
+   "word": "crab",
+   "topic": "Animals",
+   "def": "A sea or freshwater animal with a hard shell, ten legs, and two claws.",
+   "vi": "con cua",
+   "example": "A small crab moved sideways across the wet sand.",
+   "exampleVi": "Một con cua nhỏ bò ngang trên nền cát ướt."
+  },
+  {
+   "word": "mentor",
+   "topic": "Work",
+   "def": "An experienced person who gives advice and support to someone less experienced.",
+   "vi": "người cố vấn, người hướng dẫn",
+   "example": "My mentor helped me develop the skills needed to lead a team.",
+   "exampleVi": "Người cố vấn đã giúp tôi phát triển những kỹ năng cần thiết để dẫn dắt một nhóm."
+  },
+  {
+   "word": "rival",
+   "topic": "Business",
+   "def": "A person, team, or organization competing with another for the same goal.",
+   "vi": "đối thủ, đối thủ cạnh tranh",
+   "example": "The company lowered its prices to compete with its biggest rival.",
+   "exampleVi": "Công ty đã hạ giá để cạnh tranh với đối thủ lớn nhất của mình."
+  },
+  {
+   "word": "assumption",
+   "topic": "Psychology",
+   "def": "Something you believe to be true without having enough proof.",
+   "vi": "giả định, điều mặc nhiên cho là đúng",
+   "example": "Our plan was based on the assumption that everyone had internet access.",
+   "exampleVi": "Kế hoạch của chúng tôi dựa trên giả định rằng mọi người đều có thể truy cập Internet."
+  },
+  {
+   "word": "shrink",
+   "topic": "Health",
+   "def": "An informal word for a psychiatrist or therapist.",
+   "vi": "bác sĩ tâm thần, bác sĩ tâm lý (cách nói thân mật)",
+   "example": "After the divorce, he started seeing a shrink once a week.",
+   "exampleVi": "Sau khi ly hôn, anh ấy bắt đầu đi gặp bác sĩ tâm lý mỗi tuần một lần."
+  },
+  {
+   "word": "commonwealth",
+   "topic": "Society",
+   "def": "An association of independent countries with historical links that cooperate on shared interests.",
+   "vi": "khối thịnh vượng chung",
+   "example": "Many former British colonies are now members of the Commonwealth.",
+   "exampleVi": "Nhiều thuộc địa cũ của Anh hiện là thành viên của Khối Thịnh vượng chung."
+  },
+  {
+   "word": "blink",
+   "topic": "Health",
+   "def": "To close and open your eyes very quickly.",
+   "vi": "chớp mắt",
+   "example": "I had to blink several times in the bright sunlight.",
+   "exampleVi": "Tôi phải chớp mắt vài lần dưới ánh nắng chói chang."
+  },
+  {
+   "word": "audition",
+   "topic": "Culture",
+   "def": "A short performance to show whether someone is suitable for a particular role.",
+   "vi": "buổi thử vai, buổi thi tuyển biểu diễn",
+   "example": "She practised her lines every evening before the audition for the school play.",
+   "exampleVi": "Cô ấy tập lời thoại mỗi tối trước buổi thử vai cho vở kịch của trường."
+  },
+  {
+   "word": "crawl",
+   "topic": "General",
+   "def": "To move forward on your hands and knees or close to the ground.",
+   "vi": "bò, trườn",
+   "example": "The baby started to crawl across the living room floor.",
+   "exampleVi": "Em bé bắt đầu bò trên sàn phòng khách."
+  },
+  {
+   "word": "cellar",
+   "topic": "General",
+   "def": "A room below ground level, usually used for storing things.",
+   "vi": "hầm chứa, tầng hầm",
+   "example": "We keep potatoes and onions in the cool cellar downstairs.",
+   "exampleVi": "Chúng tôi bảo quản khoai tây và hành tây trong căn hầm mát mẻ bên dưới nhà."
+  },
+  {
+   "word": "bombing",
+   "topic": "Society",
+   "def": "An attack in which one or more explosive devices are set off.",
+   "vi": "vụ đánh bom, cuộc đánh bom",
+   "example": "The bombing damaged several buildings near the central railway station.",
+   "exampleVi": "Vụ đánh bom đã làm hư hại một số tòa nhà gần ga đường sắt trung tâm."
+  },
+  {
+   "word": "axis",
+   "topic": "Science",
+   "def": "An imaginary line around which an object turns.",
+   "vi": "trục, trục quay",
+   "example": "The Earth rotates on its axis approximately once every twenty-four hours.",
+   "exampleVi": "Trái Đất tự quay quanh trục khoảng một vòng mỗi hai mươi tư giờ."
+  },
+  {
+   "word": "absurd",
+   "topic": "General",
+   "def": "Completely unreasonable or silly and difficult to take seriously.",
+   "vi": "vô lý, phi lý, lố bịch",
+   "example": "It seems absurd to spend so much money on a single meal.",
+   "exampleVi": "Chi nhiều tiền như vậy cho chỉ một bữa ăn thì thật vô lý."
+  },
+  {
+   "word": "offshore",
+   "topic": "Environment",
+   "def": "Located in the sea at some distance from the coast.",
+   "vi": "ngoài khơi, xa bờ",
+   "example": "The country plans to build several offshore wind farms.",
+   "exampleVi": "Quốc gia này dự định xây dựng một số trang trại điện gió ngoài khơi."
+  },
+  {
+   "word": "nationwide",
+   "topic": "Society",
+   "def": "Taking place or existing throughout an entire country.",
+   "vi": "trên toàn quốc, có quy mô toàn quốc",
+   "example": "The government launched a nationwide campaign to encourage people to recycle.",
+   "exampleVi": "Chính phủ đã phát động một chiến dịch trên toàn quốc nhằm khuyến khích người dân tái chế."
+  },
+  {
+   "word": "margin",
+   "topic": "General",
+   "def": "The difference between two amounts, scores, or results.",
+   "vi": "mức chênh lệch, cách biệt",
+   "example": "Our team won the final by a narrow margin of two points.",
+   "exampleVi": "Đội chúng tôi thắng trận chung kết với cách biệt sít sao chỉ hai điểm."
+  },
+  {
+   "word": "mortal",
+   "topic": "General",
+   "def": "Unable to live forever and certain to die eventually.",
+   "vi": "không bất tử, rồi cũng phải chết",
+   "example": "Unlike the gods in these stories, humans are mortal.",
+   "exampleVi": "Không giống các vị thần trong những câu chuyện này, con người ai rồi cũng phải chết."
+  },
+  {
+   "word": "penguin",
+   "topic": "Animals",
+   "def": "A black and white seabird that cannot fly but swims very well.",
+   "vi": "chim cánh cụt",
+   "example": "The penguin dived into the icy water to catch fish.",
+   "exampleVi": "Con chim cánh cụt lặn xuống làn nước lạnh buốt để bắt cá."
+  },
+  {
+   "word": "vaccine",
+   "topic": "Health",
+   "def": "A substance that trains the immune system to protect the body against a particular disease.",
+   "vi": "vắc xin",
+   "example": "Researchers are developing a new vaccine to protect people against the disease.",
+   "exampleVi": "Các nhà nghiên cứu đang phát triển một loại vắc xin mới để bảo vệ mọi người khỏi căn bệnh này."
+  },
+  {
+   "word": "unconscious",
+   "topic": "Health",
+   "def": "Unable to see, hear, or respond to what is happening around you.",
+   "vi": "bất tỉnh, mất ý thức",
+   "example": "The cyclist was unconscious for several minutes after the accident.",
+   "exampleVi": "Người đi xe đạp đã bất tỉnh trong vài phút sau vụ tai nạn."
+  },
+  {
+   "word": "racist",
+   "topic": "Society",
+   "def": "Someone who treats people unfairly because of their race or believes one race is superior.",
+   "vi": "người phân biệt chủng tộc",
+   "example": "He was called a racist for refusing to hire people of certain races.",
+   "exampleVi": "Ông ta bị gọi là người phân biệt chủng tộc vì từ chối tuyển dụng người thuộc một số chủng tộc nhất định."
+  },
+  {
+   "word": "supervision",
+   "topic": "Work",
+   "def": "The act of watching and guiding someone to ensure they work safely or correctly.",
+   "vi": "sự giám sát, sự trông coi",
+   "example": "New employees operate the machinery under the supervision of experienced staff.",
+   "exampleVi": "Nhân viên mới vận hành máy móc dưới sự giám sát của những nhân viên có kinh nghiệm."
+  },
+  {
+   "word": "burial",
+   "topic": "Culture",
+   "def": "The act of placing a dead person's body in the ground.",
+   "vi": "việc chôn cất, lễ an táng",
+   "example": "The family gathered at the cemetery for their grandfather's burial.",
+   "exampleVi": "Gia đình tập trung tại nghĩa trang để dự lễ an táng ông."
+  },
+  {
+   "word": "transcript",
+   "topic": "Education",
+   "def": "An official record of the courses a student has taken and the grades received.",
+   "vi": "bảng điểm, bảng điểm chính thức",
+   "example": "You must submit your academic transcript with your university application.",
+   "exampleVi": "Bạn phải nộp bảng điểm cùng với hồ sơ đăng ký vào đại học."
+  },
+  {
+   "word": "temporarily",
+   "topic": "General",
+   "def": "For a limited period of time.",
+   "vi": "tạm thời, trong thời gian ngắn",
+   "example": "The library is temporarily closed while workers repair the roof.",
+   "exampleVi": "Thư viện tạm thời đóng cửa trong thời gian công nhân sửa mái nhà."
+  },
+  {
+   "word": "corrupt",
+   "topic": "Society",
+   "def": "Willing to use power dishonestly for personal gain.",
+   "vi": "tham nhũng, nhận hối lộ",
+   "example": "Several corrupt officials accepted bribes from local construction companies.",
+   "exampleVi": "Một số quan chức tham nhũng đã nhận hối lộ từ các công ty xây dựng địa phương."
+  },
+  {
+   "word": "withdrawal",
+   "topic": "Business",
+   "def": "The act of taking money out of a bank account.",
+   "vi": "việc rút tiền, giao dịch rút tiền",
+   "example": "The bank charges a small fee for each cash withdrawal.",
+   "exampleVi": "Ngân hàng thu một khoản phí nhỏ cho mỗi lần rút tiền mặt."
+  },
+  {
+   "word": "balanced",
+   "topic": "Health",
+   "def": "Containing different things in the right amounts or proportions.",
+   "vi": "cân bằng, cân đối",
+   "example": "A balanced diet includes vegetables, fruit, protein, and whole grains.",
+   "exampleVi": "Một chế độ ăn cân đối bao gồm rau củ, trái cây, thực phẩm giàu đạm và ngũ cốc nguyên hạt."
+  }
+ ]
+}

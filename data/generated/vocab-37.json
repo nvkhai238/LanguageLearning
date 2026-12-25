@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "repose",
+   "topic": "General",
+   "def": "To lie or sit in a relaxed position in order to rest.",
+   "vi": "nằm nghỉ, nghỉ ngơi",
+   "example": "After lunch, the guests reposed on long chairs in the shade of the garden.",
+   "exampleVi": "Sau bữa trưa, các vị khách ngả lưng nghỉ ngơi trên ghế dài dưới bóng cây trong vườn."
+  },
+  {
+   "word": "ornate",
+   "topic": "Culture",
+   "def": "Covered with a lot of detailed and complicated decoration.",
+   "vi": "trang trí công phu, chạm trổ cầu kỳ, hoa mỹ",
+   "example": "Visitors admired the palace's ornate ceiling, which was covered in gold flowers and angels.",
+   "exampleVi": "Du khách trầm trồ trước trần cung điện được trang trí cầu kỳ, phủ kín hoa và thiên thần dát vàng."
+  },
+  {
+   "word": "mercantile",
+   "topic": "Business",
+   "def": "Connected with buying and selling goods in order to make money.",
+   "vi": "thuộc về buôn bán, thương mại",
+   "example": "Hoi An grew into a rich mercantile town where foreign traders exchanged silk and ceramics.",
+   "exampleVi": "Hội An từng phát triển thành một đô thị buôn bán sầm uất, nơi thương nhân nước ngoài trao đổi tơ lụa và gốm sứ."
+  },
+  {
+   "word": "disseminate",
+   "topic": "Communication",
+   "def": "To spread information or ideas widely so that many people receive them.",
+   "vi": "phổ biến, truyền bá, lan truyền",
+   "example": "Health officials used social media to disseminate accurate advice about the new vaccine.",
+   "exampleVi": "Các quan chức y tế dùng mạng xã hội để phổ biến những lời khuyên chính xác về loại vắc-xin mới."
+  },
+  {
+   "word": "encompass",
+   "topic": "General",
+   "def": "To include a wide range of things, ideas or areas.",
+   "vi": "bao gồm, bao hàm, bao trùm",
+   "example": "The course encompasses everything from basic grammar to advanced academic writing.",
+   "exampleVi": "Khóa học bao gồm mọi thứ, từ ngữ pháp cơ bản đến viết học thuật nâng cao."
+  },
+  {
+   "word": "ethos",
+   "topic": "Culture",
+   "def": "The set of beliefs and values that guides a particular group or organization.",
+   "vi": "hệ giá trị, tinh thần chung, nét đặc trưng văn hóa",
+   "example": "Teamwork and honesty are central to the school's ethos, so competition is rarely encouraged.",
+   "exampleVi": "Tinh thần đồng đội và sự trung thực là giá trị cốt lõi của trường, nên việc ganh đua hiếm khi được khuyến khích."
+  },
+  {
+   "word": "subsistence",
+   "topic": "Society",
+   "def": "The state of having just enough food or money to stay alive.",
+   "vi": "sự đủ sống qua ngày, mức sống tối thiểu",
+   "example": "Many villagers depend on the river for subsistence and have nothing left to sell.",
+   "exampleVi": "Nhiều người dân trong làng dựa vào con sông để đủ ăn qua ngày và chẳng còn dư gì để bán."
+  },
+  {
+   "word": "divination",
+   "topic": "Culture",
+   "def": "The practice of trying to discover the future by supernatural means.",
+   "vi": "thuật bói toán, việc bói toán",
+   "example": "Ancient Chinese kings practised divination by reading cracks in heated animal bones.",
+   "exampleVi": "Các vị vua Trung Hoa cổ đại bói toán bằng cách xem vết nứt trên xương thú được hơ nóng."
+  },
+  {
+   "word": "methodological",
+   "topic": "Science",
+   "def": "Relating to the system of ways used to do research or study something.",
+   "vi": "thuộc về phương pháp luận, về mặt phương pháp",
+   "example": "The reviewers rejected the study because of serious methodological errors in how data was collected.",
+   "exampleVi": "Hội đồng phản biện bác bỏ nghiên cứu vì có sai sót nghiêm trọng về phương pháp thu thập dữ liệu."
+  },
+  {
+   "word": "spire",
+   "topic": "Culture",
+   "def": "A tall, pointed structure on top of a building, especially a church.",
+   "vi": "ngọn tháp nhọn, chóp nhọn nhà thờ",
+   "example": "The church's tall spire can be seen from almost every street in the town.",
+   "exampleVi": "Từ hầu hết các con phố trong thị trấn đều có thể nhìn thấy ngọn tháp cao nhọn của nhà thờ."
+  },
+  {
+   "word": "axiom",
+   "topic": "Science",
+   "def": "A statement or principle that people accept as true without needing proof.",
+   "vi": "tiên đề, chân lý hiển nhiên",
+   "example": "It is an axiom of economics that prices rise when demand exceeds supply.",
+   "exampleVi": "Giá tăng khi cầu vượt cung là một chân lý hiển nhiên trong kinh tế học."
+  },
+  {
+   "word": "aberration",
+   "topic": "General",
+   "def": "Something that is different from what is normal or expected, usually only temporarily.",
+   "vi": "sự khác thường, sự lệch chuẩn, trường hợp cá biệt",
+   "example": "Her poor score was an aberration; she normally gets the highest marks in class.",
+   "exampleVi": "Điểm kém lần này của cô ấy chỉ là trường hợp cá biệt, bình thường cô ấy luôn cao điểm nhất lớp."
+  },
+  {
+   "word": "venomous",
+   "topic": "Animals",
+   "def": "Able to put poison into another creature by biting or stinging it.",
+   "vi": "có nọc độc",
+   "example": "Hikers should wear high boots because venomous snakes live in the long grass.",
+   "exampleVi": "Người đi bộ đường dài nên mang ủng cao cổ vì trong đám cỏ rậm có rắn độc."
+  },
+  {
+   "word": "etching",
+   "topic": "Culture",
+   "def": "A picture printed from a metal plate whose lines were cut using acid.",
+   "vi": "tranh khắc axit, bản in khắc axit",
+   "example": "The museum paid thousands of dollars for a small etching printed by Rembrandt himself.",
+   "exampleVi": "Bảo tàng đã chi hàng nghìn đô la để mua một bức tranh khắc axit nhỏ do chính tay Rembrandt in."
+  },
+  {
+   "word": "topple",
+   "topic": "Society",
+   "def": "To remove a government or leader from power.",
+   "vi": "lật đổ, hạ bệ",
+   "example": "Weeks of mass protests finally toppled the president, who fled the country overnight.",
+   "exampleVi": "Nhiều tuần biểu tình rầm rộ cuối cùng đã lật đổ vị tổng thống, khiến ông ta phải bỏ trốn khỏi đất nước ngay trong đêm."
+  },
+  {
+   "word": "irrevocable",
+   "topic": "General",
+   "def": "Impossible to change, cancel or take back once done.",
+   "vi": "không thể thay đổi, không thể hủy bỏ, không thể đảo ngược",
+   "example": "Think carefully before you sign, because the decision is irrevocable.",
+   "exampleVi": "Hãy nghĩ kỹ trước khi ký, vì quyết định này không thể thay đổi được nữa."
+  },
+  {
+   "word": "romp",
+   "topic": "Animals",
+   "def": "To play in a lively and noisy way, running and jumping around.",
+   "vi": "nô đùa, chạy nhảy đùa nghịch",
+   "example": "The puppies romped around the garden all afternoon, chasing each other and barking happily.",
+   "exampleVi": "Lũ chó con nô đùa trong vườn suốt buổi chiều, vừa rượt nhau vừa sủa mừng rỡ."
+  },
+  {
+   "word": "contagion",
+   "topic": "Health",
+   "def": "The spreading of a disease from one person to another by contact.",
+   "vi": "sự lây nhiễm, sự lây lan",
+   "example": "Patients were kept in separate rooms to reduce the risk of contagion.",
+   "exampleVi": "Bệnh nhân được cách ly trong phòng riêng để giảm nguy cơ lây nhiễm."
+  },
+  {
+   "word": "resounding",
+   "topic": "General",
+   "def": "Very great, clear and complete, used especially about success or defeat.",
+   "vi": "vang dội, giòn giã",
+   "example": "The charity concert was a resounding success, raising twice as much money as expected.",
+   "exampleVi": "Buổi hòa nhạc từ thiện thành công vang dội, quyên góp được số tiền gấp đôi dự kiến."
+  },
+  {
+   "word": "assimilate",
+   "topic": "Society",
+   "def": "To become, or make someone become, a full part of a different community or culture.",
+   "vi": "hòa nhập, đồng hóa",
+   "example": "Young immigrants often assimilate faster than their parents because they learn the language at school.",
+   "exampleVi": "Người nhập cư trẻ thường hòa nhập nhanh hơn cha mẹ vì được học ngôn ngữ ở trường."
+  },
+  {
+   "word": "colloquium",
+   "topic": "Education",
+   "def": "A formal academic meeting where experts give talks and discuss a subject.",
+   "vi": "hội thảo khoa học, buổi tọa đàm học thuật",
+   "example": "Three professors presented their latest findings at the university's annual physics colloquium.",
+   "exampleVi": "Ba giáo sư đã trình bày những phát hiện mới nhất tại hội thảo vật lý thường niên của trường đại học."
+  },
+  {
+   "word": "spurious",
+   "topic": "General",
+   "def": "False or not genuine, although it may seem real or reasonable.",
+   "vi": "giả mạo, sai lệch, không có căn cứ",
+   "example": "The company made spurious claims that its tea could cure cancer.",
+   "exampleVi": "Công ty này đưa ra những lời quảng cáo vô căn cứ rằng trà của họ có thể chữa khỏi ung thư."
+  },
+  {
+   "word": "vandal",
+   "topic": "Society",
+   "def": "A person who deliberately damages or destroys public or private property.",
+   "vi": "kẻ phá hoại (tài sản)",
+   "example": "Vandals smashed the windows of the bus stop and sprayed paint on its walls.",
+   "exampleVi": "Những kẻ phá hoại đã đập vỡ cửa kính trạm xe buýt và xịt sơn lên tường."
+  },
+  {
+   "word": "articulation",
+   "topic": "Communication",
+   "def": "The way in which someone pronounces words or produces speech sounds.",
+   "vi": "sự phát âm, cách phát âm rõ tiếng",
+   "example": "Actors practise tongue twisters to improve their articulation so every word can be heard.",
+   "exampleVi": "Diễn viên luyện các câu nói líu lưỡi để phát âm rõ hơn, giúp khán giả nghe được từng chữ."
+  },
+  {
+   "word": "fabricate",
+   "topic": "General",
+   "def": "To invent false information in order to deceive people.",
+   "vi": "bịa đặt, ngụy tạo",
+   "example": "The scientist lost his job after admitting that he had fabricated the test results.",
+   "exampleVi": "Nhà khoa học bị mất việc sau khi thừa nhận đã ngụy tạo kết quả thí nghiệm."
+  },
+  {
+   "word": "anthropological",
+   "topic": "Science",
+   "def": "Connected with the scientific study of human beings, their societies and cultures.",
+   "vi": "thuộc về nhân học, thuộc về nhân loại học",
+   "example": "Her anthropological research describes how families in remote mountain villages celebrate marriage.",
+   "exampleVi": "Nghiên cứu nhân học của cô mô tả cách các gia đình ở những bản làng vùng núi xa xôi tổ chức hôn lễ."
+  },
+  {
+   "word": "reissue",
+   "topic": "Culture",
+   "def": "To publish or produce something again, especially after it has been unavailable.",
+   "vi": "tái bản, phát hành lại, cấp lại",
+   "example": "The publisher will reissue the classic novel next month with a new cover.",
+   "exampleVi": "Tháng tới, nhà xuất bản sẽ tái bản cuốn tiểu thuyết kinh điển này với bìa mới."
+  },
+  {
+   "word": "seedy",
+   "topic": "Society",
+   "def": "Dirty, in bad condition and probably connected with dishonest or illegal activities.",
+   "vi": "nhếch nhác, tồi tàn, mờ ám",
+   "example": "Police raided a seedy bar near the docks where stolen phones were being sold.",
+   "exampleVi": "Cảnh sát đột kích một quán bar nhếch nhác gần bến cảng, nơi buôn bán điện thoại ăn cắp."
+  },
+  {
+   "word": "contraption",
+   "topic": "Technology",
+   "def": "A machine or device that looks strange, complicated or unlikely to work well.",
+   "vi": "cỗ máy kỳ quặc, thiết bị lạ lùng",
+   "example": "My uncle built a strange contraption of wheels and ropes to water his plants.",
+   "exampleVi": "Chú tôi chế ra một cỗ máy kỳ quặc gồm bánh xe và dây thừng để tưới cây."
+  },
+  {
+   "word": "brimstone",
+   "topic": "Culture",
+   "def": "An old word for sulfur, linked in religion with the punishments of hell.",
+   "vi": "diêm sinh, lưu huỳnh (gắn với lửa địa ngục)",
+   "example": "The preacher frightened the crowd with stories of fire and brimstone awaiting sinners in hell.",
+   "exampleVi": "Nhà thuyết giáo khiến đám đông khiếp sợ với những câu chuyện về lửa và diêm sinh chờ đợi kẻ có tội dưới địa ngục."
+  },
+  {
+   "word": "philanthropic",
+   "topic": "Society",
+   "def": "Helping people in need, especially by giving money to good causes.",
+   "vi": "từ thiện, nhân đức, bác ái",
+   "example": "The family's philanthropic foundation has paid for ten new schools in poor areas.",
+   "exampleVi": "Quỹ từ thiện của gia đình này đã tài trợ xây mười ngôi trường mới ở các vùng nghèo."
+  },
+  {
+   "word": "etch",
+   "topic": "Culture",
+   "def": "To cut lines, words or a picture into a hard surface.",
+   "vi": "khắc, khắc axit",
+   "example": "The jeweller etched the couple's names and wedding date inside the silver rings.",
+   "exampleVi": "Người thợ kim hoàn khắc tên và ngày cưới của đôi vợ chồng vào mặt trong cặp nhẫn bạc."
+  },
+  {
+   "word": "philanthropist",
+   "topic": "Society",
+   "def": "A rich person who gives a lot of money to help others.",
+   "vi": "nhà từ thiện, nhà hảo tâm",
+   "example": "A wealthy philanthropist donated two million dollars to build a children's hospital.",
+   "exampleVi": "Một nhà từ thiện giàu có đã hiến tặng hai triệu đô la để xây bệnh viện nhi."
+  },
+  {
+   "word": "stipulation",
+   "topic": "Business",
+   "def": "A condition that must be accepted as part of an agreement.",
+   "vi": "điều khoản, điều kiện quy định",
+   "example": "She lent them the house with the stipulation that no pets were allowed inside.",
+   "exampleVi": "Cô ấy cho họ mượn nhà với điều kiện không được mang thú nuôi vào trong."
+  },
+  {
+   "word": "elated",
+   "topic": "Emotions",
+   "def": "Extremely happy and excited because something good has happened.",
+   "vi": "vô cùng phấn khởi, mừng rỡ, hân hoan",
+   "example": "Minh was elated when he heard that he had won a full scholarship.",
+   "exampleVi": "Minh mừng rỡ vô cùng khi nghe tin mình giành được học bổng toàn phần."
+  },
+  {
+   "word": "fallacy",
+   "topic": "General",
+   "def": "A mistake in reasoning that makes an argument false, although it may sound convincing.",
+   "vi": "ngụy biện, lập luận sai lầm",
+   "example": "Assuming a product is good simply because it is popular is a common logical fallacy.",
+   "exampleVi": "Cho rằng một sản phẩm tốt chỉ vì nó được ưa chuộng là một lối ngụy biện thường gặp."
+  },
+  {
+   "word": "hindrance",
+   "topic": "General",
+   "def": "Something or someone that makes it more difficult to do something.",
+   "vi": "vật cản, trở ngại, sự cản trở",
+   "example": "Heavy luggage was a real hindrance when we had to climb four flights of stairs.",
+   "exampleVi": "Hành lý nặng quả là một trở ngại khi chúng tôi phải leo bốn tầng cầu thang."
+  },
+  {
+   "word": "embed",
+   "topic": "General",
+   "def": "To fix something firmly and deeply into the material around it.",
+   "vi": "gắn chặt vào, cắm sâu vào, ghim vào",
+   "example": "Tiny pieces of glass were embedded in his hand after the window broke.",
+   "exampleVi": "Những mảnh kính nhỏ li ti ghim sâu vào tay anh ấy sau khi cửa sổ bị vỡ."
+  },
+  {
+   "word": "snippet",
+   "topic": "Communication",
+   "def": "A small piece of something, such as information, music, conversation or news.",
+   "vi": "mẩu nhỏ, đoạn trích ngắn",
+   "example": "The band posted a ten-second snippet of their new song online to excite fans.",
+   "exampleVi": "Ban nhạc đăng lên mạng một đoạn dài mười giây trong bài hát mới khiến người hâm mộ háo hức."
+  },
+  {
+   "word": "attrition",
+   "topic": "Work",
+   "def": "A gradual fall in the number of people in a group, for example through resignations.",
+   "vi": "sự hao hụt dần, sự giảm dần nhân sự",
+   "example": "The firm cut its staff through attrition, simply not replacing workers who retired or resigned.",
+   "exampleVi": "Công ty tinh giản nhân sự theo hướng giảm dần tự nhiên, tức là không tuyển người thay cho những ai nghỉ hưu hay xin thôi việc."
+  },
+  {
+   "word": "ostensibly",
+   "topic": "General",
+   "def": "According to what is claimed or appears to be true, though perhaps not in reality.",
+   "vi": "bề ngoài là, trên danh nghĩa, làm như thể",
+   "example": "He came ostensibly to return a book, but he really wanted to borrow money.",
+   "exampleVi": "Bề ngoài thì anh ta đến để trả sách, nhưng thực ra là muốn vay tiền."
+  },
+  {
+   "word": "fruition",
+   "topic": "Work",
+   "def": "The point at which a plan or hope finally becomes real or successful.",
+   "vi": "sự thành hiện thực, sự đơm hoa kết trái",
+   "example": "After ten years of planning, the metro project has finally come to fruition.",
+   "exampleVi": "Sau mười năm lên kế hoạch, dự án tàu điện ngầm cuối cùng cũng thành hiện thực."
+  },
+  {
+   "word": "materialism",
+   "topic": "Society",
+   "def": "The belief that money and possessions are more important than anything else in life.",
+   "vi": "lối sống vật chất, chủ nghĩa vật chất",
+   "example": "Critics say constant advertising encourages materialism by linking happiness to buying new things.",
+   "exampleVi": "Giới phê bình cho rằng quảng cáo tràn lan cổ xúy lối sống vật chất khi gắn hạnh phúc với việc mua sắm đồ mới."
+  },
+  {
+   "word": "hysterically",
+   "topic": "Emotions",
+   "def": "In a wild, uncontrolled way because of strong fear, excitement or amusement.",
+   "vi": "một cách cuồng loạn, không kiềm chế được",
+   "example": "The lost child was crying hysterically and could not even tell us his name.",
+   "exampleVi": "Đứa bé bị lạc khóc nức nở không kiềm lại được, thậm chí không nói nổi tên mình."
+  },
+  {
+   "word": "milieu",
+   "topic": "Society",
+   "def": "The social and cultural environment in which a person lives or works.",
+   "vi": "môi trường xã hội, môi trường văn hóa",
+   "example": "Growing up in an artistic milieu, she met many painters and writers at home.",
+   "exampleVi": "Lớn lên trong một môi trường nghệ thuật, cô được gặp nhiều họa sĩ và nhà văn ngay tại nhà."
+  },
+  {
+   "word": "hapless",
+   "topic": "General",
+   "def": "Having bad luck and deserving pity.",
+   "vi": "xui xẻo, không may, đen đủi",
+   "example": "The hapless tourists lost their passports, missed their flight and then got food poisoning.",
+   "exampleVi": "Những vị khách du lịch xui xẻo ấy mất hộ chiếu, lỡ chuyến bay rồi còn bị ngộ độc thực phẩm."
+  },
+  {
+   "word": "shoal",
+   "topic": "Animals",
+   "def": "A large group of fish of the same kind swimming together.",
+   "vi": "đàn cá, bầy cá",
+   "example": "While diving near the reef, we swam beside a shoal of bright yellow fish.",
+   "exampleVi": "Khi lặn gần rạn san hô, chúng tôi bơi bên cạnh một đàn cá màu vàng rực."
+  },
+  {
+   "word": "substantiate",
+   "topic": "General",
+   "def": "To give facts or evidence that prove a claim is true.",
+   "vi": "chứng minh, đưa ra bằng chứng xác thực",
+   "example": "You must substantiate your opinion in the essay with statistics or real examples.",
+   "exampleVi": "Trong bài luận, bạn phải chứng minh quan điểm của mình bằng số liệu hoặc ví dụ thực tế."
+  },
+  {
+   "word": "frolic",
+   "topic": "General",
+   "def": "To play and move about in a happy, energetic way.",
+   "vi": "nô đùa, vui đùa, đùa giỡn",
+   "example": "Children frolic in the fountain every summer while their parents rest in the shade.",
+   "exampleVi": "Mùa hè nào trẻ con cũng nô đùa dưới đài phun nước trong khi bố mẹ ngồi nghỉ trong bóng râm."
+  },
+  {
+   "word": "instantaneously",
+   "topic": "Technology",
+   "def": "Immediately, with no delay at all.",
+   "vi": "ngay lập tức, tức thì",
+   "example": "Messages that once took weeks by ship now reach the other side of the world instantaneously.",
+   "exampleVi": "Những thông điệp từng mất nhiều tuần đi bằng tàu thủy giờ đến được bên kia địa cầu ngay tức thì."
+  },
+  {
+   "word": "innuendo",
+   "topic": "Communication",
+   "def": "An indirect remark that suggests something rude, sexual or unpleasant about someone.",
+   "vi": "lời ám chỉ, lời nói bóng gió",
+   "example": "The article offered no proof, only innuendo about the minister's private life.",
+   "exampleVi": "Bài báo không đưa ra bằng chứng nào, chỉ toàn lời bóng gió về đời tư của vị bộ trưởng."
+  },
+  {
+   "word": "haughty",
+   "topic": "Emotions",
+   "def": "Unfriendly and too proud, as if other people are less important.",
+   "vi": "kiêu căng, ngạo mạn, kênh kiệu",
+   "example": "The haughty waiter looked at our cheap clothes and refused to give us a table.",
+   "exampleVi": "Gã phục vụ kênh kiệu nhìn bộ quần áo rẻ tiền của chúng tôi rồi từ chối xếp bàn."
+  },
+  {
+   "word": "delicatessen",
+   "topic": "Business",
+   "def": "A shop selling cooked meats, cheeses, salads and other prepared foods.",
+   "vi": "cửa hàng bán đồ ăn chế biến sẵn, tiệm đồ nguội",
+   "example": "We bought cheese, olives and sliced ham from the delicatessen for our picnic.",
+   "exampleVi": "Chúng tôi mua phô mai, ô liu và giăm bông cắt lát ở tiệm đồ nguội để đi dã ngoại."
+  },
+  {
+   "word": "ephemeral",
+   "topic": "General",
+   "def": "Lasting for only a very short time.",
+   "vi": "phù du, chóng tàn, ngắn ngủi",
+   "example": "Fame on social media is often ephemeral; few stars are remembered after a year.",
+   "exampleVi": "Sự nổi tiếng trên mạng xã hội thường ngắn ngủi, ít ai còn được nhớ đến sau một năm."
+  },
+  {
+   "word": "correlate",
+   "topic": "Science",
+   "def": "One of two things that are closely connected and tend to change together.",
+   "vi": "yếu tố tương quan, yếu tố liên quan",
+   "example": "Regular exercise is a strong correlate of good mental health in older adults.",
+   "exampleVi": "Tập thể dục đều đặn là yếu tố có tương quan chặt chẽ với sức khỏe tinh thần tốt ở người lớn tuổi."
+  },
+  {
+   "word": "abject",
+   "topic": "Society",
+   "def": "Extremely bad, miserable and without hope, used especially about poverty.",
+   "vi": "cùng cực, khốn khổ, thảm hại",
+   "example": "Millions of refugees live in abject poverty, without clean water, food or proper shelter.",
+   "exampleVi": "Hàng triệu người tị nạn sống trong cảnh nghèo khổ cùng cực, thiếu nước sạch, thức ăn và chỗ ở tử tế."
+  },
+  {
+   "word": "notoriety",
+   "topic": "Society",
+   "def": "The state of being famous for something bad.",
+   "vi": "tiếng xấu, sự khét tiếng, tai tiếng",
+   "example": "The gang gained notoriety after robbing three banks in a single week.",
+   "exampleVi": "Băng nhóm này trở nên khét tiếng sau khi cướp ba ngân hàng chỉ trong một tuần."
+  },
+  {
+   "word": "burgeoning",
+   "topic": "Business",
+   "def": "Growing or developing very quickly.",
+   "vi": "phát triển nhanh, bùng nổ, đang nở rộ",
+   "example": "Vietnam's burgeoning technology industry needs thousands of new engineers every year.",
+   "exampleVi": "Ngành công nghệ đang bùng nổ của Việt Nam mỗi năm cần thêm hàng nghìn kỹ sư."
+  },
+  {
+   "word": "depravity",
+   "topic": "Society",
+   "def": "Behaviour or character that is morally very bad or evil.",
+   "vi": "sự đồi bại, sự suy đồi đạo đức",
+   "example": "The judge said he had never seen such cruelty and depravity in his career.",
+   "exampleVi": "Vị thẩm phán nói cả sự nghiệp ông chưa từng thấy sự tàn ác và đồi bại nào đến mức ấy."
+  },
+  {
+   "word": "figuratively",
+   "topic": "Communication",
+   "def": "In a way that uses words for an imaginative effect, not their basic meaning.",
+   "vi": "theo nghĩa bóng",
+   "example": "When she said she was drowning in work, she was speaking figuratively.",
+   "exampleVi": "Khi nói mình đang chết chìm trong công việc, cô ấy chỉ nói theo nghĩa bóng."
+  },
+  {
+   "word": "fete",
+   "topic": "Culture",
+   "def": "An outdoor public event with games and stalls, often held to raise money.",
+   "vi": "hội chợ gây quỹ, lễ hội ngoài trời",
+   "example": "Parents sold homemade cakes at the village fete to raise money for the library.",
+   "exampleVi": "Các phụ huynh bán bánh nhà làm tại hội chợ của làng để gây quỹ cho thư viện."
+  },
+  {
+   "word": "opacity",
+   "topic": "General",
+   "def": "The quality of being difficult to understand or not open about how something works.",
+   "vi": "sự khó hiểu, sự thiếu minh bạch",
+   "example": "Customers complained about the opacity of the bank's fees, which nobody could explain clearly.",
+   "exampleVi": "Khách hàng phàn nàn về sự thiếu minh bạch trong các khoản phí của ngân hàng mà chẳng ai giải thích rõ được."
+  }
+ ]
+}

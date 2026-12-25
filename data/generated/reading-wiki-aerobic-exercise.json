@@ -1,0 +1,123 @@
+{
+ "level": "B1",
+ "title": "How the World Started to Move",
+ "topic": "Health",
+ "paragraphs": [
+  "What do swimming, cycling and a long walk have in common? They are all forms of aerobic exercise, which is also called cardio. The word 'aerobic' describes something that needs oxygen. During this kind of exercise, the body uses oxygen to produce energy. People usually move at a medium level of effort for quite a long time. Running a long distance at a steady speed is therefore aerobic, but sprinting is not. Most aerobic activities work mainly the legs. Rowing is an exception, because it also trains the stomach, chest and arms.",
+  "Scientists began to understand the link between oxygen and exercise about a century ago. In 1922, the British scientist Archibald Hill introduced the idea of a maximum amount of oxygen that the body can take in. After the Second World War, activities such as jogging became popular, and one American doctor helped this interest to grow. Dr Kenneth Cooper was interested in the belief that exercise can protect people's health. In the 1960s, he studied more than 5,000 members of the US Air Force. He invented the word 'aerobics' in 1966, and two years later he used it as the title of a book. He encouraged millions of people to become active.",
+  "Cooper's book also gave Jacki Sorensen the idea for exercise routines based on dancing. These became popular in the United States in the 1970s. Running grew quickly in the same period, helped by the Olympics, the New York marathon and the arrival of softer shoes. Then aerobics moved into the home. In 1982, Jane Fonda brought out an exercise video, and people around the world began to do aerobics in front of it. In the 1990s, many people also enjoyed step aerobics.",
+  "All this movement is good for both the body and the mind. Aerobic exercise can reduce stress, lower the risk of depression and help people to think better. The usual advice is to do two and a half hours of medium-level exercise a week. However, people who are short of time should not give up. Even 11 minutes a day can reduce the risk of early death, heart disease, stroke and cancer. Short periods of very hard exercise can also bring similar benefits in much less time. Still, over 31% of adults do not move enough, and the figure for teenagers is 80%. Cooper's message has reached millions, but it has not reached everyone yet."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What does the writer say about rowing?",
+   "options": [
+    "It leaves the legs with nothing to do.",
+    "It is too quick to be an aerobic activity.",
+    "It trains only the stomach, chest and arms.",
+    "It uses more of the body than most cardio."
+   ],
+   "answer": [
+    "It uses more of the body than most cardio."
+   ],
+   "evidence": "Rowing is an exception, because it also trains the stomach, chest and arms.",
+   "explanation": "Hầu hết các bài tập aerobic chủ yếu tác động đến chân, còn chèo thuyền rèn thêm cả bụng, ngực và tay. Phương án chứa từ \"only\" sai vì \"also\" cho thấy chân vẫn được tập, chứ không phải chỉ có ba nhóm cơ kia."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Which of these was an achievement of Dr Cooper?",
+   "options": [
+    "He created a new word for a type of exercise.",
+    "He introduced the idea of an oxygen maximum.",
+    "He designed popular exercise routines with dance.",
+    "He made a video that people followed at home."
+   ],
+   "answer": [
+    "He created a new word for a type of exercise."
+   ],
+   "evidence": "He invented the word 'aerobics' in 1966, and two years later he used it as the title of a book.",
+   "explanation": "Cooper là người đặt ra từ \"aerobics\" vào năm 1966. Các bài tập kết hợp nhảy là của Jacki Sorensen, còn sách của Cooper chỉ là nguồn cảm hứng."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does the writer tell people who do not have much time?",
+   "options": [
+    "Hard exercise is less useful than gentle exercise.",
+    "A few minutes of activity every day is worth doing.",
+    "Exercise has no effect below two and a half hours a week.",
+    "Short periods of exercise are good only for the mind."
+   ],
+   "answer": [
+    "A few minutes of activity every day is worth doing."
+   ],
+   "evidence": "Even 11 minutes a day can reduce the risk of early death, heart disease, stroke and cancer.",
+   "explanation": "Chỉ cần 11 phút mỗi ngày cũng đã giảm được nguy cơ mắc nhiều bệnh nguy hiểm. Hai tiếng rưỡi mỗi tuần là mức thường được khuyên, không phải mức tối thiểu để bài tập có tác dụng."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Running as fast as possible over a short distance is a form of aerobic exercise.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "Running a long distance at a steady speed is therefore aerobic, but sprinting is not.",
+   "explanation": "Chạy hết sức trên quãng ngắn chính là chạy nước rút (sprinting), và bài khẳng định đây không phải là bài tập aerobic."
+  },
+  {
+   "type": "tfng",
+   "prompt": "The idea for Jane Fonda's exercise video came from Cooper's book.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "NOT GIVEN"
+   ],
+   "evidence": "",
+   "explanation": "Bài chỉ nói sách của Cooper truyền ý tưởng cho Jacki Sorensen. Không có thông tin nào cho biết ý tưởng làm video của Jane Fonda bắt nguồn từ đâu."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Teenagers are more likely than adults to get too little exercise.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "Still, over 31% of adults do not move enough, and the figure for teenagers is 80%.",
+   "explanation": "Tỉ lệ ít vận động ở thanh thiếu niên là 80%, cao hơn hẳn mức hơn 31% ở người lớn."
+  },
+  {
+   "type": "gap",
+   "prompt": "The people in Cooper's study in the 1960s all belonged to the ____.",
+   "options": [],
+   "answer": [
+    "US Air Force",
+    "Air Force",
+    "United States Air Force"
+   ],
+   "evidence": "In the 1960s, he studied more than 5,000 members of the US Air Force.",
+   "explanation": "Hơn 5.000 người tham gia nghiên cứu của Cooper đều thuộc Không quân Mỹ. \"Belonged to\" diễn đạt lại ý \"members of\"."
+  },
+  {
+   "type": "gap",
+   "prompt": "Exercising at home became common in many countries thanks to a ____ that Jane Fonda made.",
+   "options": [],
+   "answer": [
+    "video",
+    "exercise video"
+   ],
+   "evidence": "In 1982, Jane Fonda brought out an exercise video, and people around the world began to do aerobics in front of it.",
+   "explanation": "Sau khi Jane Fonda phát hành video tập thể dục năm 1982, người dân khắp nơi bắt đầu tập aerobic tại nhà."
+  }
+ ]
+}

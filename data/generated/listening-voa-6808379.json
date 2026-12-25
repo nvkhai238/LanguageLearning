@@ -1,0 +1,90 @@
+{
+ "level": "B2",
+ "topic": "Science",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "Why did the parchment have older writing underneath the Christian text?",
+   "options": [
+    "Monks were trying to hide secret information.",
+    "Two pages had become stuck together over time.",
+    "The first writer had made too many mistakes.",
+    "Writing material was often used more than once."
+   ],
+   "answer": ["Writing material was often used more than once."],
+   "evidence": "It was common practice at the time to keep using the same parchment to create new writings because the paper could be in short supply.",
+   "explanation": "Thời đó vật liệu viết khan hiếm nên người ta thường viết chồng nội dung mới lên tấm da cũ. Bài nghe không hề nói các tu sĩ cố tình che giấu thông tin."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How did historians already know that Hipparchus had made a star map?",
+   "options": [
+    "Later astronomers had written about it.",
+    "A museum in Egypt had displayed part of it.",
+    "Hipparchus had left behind a complete copy.",
+    "Students in Cambridge had found a drawing of it."
+   ],
+   "answer": ["Later astronomers had written about it."],
+   "evidence": "Historians knew about Hipparchus’ map because it was described by other astronomers in later writings.",
+   "explanation": "Các nhà thiên văn đời sau có mô tả tấm bản đồ này trong tác phẩm của họ. Bản gốc của chính Hipparchus thì bị cho là đã thất lạc từ lâu, nên không thể có bản hoàn chỉnh để lại."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What part did Jamie Klair play in the discovery?",
+   "options": [
+    "She translated the ancient text with a colleague in Paris.",
+    "She was the first to see star measurements in the text.",
+    "She first noticed that the text was about astronomy.",
+    "She gave the document to a museum in Washington."
+   ],
+   "answer": ["She first noticed that the text was about astronomy."],
+   "evidence": "As a student at Britain’s University of Cambridge, she first found evidence in 2012 that the parchment contained astronomical information.",
+   "explanation": "Năm 2012, khi còn là sinh viên, Klair tìm ra dấu hiệu cho thấy tấm da có nội dung thiên văn. Người đầu tiên thấy các số đo thiên văn là Peter Williams vào năm 2021, còn việc dịch là của các nhà nghiên cứu ở Pháp."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How does Hipparchus's map compare with the one made by Ptolemy?",
+   "options": [
+    "It is older but gives less exact star positions.",
+    "It is older and gives more exact star positions.",
+    "It is newer and gives more exact star positions.",
+    "It is newer but gives less exact star positions."
+   ],
+   "answer": ["It is older and gives more exact star positions."],
+   "evidence": "The researchers said it contained more accurate descriptions of star positions than Ptolemy’s map.",
+   "explanation": "Bản đồ của Hipparchus ra đời trước bản của Ptolemy mà vẫn ghi vị trí các ngôi sao chính xác hơn. Người nghe dễ nghĩ bản cũ hơn thì kém chính xác hơn, nhưng các nhà nghiên cứu nói điều ngược lại."
+  },
+  {
+   "type": "gap",
+   "prompt": "Parchment is a writing material that comes from the ____ of animals.",
+   "options": [],
+   "answer": ["skin", "skins"],
+   "evidence": "It was made of a material created from animal skin, called parchment, that was commonly used for keeping records in ancient times.",
+   "explanation": "Bài nghe giải thích “parchment” là vật liệu làm từ da động vật (animal skin)."
+  },
+  {
+   "type": "gap",
+   "prompt": "To reveal the hidden writing, the page was photographed in different colors by a number of ____.",
+   "options": [],
+   "answer": ["cameras"],
+   "evidence": "The method uses several cameras to take pictures in different colors.",
+   "explanation": "Phương pháp này dùng nhiều máy ảnh để chụp ở các màu khác nhau. “A number of” diễn đạt lại “several”, nên danh từ phải ở số nhiều."
+  },
+  {
+   "type": "gap",
+   "prompt": "The map recorded star positions as coordinates, which are groups of ____.",
+   "options": [],
+   "answer": ["numbers"],
+   "evidence": "The Greek astronomer’s map used groups of numbers to show the positions of fixed stars, known as coordinates.",
+   "explanation": "Tọa độ được giải thích là các nhóm số chỉ vị trí của những ngôi sao cố định."
+  },
+  {
+   "type": "gap",
+   "prompt": "Ptolemy is thought to have produced his map roughly ____ years later than Hipparchus.",
+   "options": [],
+   "answer": ["300", "three hundred"],
+   "evidence": "He is believed to have created his map, known as the Almagest, about 300 years after Hipparchus.",
+   "explanation": "Bản đồ của Ptolemy được cho là ra đời sau bản của Hipparchus khoảng 300 năm."
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "title": "Bringing a Forest Back to Life",
+ "topic": "Environment",
+ "paragraphs": [
+  "When a forest disappears, what is the best way to bring it back? The answer depends partly on why people want the forest to return. Some need a future supply of wood. Others want to slow climate change or bring back the plants and animals that once lived there. The work of restoring a damaged or lost forest is known as reforestation. It can take place after a fire or as part of a regular plan to cut trees for wood. In Finland, a law passed in 1996 requires people to plant trees again after cutting down a forest.",
+  "One way to restore a forest is to create a tree plantation. On a plantation, trees are the same age and grow at equal distances from one another. Most plantations are set up to produce goods such as wood. They usually contain just one or two kinds of trees. Growing only one kind can reduce the variety of life in the area. Plantations account for 45% of the world's planted forest area. The remaining 55% receives less active care and may look like natural forest once the trees are fully grown.",
+  "Planting young trees can be a risky business. As many as 90% of them may fail to survive. Yet even where people have cleared a forest, the roots of trees often remain in the ground. Farmers can help new growth from these roots by cutting back some of the young branches. They often use the wood they cut off to make charcoal. This method costs less because farmers do not need to plant new seeds. The new growth also has a better chance of survival. During long periods without rain, the old roots can reach groundwater.",
+  "For people hoping to slow climate change, the age of a forest matters. A new forest may need several decades to capture as much carbon as mature trees in a tropical forest do. This is why preventing forest loss usually does more to slow climate change than growing a forest again. Where areas of forest have become separated, it may be better to join them together and repair their edges than to plant trees in completely new areas. This helps protect the older trees at the centre of the forest and allows the forest to last longer."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What does the example of Finland show about reforestation?",
+   "options": [
+    "It can be a legal duty after trees are removed for wood.",
+    "It is required by law only after a forest fire.",
+    "It can take place only where animals have disappeared.",
+    "It is a legal requirement before trees can be cut down."
+   ],
+   "answer": [
+    "It can be a legal duty after trees are removed for wood."
+   ],
+   "evidence": "In Finland, a law passed in 1996 requires people to plant trees again after cutting down a forest.",
+   "explanation": "Luật Phần Lan quy định phải trồng lại cây sau khi chặt rừng. Phương án cho rằng phải trồng cây trước khi chặt rừng đã đảo ngược trình tự này."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Which feature would a visitor expect to see on a tree plantation?",
+   "options": [
+    "Trees of different ages growing at regular intervals",
+    "Trees of a similar age growing in uneven groups",
+    "Trees of the same age with even gaps between them",
+    "Trees of various ages with different gaps between them"
+   ],
+   "answer": [
+    "Trees of the same age with even gaps between them"
+   ],
+   "evidence": "On a plantation, trees are the same age and grow at equal distances from one another.",
+   "explanation": "Cây trong rừng trồng sản xuất có cùng độ tuổi và được trồng cách đều nhau. Phương án \"different ages growing at regular intervals\" đúng về khoảng cách nhưng sai về độ tuổi của cây."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does the writer say about planted forests outside the plantation group?",
+   "options": [
+    "They cover less land than plantations do worldwide.",
+    "They need more active care than plantations do.",
+    "They make up less than half of all planted forest land.",
+    "They can develop a natural appearance as they age."
+   ],
+   "answer": [
+    "They can develop a natural appearance as they age."
+   ],
+   "evidence": "The remaining 55% receives less active care and may look like natural forest once the trees are fully grown.",
+   "explanation": "Khi cây trưởng thành, những khu rừng này có thể trông giống rừng tự nhiên. Phương án cho rằng chúng chiếm chưa đến một nửa diện tích rừng trồng là sai vì tỷ lệ thực tế là 55%."
+  },
+  {
+   "type": "tfng",
+   "prompt": "In some cases, only one in ten newly planted trees may survive.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "As many as 90% of them may fail to survive.",
+   "explanation": "Nếu 90% số cây mới trồng không sống được thì chỉ còn 10% sống sót, tức là một cây trong mỗi mười cây."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Farmers sell most of the charcoal they make from the branches they remove.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "NOT GIVEN"
+   ],
+   "evidence": "",
+   "explanation": "Bài đọc cho biết nông dân thường dùng cành đã cắt để làm than củi, nhưng không cho biết họ có bán than hay bán bao nhiêu."
+  },
+  {
+   "type": "tfng",
+   "prompt": "To encourage growth from old roots, farmers have to sow fresh seeds.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "This method costs less because farmers do not need to plant new seeds.",
+   "explanation": "Bài đọc nói rõ nông dân không cần gieo hạt mới khi tận dụng bộ rễ còn lại. Điều này trái với nhận định rằng họ bắt buộc phải gieo hạt."
+  },
+  {
+   "type": "gap",
+   "prompt": "When rain is scarce, young growth can survive because the existing roots have access to ____.",
+   "options": [],
+   "answer": [
+    "groundwater"
+   ],
+   "evidence": "During long periods without rain, the old roots can reach groundwater.",
+   "explanation": "Trong thời gian dài không có mưa, bộ rễ cũ có thể hút nước ngầm. Từ cần điền là “groundwater”."
+  },
+  {
+   "type": "gap",
+   "prompt": "It may take ____ for a young forest to match the carbon uptake of fully grown tropical trees.",
+   "options": [],
+   "answer": [
+    "several decades"
+   ],
+   "evidence": "A new forest may need several decades to capture as much carbon as mature trees in a tropical forest do.",
+   "explanation": "Rừng mới có thể mất vài chục năm mới hấp thụ được lượng các-bon tương đương với cây trưởng thành trong rừng nhiệt đới. Cụm “several decades” diễn tả khoảng thời gian này."
+  }
+ ],
+ "level": "B1"
+}

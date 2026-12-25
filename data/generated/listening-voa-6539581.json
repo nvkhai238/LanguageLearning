@@ -1,0 +1,107 @@
+{
+ "level": "B2",
+ "topic": "Technology",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What made NASA’s experiment a historic event?",
+   "options": [
+    "A doctor travelled to the space station in person for the first time.",
+    "People on Earth appeared virtually in space for the first time.",
+    "Astronauts made their first virtual visit to a hospital on Earth.",
+    "Scientists sent a physical object into space instantly for the first time."
+   ],
+   "answer": [
+    "People on Earth appeared virtually in space for the first time."
+   ],
+   "evidence": "The agency said it was the first time that humans had been “holoported” from Earth to space.",
+   "explanation": "Đây là lần đầu tiên hình ảnh ba chiều của con người được truyền từ Trái Đất lên không gian bằng công nghệ này. Bác sĩ chỉ xuất hiện trên trạm dưới dạng hình ảnh, chứ không trực tiếp bay lên đó."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How does a hologram differ from an ordinary flat image?",
+   "options": [
+    "It appears to move at great speed.",
+    "It can be seen without any light.",
+    "It appears to have depth and shape.",
+    "It can only show objects in space."
+   ],
+   "answer": [
+    "It appears to have depth and shape."
+   ],
+   "evidence": "Hologram objects appear in a shapely form, not flat like other images.",
+   "explanation": "Hình ảnh ba chiều có hình khối và chiều sâu. Tốc độ di chuyển cực nhanh là đặc điểm của khái niệm dịch chuyển tức thời mà người dẫn giải thích ngay sau đó."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why did the participants in the experiment use special headsets?",
+   "options": [
+    "To make conversations feel like face-to-face meetings.",
+    "To control the camera from the space station.",
+    "To record the experiment for later viewing.",
+    "To reduce the time needed to send messages."
+   ],
+   "answer": [
+    "To make conversations feel like face-to-face meetings."
+   ],
+   "evidence": "Special headsets enable people involved to interact with one another as if they were in the same shared space.",
+   "explanation": "Thiết bị đeo đầu giúp những người tham gia tương tác như thể họ đang ở cùng một nơi. Máy quay cũng được dùng trong thí nghiệm, nhưng bài nghe không nói rằng họ dùng thiết bị đeo đầu để điều khiển máy quay."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What benefit of telemedicine does the speaker highlight?",
+   "options": [
+    "Patients can perform simple operations on themselves.",
+    "Patients can get treatment without speaking to a doctor.",
+    "Patients can receive care without going to a clinic.",
+    "Patients can learn to use complex medical equipment."
+   ],
+   "answer": [
+    "Patients can receive care without going to a clinic."
+   ],
+   "evidence": "Telemedicine is a way for people to talk to doctors and receive health care without having to visit a medical office, treatment center or similar place.",
+   "explanation": "Khám chữa bệnh từ xa giúp người bệnh được chăm sóc mà không cần đến cơ sở y tế. Họ vẫn trao đổi với bác sĩ, nên phương án cho rằng họ được điều trị mà không cần nói chuyện với bác sĩ là sai."
+  },
+  {
+   "type": "gap",
+   "prompt": "During the test, the doctor had a conversation with an ____ on board the space station.",
+   "options": [],
+   "answer": [
+    "astronaut"
+   ],
+   "evidence": "During the experiment, Schmid was able to speak with Thomas Pesquet, a European Space Agency astronaut aboard the ISS.",
+   "explanation": "Người trò chuyện với bác sĩ là Thomas Pesquet, một phi hành gia của Cơ quan Vũ trụ châu Âu. Từ cần điền là “astronaut”."
+  },
+  {
+   "type": "gap",
+   "prompt": "Schmid suggested that medical consultations and conversations with relatives could be kept ____.",
+   "options": [],
+   "answer": [
+    "private"
+   ],
+   "evidence": "Schmid said the system could be used to hold private medical, psychiatric and family meetings",
+   "explanation": "Theo Schmid, hệ thống này có thể giúp các cuộc tư vấn y tế và trò chuyện với gia đình diễn ra riêng tư. Tính từ “private” diễn đạt ý này."
+  },
+  {
+   "type": "gap",
+   "prompt": "In Schmid’s example, a worker could get help from the person who was the original ____ of the technology.",
+   "options": [],
+   "answer": [
+    "designer"
+   ],
+   "evidence": "Imagine you can bring the best instructor or the actual designer of a particularly complex technology right beside you wherever you might be working on it",
+   "explanation": "Schmid hình dung người lao động có thể được chính người thiết kế công nghệ hướng dẫn ngay tại nơi làm việc. Cụm “the original” trong câu hỏi gợi đến người đã thiết kế ra công nghệ đó."
+  },
+  {
+   "type": "gap",
+   "prompt": "On a journey to or from Mars, a message could take as long as ____ minutes to reach the other end.",
+   "options": [],
+   "answer": [
+    "20",
+    "twenty"
+   ],
+   "evidence": "Technology systems will have to find a way to effectively operate with communication delays of up to 20 minutes each way during travel to and from Mars.",
+   "explanation": "Độ trễ liên lạc có thể lên tới 20 phút cho mỗi chiều. Câu hỏi chỉ tính thời gian để một tin nhắn đến nơi, nên không cần cộng thêm thời gian chờ phản hồi."
+  }
+ ]
+}

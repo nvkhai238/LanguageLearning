@@ -1,0 +1,90 @@
+{
+ "level": "B2",
+ "topic": "Education",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "Why is translating new words said to be a poor way to learn them?",
+   "options": [
+    "It does not build strong links in the brain.",
+    "It takes more time than most learners have.",
+    "It only suits people who have a bad memory.",
+    "It often gives learners the wrong meaning."
+   ],
+   "answer": ["It does not build strong links in the brain."],
+   "evidence": "This is because it does not create strong connections in the brain, something critical for remembering information.",
+   "explanation": "Dịch từ sang tiếng mẹ đẻ không tạo được liên kết đủ mạnh trong não nên ta mau quên. Bài nghe nói rõ vấn đề không nằm ở trí nhớ kém của người học."
+  },
+  {
+   "type": "mcq",
+   "prompt": "According to Danielle Zelin, why do pictures help language learners?",
+   "options": [
+    "Pictures show learners how words are written.",
+    "People see written sentences when they listen.",
+    "Pictures make learners feel more relaxed in class.",
+    "People form images in their minds when they listen."
+   ],
+   "answer": ["People form images in their minds when they listen."],
+   "evidence": "Zelin says visual aids are important for language learners because humans think in images.",
+   "explanation": "Theo Zelin, con người suy nghĩ bằng hình ảnh: khi nghe ai đó kể đã đi biển, ta thấy cảnh người ấy ở biển. Bà nói thẳng rằng ta không nhìn thấy câu ở dạng chữ viết, nên phương án về câu viết là sai."
+  },
+  {
+   "type": "mcq",
+   "prompt": "When does Cristiane Galvão recommend arranging a picture dictionary from A to Z?",
+   "options": [
+    "When learners want to write a sentence with each word",
+    "When learners want to strengthen what they have studied",
+    "When learners cannot find a good picture on the internet",
+    "When learners want to share the dictionary with a class"
+   ],
+   "answer": ["When learners want to strengthen what they have studied"],
+   "evidence": "If the goal is to reinforce what you already learned about, put the words in alphabetical order.",
+   "explanation": "Xếp theo bảng chữ cái phù hợp khi mục tiêu là củng cố những gì đã học. Đặt câu với từng từ là mục tiêu khác, và khi đó cô nói có lẽ không cần chia từ thành nhóm."
+  },
+  {
+   "type": "mcq",
+   "prompt": "When does Galvão use word maps in her classroom?",
+   "options": [
+    "At the start of a lesson, before any discussion",
+    "Only when students are preparing for an exam",
+    "After the subject has been talked about and illustrated",
+    "Whenever students have a long list to memorize"
+   ],
+   "answer": ["After the subject has been talked about and illustrated"],
+   "evidence": "She uses word maps in the classroom only after she has already discussed a subject and shown pictures.",
+   "explanation": "Cô chỉ dùng sơ đồ từ sau khi đã thảo luận chủ đề và cho xem tranh, để các từ có ý nghĩa trước đã. Dùng ngay đầu giờ là trái với cách làm này, còn chỉ đọc và học thuộc từ thì cô cho là ý tưởng tồi."
+  },
+  {
+   "type": "gap",
+   "prompt": "Danielle Zelin has been teaching for almost ____ years.",
+   "options": [],
+   "answer": ["25", "twenty-five", "twenty five"],
+   "evidence": "She has taught for nearly 25 years, including in South Africa, Latvia and Mauritius, her homeland.",
+   "explanation": "Zelin đã dạy gần 25 năm. Đừng nhầm với Galvão, người đã dạy tiếng Anh 20 năm."
+  },
+  {
+   "type": "gap",
+   "prompt": "To remember the word “bald”, you can imagine a ____ that has a face but no hair on top.",
+   "options": [],
+   "answer": ["ball"],
+   "evidence": "In your mind, make a mental picture of a ball with a face on it.",
+   "explanation": "“Ball” phát âm gần giống “bald”, nên hình ảnh quả bóng có khuôn mặt mà không có tóc giúp gợi nhớ từ cần học."
+  },
+  {
+   "type": "gap",
+   "prompt": "In a word map, ____ are used to join the main idea to other words.",
+   "options": [],
+   "answer": ["lines"],
+   "evidence": "In a word map, you write a central word or idea in the middle and connect it with lines to related words.",
+   "explanation": "Từ trung tâm được nối với các từ liên quan bằng những đường kẻ (lines)."
+  },
+  {
+   "type": "gap",
+   "prompt": "One of Zelin's students learned certain words because her ____ speaks English.",
+   "options": [],
+   "answer": ["dentist"],
+   "evidence": "For instance, one of her French students has an English-speaking dentist.",
+   "explanation": "Nha sĩ của học viên này nói tiếng Anh nên cô học những từ cần dùng cho buổi khám răng. Ví dụ này cho thấy từ vựng dễ nhớ hơn khi gắn với cuộc sống của mình."
+  }
+ ]
+}

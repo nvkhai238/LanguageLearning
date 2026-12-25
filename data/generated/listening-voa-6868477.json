@@ -1,0 +1,108 @@
+{
+ "level": "B2",
+ "topic": "Education",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "Why did the number of pupils at Cheontae Elementary fall so sharply?",
+   "options": [
+    "Families had fewer children and young people moved away for work.",
+    "Families had fewer children and rural schools became more expensive.",
+    "Young people moved away for work and the school reduced its capacity.",
+    "Local schools joined together and families moved closer to the new schools."
+   ],
+   "answer": [
+    "Families had fewer children and young people moved away for work."
+   ],
+   "evidence": "The large decrease is the result of both South Korea’s falling birth rate and fast urbanization that has sent huge numbers of young people to the city for better jobs.",
+   "explanation": "Số học sinh giảm vì tỉ lệ sinh giảm và nhiều người trẻ lên thành phố tìm việc tốt hơn. Phương án nói trường giảm số chỗ học đúng ở ý người trẻ rời quê, nhưng bài nghe không đề cập đến việc trường hạn chế tuyển sinh."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why did Cheontae Elementary join the exchange program?",
+   "options": [
+    "To help local children prepare for life in the capital.",
+    "To encourage older residents to move closer to the school.",
+    "To keep the school open so young families might move to the area.",
+    "To give local parents a chance to find jobs in the city."
+   ],
+   "answer": [
+    "To keep the school open so young families might move to the area."
+   ],
+   "evidence": "If the community loses its school, there would be almost no hope of bringing in young families.",
+   "explanation": "Nếu trường đóng cửa, địa phương gần như không còn cơ hội thu hút các gia đình trẻ đến sinh sống. Chương trình đưa học sinh thành phố về nông thôn, nên phương án nói chương trình giúp trẻ địa phương chuẩn bị sống ở thủ đô là sai."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What change did the school report after it began welcoming pupils from Seoul?",
+   "options": [
+    "Pupil numbers rose slightly but stayed below 30.",
+    "Pupil numbers grew to twice their previous level.",
+    "Pupil numbers returned to their level in the 1970s.",
+    "Pupil numbers fell to half their previous level."
+   ],
+   "answer": [
+    "Pupil numbers grew to twice their previous level."
+   ],
+   "evidence": "Since it began accepting Seoul students last spring, attendance has doubled to over 50.",
+   "explanation": "Số học sinh đến trường đã tăng gấp đôi, lên hơn 50 em. Con số 24 là số học sinh vào năm 2021, nên phương án nói số học sinh vẫn dưới 30 là sai."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What became easier for local children once the exchange pupils arrived?",
+   "options": [
+    "Finding a teacher to coach them after school.",
+    "Travelling to other villages for sports events.",
+    "Getting new equipment for their favourite sports.",
+    "Getting enough players together for a game."
+   ],
+   "answer": [
+    "Getting enough players together for a game."
+   ],
+   "evidence": "Before the exchange program, it was difficult to find enough children to play team sports, like soccer or basketball, said sixth-grader Lim Sung-ju.",
+   "explanation": "Trước đây, các em khó tập hợp đủ người để chơi các môn thể thao đồng đội. Bài nghe có nhắc đến việc trường được bổ sung nhân sự, nhưng không nói các em có thêm huấn luyện viên."
+  },
+  {
+   "type": "gap",
+   "prompt": "One advantage of leaving the capital is that pupils can breathe cleaner ____.",
+   "options": [],
+   "answer": [
+    "air"
+   ],
+   "evidence": "They can enjoy more outdoor activities, cleaner air, fewer crowds and a less competitive educational environment.",
+   "explanation": "Ở nông thôn, các em được hít thở không khí trong lành hơn. Từ cần điền là “air”."
+  },
+  {
+   "type": "gap",
+   "prompt": "According to the county education chief, pupils from Seoul experience less ____ while living away from the city.",
+   "options": [],
+   "answer": [
+    "stress"
+   ],
+   "evidence": "The exchange students also report feeling less stress away from Seoul, said Hwasun County school chief Lee Hyeong-hui.",
+   "explanation": "Theo người đứng đầu ngành giáo dục của huyện, các học sinh tham gia chương trình cho biết các em cảm thấy bớt căng thẳng khi rời Seoul."
+  },
+  {
+   "type": "gap",
+   "prompt": "Many residents say the program still leaves local people without enough ____.",
+   "options": [],
+   "answer": [
+    "income",
+    "earnings"
+   ],
+   "evidence": "They note it does not deal with the main problem facing rural communities: a lack of income for locals.",
+   "explanation": "Nhiều người dân cho rằng chương trình chưa giải quyết được khó khăn lớn nhất ở nông thôn là thu nhập của người dân địa phương còn thấp."
+  },
+  {
+   "type": "gap",
+   "prompt": "Cho hopes that children who spend time in the countryside will come to see it as a second ____.",
+   "options": [],
+   "answer": [
+    "hometown",
+    "home town"
+   ],
+   "evidence": "develop a second hometown, and grow in a healthier way",
+   "explanation": "Ông Cho hy vọng sau thời gian sống và học tập ở nông thôn, các em sẽ coi nơi đó là quê hương thứ hai của mình."
+  }
+ ]
+}

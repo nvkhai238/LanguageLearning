@@ -1,0 +1,110 @@
+{
+ "level": "B2",
+ "topic": "Animals",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What did scientists previously believe had happened to the singing dog by the 1970s?",
+   "options": [
+    "It had moved to another island.",
+    "It had probably died out.",
+    "It had become a common pet.",
+    "It had lost its unusual voice."
+   ],
+   "answer": [
+    "It had probably died out."
+   ],
+   "evidence": "Scientists had theorized that the breed, called the New Guinea singing dog, had likely gone extinct by the 1970s.",
+   "explanation": "Các nhà khoa học từng cho rằng giống chó này có lẽ đã tuyệt chủng vào thập niên 1970. Việc một số con được đưa sang Mỹ để nhân giống không có nghĩa là chúng đã trở thành vật nuôi phổ biến."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What did the DNA tests reveal about the singing dog?",
+   "options": [
+    "It was unrelated to the dogs living in the mountains.",
+    "It shared more genes with wolves than with wild dogs.",
+    "It was closely connected to a local wild dog population.",
+    "It had developed from dogs brought from another island."
+   ],
+   "answer": [
+    "It was closely connected to a local wild dog population."
+   ],
+   "evidence": "Researchers say genetic tests have confirmed that the New Guinea singing dog is in fact closely related to wild dogs seen in New Guinea in recent years.",
+   "explanation": "Kết quả xét nghiệm cho thấy chó biết hát có quan hệ di truyền gần gũi với chó hoang được phát hiện trên đảo. Tiếng hú của chúng được ví với tiếng sói, nhưng bài nghe không nói rằng chúng gần gũi với sói hơn về mặt di truyền."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How have people described the singing dog's voice?",
+   "options": [
+    "A wolf's call mixed with sounds like a whale's song.",
+    "A whale's song mixed with the barking of ordinary dogs.",
+    "A wolf's call that gradually turns into a normal bark.",
+    "A dog's bark that sounds like several birds singing."
+   ],
+   "answer": [
+    "A wolf's call mixed with sounds like a whale's song."
+   ],
+   "evidence": "The sounds have been described as a “wolf howl with overtones of whale song.”",
+   "explanation": "Âm thanh này được ví như tiếng sói hú có pha âm sắc của tiếng cá voi hát. Phương án nói đến tiếng cá voi và tiếng chó sủa thông thường sai vì âm thanh chính được nhắc đến là tiếng sói hú."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why was it difficult to check whether highland wild dogs were the ancestors of singing dogs?",
+   "options": [
+    "Researchers disagreed about where the wild dogs originally lived.",
+    "Researchers could only study recordings of the dogs' calls.",
+    "Researchers had too few singing dogs in protective centers.",
+    "Researchers rarely saw the wild dogs and lacked genetic data."
+   ],
+   "answer": [
+    "Researchers rarely saw the wild dogs and lacked genetic data."
+   ],
+   "evidence": "But the lack of sightings and genetic information on highland wild dogs made it difficult to test this theory.",
+   "explanation": "Các nhà nghiên cứu hiếm khi nhìn thấy chó hoang vùng cao và có quá ít thông tin di truyền về chúng. Bài nghe có nêu số lượng chó biết hát được nuôi nhốt, nhưng không coi đó là trở ngại khi kiểm chứng giả thuyết."
+  },
+  {
+   "type": "gap",
+   "prompt": "During the 2016 expedition, the team located ____ wild dogs close to a gold mine.",
+   "options": [],
+   "answer": [
+    "15",
+    "fifteen"
+   ],
+   "evidence": "The group found 15 highland wild dogs near the Grasberg Mine, the largest gold mine in the world.",
+   "explanation": "Trong chuyến khảo sát năm 2016, nhóm nghiên cứu tìm thấy 15 con chó hoang vùng cao gần mỏ vàng Grasberg."
+  },
+  {
+   "type": "gap",
+   "prompt": "When the team returned in 2018, it took ____ from three wild dogs for testing.",
+   "options": [],
+   "answer": [
+    "blood",
+    "blood samples",
+    "samples of blood"
+   ],
+   "evidence": "A follow-up visit in 2018 permitted researchers to collect blood samples from three highland wild dogs.",
+   "explanation": "Trong lần quay lại vào năm 2018, nhóm nghiên cứu lấy mẫu máu của ba con chó hoang vùng cao để xét nghiệm."
+  },
+  {
+   "type": "gap",
+   "prompt": "Despite some differences in their DNA, scientists concluded that the two groups belonged to the same ____.",
+   "options": [],
+   "answer": [
+    "breed"
+   ],
+   "evidence": "“they are, in essence, the same breed.”",
+   "explanation": "Hai nhóm có nhiều điểm tương đồng về di truyền đến mức các nhà khoa học kết luận rằng về cơ bản chúng thuộc cùng một giống."
+  },
+  {
+   "type": "gap",
+   "prompt": "The team hopes to mate highland wild dogs with singing dogs currently living in ____.",
+   "options": [],
+   "answer": [
+    "captivity",
+    "zoos"
+   ],
+   "evidence": "The research team says it hopes to start breeding efforts between highland wild dogs and New Guinea singing dogs in captivity",
+   "explanation": "Nhóm nghiên cứu hy vọng cho chó hoang vùng cao giao phối với những con chó biết hát đang được nuôi nhốt. Cụm “in captivity” có nghĩa là trong điều kiện nuôi nhốt."
+  }
+ ]
+}

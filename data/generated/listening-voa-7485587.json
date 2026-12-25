@@ -1,0 +1,107 @@
+{
+ "level": "B2",
+ "topic": "Society",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "Why was finishing cooking school particularly special for Haglid?",
+   "options": [
+    "She was the first in her family to graduate.",
+    "She had never graduated from any school before.",
+    "She had finally completed her university degree.",
+    "She was the first prisoner to finish the course."
+   ],
+   "answer": [
+    "She had never graduated from any school before."
+   ],
+   "evidence": "it was the first time she had graduated from anything in her life.",
+   "explanation": "Đây là lần đầu tiên trong đời Haglid tốt nghiệp một chương trình học. Cụm “the first time” nói về trải nghiệm của chính cô, chứ không nói cô là người đầu tiên trong gia đình tốt nghiệp."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What allowed Haglid to begin her cooking classes?",
+   "options": [
+    "She finished serving her entire prison sentence.",
+    "She found a paid position at a local hotel.",
+    "She received approval to leave prison for work.",
+    "She completed a course in restaurant service."
+   ],
+   "answer": [
+    "She received approval to leave prison for work."
+   ],
+   "evidence": "when she received permission to take part in the work-release program.",
+   "explanation": "Haglid được phép tham gia chương trình cho phạm nhân ra ngoài làm việc nên có thể đi học. Khi đó, cô sắp mãn hạn tù nhưng vẫn chưa chấp hành xong án phạt."
+  },
+  {
+   "type": "mcq",
+   "prompt": "According to McDermott, why does the school teach skills such as teamwork and time management?",
+   "options": [
+    "To help students keep their jobs once hired.",
+    "To help students get through their first interviews.",
+    "To prepare students to run their own restaurants.",
+    "To prepare students for advanced cooking courses."
+   ],
+   "answer": [
+    "To help students keep their jobs once hired."
+   ],
+   "evidence": "make sure that folks are really familiar with what is expected of them in the workplace to maintain employment",
+   "explanation": "Các kỹ năng này giúp học viên hiểu nơi làm việc yêu cầu gì ở họ để có thể giữ được việc. McDermott cho rằng đôi khi xin được việc là phần dễ nhất, nên mục tiêu chính ở đây không phải là vượt qua vòng phỏng vấn."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How did attending cooking school affect Haglid's family life?",
+   "options": [
+    "It allowed her children to move in with her immediately.",
+    "It gave her children a chance to study alongside her.",
+    "It helped her start rebuilding her relationship with her children.",
+    "It encouraged her children to follow her into restaurant work."
+   ],
+   "answer": [
+    "It helped her start rebuilding her relationship with her children."
+   ],
+   "evidence": "Attending the culinary school started to “bridge the gap of restoration between me and my kids.”",
+   "explanation": "Haglid cho biết việc đi học giúp cô từng bước hàn gắn mối quan hệ với các con. Cô vẫn đang trong quá trình giành lại quyền nuôi con, nên không thể kết luận rằng các con đã về sống với cô ngay khi cô đi học."
+  },
+  {
+   "type": "gap",
+   "prompt": "Gifford says that people leaving prison can quickly start earning ____ by working in food service.",
+   "options": [],
+   "answer": [
+    "money"
+   ],
+   "evidence": "Gifford said food service jobs help people released from prison get work and a way to earn money as soon as possible.",
+   "explanation": "Theo Gifford, công việc trong ngành dịch vụ ăn uống giúp người vừa ra tù sớm có việc làm và kiếm được tiền."
+  },
+  {
+   "type": "gap",
+   "prompt": "Prisons already have a suitable place for practical ____ because they serve meals.",
+   "options": [],
+   "answer": [
+    "training"
+   ],
+   "evidence": "Since prisons provide food service, there is already a place to provide training.",
+   "explanation": "Các nhà tù vốn đã tổ chức phục vụ bữa ăn nên có sẵn địa điểm để đào tạo nghề cho phạm nhân."
+  },
+  {
+   "type": "gap",
+   "prompt": "Among people who stayed employed throughout their first year out of prison, ____ percent returned to prison within three years.",
+   "options": [],
+   "answer": [
+    "16",
+    "sixteen"
+   ],
+   "evidence": "The NRAEF says that formerly imprisoned people who maintained a job for the first year following their release had a 16 percent recidivism rate over three years.",
+   "explanation": "Trong nhóm giữ được việc làm suốt năm đầu sau khi ra tù, 16% phải trở lại tù trong vòng ba năm. Con số 52% thuộc về nhóm không duy trì được việc làm."
+  },
+  {
+   "type": "gap",
+   "prompt": "Haglid hopes to be in charge of a kitchen one day as a ____.",
+   "options": [],
+   "answer": [
+    "chef"
+   ],
+   "evidence": "plans to continue her work in restaurants and one day lead a kitchen as a chef.",
+   "explanation": "Haglid muốn tiếp tục làm việc trong ngành nhà hàng và mong một ngày nào đó được điều hành một căn bếp với vai trò bếp trưởng."
+  }
+ ]
+}

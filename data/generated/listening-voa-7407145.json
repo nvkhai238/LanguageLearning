@@ -1,0 +1,107 @@
+{
+ "level": "B2",
+ "topic": "Science",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What is the main news reported about Enceladus?",
+   "options": [
+    "Scientists have confirmed that tiny organisms live there.",
+    "Scientists have found further signs of substances needed for life.",
+    "Scientists have discovered that its climate is changing rapidly.",
+    "Scientists have proved that life first developed there."
+   ],
+   "answer": [
+    "Scientists have found further signs of substances needed for life."
+   ],
+   "evidence": "NASA has discovered new evidence that Saturn’s moon Enceladus holds material that is important to the early development of life.",
+   "explanation": "NASA tìm thấy thêm bằng chứng về sự tồn tại của những chất quan trọng đối với quá trình hình thành sự sống. Phát hiện này chưa xác nhận có vi sinh vật đang sống trên Enceladus."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What did scientists think the hydrogen detected in the earlier research might indicate?",
+   "options": [
+    "Water was escaping completely from the moon.",
+    "Living organisms were producing gas on the surface.",
+    "Water was reacting with rock deep in the ocean.",
+    "Ice was forming as the ocean became colder."
+   ],
+   "answer": [
+    "Water was reacting with rock deep in the ocean."
+   ],
+   "evidence": "the presence of hydrogen molecules could signal deep-sea chemical reactions between water and rock that could create microbial life.",
+   "explanation": "Các phân tử hiđrô có thể là dấu hiệu cho thấy nước và đá đang phản ứng với nhau dưới biển sâu. Các nhà khoa học cho rằng những phản ứng này có thể tạo ra sự sống vi sinh vật, chứ chưa kết luận rằng sinh vật tạo ra khí hiđrô."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Where did researchers find evidence of hydrogen cyanide?",
+   "options": [
+    "In records of rivers and lakes on Titan",
+    "In samples of rock brought back to Earth",
+    "In measurements of seasonal changes on Saturn",
+    "In records of material spraying out of Enceladus"
+   ],
+   "answer": [
+    "In records of material spraying out of Enceladus"
+   ],
+   "evidence": "Evidence of the molecule – hydrogen cyanide – was found in data relating to the same shooting flows of ice and water vapor observed by Cassini on Enceladus.",
+   "explanation": "Các nhà nghiên cứu tìm thấy dấu hiệu của hiđrô xianua trong dữ liệu về những luồng băng và hơi nước phun ra từ Enceladus. Cassini cũng thu thập dữ liệu về sông hồ trên Titan, nhưng đó là một phần nghiên cứu khác."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why did the lead author find the discovery of hydrogen cyanide especially exciting?",
+   "options": [
+    "It plays a central role in many explanations of how life began.",
+    "It proves that the earliest living organisms came from space.",
+    "It explains why the moon releases large amounts of water.",
+    "It shows that life began in the same way on every planet."
+   ],
+   "answer": [
+    "It plays a central role in many explanations of how life began."
+   ],
+   "evidence": "He called the discovery of hydrogen cyanide “particularly exciting,” saying the molecule is “the starting point for most theories on the origin of life.”",
+   "explanation": "Theo tác giả chính, phân tử này là điểm xuất phát của phần lớn các giả thuyết về nguồn gốc sự sống. Điều đó không chứng minh rằng những sinh vật đầu tiên đến từ vũ trụ."
+  },
+  {
+   "type": "gap",
+   "prompt": "Researchers found signs of a major source of chemical energy in an ____ hidden under the ice on Enceladus.",
+   "options": [],
+   "answer": [
+    "ocean",
+    "underground ocean"
+   ],
+   "evidence": "the latest examination of Cassini data suggested the underground ocean on Enceladus “holds a powerful source of chemical energy.”",
+   "explanation": "Kết quả phân tích mới cho thấy đại dương ngầm trên Enceladus có thể chứa một nguồn năng lượng hóa học lớn. Từ cần điền là “ocean” (đại dương)."
+  },
+  {
+   "type": "gap",
+   "prompt": "On Earth, some living things use certain organic compounds as ____.",
+   "options": [],
+   "answer": [
+    "fuel"
+   ],
+   "evidence": "the energy source is in the form of several organic compounds, some of which, on Earth, serve as fuel for organisms",
+   "explanation": "Trên Trái Đất, một số hợp chất hữu cơ được sinh vật sử dụng làm nhiên liệu. Từ “fuel” có nghĩa là nhiên liệu."
+  },
+  {
+   "type": "gap",
+   "prompt": "Besides landing on Titan to gather information, the Dragonfly drone will take ____.",
+   "options": [],
+   "answer": [
+    "images"
+   ],
+   "evidence": "The vehicle is designed to capture images and also land on Titan to collect data.",
+   "explanation": "Dragonfly được thiết kế để chụp ảnh và hạ cánh xuống Titan nhằm thu thập dữ liệu. Cụm “take images” trong câu hỏi có cùng nghĩa với “capture images” trong bài nghe."
+  },
+  {
+   "type": "gap",
+   "prompt": "NASA deliberately ended Cassini’s service by sending it into Saturn’s ____.",
+   "options": [],
+   "answer": [
+    "atmosphere"
+   ],
+   "evidence": "NASA purposely sent the spacecraft crashing into Saturn’s atmosphere to end its service",
+   "explanation": "NASA chủ động cho tàu Cassini lao vào khí quyển của Sao Thổ để kết thúc nhiệm vụ. Từ “atmosphere” có nghĩa là khí quyển."
+  }
+ ]
+}

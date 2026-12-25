@@ -1,0 +1,169 @@
+{
+  "level": "C2",
+  "title": "Whose City Is It? The Long Argument over Urban Planning",
+  "topic": "Society",
+  "paragraphs": [
+    "Every city plan embodies a theory about how other people ought to live. Urban planning is usually described in more neutral terms, as the design of land use and the built environment, together with the networks of transport, communication and power that pass through it; but decisions about where people will live, work and play are never purely technical. Traditionally, the discipline proceeded from the top down. Planners laid out the physical form of a settlement in a master plan, with public welfare as their primary concern and efficiency and sanitation among their chief considerations. More recently the emphasis has moved towards health, well-being and sustainability, and also towards an awkward question. Since most planning teams consist of highly educated individuals employed by city governments, how are the other inhabitants to be heard? The tension behind that question, between the order that a plan imposes and the life that a city contains, can be traced through several thousand years of streets.",
+    "The evidence begins with the right angle. Archaeologists working among the ruins of Mesopotamian, Indus Valley, Minoan and Egyptian cities of the third millennium BCE have found paved streets laid out in a grid. From the eighth century BCE, Greek city states relied primarily on such plans as well, and it is a Greek who has received most of the credit: Hippodamus of Miletus, an architect born in 498 BC, is considered the father of European urban planning, and the grid bears his name as the Hippodamian plan. The compliment is a generous one, given that the pattern had been in use for well over a thousand years before his birth and had been favoured by his own compatriots for centuries. The Romans, for their part, valued orderly layouts for practical reasons, namely military defence and the convenience of the public, and as their empire spread, so did their planning ideas. The grid owed its success less to a single mind than to the successive civilisations that adopted it.",
+    "It could also be forgotten. As the Roman Empire declined, its ideas about planning slowly disappeared, and although many European cities kept their planned Roman centres, those of the ninth to fourteenth centuries often grew organically and sometimes chaotically. Deliberate design returned with the Renaissance, when many cities were enlarged with planned extensions. From the fifteenth century the historical record becomes much fuller and theoretical treatises began to discuss how the main lines of a city should be planned and how a design might meet the needs of a given population. Those needs were not always the only ones at stake. During the Enlightenment, several European rulers embarked on ambitious attempts to redesign their capitals, and under the Second French Empire Baron Haussmann, directed by Napoleon III, turned Paris into a more modern capital of long, straight, wide boulevards. Planning had become an instrument by which a ruler's idea of the city could be written on the ground.",
+    "What turned planning from an ambition of rulers into an occupation in its own right was the misery of the industrial city. During the nineteenth century, industrialised cities grew at a tremendous rate, and the evils that the working poor endured became a matter of public concern. For most of the Victorian era, the fashion in economic management had been laissez-faire; now this was starting to give way to a New Liberalism that championed intervention on behalf of the disadvantaged. Around 1900, theorists began to develop models intended to mitigate the consequences of the industrial age by providing citizens, and factory workers especially, with healthier environments. Institutions took shape alongside the theories. The Town and Country Planning Association was founded in 1899, and in 1909 the University of Liverpool offered the first academic course on the subject in Great Britain. Early practitioners had often belonged to neighbouring fields such as architecture and civil engineering, whereas planning today is an independent discipline. The motive was humane, but plans still travelled from expert to resident.",
+    "Expert confidence was seldom more visible than in modernism, whose taste for uniformity emerged in the 1920s and lasted until the 1970s. In 1933 the architect Le Corbusier presented the Radiant City, a vision of a city growing in the form of towers, which offered an answer to both pollution and overcrowding. Many of his plans were never realised, yet his ideas had a profound influence on the planning of the century. Disenchantment set in as many planners came to believe that modernist ideas had led to higher crime rates and social problems. A pointed challenge came in 1961 with The Death and Life of Great American Cities, in which Jane Jacobs established the concept of livable streets. Her wider plea was that planners should take more account of what residents experience and need. Over the second half of the century, the profession gradually shifted its attention towards individualism and diversity.",
+    "Today's planners inherit both the ambition and the doubt. The United Nations predicted in 2018 that around 2.5 billion more people would occupy urban areas by 2050, and planning practice must meanwhile respond to climate change caused by human activity. Larger highway systems in countries such as the United States induced additional demand, with negative effects that planners have since had to address; London, by contrast, began to charge motorists for access to its crowded areas. Newer theories have introduced concepts such as blue zones and innovation districts, setting aside parts of the city for novel business development and giving priority to infrastructure that might improve, and even lengthen, citizens' lives. Such ideas are attractive, but they too are theories about how other people ought to live. Whether they fare better than the Radiant City may depend on a matter that is still being debated: how to draw more members of the community into the process by which their city is planned."
+  ],
+  "questions": [
+    {
+      "type": "heading",
+      "prompt": "Paragraph B",
+      "options": [
+        "The first university course in city design",
+        "Planning abandoned, revived and harnessed to power",
+        "Fresh theories shadowed by an old problem",
+        "A layout older than its supposed father",
+        "Faith in uniformity and the reaction against it",
+        "Charging motorists to enter crowded districts",
+        "How planning became a calling of its own"
+      ],
+      "answer": ["A layout older than its supposed father"],
+      "evidence": "The compliment is a generous one, given that the pattern had been in use for well over a thousand years before his birth and had been favoured by his own compatriots for centuries.",
+      "explanation": "Đoạn cho thấy kiểu phố ô bàn cờ đã có từ rất lâu trước Hippodamus, người vẫn được gọi là cha đẻ của quy hoạch đô thị châu Âu. Chữ “supposed” trong tiêu đề khớp với giọng hoài nghi của tác giả."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph C",
+      "options": [
+        "The first university course in city design",
+        "Planning abandoned, revived and harnessed to power",
+        "Fresh theories shadowed by an old problem",
+        "A layout older than its supposed father",
+        "Faith in uniformity and the reaction against it",
+        "Charging motorists to enter crowded districts",
+        "How planning became a calling of its own"
+      ],
+      "answer": ["Planning abandoned, revived and harnessed to power"],
+      "evidence": "Planning had become an instrument by which a ruler's idea of the city could be written on the ground.",
+      "explanation": "Đoạn đi qua ba chặng: quy hoạch mai một khi La Mã suy tàn, trở lại vào thời Phục Hưng, rồi thành công cụ của các nhà cầm quyền như Napoleon III. Tiêu đề bao trọn cả ba chặng."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph D",
+      "options": [
+        "The first university course in city design",
+        "Planning abandoned, revived and harnessed to power",
+        "Fresh theories shadowed by an old problem",
+        "A layout older than its supposed father",
+        "Faith in uniformity and the reaction against it",
+        "Charging motorists to enter crowded districts",
+        "How planning became a calling of its own"
+      ],
+      "answer": ["How planning became a calling of its own"],
+      "evidence": "What turned planning from an ambition of rulers into an occupation in its own right was the misery of the industrial city.",
+      "explanation": "Cả đoạn giải thích quy hoạch đã trở thành một nghề riêng như thế nào, từ bối cảnh xã hội đến lý thuyết và tổ chức. Khóa học ở Liverpool chỉ là một chi tiết minh họa, không bao quát được đoạn."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph E",
+      "options": [
+        "The first university course in city design",
+        "Planning abandoned, revived and harnessed to power",
+        "Fresh theories shadowed by an old problem",
+        "A layout older than its supposed father",
+        "Faith in uniformity and the reaction against it",
+        "Charging motorists to enter crowded districts",
+        "How planning became a calling of its own"
+      ],
+      "answer": ["Faith in uniformity and the reaction against it"],
+      "evidence": "Disenchantment set in as many planners came to believe that modernist ideas had led to higher crime rates and social problems",
+      "explanation": "Đoạn nói về chủ nghĩa hiện đại chuộng sự đồng nhất, rồi đến sự vỡ mộng và lời phản biện của Jane Jacobs. Tiêu đề nêu đúng hai vế này."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph F",
+      "options": [
+        "The first university course in city design",
+        "Planning abandoned, revived and harnessed to power",
+        "Fresh theories shadowed by an old problem",
+        "A layout older than its supposed father",
+        "Faith in uniformity and the reaction against it",
+        "Charging motorists to enter crowded districts",
+        "How planning became a calling of its own"
+      ],
+      "answer": ["Fresh theories shadowed by an old problem"],
+      "evidence": "Such ideas are attractive, but they too are theories about how other people ought to live.",
+      "explanation": "Đoạn cuối giới thiệu các lý thuyết mới nhưng cho rằng chúng vẫn vướng câu hỏi cũ: ai được quyền quyết định người khác sống ra sao. Việc London thu phí ô tô chỉ là một ví dụ nhỏ trong đoạn."
+    },
+    {
+      "type": "tfng",
+      "prompt": "Greek cities were already being laid out on grids before Hippodamus was born.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["TRUE"],
+      "evidence": "From the eighth century BCE, Greek city states relied primarily on such plans as well",
+      "explanation": "Các thành bang Hy Lạp dùng kiểu ô bàn cờ từ thế kỷ 8 TCN, còn Hippodamus sinh năm 498 TCN, tức là vài thế kỷ sau. Nhận định này đúng."
+    },
+    {
+      "type": "tfng",
+      "prompt": "Haussmann's redesign of Paris was unpopular with many of the people who lived there.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["NOT GIVEN"],
+      "evidence": "",
+      "explanation": "Bài chỉ nói Haussmann cải tạo Paris theo chỉ đạo của Napoleon III với những đại lộ dài, thẳng và rộng, không nhắc gì đến thái độ của người dân."
+    },
+    {
+      "type": "tfng",
+      "prompt": "Many of the first urban planners came from related professions.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["TRUE"],
+      "evidence": "Early practitioners had often belonged to neighbouring fields such as architecture and civil engineering",
+      "explanation": "“Neighbouring fields” chính là các ngành gần gũi như kiến trúc và xây dựng dân dụng, nơi nhiều nhà quy hoạch đời đầu xuất thân."
+    },
+    {
+      "type": "tfng",
+      "prompt": "Le Corbusier had little effect on twentieth-century planning because so many of his schemes remained on paper.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["FALSE"],
+      "evidence": "Many of his plans were never realised, yet his ideas had a profound influence on the planning of the century.",
+      "explanation": "Đúng là nhiều đồ án của ông không được xây, nhưng bài khẳng định ý tưởng của ông ảnh hưởng sâu sắc đến quy hoạch thế kỷ 20. Vế “had little effect” trái hẳn với bài."
+    },
+    {
+      "type": "gap",
+      "prompt": "Between the ninth and fourteenth centuries, European cities tended to expand without a plan, at times ____.",
+      "options": [],
+      "answer": ["chaotically"],
+      "evidence": "those of the ninth to fourteenth centuries often grew organically and sometimes chaotically",
+      "explanation": "“At times” diễn đạt lại “sometimes”, còn “expand without a plan” ứng với “grew organically”. Từ còn thiếu là trạng từ “chaotically”."
+    },
+    {
+      "type": "gap",
+      "prompt": "As a hands-off approach to the economy lost favour, ____ promoted action to help those who were worse off.",
+      "options": [],
+      "answer": ["New Liberalism"],
+      "evidence": "now this was starting to give way to a New Liberalism that championed intervention on behalf of the disadvantaged",
+      "explanation": "“Hands-off approach” là cách nói khác của “laissez-faire”, còn “promoted action” ứng với “championed intervention”. Tư tưởng thay thế nó là “New Liberalism”."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What does the writer identify as the main reason why planning developed into an occupation?",
+      "options": [
+        "unease about how the urban poor were living",
+        "the wish of rulers to modernise their capitals",
+        "the enduring popularity of laissez-faire policies",
+        "the opening of a university course in Liverpool"
+      ],
+      "answer": ["unease about how the urban poor were living"],
+      "evidence": "What turned planning from an ambition of rulers into an occupation in its own right was the misery of the industrial city.",
+      "explanation": "Theo tác giả, chính cảnh khổ của người lao động nghèo trong thành phố công nghiệp, vốn khiến dư luận lo ngại, đã biến quy hoạch thành một nghề. Tham vọng của các nhà cầm quyền thuộc giai đoạn trước đó, còn khóa học ở Liverpool đến năm 1909 mới mở, sau khi lý thuyết và hiệp hội đã có."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What point does the writer make about recent planning theories?",
+      "options": [
+        "They have settled the debate over public involvement.",
+        "They pay no attention to the needs of new businesses.",
+        "They still rest on assumptions about how others should live.",
+        "They deny that planning can affect how long people live."
+      ],
+      "answer": ["They still rest on assumptions about how others should live."],
+      "evidence": "Such ideas are attractive, but they too are theories about how other people ought to live.",
+      "explanation": "Chữ “too” cho thấy các lý thuyết mới cũng giống những bản quy hoạch trước: đều áp đặt một quan niệm về cách người khác nên sống. Phương án nói cuộc tranh luận về sự tham gia của người dân đã ngã ngũ là sai, vì bài cho biết chuyện này vẫn đang được bàn cãi."
+    }
+  ]
+}

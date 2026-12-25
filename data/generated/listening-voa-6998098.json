@@ -1,0 +1,106 @@
+{
+ "level": "B2",
+ "topic": "Culture",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "Why is Elham taking the English class?",
+   "options": [
+    "She wants to talk with her grandchildren in Canada.",
+    "She must pass a test before she can study medicine.",
+    "She is worried that her English is getting worse.",
+    "She hopes to become an English teacher in Iran."
+   ],
+   "answer": [
+    "She must pass a test before she can study medicine."
+   ],
+   "evidence": "Elham is hoping to go to medical school in Australia but must first pass the TOEFL.",
+   "explanation": "Elham muốn học trường y ở Úc nên phải đỗ TOEFL trước. Người muốn nói chuyện với các cháu ở Canada là Roya, còn người lo tiếng Anh của mình kém đi là cô giáo Marjan."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does the story say about the student called Omid?",
+   "options": [
+    "He is the youngest member of the class.",
+    "He has already failed the test five times.",
+    "He finds English harder than the others do.",
+    "He has no obvious reason for being there."
+   ],
+   "answer": [
+    "He has no obvious reason for being there."
+   ],
+   "evidence": "It is unclear why he wants to be in the class.",
+   "explanation": "Omid vốn đã rất giỏi tiếng Anh nên không ai rõ vì sao anh vào lớp này. Người trẻ nhất là Goli, còn người đã trượt năm lần là Elham."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How can the audience tell that the characters are speaking Farsi?",
+   "options": [
+    "They sound just like people from America.",
+    "They use short and very simple sentences.",
+    "They speak with a strong Persian accent.",
+    "They pronounce many words incorrectly."
+   ],
+   "answer": [
+    "They sound just like people from America."
+   ],
+   "evidence": "But when the characters speak English in a perfect American accent, that means to the audience that they are speaking Farsi.",
+   "explanation": "Khi nhân vật nói bằng giọng Mỹ hoàn hảo, khán giả hiểu rằng họ đang nói tiếng Farsi. Giọng Ba Tư nặng, câu đơn giản và phát âm sai lại là dấu hiệu họ đang nói tiếng Anh."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does the actor Tara Grammy think about speaking several languages?",
+   "options": [
+    "It slowly makes people lose their personality.",
+    "It makes honest conversations more difficult.",
+    "It lets people show more of who they are.",
+    "It is mainly helpful for finding good work."
+   ],
+   "answer": [
+    "It lets people show more of who they are."
+   ],
+   "evidence": "“the more languages you know the more access you have to expressing different sides of yourself.”",
+   "explanation": "Grammy cho rằng càng biết nhiều ngôn ngữ, ta càng thể hiện được nhiều khía cạnh của bản thân. Cô nói rõ tính cách không hề mất đi, nên phương án cho rằng người ta dần mất đi tính cách là sai."
+  },
+  {
+   "type": "gap",
+   "prompt": "The events of the play happen during a single ____ of the English course.",
+   "options": [],
+   "answer": [
+    "term"
+   ],
+   "evidence": "The play is set in Iran over the course of one term.",
+   "explanation": "Vở kịch diễn ra trong vòng một học kỳ. “Term” ở đây nghĩa là học kỳ, không phải thuật ngữ."
+  },
+  {
+   "type": "gap",
+   "prompt": "Farsi is not allowed in the classroom, but this rule is frequently ____.",
+   "options": [],
+   "answer": [
+    "broken"
+   ],
+   "evidence": "But the rule is often broken.",
+   "explanation": "Cô Marjan cấm nói tiếng Farsi trong lớp nhưng quy định này thường bị vi phạm. “Break a rule” là phá vỡ quy định, dạng bị động dùng “broken”."
+  },
+  {
+   "type": "gap",
+   "prompt": "Goli compares English to ____, since people can prepare it in any way they want.",
+   "options": [],
+   "answer": [
+    "rice"
+   ],
+   "evidence": "In the play, Goli says she likes English because it is like rice—you can make it however you would like.",
+   "explanation": "Goli ví tiếng Anh như cơm: muốn nấu kiểu nào cũng được. Vì vậy từ cần điền là “rice”."
+  },
+  {
+   "type": "gap",
+   "prompt": "In Grammy's opinion, a ____ can teach you English, but only people can teach you Persian.",
+   "options": [],
+   "answer": [
+    "book"
+   ],
+   "evidence": "“You could learn English from reading a book,” she added.",
+   "explanation": "Grammy nói có thể học tiếng Anh từ sách, còn tiếng Ba Tư nhiều tầng nghĩa nên phải học từ con người."
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "level": "B1",
+ "title": "The Long Search for a Picture That Lasts",
+ "topic": "History",
+ "paragraphs": [
+  "Long before the first photograph, people knew that light could make a picture. When light enters through a small opening, it can project a reversed image onto the opposite surface. This is called a camera obscura. Written records of it go back to the 4th century BCE, in both Greece and China. Until the 16th century, it was mainly used to study light and the stars, and to watch solar eclipses safely. Then a lens was added to the opening, and the image became brighter and sharper. Many artists began to use the device to help them draw.",
+  "The camera obscura could show an image, but nobody had found a way to keep it. The answer lay in materials that change when light touches them. Around 1717, the German scholar Johann Heinrich Schulze discovered by accident that a mixture containing silver became dark in sunlight. He placed cut-out words on a bottle of this mixture, and the sun copied the text onto its contents. However, the words disappeared when he shook the bottle. Around 1800, Thomas Wedgwood tried to do better. His experiments did produce images, but he and his partner, Humphry Davy, could not find a way to make them last.",
+  "The first real success came in 1826 or 1827, when Nicéphore Niépce managed to keep an image from a camera. The result was very rough, and the camera needed at least eight hours of light, or even several days. His partner, Louis Daguerre, went on to develop a better process on metal. It needed only minutes and gave clear pictures with fine details. This process was made public in Paris in August 1839. Henry Fox Talbot had already shown a different process, based on paper, in London, but it received less attention.",
+  "After that, photography became quicker and easier. New materials cut the time needed for a picture from minutes to seconds, and finally to a small part of a second. Roll film made photography popular with amateurs, and by the middle of the 20th century they could take pictures in natural colour. Digital cameras went on sale in the 1990s. As digital cameras became cheaper, easier to use and better in quality, people used less film. Then cameras became a standard part of smartphones, and sharing photos online became part of daily life around the world. The word 'photography' comes from Greek and means 'drawing of light'. It took a long time, but people finally learned how to keep that drawing."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What was the main purpose of the camera obscura before the 16th century?",
+   "options": [
+    "To help artists draw more accurately",
+    "To make permanent copies of texts",
+    "To carry out scientific observations",
+    "To improve the quality of lenses"
+   ],
+   "answer": [
+    "To carry out scientific observations"
+   ],
+   "evidence": "Until the 16th century, it was mainly used to study light and the stars, and to watch solar eclipses safely.",
+   "explanation": "Trước thế kỷ 16, thiết bị này chủ yếu dùng để nghiên cứu ánh sáng, các vì sao và quan sát nhật thực, tức là phục vụ khoa học. Việc hỗ trợ họa sĩ vẽ tranh chỉ phổ biến về sau, khi thiết bị đã được gắn thêm thấu kính."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why were Thomas Wedgwood's experiments not a complete success?",
+   "options": [
+    "He had nobody to help him with the work.",
+    "He could not preserve the pictures he made.",
+    "He shook the bottle that held his mixture.",
+    "He was unable to create any images at all."
+   ],
+   "answer": [
+    "He could not preserve the pictures he made."
+   ],
+   "evidence": "His experiments did produce images, but he and his partner, Humphry Davy, could not find a way to make them last.",
+   "explanation": "Wedgwood tạo ra được hình ảnh nhưng không tìm được cách giữ chúng lại lâu dài. Phương án nói ông không tạo được hình nào là sai vì bài viết rõ các thí nghiệm có cho ra hình ảnh; còn chuyện lắc chai là của Schulze."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How was Daguerre's process better than Niépce's?",
+   "options": [
+    "It produced a picture in far less time.",
+    "It used paper as its main material.",
+    "It could show scenes in natural colour.",
+    "It made the camera itself much smaller."
+   ],
+   "answer": [
+    "It produced a picture in far less time."
+   ],
+   "evidence": "It needed only minutes and gave clear pictures with fine details.",
+   "explanation": "Quy trình của Daguerre chỉ mất vài phút, trong khi Niépce cần ít nhất tám tiếng. Quy trình dùng giấy là của Talbot, không phải của Daguerre."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Schulze found out about the effect of sunlight on his mixture without planning to.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "Around 1717, the German scholar Johann Heinrich Schulze discovered by accident that a mixture containing silver became dark in sunlight.",
+   "explanation": "Cụm \"by accident\" nghĩa là tình cờ, tức Schulze không hề chủ định tìm ra hiện tượng này."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Talbot's process attracted more public interest than Daguerre's.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "Henry Fox Talbot had already shown a different process, based on paper, in London, but it received less attention.",
+   "explanation": "Bài viết nói quy trình của Talbot được chú ý ít hơn, trái ngược với nhận định trong câu hỏi."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Roll film was invented by an amateur photographer.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "NOT GIVEN"
+   ],
+   "evidence": "",
+   "explanation": "Bài chỉ cho biết phim cuộn giúp nhiếp ảnh trở nên phổ biến với người chơi nghiệp dư, không cho biết ai là người phát minh ra loại phim này."
+  },
+  {
+   "type": "gap",
+   "prompt": "The picture inside a camera obscura improved when a ____ was placed where the light came in.",
+   "options": [],
+   "answer": [
+    "lens"
+   ],
+   "evidence": "Then a lens was added to the opening, and the image became brighter and sharper.",
+   "explanation": "Nhờ gắn thêm thấu kính (lens) vào lỗ nhận ánh sáng, hình ảnh sáng và nét hơn. \"Improved\" diễn đạt lại ý \"brighter and sharper\"."
+  },
+  {
+   "type": "gap",
+   "prompt": "The use of film fell because ____ improved and cost less than before.",
+   "options": [],
+   "answer": [
+    "digital cameras"
+   ],
+   "evidence": "As digital cameras became cheaper, easier to use and better in quality, people used less film.",
+   "explanation": "Máy ảnh kỹ thuật số ngày càng rẻ, dễ dùng và cho ảnh đẹp hơn nên người ta ít dùng phim đi."
+  }
+ ]
+}

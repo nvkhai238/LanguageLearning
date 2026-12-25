@@ -1,0 +1,215 @@
+{
+ "title": "The Machine That Changed by Staying the Same",
+ "topic": "Technology",
+ "level": "C2",
+ "paragraphs": [
+  "Few machines have been tinkered with so persistently while appearing to stand still. Place a typical upright bicycle of today beside the first chain-driven model, developed around 1885, and the resemblance is hard to miss: the basic configuration has scarcely altered. Yet the impression of stasis is deceptive. Within that outline, details have been refined repeatedly, and the arrival of modern materials and computer-aided design has produced a profusion of specialised machines, from cargo bikes and folding models to tandems and recumbents. In this century, electric versions have become popular too. The story of the bicycle is therefore less that of a finished design than of a stable framework within which change could be accommodated. It is also a story of reach: by the early twenty-first century there were more than a billion bicycles, and in many regions they are the principal means of transport.",
+  "It would be easy to underrate a vehicle that has also been adapted as a children's toy. The bicycle's effect on society has nonetheless been enormous, touching both culture and the advance of modern industrial methods. The car, for one, is deeply in its debt: ball bearings, pneumatic tyres, chain-driven sprockets and tension-spoked wheels, all of which played a key part in the development of the automobile, were first devised for the bicycle. Nor has the bicycle itself been confined to leisure. Armies have used it for reconnaissance, communications, patrols and the movement of troops and provisions; mail carriers, paramedics, police officers and messengers ride it at work. The same vehicle serves commuters and shoppers, racers and tourists. What unites such disparate roles is not a single purpose but a remarkably adaptable arrangement of two wheels, one behind the other, attached to a frame.",
+  "Whatever the purpose, the physics are strikingly favourable. Covering a given distance by bicycle demands roughly a fifth of the energy needed to walk it, and at speeds of some 16 to 24 kilometres an hour a cyclist uses no more power than a pedestrian. The mechanism itself squanders little: as much as 99 per cent of the energy applied to the pedals can reach the wheels, although gearing may reduce this by 10 to 15 per cent and a little more is lost as the tyres slip. The real adversary is the air. Drag rises in proportion to the square of speed, so that going faster requires dramatically more power, and for someone sitting upright the chief culprit is the rider, whose body accounts for about three-quarters of the total. A more streamlined posture helps, as does enclosing the machine in an aerodynamic fairing; in 2016 one highly streamlined bicycle exceeded 92 kilometres an hour on the flat.",
+  "Efficiency would count for little if the machine simply toppled over. A moving bicycle remains upright because it is steered in such a way that its centre of mass stays above the wheels or, more exactly, in line with the resultant of gravity and centrifugal force. It is tempting to give the rider sole credit, and it is indeed the rider who usually steers; under certain conditions, however, the bicycle can perform the task for itself. Cornering calls for a subtler transaction. Rider and machine must lean into the bend together, a movement brought about by countersteering, whether the rider turns the handlebars by hand or simply tilts the bicycle. The limits of the partnership are exposed under braking, when the front wheel of a tall or short-wheelbase bicycle can generate enough stopping force to pitch the whole machine forward. Some riders court precisely this effect, deliberately raising the rear wheel and balancing on the front in a trick known as the stoppie.",
+  "The frame, too, is an exercise in reconciling competing demands. The diamond pattern found on many upright machines is a truss of two triangles, whose shape allows the rider's weight to be distributed without deforming the whole. Depart from it, and there may be a price to pay. Women's frames traditionally had a top tube that met the seat tube halfway down rather than at its summit, so that a rider in a skirt or dress could mount and dismount with dignity. The penalty was structural: the arrangement imposes a strong bending load on the seat tube, and the members of a bicycle frame are typically weak in bending. Some women's models use the pattern even now, while a variation, the mixte, runs two slender top tubes past either side of the seat tube. The recumbent, on which the rider leans back against a support with the pedals roughly level with the seat, is a more radical departure and an inherently more aerodynamic one. Speed, though, did not guarantee acceptance: the fastest bicycle in the world is a recumbent, yet the Union Cycliste Internationale barred the type from competition in 1934.",
+  "If the silhouette has been conservative, the substance has not. Bicycle makers, like aircraft builders, have pursued strength without weight, and their choice of materials has followed a similar course. From the late 1930s, the frame and fork tubes of better machines were made of alloy steels. Aluminium became a safe substitute only when welding techniques had advanced sufficiently, a point reached by the 1980s, and its lightness has since carried it into most mid-range models. At the expensive end, titanium is sometimes used, but carbon fibre set in resin is the more frequent choice. Its merit lies not only in the fact that a typical frame can weigh less than a kilogram; by arranging the fibres at carefully chosen angles, designers can make a bicycle both stiff and compliant, qualities that might seem to exclude one another. Virtually every professional racing machine now has such a frame. The outline of the 1880s has endured, then, but what has kept it current is the freedom to go on changing what lies within it."
+ ],
+ "questions": [
+  {
+   "type": "heading",
+   "prompt": "Paragraph B",
+   "options": [
+    "Little effort wasted until resistance takes over",
+    "The military value of two-wheeled transport",
+    "What is gained and lost by altering the frame",
+    "The search for materials both strong and light",
+    "Keeping a moving machine under control",
+    "An official ban on a faster design",
+    "A wide influence that is easily underestimated"
+   ],
+   "answer": [
+    "A wide influence that is easily underestimated"
+   ],
+   "evidence": "The bicycle's effect on society has nonetheless been enormous, touching both culture and the advance of modern industrial methods.",
+   "explanation": "Đoạn B mở đầu bằng ý xe đạp dễ bị xem nhẹ, rồi chứng minh ảnh hưởng rộng của nó tới ngành ô tô, quân đội và nhiều nghề khác. Vai trò quân sự chỉ là một ví dụ trong đoạn nên không thể làm tiêu đề."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph C",
+   "options": [
+    "Little effort wasted until resistance takes over",
+    "The military value of two-wheeled transport",
+    "What is gained and lost by altering the frame",
+    "The search for materials both strong and light",
+    "Keeping a moving machine under control",
+    "An official ban on a faster design",
+    "A wide influence that is easily underestimated"
+   ],
+   "answer": [
+    "Little effort wasted until resistance takes over"
+   ],
+   "evidence": "Drag rises in proportion to the square of speed, so that going faster requires dramatically more power",
+   "explanation": "Nửa đầu đoạn C nói xe đạp tốn rất ít năng lượng, nửa sau chỉ ra lực cản không khí mới là trở ngại lớn khi tăng tốc. Tiêu đề này bao quát được cả hai ý."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph D",
+   "options": [
+    "Little effort wasted until resistance takes over",
+    "The military value of two-wheeled transport",
+    "What is gained and lost by altering the frame",
+    "The search for materials both strong and light",
+    "Keeping a moving machine under control",
+    "An official ban on a faster design",
+    "A wide influence that is easily underestimated"
+   ],
+   "answer": [
+    "Keeping a moving machine under control"
+   ],
+   "evidence": "A moving bicycle remains upright because it is steered in such a way that its centre of mass stays above the wheels",
+   "explanation": "Đoạn D lần lượt giải thích cách xe giữ thăng bằng, vào cua và phản ứng khi phanh, tức là toàn bộ chuyện điều khiển chiếc xe đang chạy."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph E",
+   "options": [
+    "Little effort wasted until resistance takes over",
+    "The military value of two-wheeled transport",
+    "What is gained and lost by altering the frame",
+    "The search for materials both strong and light",
+    "Keeping a moving machine under control",
+    "An official ban on a faster design",
+    "A wide influence that is easily underestimated"
+   ],
+   "answer": [
+    "What is gained and lost by altering the frame"
+   ],
+   "evidence": "Depart from it, and there may be a price to pay.",
+   "explanation": "Đoạn E so sánh khung hình thoi với các kiểu khung khác, nêu rõ mỗi thay đổi được gì và mất gì. Lệnh cấm xe nằm chỉ xuất hiện ở câu cuối nên không khái quát được cả đoạn."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph F",
+   "options": [
+    "Little effort wasted until resistance takes over",
+    "The military value of two-wheeled transport",
+    "What is gained and lost by altering the frame",
+    "The search for materials both strong and light",
+    "Keeping a moving machine under control",
+    "An official ban on a faster design",
+    "A wide influence that is easily underestimated"
+   ],
+   "answer": [
+    "The search for materials both strong and light"
+   ],
+   "evidence": "Bicycle makers, like aircraft builders, have pursued strength without weight, and their choice of materials has followed a similar course.",
+   "explanation": "Đoạn F đi theo trình tự các vật liệu làm khung, từ thép hợp kim, nhôm đến titan và sợi carbon, tất cả đều nhằm đạt độ bền cao mà vẫn nhẹ."
+  },
+  {
+   "type": "tfng",
+   "prompt": "In its overall layout, the standard upright bicycle now bears little similarity to the earliest version with a chain.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "Place a typical upright bicycle of today beside the first chain-driven model, developed around 1885, and the resemblance is hard to miss: the basic configuration has scarcely altered.",
+   "explanation": "Bài đọc nói hai chiếc xe giống nhau đến mức khó mà không nhận ra, và cấu hình cơ bản gần như không đổi. Câu hỏi khẳng định điều ngược lại."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Certain parts that mattered in the evolution of the car had originally been created for another vehicle.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "ball bearings, pneumatic tyres, chain-driven sprockets and tension-spoked wheels, all of which played a key part in the development of the automobile, were first devised for the bicycle",
+   "explanation": "Vòng bi, lốp hơi, đĩa xích và bánh nan hoa căng đều góp phần quan trọng vào sự ra đời của ô tô, nhưng ban đầu được chế tạo cho xe đạp."
+  },
+  {
+   "type": "tfng",
+   "prompt": "A bicycle can only stay upright if the person riding it does the steering.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "under certain conditions, however, the bicycle can perform the task for itself",
+   "explanation": "Thông thường người đạp là người lái, nhưng trong một số điều kiện chiếc xe có thể tự lái để giữ thăng bằng. Từ \"only\" khiến câu hỏi sai."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Performing a stoppie is forbidden in most organised cycling events.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "NOT GIVEN"
+   ],
+   "evidence": "",
+   "explanation": "Bài đọc chỉ mô tả stoppie là gì và cách thực hiện, không nói động tác này có bị cấm ở các sự kiện hay không. Lệnh cấm duy nhất được nhắc tới là dành cho xe nằm."
+  },
+  {
+   "type": "gap",
+   "prompt": "When a cyclist adopts an upright position, approximately ____ of the air resistance is caused by that person's own body.",
+   "options": [],
+   "answer": [
+    "three-quarters",
+    "three quarters",
+    "75%",
+    "75 per cent"
+   ],
+   "evidence": "for someone sitting upright the chief culprit is the rider, whose body accounts for about three-quarters of the total",
+   "explanation": "Khi ngồi thẳng, cơ thể người đạp gây ra khoảng ba phần tư tổng lực cản. \"Air resistance\" là cách nói khác của \"drag\"."
+  },
+  {
+   "type": "gap",
+   "prompt": "Aluminium could not reliably take the place of steel until ____ had improved enough.",
+   "options": [],
+   "answer": [
+    "welding techniques",
+    "welding"
+   ],
+   "evidence": "Aluminium became a safe substitute only when welding techniques had advanced sufficiently",
+   "explanation": "Nhôm chỉ trở thành vật liệu thay thế an toàn khi kỹ thuật hàn đã đủ tiến bộ, tức là vào khoảng thập niên 1980."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does the writer say about the traditional design of women's bicycles?",
+   "options": [
+    "It was intended to lessen the drag caused by loose clothing.",
+    "It vanished from the market once the mixte had been introduced.",
+    "It made getting on and off easier at the expense of strength.",
+    "It spread the rider's weight more evenly than a diamond frame."
+   ],
+   "answer": [
+    "It made getting on and off easier at the expense of strength."
+   ],
+   "evidence": "The penalty was structural: the arrangement imposes a strong bending load on the seat tube, and the members of a bicycle frame are typically weak in bending.",
+   "explanation": "Thanh trên hạ thấp giúp người mặc váy lên xuống xe thuận tiện, đổi lại khung yếu hơn vì ống yên phải chịu lực uốn lớn. Phương án nói kiểu khung này biến mất khi có mixte là sai, vì một số mẫu xe nữ đến nay vẫn dùng."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What point does the writer make about carbon fibre in the final paragraph?",
+   "options": [
+    "It allows apparently conflicting qualities to be combined.",
+    "It has replaced aluminium in the majority of mid-range bikes.",
+    "It is chosen less often than titanium for costly machines.",
+    "It has yet to win over most of those who race for a living."
+   ],
+   "answer": [
+    "It allows apparently conflicting qualities to be combined."
+   ],
+   "evidence": "by arranging the fibres at carefully chosen angles, designers can make a bicycle both stiff and compliant, qualities that might seem to exclude one another",
+   "explanation": "Nhờ sắp xếp góc sợi hợp lý, khung xe vừa cứng vừa có độ đàn hồi, hai đặc tính tưởng như loại trừ nhau. Phương án về xe tầm trung sai vì phân khúc này phần lớn vẫn dùng nhôm."
+  }
+ ]
+}

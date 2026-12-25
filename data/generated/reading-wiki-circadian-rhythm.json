@@ -1,0 +1,147 @@
+{
+ "level": "B2",
+ "title": "The Tree That Went to Sleep: Discovering Nature’s Inner Clock",
+ "topic": "Science",
+ "paragraphs": [
+  "In the fourth century BC, Theophrastus described an unusual tree in a book about plants. Its many leaves closed at night, opened at sunrise and were completely unfolded by noon, and local people said that it went to sleep. He had probably heard about it from Androsthenes, a ship’s captain who served under Alexander the Great. Much later, a botanist identified the plant as the tamarind. The passage is now considered the earliest recorded account of a circadian process, a natural cycle that repeats roughly every 24 hours. It also raises a question that would take around two thousand years to test. Was the tree simply reacting to the sun, or was it following a clock of its own?",
+  "The first experiment designed to find out took place in 1729. The French scientist Jean-Jacques d’Ortous de Mairan kept plants of the species Mimosa pudica in constant darkness and noted that their leaves went on moving in a 24-hour pattern. In 1918, J. S. Szymanski showed that animals, too, can maintain daily patterns of activity without cues such as light or changes in temperature. This remains the essential test today. A rhythm cannot be called circadian unless it continues when all regular signals from outside have been removed. If it has not passed that test, it is described more generally as a diurnal rhythm.",
+  "The word ‘circadian’ comes from the Latin for ‘around’ and ‘day’, and ‘around’ is the important part. In constant conditions, animals that are active by day generally run on a cycle slightly longer than 24 hours, while the cycle of nocturnal animals is usually shorter. To stay in step with the real world, the clock has to be reset by external cues such as light and temperature. Scientists call these cues zeitgebers, from a German word that means ‘time giver’. Anyone who has flown across several time zones knows how it feels before this adjustment is complete: the result is jet lag. In another respect, however, the clock is remarkably steady. Although heat and cold affect the speed of the processes inside cells, the rhythm keeps to roughly 24 hours over a range of temperatures.",
+  "The search for the parts of this clock led to an unlikely hero, the fruit fly. In 1971, Ron Konopka and Seymour Benzer identified a fly gene that they named ‘period’, and later research showed that losing it stops circadian activity. Discoveries about the fly’s clock earned three scientists a Nobel Prize in 2017. Human clocks can be altered as well. The first human clock mutation was found in a large family from Utah. The people affected are extreme ‘morning larks’, whose sleep and other daily rhythms run four hours ahead of normal. The cause is tiny: a change to one amino acid in a single protein.",
+  "Why should living things carry a clock at all? One answer is that it allows them to prepare for regular changes instead of merely reacting to them, and so to make better use of resources such as food and light. That would be a clear advantage in evolutionary terms. Circadian rhythms have been observed in animals, plants, fungi and certain bacteria, and there is evidence that they evolved independently in each of these groups. Yet the outside world may be only half the story. Fruit flies that have lived in unchanging laboratory conditions for several hundred generations still keep their rhythms. This suggests that the clock is just as important for coordinating processes inside the body as for matching the rising and setting of the sun."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "How did Theophrastus most likely learn about the unusual tree?",
+   "options": [
+    "He saw it while he was travelling with Alexander.",
+    "He read about it in the work of a botanist.",
+    "He was told about it by the captain of a ship.",
+    "He studied it by keeping it in a dark room."
+   ],
+   "answer": [
+    "He was told about it by the captain of a ship."
+   ],
+   "evidence": "He had probably heard about it from Androsthenes, a ship’s captain who served under Alexander the Great.",
+   "explanation": "Theophrastus có lẽ nghe kể từ Androsthenes, một thuyền trưởng. Phương án đi cùng Alexander gây nhầm vì người phục vụ dưới quyền Alexander là Androsthenes, không phải Theophrastus."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What did de Mairan’s experiment with Mimosa pudica show?",
+   "options": [
+    "The leaves stopped moving once the light was removed.",
+    "The leaves moved only when the temperature changed.",
+    "The daily cycle became much shorter in the dark.",
+    "The daily movement did not depend on sunlight."
+   ],
+   "answer": [
+    "The daily movement did not depend on sunlight."
+   ],
+   "evidence": "kept plants of the species Mimosa pudica in constant darkness and noted that their leaves went on moving in a 24-hour pattern",
+   "explanation": "Dù ở trong bóng tối hoàn toàn, lá cây vẫn chuyển động theo chu kỳ 24 giờ, chứng tỏ chuyển động này không phụ thuộc vào ánh nắng. Phương án lá ngừng chuyển động trái hẳn với cụm “went on moving”."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What is unusual about the affected members of the Utah family?",
+   "options": [
+    "They need four hours less sleep than other people.",
+    "Their daily rhythms are much earlier than other people’s.",
+    "Their bodies no longer follow any daily rhythm.",
+    "They feel most active in the middle of the night."
+   ],
+   "answer": [
+    "Their daily rhythms are much earlier than other people’s."
+   ],
+   "evidence": "whose sleep and other daily rhythms run four hours ahead of normal",
+   "explanation": "“Run four hours ahead” nghĩa là giấc ngủ và các nhịp sinh học khác đến sớm hơn bình thường bốn tiếng. Đừng nhầm với ngủ ít hơn bốn tiếng: bài nói về thời điểm chứ không nói về thời lượng ngủ."
+  },
+  {
+   "type": "tfng",
+   "prompt": "To be called circadian, a rhythm must continue without regular signals from the environment.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "A rhythm cannot be called circadian unless it continues when all regular signals from outside have been removed.",
+   "explanation": "Cấu trúc “cannot … unless” cho thấy đây là điều kiện bắt buộc: nhịp phải tiếp diễn ngay cả khi không còn tín hiệu đều đặn từ bên ngoài."
+  },
+  {
+   "type": "tfng",
+   "prompt": "In constant conditions, animals active at night usually have a cycle of more than 24 hours.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "animals that are active by day generally run on a cycle slightly longer than 24 hours, while the cycle of nocturnal animals is usually shorter",
+   "explanation": "Chu kỳ dài hơn 24 giờ là của động vật hoạt động ban ngày. Động vật hoạt động về đêm (nocturnal) thường có chu kỳ ngắn hơn."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Jet lag is usually worse when people fly east than when they fly west.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "NOT GIVEN"
+   ],
+   "evidence": "",
+   "explanation": "Bài chỉ nói bay qua nhiều múi giờ gây ra jet lag, không so sánh giữa bay về phía đông và bay về phía tây."
+  },
+  {
+   "type": "tfng",
+   "prompt": "The evidence suggests that circadian rhythms developed once and then spread to all living things.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "there is evidence that they evolved independently in each of these groups",
+   "explanation": "“Evolved independently” nghĩa là nhịp sinh học hình thành riêng rẽ ở từng nhóm sinh vật, trái với ý chỉ xuất hiện một lần rồi lan ra."
+  },
+  {
+   "type": "gap",
+   "prompt": "In German, the name for the signals that reset the body clock literally means ‘____’.",
+   "options": [],
+   "answer": [
+    "time giver",
+    "time-giver"
+   ],
+   "evidence": "Scientists call these cues zeitgebers, from a German word that means ‘time giver’.",
+   "explanation": "Các tín hiệu bên ngoài giúp chỉnh lại đồng hồ sinh học được gọi là zeitgeber, trong tiếng Đức có nghĩa là “time giver” (vật báo giờ)."
+  },
+  {
+   "type": "gap",
+   "prompt": "The Utah family’s condition results from a small difference in one ____.",
+   "options": [],
+   "answer": [
+    "amino acid",
+    "protein"
+   ],
+   "evidence": "The cause is tiny: a change to one amino acid in a single protein.",
+   "explanation": "“A small difference” diễn đạt lại “a change”. Nguyên nhân là sự thay đổi ở đúng một axit amin (amino acid) trong một loại protein, nên điền “protein” cũng được chấp nhận."
+  },
+  {
+   "type": "gap",
+   "prompt": "Even after hundreds of ____ in a laboratory where nothing varied, fruit flies had not lost their daily patterns.",
+   "options": [],
+   "answer": [
+    "generations"
+   ],
+   "evidence": "Fruit flies that have lived in unchanging laboratory conditions for several hundred generations still keep their rhythms.",
+   "explanation": "“Where nothing varied” tương ứng với “unchanging”. Ruồi giấm vẫn giữ được nhịp sinh học sau vài trăm thế hệ (generations)."
+  }
+ ]
+}

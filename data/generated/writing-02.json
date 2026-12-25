@@ -1,0 +1,383 @@
+{
+ "items": [
+  {
+   "title": "The Growth of Household Waste",
+   "level": "B2",
+   "topic": "Environment",
+   "task": "Task 2",
+   "prompt": "In many towns and cities, households are throwing away increasing amounts of everyday items that could still be used or repaired.\n\nWhat are the main causes of this problem, and what measures could be taken to address it?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "table": {
+    "caption": "",
+    "headers": [],
+    "rows": []
+   },
+   "minWords": 250,
+   "outline": [
+    "Mở bài bằng cách diễn đạt lại hiện tượng các gia đình vứt bỏ những đồ dùng vẫn còn giá trị sử dụng.",
+    "Phân tích nguyên nhân thứ nhất là giá mua đồ mới đôi khi chỉ cao hơn một chút so với chi phí sửa chữa.",
+    "Giải thích cách quảng cáo và các chương trình giảm giá khiến người tiêu dùng muốn thay đồ dùng thường xuyên.",
+    "Đề xuất giảm chi phí sửa chữa và yêu cầu nhà sản xuất cung cấp linh kiện thay thế trong thời gian dài hơn.",
+    "Đề xuất tổ chức các điểm trao đổi đồ cũ tại địa phương và hướng dẫn người dân tự sửa những lỗi đơn giản.",
+    "Kết bài bằng cách nhấn mạnh vai trò của cả chính quyền, doanh nghiệp và người tiêu dùng trong việc giảm lượng rác thải."
+   ],
+   "phrases": [
+    {
+     "en": "discard usable items",
+     "vi": "vứt bỏ những món đồ vẫn còn dùng được"
+    },
+    {
+     "en": "the cost of repairs",
+     "vi": "chi phí sửa chữa"
+    },
+    {
+     "en": "replacement parts",
+     "vi": "linh kiện thay thế"
+    },
+    {
+     "en": "encourage unnecessary purchases",
+     "vi": "khuyến khích việc mua sắm không cần thiết"
+    },
+    {
+     "en": "extend the life of a product",
+     "vi": "kéo dài tuổi thọ của sản phẩm"
+    },
+    {
+     "en": "offer financial support",
+     "vi": "hỗ trợ tài chính"
+    },
+    {
+     "en": "set up local repair centres",
+     "vi": "thành lập các trung tâm sửa chữa tại địa phương"
+    },
+    {
+     "en": "donate unwanted belongings",
+     "vi": "quyên góp những đồ dùng không còn cần đến"
+    },
+    {
+     "en": "reduce household waste",
+     "vi": "giảm lượng rác thải sinh hoạt"
+    }
+   ],
+   "sample": "Many families now throw away clothes, furniture and electrical goods even when these items are still useful or could be repaired. I believe this problem is largely caused by the high cost of repairs and the pressure to buy new products. Several practical measures could help change these habits.\n\nOne major reason why people replace household goods is that repairing them can be expensive. For example, if a kettle stops working, the cost of taking it to a repair shop and paying for a new part may be almost as high as the price of a new kettle. Finding a suitable repair shop can also take time. As a result, buying a replacement is often the easiest choice for a busy family.\n\nAnother cause is the influence of advertising. Online shops regularly send customers messages about special offers and new designs. Someone who already owns a comfortable office chair, for instance, may decide to buy a more attractive one simply because it is available at a large discount. If the person has little storage space, the old chair may end up in the rubbish.\n\nGovernments could address the first problem by offering financial support to local repair centres. They could also require manufacturers to make replacement parts available for several years after a product goes on sale. This would make it easier for people to extend the life of their possessions. In addition, local councils could organise events where residents exchange unwanted belongings or learn how to carry out simple repairs. A family looking for a desk, for example, might find one that another household is happy to give away.\n\nIn conclusion, the expense of repairs and frequent encouragement to shop both contribute to household waste. Making repairs more affordable and giving people convenient ways to share used goods could significantly reduce the number of useful items that are thrown away."
+  },
+  {
+   "title": "Promoting Managers from Within",
+   "level": "B2",
+   "topic": "Business",
+   "task": "Task 2",
+   "prompt": "When a management position becomes available, some people believe that a company should promote an existing employee. Others think that hiring someone from outside the company is a better choice.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "table": {
+    "caption": "",
+    "headers": [],
+    "rows": []
+   },
+   "minWords": 250,
+   "outline": [
+    "Mở bài bằng cách giới thiệu hai phương án tuyển quản lý và nêu quan điểm ưu tiên nhân viên nội bộ nếu họ đáp ứng yêu cầu.",
+    "Trình bày lợi thế của nhân viên lâu năm về mức độ am hiểu quy trình làm việc và nhu cầu của khách hàng.",
+    "Giải thích vì sao cơ hội thăng tiến có thể tạo động lực và giúp doanh nghiệp giữ chân nhân viên giỏi.",
+    "Phân tích lợi ích của việc tuyển người bên ngoài khi doanh nghiệp cần kinh nghiệm chuyên môn hoặc cách làm mới.",
+    "Dùng ví dụ về một cửa hàng muốn mở rộng hoạt động bán hàng trực tuyến để minh họa trường hợp nên tuyển người ngoài.",
+    "Kết bài bằng cách khẳng định năng lực và nhu cầu thực tế của doanh nghiệp là cơ sở để đưa ra quyết định."
+   ],
+   "phrases": [
+    {
+     "en": "fill a management position",
+     "vi": "tuyển người vào vị trí quản lý"
+    },
+    {
+     "en": "promote an existing employee",
+     "vi": "đề bạt một nhân viên đang làm việc tại công ty"
+    },
+    {
+     "en": "recruit from outside the company",
+     "vi": "tuyển dụng người từ bên ngoài công ty"
+    },
+    {
+     "en": "day-to-day operations",
+     "vi": "hoạt động thường ngày của doanh nghiệp"
+    },
+    {
+     "en": "opportunities for career advancement",
+     "vi": "cơ hội thăng tiến trong sự nghiệp"
+    },
+    {
+     "en": "retain experienced staff",
+     "vi": "giữ chân nhân viên giàu kinh nghiệm"
+    },
+    {
+     "en": "bring a fresh perspective",
+     "vi": "mang đến một góc nhìn mới"
+    },
+    {
+     "en": "meet the requirements of the role",
+     "vi": "đáp ứng các yêu cầu của vị trí công việc"
+    },
+    {
+     "en": "gain practical experience",
+     "vi": "tích lũy kinh nghiệm thực tế"
+    }
+   ],
+   "sample": "Companies often face a difficult choice when they need to appoint a new manager. They can either give the position to a current member of staff or look for someone elsewhere. Although an outside candidate may bring valuable experience, I think companies should first consider whether any of their own employees are suitable for the job.\n\nThere are several advantages to promoting someone who already works for the business. An existing employee is likely to understand its day-to-day operations and the problems that staff regularly face. For example, a hotel receptionist who becomes a manager will probably know which parts of the booking process cause the most complaints. This knowledge could help the new manager make useful changes quickly. Furthermore, when employees see their colleagues being promoted, they may feel that their own efforts will eventually be rewarded. This can help a business retain experienced staff.\n\nOn the other hand, recruiting an outside manager can be particularly useful when a company wants to enter a new market or change the way it operates. Consider a clothing retailer that has always sold its products in physical stores and now plans to sell online. Its current employees may have excellent customer service skills but little knowledge of online advertising or delivery systems. A manager who has already run a successful online shop could help the retailer avoid costly mistakes during this change.\n\nIn my opinion, companies should give existing employees the opportunity to apply before looking elsewhere. However, the selection process should include practical tasks that show whether candidates can manage people and solve problems. Simply working for a company for many years does not guarantee that a person will become a good leader.\n\nIn conclusion, internal promotion can reward employees and provide a smooth change in management. Hiring from outside is a sensible option when the company needs skills that its current workforce has yet to develop."
+  },
+  {
+   "title": "Changing Patterns of University Study",
+   "level": "B2",
+   "topic": "Education",
+   "task": "Task 1",
+   "prompt": "The table below shows the number of students enrolled in four types of course at a university in 2010, 2015, 2020 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "table": {
+    "caption": "Student enrolment by course type at one university, 2010–2025 (number of students, illustrative data)",
+    "headers": [
+     "Course type",
+     "2010",
+     "2015",
+     "2020",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Full-time on campus",
+      "8,400",
+      "8,800",
+      "8,600",
+      "8,200"
+     ],
+     [
+      "Part-time on campus",
+      "3,200",
+      "3,000",
+      "2,700",
+      "2,400"
+     ],
+     [
+      "Fully online",
+      "600",
+      "1,400",
+      "3,200",
+      "5,600"
+     ],
+     [
+      "Blended learning",
+      "800",
+      "1,300",
+      "2,100",
+      "3,800"
+     ]
+    ]
+   },
+   "minWords": 150,
+   "outline": [
+    "Mở bài bằng cách giới thiệu số sinh viên theo học bốn loại hình đào tạo tại một trường đại học qua bốn mốc thời gian.",
+    "Trong phần tổng quan, nêu rằng hệ toàn thời gian tại trường luôn có đông sinh viên nhất, còn hệ trực tuyến hoàn toàn tăng mạnh nhất.",
+    "Nhóm hai hình thức học tại trường vào cùng một đoạn và phân biệt xu hướng tăng rồi giảm của hệ toàn thời gian với mức giảm liên tục của hệ bán thời gian.",
+    "So sánh số sinh viên học trực tuyến hoàn toàn và học kết hợp vào năm 2010 và 2015 để làm rõ sự thay đổi thứ hạng.",
+    "Mô tả mức tăng của hai hình thức có yếu tố trực tuyến trong giai đoạn sau và chỉ ra rằng cả hai đều vượt hệ bán thời gian tại trường vào năm 2025."
+   ],
+   "phrases": [
+    {
+     "en": "student enrolment figures",
+     "vi": "số liệu về số sinh viên theo học"
+    },
+    {
+     "en": "full-time courses on campus",
+     "vi": "các khóa học toàn thời gian tại trường"
+    },
+    {
+     "en": "blended learning courses",
+     "vi": "các khóa học kết hợp trực tiếp và trực tuyến"
+    },
+    {
+     "en": "remain the most popular option",
+     "vi": "vẫn là lựa chọn phổ biến nhất"
+    },
+    {
+     "en": "reach a peak of",
+     "vi": "đạt mức cao nhất là"
+    },
+    {
+     "en": "decline steadily",
+     "vi": "giảm đều đặn"
+    },
+    {
+     "en": "record the largest increase",
+     "vi": "ghi nhận mức tăng lớn nhất"
+    },
+    {
+     "en": "overtake another category",
+     "vi": "vượt lên trên một nhóm khác"
+    },
+    {
+     "en": "by the end of the period",
+     "vi": "vào cuối giai đoạn"
+    }
+   ],
+   "sample": "The table compares the numbers of students taking four different types of course at a university in four selected years between 2010 and 2025.\n\nOverall, full-time courses on campus remained the most popular option throughout the period. Fully online courses recorded the largest increase in student numbers, while enrolment in part-time courses on campus declined steadily.\n\nIn 2010, 8,400 students attended full-time courses on campus. This figure reached a peak of 8,800 in 2015 before falling to 8,600 in 2020 and 8,200 in 2025. Meanwhile, the number of part-time students studying on campus dropped from 3,200 in 2010 to 3,000 in 2015. It then fell by a further 300 in each of the next two five-year periods, reaching 2,400 in 2025.\n\nFully online courses initially attracted just 600 students, compared with 800 for blended learning. By 2015, however, online enrolment had risen to 1,400, slightly above the figure of 1,300 for blended courses. The gap widened in 2020, when the respective figures were 3,200 and 2,100. By 2025, fully online courses had 5,600 students and blended courses had 3,800, placing both ahead of part-time study on campus."
+  },
+  {
+   "title": "Household Recycling in Five Countries",
+   "level": "B2",
+   "topic": "Environment",
+   "task": "Task 1",
+   "prompt": "The table below shows the percentages of four types of household waste that were recycled in five countries in 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "table": {
+    "caption": "Proportion of each type of household waste recycled in 2024 (percentages, illustrative data)",
+    "headers": [
+     "Country",
+     "Paper",
+     "Glass",
+     "Plastic",
+     "Metal"
+    ],
+    "rows": [
+     [
+      "Germany",
+      "82%",
+      "88%",
+      "46%",
+      "76%"
+     ],
+     [
+      "Canada",
+      "74%",
+      "69%",
+      "32%",
+      "65%"
+     ],
+     [
+      "Japan",
+      "79%",
+      "81%",
+      "39%",
+      "84%"
+     ],
+     [
+      "Australia",
+      "68%",
+      "72%",
+      "28%",
+      "61%"
+     ],
+     [
+      "Spain",
+      "71%",
+      "78%",
+      "35%",
+      "67%"
+     ]
+    ]
+   },
+   "minWords": 150,
+   "outline": [
+    "Mở bài bằng cách diễn đạt lại nội dung bảng, nêu rõ năm khảo sát và bốn loại rác thải sinh hoạt.",
+    "Viết tổng quan về vị trí dẫn đầu của Đức ở ba loại vật liệu và của Nhật Bản ở nhóm kim loại.",
+    "Nêu đặc điểm chung là nhựa có tỷ lệ tái chế thấp nhất tại cả năm quốc gia.",
+    "So sánh tỷ lệ tái chế giấy và thủy tinh, chú ý trường hợp Canada có tỷ lệ tái chế giấy cao hơn thủy tinh.",
+    "Đối chiếu số liệu về kim loại và nhựa, đồng thời tính chênh lệch giữa Đức và Australia về tỷ lệ tái chế nhựa theo điểm phần trăm."
+   ],
+   "phrases": [
+    {
+     "en": "household recycling rates",
+     "vi": "tỷ lệ tái chế rác thải sinh hoạt"
+    },
+    {
+     "en": "the proportion of waste recycled",
+     "vi": "tỷ lệ rác thải được tái chế"
+    },
+    {
+     "en": "rank first in three categories",
+     "vi": "đứng đầu ở ba nhóm"
+    },
+    {
+     "en": "across all five countries",
+     "vi": "ở cả năm quốc gia"
+    },
+    {
+     "en": "have the lowest recycling rate",
+     "vi": "có tỷ lệ tái chế thấp nhất"
+    },
+    {
+     "en": "a similar pattern",
+     "vi": "xu hướng phân bố tương tự"
+    },
+    {
+     "en": "exceed the figure for",
+     "vi": "cao hơn số liệu của"
+    },
+    {
+     "en": "a gap of 18 percentage points",
+     "vi": "mức chênh lệch 18 điểm phần trăm"
+    },
+    {
+     "en": "range from 28% to 46%",
+     "vi": "dao động từ 28% đến 46%"
+    }
+   ],
+   "sample": "The table compares the percentages of paper, glass, plastic and metal waste that households in five countries recycled in 2024.\n\nOverall, Germany ranked first in three of the four categories, while Japan had the highest recycling rate for metal. Plastic was the least likely material to be recycled in all five countries.\n\nGermany recycled 82% of its household paper waste, followed by Japan at 79% and Canada at 74%. The figures for Spain and Australia were somewhat lower, at 71% and 68% respectively. Germany also led the way in glass recycling, with a rate of 88%, compared with 81% in Japan and 78% in Spain. Canada was the only country where the rate for glass, at 69%, was lower than that for paper.\n\nRegarding metal, Japan recorded a recycling rate of 84%, eight percentage points higher than Germany's figure of 76%. Spain and Canada recycled 67% and 65% of their metal waste respectively, while Australia had the lowest rate, at 61%.\n\nPlastic recycling rates ranged from 28% in Australia to 46% in Germany, a gap of 18 percentage points. Japan had the second highest figure at 39%, followed by Spain at 35% and Canada at 32%."
+  },
+  {
+   "title": "Getting to Know the Neighbours",
+   "level": "B2",
+   "topic": "Society",
+   "task": "Task 2",
+   "prompt": "In some urban neighbourhoods, people have regular contact with friends who live far away but rarely speak to the people who live next door.\n\nWhy do some people have so little contact with their neighbours? What effects can this have on the local community?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+   "table": {
+    "caption": "",
+    "headers": [],
+    "rows": []
+   },
+   "minWords": 250,
+   "outline": [
+    "Mở bài bằng cách giới thiệu sự khác biệt giữa việc duy trì tình bạn ở xa và việc giao tiếp với những người sống gần nhà.",
+    "Trả lời câu hỏi thứ nhất bằng cách phân tích ảnh hưởng của giờ làm việc khác nhau và thời gian đi lại kéo dài.",
+    "Giải thích vì sao việc thường xuyên chuyển nhà khiến một số người ít muốn xây dựng quan hệ với hàng xóm.",
+    "Trả lời câu hỏi thứ hai bằng cách nêu tác động đến khả năng hỗ trợ lẫn nhau trong đời sống hằng ngày, đặc biệt đối với người cao tuổi sống một mình.",
+    "Phân tích khó khăn khi cư dân cần phối hợp giải quyết các vấn đề chung như tiếng ồn hoặc việc sử dụng không gian chung.",
+    "Kết bài bằng cách tóm tắt nguyên nhân và hệ quả chính, tránh chuyển trọng tâm sang đề xuất giải pháp."
+   ],
+   "phrases": [
+    {
+     "en": "keep in touch with distant friends",
+     "vi": "giữ liên lạc với bạn bè ở xa"
+    },
+    {
+     "en": "have little contact with neighbours",
+     "vi": "ít tiếp xúc với hàng xóm"
+    },
+    {
+     "en": "work irregular hours",
+     "vi": "làm việc theo giờ giấc thất thường"
+    },
+    {
+     "en": "a long daily commute",
+     "vi": "quãng đường dài phải đi lại mỗi ngày giữa nhà và nơi làm việc"
+    },
+    {
+     "en": "move house frequently",
+     "vi": "thường xuyên chuyển nhà"
+    },
+    {
+     "en": "build lasting relationships",
+     "vi": "xây dựng các mối quan hệ lâu dài"
+    },
+    {
+     "en": "a sense of belonging",
+     "vi": "cảm giác mình là một phần của cộng đồng"
+    },
+    {
+     "en": "rely on one another",
+     "vi": "dựa vào nhau khi cần thiết"
+    },
+    {
+     "en": "resolve local disputes",
+     "vi": "giải quyết các tranh chấp trong khu dân cư"
+    },
+    {
+     "en": "shared public spaces",
+     "vi": "không gian công cộng mà mọi người cùng sử dụng"
+    }
+   ],
+   "sample": "It is quite common for city residents to know what is happening in the lives of friends hundreds of kilometres away while knowing very little about the people in the next apartment. Busy schedules and frequent changes of address help explain this situation, which can affect both the support available to residents and their ability to deal with local problems.\n\nOne reason for the lack of contact is that neighbours often follow completely different daily routines. Someone who leaves home early for a long daily commute may rarely meet a neighbour who works evening shifts. Even when they do meet, they may only have time to say hello. By contrast, it is easy to send a message to an old friend during a lunch break and read the reply later that evening.\n\nAnother factor is that many people rent their homes for relatively short periods. A young worker who expects to move closer to a new workplace in a few months may see little reason to get to know other residents. If several households in the same building move each year, even long-term residents may find it difficult to build lasting relationships.\n\nOne effect of this limited contact is that people have fewer neighbours they can rely on. For example, an elderly person living alone may struggle to find someone nearby to collect groceries during an illness. Neighbours who have never spoken to that person may be unaware that help is needed.\n\nLimited contact can also make it harder to resolve local disputes. If residents regularly talk to each other, they can usually discuss problems such as late-night noise in a friendly way. Strangers may feel uncomfortable starting such a conversation and allow their frustration to grow instead.\n\nIn conclusion, different working patterns and frequent moves can prevent neighbours from forming close ties. This can leave residents with less practical support and make cooperation within the community more difficult."
+  }
+ ]
+}

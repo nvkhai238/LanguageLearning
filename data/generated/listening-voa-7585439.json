@@ -1,0 +1,109 @@
+{
+ "level": "B2",
+ "topic": "Science",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "Why is NASA interested in measuring methane on Mars?",
+   "options": [
+    "To discover whether Mars once had a warmer climate",
+    "To look for clues that life exists or once existed there",
+    "To find out whether water still flows on the surface",
+    "To identify places where humans could live in the future"
+   ],
+   "answer": [
+    "To look for clues that life exists or once existed there"
+   ],
+   "evidence": "For this reason, the American space agency NASA has been investigating methane levels on Mars in a search for signs of current or past life.",
+   "explanation": "NASA nghiên cứu khí mê-tan để tìm dấu hiệu của sự sống hiện nay hoặc trong quá khứ trên sao Hỏa. Bài nghe có nhắc đến dấu vết của nước từng chảy trên bề mặt, nhưng đó là thông tin về khu vực thám hiểm, không phải mục đích đo khí mê-tan."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How did the European spacecraft’s findings differ from Curiosity’s?",
+   "options": [
+    "It detected methane over a much wider area.",
+    "It recorded higher methane levels near the crater.",
+    "It found no methane in the atmosphere it studied.",
+    "It discovered methane in a different part of Mars."
+   ],
+   "answer": [
+    "It found no methane in the atmosphere it studied."
+   ],
+   "evidence": "Even a spacecraft sent to collect data on the Martian atmosphere has not identified the presence of methane.",
+   "explanation": "Tàu vũ trụ của châu Âu không phát hiện được khí mê-tan trong khí quyển sao Hỏa. Con tàu này khảo sát khí quyển của cả hành tinh, nhưng không tìm thấy khí mê-tan ở phạm vi rộng hơn so với Curiosity."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What pattern did researchers notice in the methane readings at Gale Crater?",
+   "options": [
+    "Readings were possible only after dark and varied with the seasons.",
+    "Readings were possible only in daylight and varied with the seasons.",
+    "Readings were possible at all hours and stayed steady throughout the year.",
+    "Readings were possible only after dark and stayed steady throughout the year."
+   ],
+   "answer": [
+    "Readings were possible only after dark and varied with the seasons."
+   ],
+   "evidence": "Levels also go up and down during different seasons and at times, rise sharply for short periods.",
+   "explanation": "Các nhà nghiên cứu chỉ phát hiện khí mê-tan vào ban đêm và nhận thấy nồng độ thay đổi theo mùa. Phương án cho rằng nồng độ ổn định quanh năm chỉ đúng về thời điểm phát hiện."
+  },
+  {
+   "type": "mcq",
+   "prompt": "According to the researchers’ theory, how could warmer weather affect methane on Mars?",
+   "options": [
+    "It could make the soil produce more methane.",
+    "It could make the layer holding the gas in place less effective.",
+    "It could make the gas freeze beneath the surface.",
+    "It could make the covering over the gas grow thicker."
+   ],
+   "answer": [
+    "It could make the layer holding the gas in place less effective."
+   ],
+   "evidence": "During certain seasons or times of day warmer temperatures could weaken the seal on the methane, causing gas to be released.",
+   "explanation": "Nhiệt độ cao hơn có thể làm lớp bịt kín yếu đi, khiến khí mê-tan thoát ra. Lượng khí thoát ra tăng không có nghĩa là đất tạo thêm khí mê-tan."
+  },
+  {
+   "type": "gap",
+   "prompt": "As Curiosity moves across the ground, its ____ may break the seal and let some gas escape.",
+   "options": [],
+   "answer": [
+    "weight"
+   ],
+   "evidence": "He said small amounts of methane could also be released when the regolith seal is broken by weight from above, for example, when the Curiosity rover drives over the area.",
+   "explanation": "Khi Curiosity di chuyển qua khu vực này, trọng lượng của xe có thể làm vỡ lớp bịt kín và khiến một lượng nhỏ khí mê-tan thoát ra."
+  },
+  {
+   "type": "gap",
+   "prompt": "Perseverance cannot check for methane because it lacks the necessary ____.",
+   "options": [],
+   "answer": [
+    "instrument",
+    "methane-detecting instrument",
+    "instruments"
+   ],
+   "evidence": "But Perseverance is not equipped with a methane-detecting instrument.",
+   "explanation": "Xe Perseverance không được trang bị thiết bị phát hiện khí mê-tan nên không thể kiểm tra sự hiện diện của khí này."
+  },
+  {
+   "type": "gap",
+   "prompt": "In the 2017 experiment, the material left on the surface after the ice disappeared was ____.",
+   "options": [],
+   "answer": [
+    "salt"
+   ],
+   "evidence": "Changes in conditions caused the ice to melt, turning the solid material into a gas and leaving the salt behind.",
+   "explanation": "Khi điều kiện thí nghiệm thay đổi, băng biến mất và muối là chất còn lại trên bề mặt."
+  },
+  {
+   "type": "gap",
+   "prompt": "To compare different kinds of salt, the team used ____ samples of frozen soil.",
+   "options": [],
+   "answer": [
+    "five",
+    "5"
+   ],
+   "evidence": "Pavlov’s team tested five samples of frozen soil containing different kinds of salt material commonly found on Mars.",
+   "explanation": "Nhóm nghiên cứu đã thử nghiệm năm mẫu đất đông lạnh có chứa các loại muối khác nhau thường gặp trên sao Hỏa."
+  }
+ ]
+}

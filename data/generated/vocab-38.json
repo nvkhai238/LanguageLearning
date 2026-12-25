@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "midwifery",
+   "topic": "Health",
+   "def": "The job or skill of caring for women during pregnancy and childbirth.",
+   "vi": "nghề hộ sinh, nghề đỡ đẻ",
+   "example": "She studied midwifery for three years and has since helped deliver hundreds of babies.",
+   "exampleVi": "Cô ấy học ngành hộ sinh ba năm và từ đó đến nay đã đỡ đẻ cho hàng trăm em bé."
+  },
+  {
+   "word": "gauche",
+   "topic": "Emotions",
+   "def": "Awkward in social situations and likely to say or do the wrong thing.",
+   "vi": "vụng về, thiếu tế nhị, lóng ngóng",
+   "example": "He felt gauche at the formal dinner because he did not know which fork to use.",
+   "exampleVi": "Anh thấy mình thật lóng ngóng trong bữa tiệc trang trọng vì không biết phải dùng chiếc nĩa nào."
+  },
+  {
+   "word": "spontaneity",
+   "topic": "Psychology",
+   "def": "The quality of doing things naturally and suddenly, without planning.",
+   "vi": "sự ngẫu hứng, tính tự phát, sự tự nhiên",
+   "example": "I miss the spontaneity of student life, when we took trips without any planning.",
+   "exampleVi": "Tôi nhớ sự ngẫu hứng của thời sinh viên, khi chúng tôi cứ thế đi chơi mà chẳng cần lên kế hoạch gì."
+  },
+  {
+   "word": "monastic",
+   "topic": "Culture",
+   "def": "Connected with monks or the buildings and communities they live in.",
+   "vi": "thuộc về tu viện, thuộc về đời sống tu hành",
+   "example": "At sixteen he entered monastic life, rising before dawn each day to pray.",
+   "exampleVi": "Năm mười sáu tuổi, anh bước vào đời sống tu hành, ngày nào cũng dậy trước bình minh để cầu nguyện."
+  },
+  {
+   "word": "euphemism",
+   "topic": "Communication",
+   "def": "A polite word or phrase used instead of one that is unpleasant or offensive.",
+   "vi": "uyển ngữ, cách nói giảm nói tránh",
+   "example": "\"Passed away\" is a common euphemism that people use instead of saying \"died\".",
+   "exampleVi": "\"Qua đời\" là cách nói giảm nói tránh quen thuộc mà người ta dùng thay cho từ \"chết\"."
+  },
+  {
+   "word": "collider",
+   "topic": "Science",
+   "def": "A machine that makes beams of tiny particles crash into each other at high speed.",
+   "vi": "máy va chạm hạt, máy gia tốc va chạm",
+   "example": "Physicists use a giant underground collider to smash protons together and study the results.",
+   "exampleVi": "Các nhà vật lý dùng một máy va chạm hạt khổng lồ dưới lòng đất để bắn các proton vào nhau rồi nghiên cứu kết quả."
+  },
+  {
+   "word": "forlorn",
+   "topic": "Emotions",
+   "def": "Sad and lonely, as if abandoned by everyone.",
+   "vi": "buồn bã cô đơn, bơ vơ, lẻ loi",
+   "example": "A forlorn little dog sat outside the empty house, waiting for its owners to return.",
+   "exampleVi": "Một chú chó nhỏ bơ vơ ngồi trước căn nhà trống, chờ chủ quay về."
+  },
+  {
+   "word": "interlocking",
+   "topic": "General",
+   "def": "Fitting or joined firmly together so that the parts hold each other.",
+   "vi": "lồng vào nhau, ăn khớp vào nhau, đan cài",
+   "example": "The toy consists of interlocking plastic bricks that children can build into anything.",
+   "exampleVi": "Món đồ chơi này gồm những viên gạch nhựa ăn khớp với nhau để trẻ xếp thành bất cứ thứ gì."
+  },
+  {
+   "word": "concurrence",
+   "topic": "General",
+   "def": "The state of agreeing with someone about something.",
+   "vi": "sự đồng tình, sự tán thành, sự nhất trí",
+   "example": "The director cannot sell the land without the concurrence of the whole board.",
+   "exampleVi": "Giám đốc không thể bán khu đất nếu chưa có sự nhất trí của toàn bộ hội đồng quản trị."
+  },
+  {
+   "word": "fabled",
+   "topic": "Culture",
+   "def": "Famous and often talked about, especially because of being very special.",
+   "vi": "lừng danh, huyền thoại, nức tiếng",
+   "example": "Travellers once crossed deserts for months to reach the fabled city of Samarkand.",
+   "exampleVi": "Ngày xưa, lữ khách phải băng qua sa mạc hàng tháng trời mới tới được thành phố Samarkand huyền thoại."
+  },
+  {
+   "word": "wallow",
+   "topic": "Animals",
+   "def": "To lie and roll about in mud or water for pleasure or to keep cool.",
+   "vi": "đầm mình, lăn lộn (trong bùn, nước)",
+   "example": "On hot afternoons, the buffaloes wallow in the muddy pond to keep cool.",
+   "exampleVi": "Những buổi chiều nóng nực, đàn trâu đầm mình trong ao bùn cho mát."
+  },
+  {
+   "word": "accrue",
+   "topic": "Business",
+   "def": "To increase gradually over time, especially as money or benefits.",
+   "vi": "tích lũy dần, dồn lại, phát sinh (lãi)",
+   "example": "Interest will accrue on the loan every month until you pay it back completely.",
+   "exampleVi": "Tiền lãi của khoản vay sẽ dồn lại hằng tháng cho đến khi bạn trả hết nợ."
+  },
+  {
+   "word": "habitation",
+   "topic": "Society",
+   "def": "The act of living in a place.",
+   "vi": "sự cư trú, sự sinh sống",
+   "example": "Inspectors declared the flooded house unfit for human habitation and moved the family out.",
+   "exampleVi": "Thanh tra kết luận căn nhà bị ngập không đủ điều kiện để ở và đưa gia đình đó đi nơi khác."
+  },
+  {
+   "word": "averse",
+   "topic": "Emotions",
+   "def": "Strongly disliking or opposed to something.",
+   "vi": "không thích, ngại, có ác cảm với",
+   "example": "Many small investors are averse to risk and prefer to keep their money in banks.",
+   "exampleVi": "Nhiều nhà đầu tư nhỏ lẻ ngại rủi ro và thích gửi tiền ở ngân hàng hơn."
+  },
+  {
+   "word": "materialistic",
+   "topic": "Society",
+   "def": "Caring too much about money and possessions.",
+   "vi": "thực dụng, coi trọng vật chất",
+   "example": "Her materialistic cousin judges everyone by their car, phone and handbag.",
+   "exampleVi": "Người chị họ thực dụng của cô ấy đánh giá ai cũng qua xe cộ, điện thoại và túi xách."
+  },
+  {
+   "word": "squirm",
+   "topic": "Emotions",
+   "def": "To twist your body from side to side because you are uncomfortable, nervous or embarrassed.",
+   "vi": "ngọ nguậy, vặn vẹo người, bối rối không yên",
+   "example": "The boy squirmed in his chair when the teacher asked who had broken the window.",
+   "exampleVi": "Thằng bé ngọ nguậy không yên trên ghế khi cô giáo hỏi ai đã làm vỡ cửa sổ."
+  },
+  {
+   "word": "recitation",
+   "topic": "Education",
+   "def": "The act of saying a poem or other text aloud from memory in public.",
+   "vi": "sự ngâm thơ, sự đọc thuộc lòng trước công chúng",
+   "example": "The ceremony ended with a recitation of a famous poem by a ten-year-old pupil.",
+   "exampleVi": "Buổi lễ khép lại bằng phần đọc thuộc lòng một bài thơ nổi tiếng của một học sinh mười tuổi."
+  },
+  {
+   "word": "parochial",
+   "topic": "Society",
+   "def": "Interested only in local matters and not in what happens in the wider world.",
+   "vi": "hạn hẹp, thiển cận, chỉ quan tâm đến chuyện địa phương",
+   "example": "The newspaper has a parochial outlook and rarely covers international news.",
+   "exampleVi": "Tờ báo này có tầm nhìn hạn hẹp và hiếm khi đưa tin quốc tế."
+  },
+  {
+   "word": "liaise",
+   "topic": "Work",
+   "def": "To communicate and work closely with another person or group to exchange information.",
+   "vi": "liên lạc, phối hợp, làm việc với",
+   "example": "Your main task is to liaise with suppliers and keep the sales team informed.",
+   "exampleVi": "Nhiệm vụ chính của bạn là liên lạc với các nhà cung cấp và cập nhật thông tin cho đội bán hàng."
+  },
+  {
+   "word": "chrysalis",
+   "topic": "Animals",
+   "def": "A butterfly at the stage when it is changing inside a hard case.",
+   "vi": "nhộng bướm, con nhộng",
+   "example": "After about two weeks, a beautiful butterfly slowly emerged from the chrysalis.",
+   "exampleVi": "Sau khoảng hai tuần, một chú bướm xinh đẹp từ từ chui ra khỏi nhộng."
+  },
+  {
+   "word": "selectivity",
+   "topic": "Education",
+   "def": "The quality of choosing only certain people or things very carefully.",
+   "vi": "tính chọn lọc, sự kén chọn",
+   "example": "The university is known for its selectivity, accepting only five percent of applicants.",
+   "exampleVi": "Trường đại học này nổi tiếng tuyển chọn gắt gao, chỉ nhận năm phần trăm số người nộp đơn."
+  },
+  {
+   "word": "squint",
+   "topic": "General",
+   "def": "To look at something with your eyes partly closed in order to see better.",
+   "vi": "nheo mắt, híp mắt",
+   "example": "Without her glasses, Grandma had to squint to read the bus timetable.",
+   "exampleVi": "Không có kính, bà phải nheo mắt mới đọc được bảng giờ xe buýt."
+  },
+  {
+   "word": "skew",
+   "topic": "Science",
+   "def": "To affect results or information in a way that makes them inaccurate or unfair.",
+   "vi": "làm sai lệch, làm méo mó",
+   "example": "Interviewing only wealthy customers will skew the survey results and mislead the company.",
+   "exampleVi": "Chỉ phỏng vấn khách hàng giàu có sẽ làm sai lệch kết quả khảo sát và khiến công ty hiểu nhầm."
+  },
+  {
+   "word": "modernism",
+   "topic": "Culture",
+   "def": "A twentieth-century movement in art, architecture and literature that rejected traditional styles.",
+   "vi": "chủ nghĩa hiện đại, trào lưu hiện đại",
+   "example": "With its plain concrete walls and flat roof, the building is a classic example of modernism.",
+   "exampleVi": "Với tường bê tông trơn và mái bằng, tòa nhà là một ví dụ điển hình của chủ nghĩa hiện đại."
+  },
+  {
+   "word": "remittance",
+   "topic": "Business",
+   "def": "Money that someone sends, especially to family in their home country.",
+   "vi": "kiều hối, tiền gửi về, khoản tiền chuyển",
+   "example": "Many families in the village live on the remittances their children send from abroad.",
+   "exampleVi": "Nhiều gia đình trong làng sống nhờ tiền con cái gửi về từ nước ngoài."
+  },
+  {
+   "word": "commensurate",
+   "topic": "Work",
+   "def": "Matching something else in size, value, quality or importance.",
+   "vi": "tương xứng, xứng với, phù hợp",
+   "example": "The company offers a salary commensurate with your skills and experience.",
+   "exampleVi": "Công ty đưa ra mức lương tương xứng với kỹ năng và kinh nghiệm của bạn."
+  },
+  {
+   "word": "belligerent",
+   "topic": "Emotions",
+   "def": "Unfriendly, aggressive and eager to fight or argue.",
+   "vi": "hung hăng, hiếu chiến, thích gây gổ",
+   "example": "One belligerent passenger shouted at the crew and tried to start a fight.",
+   "exampleVi": "Một hành khách hung hăng quát tháo tiếp viên và định gây gổ."
+  },
+  {
+   "word": "cloister",
+   "topic": "Culture",
+   "def": "A covered walkway around a square garden or courtyard, usually in a monastery or cathedral.",
+   "vi": "hành lang có mái vòm (trong tu viện), dãy hành lang tu viện",
+   "example": "Monks walked silently around the cloister, sheltered from the rain by its stone arches.",
+   "exampleVi": "Các tu sĩ lặng lẽ đi dọc hành lang tu viện, được những mái vòm đá che mưa."
+  },
+  {
+   "word": "allegory",
+   "topic": "Culture",
+   "def": "A story or picture whose characters and events represent deeper moral or political ideas.",
+   "vi": "truyện ngụ ngôn, tác phẩm phúng dụ",
+   "example": "George Orwell's Animal Farm is an allegory about how revolutions can be betrayed.",
+   "exampleVi": "Trại súc vật của George Orwell là một tác phẩm phúng dụ về việc các cuộc cách mạng có thể bị phản bội ra sao."
+  },
+  {
+   "word": "chronologically",
+   "topic": "History",
+   "def": "In the order in which events happened.",
+   "vi": "theo trình tự thời gian, theo thứ tự thời gian",
+   "example": "The photos are arranged chronologically, starting with her childhood and ending with her retirement.",
+   "exampleVi": "Các bức ảnh được sắp xếp theo trình tự thời gian, từ thời thơ ấu cho đến khi bà nghỉ hưu."
+  },
+  {
+   "word": "spatially",
+   "topic": "Science",
+   "def": "In a way that relates to the position, area or size of things.",
+   "vi": "về mặt không gian, theo không gian",
+   "example": "The map shows how poverty is spatially concentrated in the north of the city.",
+   "exampleVi": "Bản đồ cho thấy xét về mặt không gian, tình trạng nghèo đói tập trung ở phía bắc thành phố."
+  },
+  {
+   "word": "individualism",
+   "topic": "Society",
+   "def": "The belief that personal freedom and independence matter more than the needs of the group.",
+   "vi": "chủ nghĩa cá nhân",
+   "example": "Western individualism, which values personal choice, can clash with family-centred Asian traditions.",
+   "exampleVi": "Chủ nghĩa cá nhân phương Tây, vốn đề cao lựa chọn riêng, có thể xung đột với truyền thống coi trọng gia đình của người châu Á."
+  },
+  {
+   "word": "magnate",
+   "topic": "Business",
+   "def": "A very rich and powerful person in business or industry.",
+   "vi": "ông trùm, trùm tư bản, đại gia",
+   "example": "The shipping magnate owns more than two hundred vessels and several hotels.",
+   "exampleVi": "Ông trùm ngành vận tải biển này sở hữu hơn hai trăm con tàu và vài khách sạn."
+  },
+  {
+   "word": "rebuke",
+   "topic": "Communication",
+   "def": "To speak to someone severely because they have done something wrong.",
+   "vi": "khiển trách, quở trách",
+   "example": "The judge rebuked the lawyer for repeatedly interrupting the witness.",
+   "exampleVi": "Thẩm phán khiển trách luật sư vì liên tục ngắt lời nhân chứng."
+  },
+  {
+   "word": "amorphous",
+   "topic": "General",
+   "def": "Having no clear shape, form or structure.",
+   "vi": "vô định hình, không có hình dạng rõ ràng",
+   "example": "Through the fog we could see only an amorphous grey mass, not a building.",
+   "exampleVi": "Qua màn sương, chúng tôi chỉ thấy một khối xám vô định hình chứ không rõ tòa nhà nào."
+  },
+  {
+   "word": "reverb",
+   "topic": "Technology",
+   "def": "An electronic effect that makes recorded or amplified sound echo as in a large space.",
+   "vi": "hiệu ứng vang, độ vang (âm thanh)",
+   "example": "The producer added reverb to her voice so it sounded like a church recording.",
+   "exampleVi": "Nhà sản xuất thêm hiệu ứng vang vào giọng hát để nghe như được thu trong nhà thờ."
+  },
+  {
+   "word": "patchy",
+   "topic": "General",
+   "def": "Good or present in some parts but not in others.",
+   "vi": "chập chờn, không đồng đều, chỗ có chỗ không",
+   "example": "Mobile coverage in the mountains is patchy, so download the map before you leave.",
+   "exampleVi": "Sóng điện thoại trên núi chập chờn, nên hãy tải bản đồ về trước khi đi."
+  },
+  {
+   "word": "austere",
+   "topic": "General",
+   "def": "Very plain and simple, without decoration or comfort.",
+   "vi": "giản dị, mộc mạc, khắc khổ",
+   "example": "His austere room contained nothing but a bed, a desk and a single lamp.",
+   "exampleVi": "Căn phòng đơn sơ của ông chẳng có gì ngoài một chiếc giường, một cái bàn và một ngọn đèn."
+  },
+  {
+   "word": "ephemera",
+   "topic": "History",
+   "def": "Things such as tickets or leaflets, made for short use but sometimes collected later.",
+   "vi": "vật phẩm dùng nhất thời (vé, tờ rơi...), ấn phẩm ngắn hạn",
+   "example": "The exhibition displays wartime ephemera such as train tickets, posters and food coupons.",
+   "exampleVi": "Triển lãm trưng bày những vật phẩm nhỏ dùng nhất thời trong thời chiến như vé tàu, áp phích và tem phiếu lương thực."
+  },
+  {
+   "word": "hypnotherapy",
+   "topic": "Health",
+   "def": "The treatment of problems by putting a person into a sleep-like state.",
+   "vi": "liệu pháp thôi miên",
+   "example": "After trying hypnotherapy, he finally managed to quit smoking for good.",
+   "exampleVi": "Sau khi thử liệu pháp thôi miên, cuối cùng anh ấy cũng bỏ được hẳn thuốc lá."
+  },
+  {
+   "word": "cull",
+   "topic": "Animals",
+   "def": "To kill some animals in a group in order to control their numbers.",
+   "vi": "tiêu hủy bớt, giết bớt (để giảm số lượng)",
+   "example": "Rangers culled hundreds of deer because the forest could no longer feed them all.",
+   "exampleVi": "Kiểm lâm đã phải giết bớt hàng trăm con hươu vì khu rừng không còn đủ thức ăn cho cả đàn."
+  },
+  {
+   "word": "stipulate",
+   "topic": "Business",
+   "def": "To state clearly and firmly that something must be done as part of an agreement.",
+   "vi": "quy định rõ, đặt điều kiện",
+   "example": "The contract stipulates that rent must be paid by the fifth of every month.",
+   "exampleVi": "Hợp đồng quy định rõ tiền thuê nhà phải được trả trước ngày mùng năm hằng tháng."
+  },
+  {
+   "word": "blurb",
+   "topic": "Communication",
+   "def": "A short text on a book cover that describes the contents and attracts buyers.",
+   "vi": "lời giới thiệu ngắn (trên bìa sách), đoạn quảng cáo ngắn",
+   "example": "I bought the novel because the blurb on the back cover sounded exciting.",
+   "exampleVi": "Tôi mua cuốn tiểu thuyết vì lời giới thiệu ở bìa sau nghe rất hấp dẫn."
+  },
+  {
+   "word": "archetype",
+   "topic": "Culture",
+   "def": "A perfect and typical example that others of the same kind are based on.",
+   "vi": "nguyên mẫu, hình mẫu điển hình",
+   "example": "Sherlock Holmes is the archetype of the brilliant detective that later writers have copied.",
+   "exampleVi": "Sherlock Holmes là nguyên mẫu của nhân vật thám tử thiên tài mà các nhà văn sau này mô phỏng theo."
+  },
+  {
+   "word": "precocious",
+   "topic": "Education",
+   "def": "Having abilities or interests that usually develop at a much older age.",
+   "vi": "phát triển sớm, khôn sớm, giỏi trước tuổi",
+   "example": "The precocious four-year-old could already read newspapers and solve simple equations.",
+   "exampleVi": "Mới bốn tuổi mà cậu bé khôn sớm ấy đã biết đọc báo và giải những phương trình đơn giản."
+  },
+  {
+   "word": "unsurpassed",
+   "topic": "General",
+   "def": "Better than all others of the same kind.",
+   "vi": "chưa ai vượt qua được, vô song, có một không hai",
+   "example": "The mountain hotel offers unsurpassed views, better than any other place in the region.",
+   "exampleVi": "Khách sạn trên núi này có tầm nhìn có một không hai, đẹp hơn bất cứ nơi nào khác trong vùng."
+  },
+  {
+   "word": "behest",
+   "topic": "General",
+   "def": "An order or a strong request from someone, usually someone with authority.",
+   "vi": "mệnh lệnh, yêu cầu, lời đề nghị",
+   "example": "The report was rewritten at the behest of the minister, who disliked its conclusions.",
+   "exampleVi": "Bản báo cáo được viết lại theo yêu cầu của vị bộ trưởng vì ông không hài lòng với phần kết luận."
+  },
+  {
+   "word": "reptilian",
+   "topic": "Animals",
+   "def": "Like or connected with animals such as snakes, lizards and crocodiles.",
+   "vi": "thuộc loài bò sát, giống bò sát",
+   "example": "The dinosaur model had green reptilian skin and cold yellow eyes like a crocodile's.",
+   "exampleVi": "Mô hình khủng long có lớp da xanh như da bò sát và đôi mắt vàng lạnh lẽo giống mắt cá sấu."
+  },
+  {
+   "word": "posturing",
+   "topic": "Society",
+   "def": "Behaviour intended to impress or influence people rather than show what you really believe.",
+   "vi": "sự làm màu, sự ra vẻ, hành động phô trương",
+   "example": "Voters dismissed his angry speech as political posturing, since he never took any real action.",
+   "exampleVi": "Cử tri coi bài phát biểu gay gắt của ông ta chỉ là trò làm màu chính trị, vì ông ta chưa từng hành động gì thật sự."
+  },
+  {
+   "word": "preoccupation",
+   "topic": "Psychology",
+   "def": "A state of thinking about one thing so much that you ignore other things.",
+   "vi": "mối bận tâm, sự bận tâm quá mức",
+   "example": "His constant preoccupation with money meant that he hardly noticed his own children.",
+   "exampleVi": "Lúc nào cũng bận tâm chuyện tiền bạc nên ông ấy hầu như chẳng để ý đến con cái mình."
+  },
+  {
+   "word": "distillation",
+   "topic": "Science",
+   "def": "The process of purifying a liquid by heating it into gas and cooling it again.",
+   "vi": "sự chưng cất, quá trình chưng cất",
+   "example": "Distillation removes salt from seawater by boiling it and collecting the clean steam.",
+   "exampleVi": "Quá trình chưng cất tách muối khỏi nước biển bằng cách đun sôi rồi thu lấy hơi nước sạch."
+  },
+  {
+   "word": "unequivocally",
+   "topic": "Communication",
+   "def": "In a completely clear way that leaves no doubt.",
+   "vi": "một cách dứt khoát, rõ ràng, không mập mờ",
+   "example": "The mayor stated unequivocally that the park would never be sold to developers.",
+   "exampleVi": "Thị trưởng tuyên bố dứt khoát rằng công viên sẽ không bao giờ bị bán cho các chủ đầu tư."
+  },
+  {
+   "word": "glitz",
+   "topic": "Culture",
+   "def": "A bright, showy appearance that seems exciting but often has little real value.",
+   "vi": "vẻ hào nhoáng, sự lộng lẫy phô trương",
+   "example": "Tourists love the glitz of Las Vegas, with its neon lights and huge casinos.",
+   "exampleVi": "Du khách mê vẻ hào nhoáng của Las Vegas với ánh đèn neon và những sòng bạc khổng lồ."
+  },
+  {
+   "word": "indignant",
+   "topic": "Emotions",
+   "def": "Angry and surprised because you think something is unfair or wrong.",
+   "vi": "phẫn nộ, căm phẫn, bất bình",
+   "example": "Passengers were indignant when the airline cancelled their flight and refused to pay refunds.",
+   "exampleVi": "Hành khách phẫn nộ khi hãng bay hủy chuyến mà lại không chịu hoàn tiền."
+  },
+  {
+   "word": "prostrate",
+   "topic": "Culture",
+   "def": "To lie flat with your face down, especially as a sign of respect or worship.",
+   "vi": "phủ phục, quỳ mọp, nằm sấp (tỏ lòng tôn kính)",
+   "example": "Pilgrims prostrate themselves on the ground in front of the temple to show their devotion.",
+   "exampleVi": "Những người hành hương phủ phục trước đền để bày tỏ lòng sùng kính."
+  },
+  {
+   "word": "surrealism",
+   "topic": "Culture",
+   "def": "A twentieth-century art movement that showed strange, dreamlike images from the unconscious mind.",
+   "vi": "chủ nghĩa siêu thực",
+   "example": "Salvador Dali, who painted melting clocks, is the most famous artist of surrealism.",
+   "exampleVi": "Salvador Dali, người vẽ những chiếc đồng hồ tan chảy, là họa sĩ nổi tiếng nhất của chủ nghĩa siêu thực."
+  },
+  {
+   "word": "palatable",
+   "topic": "General",
+   "def": "Having a taste that is pleasant or good enough to eat or drink.",
+   "vi": "ngon miệng, dễ ăn, vừa miệng",
+   "example": "A little honey makes the bitter herbal medicine more palatable for young children.",
+   "exampleVi": "Thêm chút mật ong, thuốc thảo dược đắng sẽ dễ uống hơn với trẻ nhỏ."
+  },
+  {
+   "word": "subsidize",
+   "topic": "Business",
+   "def": "To pay part of the cost of something so that it is cheaper for people.",
+   "vi": "trợ cấp, trợ giá, bao cấp",
+   "example": "The city subsidizes bus tickets so that students and pensioners can travel cheaply.",
+   "exampleVi": "Thành phố trợ giá vé xe buýt để học sinh, sinh viên và người về hưu được đi lại với giá rẻ."
+  },
+  {
+   "word": "ecotourism",
+   "topic": "Travel",
+   "def": "Travel to natural places that protects the environment and helps local people.",
+   "vi": "du lịch sinh thái",
+   "example": "Ecotourism gives villagers an income from guiding visitors instead of cutting down the forest.",
+   "exampleVi": "Du lịch sinh thái giúp dân làng có thu nhập từ việc dẫn khách tham quan thay vì chặt phá rừng."
+  },
+  {
+   "word": "telescopic",
+   "topic": "Technology",
+   "def": "Made of parts that slide inside one another to become longer or shorter.",
+   "vi": "có thể kéo dài thu gọn, dạng ống lồng",
+   "example": "The telescopic ladder extends to four metres but folds small enough for a car.",
+   "exampleVi": "Chiếc thang rút này kéo dài được tới bốn mét nhưng thu gọn lại vừa trong ô tô."
+  },
+  {
+   "word": "elation",
+   "topic": "Emotions",
+   "def": "A feeling of great happiness and excitement.",
+   "vi": "niềm hân hoan, sự phấn khởi tột độ",
+   "example": "There was a feeling of elation in the stadium when the home team scored the winner.",
+   "exampleVi": "Cả sân vận động vỡ òa trong niềm hân hoan khi đội chủ nhà ghi bàn quyết định."
+  },
+  {
+   "word": "paradoxical",
+   "topic": "General",
+   "def": "Seeming strange or impossible because it contains two opposite facts or ideas.",
+   "vi": "nghịch lý, ngược đời",
+   "example": "It seems paradoxical that people feel lonelier although technology keeps them constantly connected.",
+   "exampleVi": "Thật nghịch lý khi con người thấy cô đơn hơn dù công nghệ giúp họ luôn kết nối với nhau."
+  }
+ ]
+}

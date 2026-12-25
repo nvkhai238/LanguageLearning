@@ -1,0 +1,111 @@
+{
+ "level": "C1",
+ "title": "More Than Doing: What Experience Really Teaches",
+ "topic": "Education",
+ "paragraphs": [
+  "Is it enough to put something into a pupil's hands? Not according to the narrower definition of experiential learning, which describes it as \"learning through reflection on doing\". The word \"reflection\" matters there as much as \"doing\". A hands-on lesson can be a form of experiential learning, but it does not necessarily lead students to reflect on what they have produced. The contrast with rote or didactic teaching, in which the learner plays a comparatively passive role, is plain enough. The approach is harder to separate from its near neighbours, for adventure learning, cooperative learning and service-learning are all related to it without being the same thing. Even \"experiential education\", often used as a synonym, is a broader philosophy of education, whereas experiential learning is concerned with the process that takes place in the individual.",
+  "The underlying idea is ancient. Around 350 BC Aristotle wrote in the Nicomachean Ethics that the things we have to learn before we can do them, we learn by doing them. As an articulated educational approach, however, learning through experience is of much more recent origin. From the 1970s onwards David A. Kolb helped to develop the modern theory, drawing heavily on the work of John Dewey, Kurt Lewin and Jean Piaget. What the theory moves away from is the picture of a teacher standing at the front of the room and transferring knowledge to students. It favours a more involved way of learning, one that extends beyond the classroom. It also has memory on its side, since experiences tend to stand out in the mind and so help people to retain information.",
+  "Learning to ride a bicycle shows how Kolb's four-step model works. In the first stage, concrete experience, the learner physically interacts with the machine in the here and now. Next comes reflective observation, a chance to consider what is working and what is failing. From this the learner forms a general idea of how riding is done, a step known as abstract conceptualisation, and then, in active experimentation, thinks of ways to improve on the next attempt. The steps form a cycle, not a staircase to be climbed once: every new attempt is informed by the experience, thought and reflection that came before it. Jennifer A. Moon, who has elaborated on the model, argues that such learning is most effective when it includes not only a reflective phase and a phase arising from the action itself, but also a further phase of learning from feedback.",
+  "What, then, is indispensable? Two obvious candidates turn out not to be. Emotion is recognised as an important part of learning from experience, and it may make such learning more likely, but the process can occur without it. The same is true of a teacher or facilitator. A good one brings a wealth of experience to the situation and, by asking simple questions after an activity, can gradually lead a group towards critical reflection and an understanding of how to apply the lesson to their own lives. Even a relatively inexperienced facilitator can deepen a group's learning in this way. Yet experiential learning is not defined by the presence of such a person. Its mechanism is the learner's own reflection, carried out with analytic skills, and this calls for initiative and an intention to learn.",
+  "One obvious use of first-hand experience is to prepare students for employment. In business education, internships and job-shadowing let students explore their own field of interest and add significantly to their understanding of the real world. Loving High School in New Mexico offers internships to pupils interested in science or architecture, and its connections with local businesses help them get used to working in such environments. In Chicago, eight public high schools offer every student four years of computer science classes; each is paired with a technology company that provides mentors and internships. The Robert H. Smith School of Business goes a step further. Selected undergraduates there take a year-round advanced course in which they carry out financial analyses, trade securities and manage a fund containing real money.",
+  "Elsewhere the classroom gives way to nature or to travel. At a zoo, instead of reading about animals in a book, students learn by observing and interacting with their surroundings, and make discoveries for themselves. The ELENA project reverses the journey: working with partners from Romania, Hungary and Georgia, a Bavarian conservation academy brings living animals into European schools, in the hope that children will learn about biological diversity and develop ecologically oriented values. THINK Global School, a four-year travelling high school, holds its classes in a new country each term. Varied as they are, such schemes lead back to the opening question, because an outing does not become a lesson until somebody thinks about it. At Hyper Island, a school originally from Sweden whose programmes are grounded in experience, reflection is taught as a key skill for life."
+ ],
+ "questions": [
+  {
+   "type": "heading",
+   "prompt": "Paragraph A",
+   "options": ["Aristotle's influence on modern business schools", "One everyday skill, four repeated stages", "Taking lessons into nature and across borders", "Helpful influences that are not strictly necessary", "Defining the limits of a term", "The growing importance of emotion in teaching", "Experience as preparation for working life"],
+   "answer": ["Defining the limits of a term"],
+   "evidence": "The approach is harder to separate from its near neighbours, for adventure learning, cooperative learning and service-learning are all related to it without being the same thing.",
+   "explanation": "Đoạn A nêu định nghĩa hẹp của thuật ngữ rồi lần lượt phân biệt nó với học thực hành, dạy truyền thụ, các hình thức gần gũi và \"experiential education\". Tất cả đều nhằm vạch ra ranh giới của khái niệm."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph C",
+   "options": ["Aristotle's influence on modern business schools", "One everyday skill, four repeated stages", "Taking lessons into nature and across borders", "Helpful influences that are not strictly necessary", "Defining the limits of a term", "The growing importance of emotion in teaching", "Experience as preparation for working life"],
+   "answer": ["One everyday skill, four repeated stages"],
+   "evidence": "Learning to ride a bicycle shows how Kolb's four-step model works.",
+   "explanation": "Cả đoạn dùng việc tập đi xe đạp, một kỹ năng đời thường, để minh họa bốn bước của Kolb. Tác giả cũng nhấn mạnh rằng bốn bước này lặp lại thành chu trình."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph D",
+   "options": ["Aristotle's influence on modern business schools", "One everyday skill, four repeated stages", "Taking lessons into nature and across borders", "Helpful influences that are not strictly necessary", "Defining the limits of a term", "The growing importance of emotion in teaching", "Experience as preparation for working life"],
+   "answer": ["Helpful influences that are not strictly necessary"],
+   "evidence": "Emotion is recognised as an important part of learning from experience, and it may make such learning more likely, but the process can occur without it.",
+   "explanation": "Đoạn D xét hai yếu tố là cảm xúc và người hướng dẫn: cả hai đều có ích nhưng thiếu chúng việc học vẫn diễn ra. Tiêu đề về cảm xúc không phù hợp vì đoạn không nói vai trò của nó đang tăng lên, và cảm xúc cũng chỉ là một nửa nội dung."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph E",
+   "options": ["Aristotle's influence on modern business schools", "One everyday skill, four repeated stages", "Taking lessons into nature and across borders", "Helpful influences that are not strictly necessary", "Defining the limits of a term", "The growing importance of emotion in teaching", "Experience as preparation for working life"],
+   "answer": ["Experience as preparation for working life"],
+   "evidence": "One obvious use of first-hand experience is to prepare students for employment.",
+   "explanation": "Các ví dụ về thực tập, công ty công nghệ đỡ đầu và quỹ đầu tư bằng tiền thật đều minh họa cho câu chủ đề: trải nghiệm trực tiếp giúp học sinh, sinh viên chuẩn bị đi làm."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph F",
+   "options": ["Aristotle's influence on modern business schools", "One everyday skill, four repeated stages", "Taking lessons into nature and across borders", "Helpful influences that are not strictly necessary", "Defining the limits of a term", "The growing importance of emotion in teaching", "Experience as preparation for working life"],
+   "answer": ["Taking lessons into nature and across borders"],
+   "evidence": "Elsewhere the classroom gives way to nature or to travel.",
+   "explanation": "Câu đầu đoạn cho biết lớp học được thay bằng thiên nhiên hoặc những chuyến đi. Sở thú, dự án ELENA và ngôi trường mỗi học kỳ học ở một nước là các ví dụ cho ý đó."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Experiential learning is a wider concept than experiential education.",
+   "options": ["TRUE", "FALSE", "NOT GIVEN"],
+   "answer": ["FALSE"],
+   "evidence": "Even \"experiential education\", often used as a synonym, is a broader philosophy of education, whereas experiential learning is concerned with the process that takes place in the individual.",
+   "explanation": "Bài nói ngược lại: \"experiential education\" mới là khái niệm rộng hơn, còn \"experiential learning\" chỉ xét quá trình học của từng cá nhân."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Kolb's theory owed a good deal to the ideas of other thinkers.",
+   "options": ["TRUE", "FALSE", "NOT GIVEN"],
+   "answer": ["TRUE"],
+   "evidence": "David A. Kolb helped to develop the modern theory, drawing heavily on the work of John Dewey, Kurt Lewin and Jean Piaget",
+   "explanation": "\"Drawing heavily on the work of\" nghĩa là dựa nhiều vào công trình của người khác, đúng với ý \"owed a good deal to\"."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Adults take longer than children to complete the four stages of Kolb's model.",
+   "options": ["TRUE", "FALSE", "NOT GIVEN"],
+   "answer": ["NOT GIVEN"],
+   "evidence": "",
+   "explanation": "Đoạn C mô tả bốn bước nhưng không so sánh người lớn với trẻ em, cũng không nói mỗi bước mất bao lâu."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Facilitators must have extensive experience before they can be of use to a group.",
+   "options": ["TRUE", "FALSE", "NOT GIVEN"],
+   "answer": ["FALSE"],
+   "evidence": "Even a relatively inexperienced facilitator can deepen a group's learning in this way.",
+   "explanation": "Theo bài, ngay cả người hướng dẫn còn khá ít kinh nghiệm cũng giúp nhóm học sâu hơn nhờ những câu hỏi đơn giản, nên không bắt buộc phải dày dạn kinh nghiệm."
+  },
+  {
+   "type": "gap",
+   "prompt": "Links with ____ make it easier for pupils at Loving High School to adapt to professional settings.",
+   "options": [],
+   "answer": ["local businesses"],
+   "evidence": "its connections with local businesses help them get used to working in such environments",
+   "explanation": "\"Links\" tương ứng với \"connections\", còn \"adapt to professional settings\" diễn đạt lại \"get used to working in such environments\". Vậy chỗ trống là các doanh nghiệp địa phương."
+  },
+  {
+   "type": "gap",
+   "prompt": "Throughout their four years, all pupils at the Chicago schools can take lessons in ____.",
+   "options": [],
+   "answer": ["computer science"],
+   "evidence": "eight public high schools offer every student four years of computer science classes",
+   "explanation": "Bài cho biết tám trường ở Chicago mở lớp khoa học máy tính cho mọi học sinh trong suốt bốn năm."
+  },
+  {
+   "type": "gap",
+   "prompt": "Hyper Island teaches its students ____, which it regards as an ability of lasting value.",
+   "options": [],
+   "answer": ["reflection"],
+   "evidence": "reflection is taught as a key skill for life",
+   "explanation": "\"An ability of lasting value\" diễn đạt lại \"a key skill for life\". Kỹ năng được dạy ở Hyper Island là biết suy ngẫm về trải nghiệm."
+  }
+ ]
+}

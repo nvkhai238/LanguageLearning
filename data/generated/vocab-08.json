@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "approximately",
+   "topic": "General",
+   "def": "Close to a particular number or amount, but not exactly that number or amount.",
+   "vi": "khoảng, xấp xỉ, chừng",
+   "example": "The journey from the airport to the city centre takes approximately thirty minutes.",
+   "exampleVi": "Chuyến đi từ sân bay đến trung tâm thành phố mất khoảng ba mươi phút."
+  },
+  {
+   "word": "leadership",
+   "topic": "Work",
+   "def": "The ability to guide and encourage a group of people to achieve a goal.",
+   "vi": "khả năng lãnh đạo, năng lực lãnh đạo",
+   "example": "She showed excellent leadership by helping her team through a difficult project.",
+   "exampleVi": "Cô ấy thể hiện khả năng lãnh đạo xuất sắc khi giúp cả nhóm vượt qua những khó khăn trong dự án."
+  },
+  {
+   "word": "affect",
+   "topic": "General",
+   "def": "To cause a change in someone or something.",
+   "vi": "ảnh hưởng đến, tác động đến",
+   "example": "A lack of sleep can affect your ability to concentrate in class.",
+   "exampleVi": "Thiếu ngủ có thể ảnh hưởng đến khả năng tập trung của bạn trong giờ học."
+  },
+  {
+   "word": "academic",
+   "topic": "Education",
+   "def": "Related to studying, teaching, or research at a school or university.",
+   "vi": "thuộc về học tập, thuộc về học thuật",
+   "example": "Regular reading can help students improve their academic performance.",
+   "exampleVi": "Đọc sách thường xuyên có thể giúp học sinh cải thiện kết quả học tập."
+  },
+  {
+   "word": "soil",
+   "topic": "General",
+   "def": "To make something dirty, especially clothes or other materials.",
+   "vi": "làm bẩn, làm lấm bẩn",
+   "example": "The children soiled their clothes while playing in the muddy garden.",
+   "exampleVi": "Bọn trẻ làm bẩn quần áo khi chơi trong khu vườn đầy bùn."
+  },
+  {
+   "word": "bullet",
+   "topic": "General",
+   "def": "A small piece of metal fired from a gun.",
+   "vi": "viên đạn, đầu đạn",
+   "example": "The bullet passed through the window and hit the wall.",
+   "exampleVi": "Viên đạn xuyên qua cửa sổ rồi găm vào tường."
+  },
+  {
+   "word": "comedy",
+   "topic": "Culture",
+   "def": "A funny film, play, or television programme intended to make people laugh.",
+   "vi": "phim hài, hài kịch",
+   "example": "We watched a comedy last night and laughed until our stomachs hurt.",
+   "exampleVi": "Tối qua chúng tôi xem một bộ phim hài và cười đến đau cả bụng."
+  },
+  {
+   "word": "reduce",
+   "topic": "General",
+   "def": "To make something smaller or lower in amount, size, or degree.",
+   "vi": "giảm, giảm bớt, cắt giảm",
+   "example": "Using public transport can help reduce air pollution in large cities.",
+   "exampleVi": "Sử dụng phương tiện giao thông công cộng có thể giúp giảm ô nhiễm không khí ở các thành phố lớn."
+  },
+  {
+   "word": "strip",
+   "topic": "General",
+   "def": "A long, narrow piece of material such as paper, cloth, or metal.",
+   "vi": "dải, miếng dài và hẹp",
+   "example": "She cut a strip of paper to use as a bookmark.",
+   "exampleVi": "Cô ấy cắt một dải giấy để làm thẻ đánh dấu trang sách."
+  },
+  {
+   "word": "unable",
+   "topic": "General",
+   "def": "Without the ability or opportunity to do something.",
+   "vi": "không thể, không có khả năng",
+   "example": "We were unable to leave the village because of heavy flooding.",
+   "exampleVi": "Chúng tôi không thể rời khỏi làng vì ngập lụt nghiêm trọng."
+  },
+  {
+   "word": "associate",
+   "topic": "Psychology",
+   "def": "To connect one person, thing, or idea with another in your mind.",
+   "vi": "liên tưởng, gắn kết trong suy nghĩ",
+   "example": "Many people associate the smell of fresh bread with their childhood.",
+   "exampleVi": "Mùi bánh mì mới nướng khiến nhiều người liên tưởng đến tuổi thơ."
+  },
+  {
+   "word": "logo",
+   "topic": "Business",
+   "def": "A design or symbol that represents a company, organisation, or product.",
+   "vi": "biểu trưng, logo",
+   "example": "Customers can easily recognise the company by its colourful logo.",
+   "exampleVi": "Khách hàng có thể dễ dàng nhận ra công ty qua biểu trưng đầy màu sắc."
+  },
+  {
+   "word": "glory",
+   "topic": "Society",
+   "def": "Great honour and admiration gained through an impressive achievement.",
+   "vi": "vinh quang, vinh dự",
+   "example": "The athletes trained for years in the hope of winning Olympic glory.",
+   "exampleVi": "Các vận động viên tập luyện nhiều năm với hy vọng giành được vinh quang tại Thế vận hội."
+  },
+  {
+   "word": "reserve",
+   "topic": "Environment",
+   "def": "An area of land protected to keep wild animals and plants safe.",
+   "vi": "khu bảo tồn",
+   "example": "The nature reserve provides a safe home for several rare bird species.",
+   "exampleVi": "Khu bảo tồn thiên nhiên là nơi sinh sống an toàn của một số loài chim quý hiếm."
+  },
+  {
+   "word": "relative",
+   "topic": "General",
+   "def": "Depending on what something is compared with or on the situation.",
+   "vi": "tương đối, mang tính tương đối",
+   "example": "The cost of living is low relative to that in nearby cities.",
+   "exampleVi": "Chi phí sinh hoạt ở đây thấp so với các thành phố lân cận."
+  },
+  {
+   "word": "horrible",
+   "topic": "General",
+   "def": "Extremely unpleasant, bad, or upsetting.",
+   "vi": "kinh khủng, tồi tệ, khó chịu",
+   "example": "There was a horrible smell coming from the kitchen bin.",
+   "exampleVi": "Một mùi hôi kinh khủng bốc ra từ thùng rác trong bếp."
+  },
+  {
+   "word": "engaged",
+   "topic": "Society",
+   "def": "Having formally agreed to marry someone.",
+   "vi": "đã đính hôn",
+   "example": "My sister got engaged last month and plans to marry next spring.",
+   "exampleVi": "Chị tôi đã đính hôn vào tháng trước và dự định kết hôn vào mùa xuân tới."
+  },
+  {
+   "word": "typical",
+   "topic": "General",
+   "def": "Having the usual features of a particular person, thing, or group.",
+   "vi": "điển hình, đặc trưng, thường thấy",
+   "example": "A typical working day at the hospital begins at seven in the morning.",
+   "exampleVi": "Một ngày làm việc bình thường tại bệnh viện bắt đầu lúc bảy giờ sáng."
+  },
+  {
+   "word": "emotional",
+   "topic": "Emotions",
+   "def": "Related to a person's feelings.",
+   "vi": "thuộc về cảm xúc, về mặt tình cảm",
+   "example": "Children need emotional support from their parents during difficult times.",
+   "exampleVi": "Trẻ em cần được cha mẹ động viên về mặt tinh thần trong những lúc khó khăn."
+  },
+  {
+   "word": "buyer",
+   "topic": "Business",
+   "def": "A person who pays money to get something.",
+   "vi": "người mua, khách mua",
+   "example": "The buyer asked to see the house again before signing the contract.",
+   "exampleVi": "Người mua đề nghị được xem lại căn nhà trước khi ký hợp đồng."
+  },
+  {
+   "word": "bureau",
+   "topic": "Communication",
+   "def": "An office or organisation that collects or provides information about a particular subject.",
+   "vi": "văn phòng thông tin, cơ quan thông tin",
+   "example": "The tourist information bureau gave us a free map of the city.",
+   "exampleVi": "Văn phòng thông tin du lịch đã tặng chúng tôi một tấm bản đồ thành phố."
+  },
+  {
+   "word": "cycle",
+   "topic": "Science",
+   "def": "A series of events that happens repeatedly in the same order.",
+   "vi": "chu kỳ, vòng tuần hoàn",
+   "example": "Water moves between the oceans and the atmosphere in a continuous cycle.",
+   "exampleVi": "Nước di chuyển giữa các đại dương và khí quyển theo một vòng tuần hoàn liên tục."
+  },
+  {
+   "word": "sequence",
+   "topic": "General",
+   "def": "A series of things or events arranged in a particular order.",
+   "vi": "chuỗi, dãy, trình tự",
+   "example": "The dance instructor showed us a sequence of five simple movements.",
+   "exampleVi": "Giáo viên dạy nhảy hướng dẫn chúng tôi một chuỗi gồm năm động tác đơn giản."
+  },
+  {
+   "word": "trace",
+   "topic": "General",
+   "def": "A sign or mark showing that someone or something was once present.",
+   "vi": "dấu vết, vết tích",
+   "example": "The heavy rain washed away every trace of the animal's footprints.",
+   "exampleVi": "Trận mưa lớn đã xóa sạch mọi dấu chân của con vật."
+  },
+  {
+   "word": "slip",
+   "topic": "General",
+   "def": "A small mistake made by accident, often when speaking or writing.",
+   "vi": "sơ suất, lỗi nhỏ",
+   "example": "A simple slip in the address caused the letter to go missing.",
+   "exampleVi": "Một sơ suất nhỏ khi ghi địa chỉ đã khiến bức thư bị thất lạc."
+  },
+  {
+   "word": "format",
+   "topic": "Communication",
+   "def": "The way information is arranged or presented.",
+   "vi": "định dạng, hình thức trình bày, bố cục",
+   "example": "The teacher explained the format of the exam before we started.",
+   "exampleVi": "Giáo viên giải thích cấu trúc đề thi trước khi chúng tôi bắt đầu làm bài."
+  },
+  {
+   "word": "conflict",
+   "topic": "Society",
+   "def": "A serious disagreement or fight between people, groups, or countries.",
+   "vi": "xung đột, mâu thuẫn",
+   "example": "The conflict between the two neighbours began over a parking space.",
+   "exampleVi": "Mâu thuẫn giữa hai người hàng xóm bắt nguồn từ việc tranh giành một chỗ đỗ xe."
+  },
+  {
+   "word": "prayer",
+   "topic": "Culture",
+   "def": "Words spoken or thought when asking God for help or giving thanks.",
+   "vi": "lời cầu nguyện, lời khấn",
+   "example": "She said a short prayer for her father's recovery before going to bed.",
+   "exampleVi": "Trước khi đi ngủ, cô ấy cầu nguyện cho cha mình mau bình phục."
+  },
+  {
+   "word": "discovery",
+   "topic": "Science",
+   "def": "The act of finding or learning about something for the first time.",
+   "vi": "sự khám phá, sự phát hiện",
+   "example": "The discovery of ancient tools helped researchers understand how early humans lived.",
+   "exampleVi": "Việc phát hiện các công cụ cổ xưa giúp các nhà nghiên cứu hiểu được cách sống của người tiền sử."
+  },
+  {
+   "word": "charity",
+   "topic": "Society",
+   "def": "An organisation that helps people in need or supports a good cause.",
+   "vi": "tổ chức từ thiện",
+   "example": "A local charity provides free meals for families in need.",
+   "exampleVi": "Một tổ chức từ thiện địa phương cung cấp các bữa ăn miễn phí cho những gia đình khó khăn."
+  },
+  {
+   "word": "complicated",
+   "topic": "General",
+   "def": "Difficult to understand or deal with because it has many different parts.",
+   "vi": "phức tạp, rắc rối",
+   "example": "The instructions were so complicated that we had to ask for help.",
+   "exampleVi": "Hướng dẫn phức tạp đến mức chúng tôi phải nhờ người khác giúp."
+  },
+  {
+   "word": "immediate",
+   "topic": "General",
+   "def": "Happening or done at once, without any delay.",
+   "vi": "tức thì, ngay lập tức",
+   "example": "The new bus service had an immediate effect on traffic levels.",
+   "exampleVi": "Tuyến xe buýt mới có tác động tức thì đến lưu lượng giao thông."
+  },
+  {
+   "word": "electricity",
+   "topic": "Science",
+   "def": "A form of energy used to power lights, machines, and other devices.",
+   "vi": "điện, điện năng",
+   "example": "Solar panels generate electricity from sunlight during the day.",
+   "exampleVi": "Các tấm pin mặt trời tạo ra điện từ ánh sáng mặt trời vào ban ngày."
+  },
+  {
+   "word": "experiment",
+   "topic": "Science",
+   "def": "A scientific test carried out to learn something or check whether an idea is correct.",
+   "vi": "thí nghiệm, cuộc thử nghiệm",
+   "example": "We conducted an experiment to see how light affects plant growth.",
+   "exampleVi": "Chúng tôi tiến hành một thí nghiệm để tìm hiểu ánh sáng ảnh hưởng thế nào đến sự phát triển của cây."
+  },
+  {
+   "word": "muscle",
+   "topic": "Health",
+   "def": "A part of the body that tightens and relaxes to produce movement.",
+   "vi": "cơ, cơ bắp, bắp thịt",
+   "example": "Swimming helps strengthen the muscles in your arms and legs.",
+   "exampleVi": "Bơi lội giúp cơ tay và cơ chân của bạn khỏe hơn."
+  },
+  {
+   "word": "physics",
+   "topic": "Science",
+   "def": "The science that studies matter, energy, movement, and the forces of nature.",
+   "vi": "vật lý học, môn vật lý",
+   "example": "In physics, we learned why objects fall towards the ground.",
+   "exampleVi": "Trong giờ vật lý, chúng tôi được học vì sao các vật rơi xuống đất."
+  },
+  {
+   "word": "advertise",
+   "topic": "Business",
+   "def": "To promote a product or service publicly to encourage people to buy it.",
+   "vi": "quảng cáo, quảng bá",
+   "example": "Many small businesses advertise their products on social media.",
+   "exampleVi": "Nhiều doanh nghiệp nhỏ quảng cáo sản phẩm trên mạng xã hội."
+  },
+  {
+   "word": "stable",
+   "topic": "General",
+   "def": "Unlikely to change suddenly or become worse.",
+   "vi": "ổn định, vững chắc",
+   "example": "Food prices have remained stable over the past six months.",
+   "exampleVi": "Giá thực phẩm vẫn ổn định trong sáu tháng qua."
+  },
+  {
+   "word": "clinic",
+   "topic": "Health",
+   "def": "A place where people receive medical advice or treatment, usually without staying overnight.",
+   "vi": "phòng khám, cơ sở khám chữa bệnh",
+   "example": "I visited a local clinic to have my injured knee examined.",
+   "exampleVi": "Tôi đến một phòng khám gần nhà để kiểm tra đầu gối bị thương."
+  },
+  {
+   "word": "champion",
+   "topic": "General",
+   "def": "A person or team that wins first place in a competition.",
+   "vi": "nhà vô địch, quán quân",
+   "example": "She became the national chess champion at the age of sixteen.",
+   "exampleVi": "Cô ấy trở thành nhà vô địch cờ vua quốc gia năm mười sáu tuổi."
+  },
+  {
+   "word": "philosophy",
+   "topic": "Education",
+   "def": "The study of basic questions about life, knowledge, truth, and right and wrong.",
+   "vi": "triết học, môn triết học",
+   "example": "Studying philosophy has encouraged me to question my beliefs about right and wrong.",
+   "exampleVi": "Việc học triết học khuyến khích tôi xem xét lại những quan niệm của mình về đúng và sai."
+  },
+  {
+   "word": "capture",
+   "topic": "Society",
+   "def": "The act of catching someone or something and preventing them from escaping.",
+   "vi": "sự bắt giữ, việc bắt được",
+   "example": "Information from local residents led to the capture of the escaped prisoner.",
+   "exampleVi": "Nhờ thông tin từ người dân địa phương, cảnh sát đã bắt được tù nhân vượt ngục."
+  },
+  {
+   "word": "suffer",
+   "topic": "Health",
+   "def": "To experience physical or mental pain or other serious difficulties.",
+   "vi": "chịu đựng, chịu đau khổ, mắc phải",
+   "example": "Many office workers suffer from back pain after sitting for long periods.",
+   "exampleVi": "Nhiều nhân viên văn phòng bị đau lưng sau khi ngồi trong thời gian dài."
+  },
+  {
+   "word": "pipe",
+   "topic": "General",
+   "def": "A long, hollow tube that carries water, gas, or other substances.",
+   "vi": "ống dẫn, đường ống",
+   "example": "A broken pipe caused water to flood the bathroom floor.",
+   "exampleVi": "Một đường ống bị vỡ khiến nước tràn ngập sàn phòng tắm."
+  },
+  {
+   "word": "filter",
+   "topic": "Technology",
+   "def": "A device that removes unwanted substances from air or liquid.",
+   "vi": "bộ lọc, màng lọc",
+   "example": "The air filter removes dust and pollen from the room.",
+   "exampleVi": "Bộ lọc không khí loại bỏ bụi và phấn hoa trong phòng."
+  },
+  {
+   "word": "consumer",
+   "topic": "Business",
+   "def": "A person who buys goods or services for personal use.",
+   "vi": "người tiêu dùng",
+   "example": "Consumers often compare prices online before buying expensive electronic devices.",
+   "exampleVi": "Người tiêu dùng thường so sánh giá trên mạng trước khi mua các thiết bị điện tử đắt tiền."
+  },
+  {
+   "word": "sheriff",
+   "topic": "Society",
+   "def": "An official responsible for enforcing the law in a county, especially in the United States.",
+   "vi": "cảnh sát trưởng hạt",
+   "example": "The local sheriff asked residents to report any unusual activity.",
+   "exampleVi": "Cảnh sát trưởng hạt đề nghị người dân báo cho cảnh sát nếu thấy bất kỳ hoạt động bất thường nào."
+  },
+  {
+   "word": "depth",
+   "topic": "General",
+   "def": "The distance from the surface of something to its bottom.",
+   "vi": "độ sâu, chiều sâu",
+   "example": "The lake reaches a depth of twenty metres near its centre.",
+   "exampleVi": "Hồ có độ sâu lên đến hai mươi mét ở gần giữa hồ."
+  },
+  {
+   "word": "temporary",
+   "topic": "General",
+   "def": "Lasting for only a limited period of time.",
+   "vi": "tạm thời, ngắn hạn",
+   "example": "The school provided temporary classrooms while the main building was being repaired.",
+   "exampleVi": "Nhà trường bố trí các phòng học tạm thời trong khi tòa nhà chính được sửa chữa."
+  },
+  {
+   "word": "superior",
+   "topic": "General",
+   "def": "Better in quality or ability than someone or something else.",
+   "vi": "vượt trội, tốt hơn, ưu việt hơn",
+   "example": "The new camera offers superior image quality in low light.",
+   "exampleVi": "Máy ảnh mới cho chất lượng hình ảnh vượt trội trong điều kiện thiếu sáng."
+  },
+  {
+   "word": "horn",
+   "topic": "Animals",
+   "def": "A hard, pointed part that grows on the head of certain animals.",
+   "vi": "sừng",
+   "example": "The goat used its horns to push the wooden gate open.",
+   "exampleVi": "Con dê dùng sừng đẩy cánh cổng gỗ mở ra."
+  },
+  {
+   "word": "settle",
+   "topic": "Communication",
+   "def": "To end an argument or disagreement by reaching an agreement.",
+   "vi": "giải quyết, dàn xếp",
+   "example": "The two companies agreed to settle their dispute without going to court.",
+   "exampleVi": "Hai công ty đồng ý giải quyết tranh chấp mà không cần đưa ra tòa."
+  },
+  {
+   "word": "luxury",
+   "topic": "General",
+   "def": "Something enjoyable or expensive that you do not really need.",
+   "vi": "thứ xa xỉ, điều xa xỉ",
+   "example": "For many students, eating out every day is a luxury they cannot afford.",
+   "exampleVi": "Đối với nhiều sinh viên, ăn ngoài mỗi ngày là một điều xa xỉ ngoài khả năng chi trả."
+  },
+  {
+   "word": "cure",
+   "topic": "Health",
+   "def": "A medicine or treatment that makes an illness go away completely.",
+   "vi": "phương pháp chữa khỏi bệnh, thuốc chữa khỏi bệnh",
+   "example": "Scientists are still searching for a cure for the common cold.",
+   "exampleVi": "Các nhà khoa học vẫn đang tìm cách chữa khỏi hoàn toàn bệnh cảm lạnh thông thường."
+  },
+  {
+   "word": "classical",
+   "topic": "Culture",
+   "def": "Relating to a traditional style of Western music often played by orchestras.",
+   "vi": "thuộc dòng nhạc cổ điển, cổ điển",
+   "example": "My grandmother enjoys listening to classical music while reading the newspaper.",
+   "exampleVi": "Bà tôi thích nghe nhạc cổ điển trong lúc đọc báo."
+  },
+  {
+   "word": "angle",
+   "topic": "Education",
+   "def": "The space between two lines that meet at a point, measured in degrees.",
+   "vi": "góc",
+   "example": "The two lines meet at an angle of ninety degrees.",
+   "exampleVi": "Hai đường thẳng gặp nhau tạo thành một góc chín mươi độ."
+  },
+  {
+   "word": "existence",
+   "topic": "General",
+   "def": "The state of being real or present in the world.",
+   "vi": "sự tồn tại, sự hiện hữu",
+   "example": "Scientists have found evidence of the existence of water on Mars.",
+   "exampleVi": "Các nhà khoa học đã tìm thấy bằng chứng về sự tồn tại của nước trên sao Hỏa."
+  },
+  {
+   "word": "producer",
+   "topic": "Business",
+   "def": "A person, company, or country that makes or grows goods for sale.",
+   "vi": "nhà sản xuất, đơn vị sản xuất",
+   "example": "Local coffee producers sell their beans directly to cafés in the city.",
+   "exampleVi": "Các nhà sản xuất cà phê địa phương bán hạt cà phê trực tiếp cho các quán trong thành phố."
+  },
+  {
+   "word": "assist",
+   "topic": "General",
+   "def": "To help someone do something or deal with a problem.",
+   "vi": "giúp đỡ, hỗ trợ, trợ giúp",
+   "example": "Library staff can assist students with finding reliable sources for their research.",
+   "exampleVi": "Nhân viên thư viện có thể hỗ trợ sinh viên tìm các nguồn tài liệu đáng tin cậy cho nghiên cứu của mình."
+  },
+  {
+   "word": "desperate",
+   "topic": "Emotions",
+   "def": "Needing or wanting something very badly.",
+   "vi": "rất cần, vô cùng khao khát",
+   "example": "After walking for hours in the heat, we were desperate for water.",
+   "exampleVi": "Sau nhiều giờ đi bộ dưới trời nóng, chúng tôi khát đến mức chỉ mong có nước uống."
+  },
+  {
+   "word": "nowhere",
+   "topic": "General",
+   "def": "In or to no place at all.",
+   "vi": "không ở đâu, không nơi nào",
+   "example": "I searched the entire house, but my keys were nowhere to be found.",
+   "exampleVi": "Tôi đã tìm khắp nhà mà chẳng thấy chìa khóa đâu cả."
+  },
+  {
+   "word": "reputation",
+   "topic": "Society",
+   "def": "The opinion people generally have about someone or something based on past behaviour or performance.",
+   "vi": "danh tiếng, tiếng tăm, uy tín",
+   "example": "The restaurant has earned a reputation for excellent food and friendly service.",
+   "exampleVi": "Nhà hàng đã tạo dựng được danh tiếng nhờ món ăn ngon và phong cách phục vụ thân thiện."
+  }
+ ]
+}

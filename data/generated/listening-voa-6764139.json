@@ -1,0 +1,111 @@
+{
+ "level": "B2",
+ "topic": "Society",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What major change is taking place in American public libraries?",
+   "options": [
+    "They are becoming places where local people meet and take part in activities.",
+    "They are giving up their book collections to make space for sports.",
+    "They are limiting their services to children and young adults.",
+    "They are creating more quiet areas for people to study alone."
+   ],
+   "answer": [
+    "They are becoming places where local people meet and take part in activities."
+   ],
+   "evidence": "Instead of just being places for books, they have become community centers.",
+   "explanation": "Các thư viện đang trở thành nơi người dân gặp gỡ và tham gia nhiều hoạt động cộng đồng. Dù một số thư viện có sân thể thao ở gần, bài nghe cho biết họ vẫn có sách cho độc giả."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What did the move to a bigger building allow the Lewes library to do?",
+   "options": [
+    "Set aside several rooms for silent study",
+    "Run a greater number of activities for visitors",
+    "Build a sports court inside the library",
+    "Open a separate building for teenage readers"
+   ],
+   "answer": [
+    "Run a greater number of activities for visitors"
+   ],
+   "evidence": "Rosell said the newer and larger building has been able to attract new visitors and has permitted the library to hold more events.",
+   "explanation": "Tòa nhà rộng hơn giúp thư viện tổ chức được nhiều sự kiện hơn. Phương án về phòng tự học dễ gây nhầm vì giám đốc có nhắc đến phòng yên tĩnh, nhưng bà cho biết chỉ có một phòng như vậy."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does Delaware’s free book programme aim to help families do?",
+   "options": [
+    "Borrow more books during each library visit",
+    "Pay less for books at library bookshops",
+    "Build up a collection of children’s books at home",
+    "Exchange books with other families in their area"
+   ],
+   "answer": [
+    "Build up a collection of children’s books at home"
+   ],
+   "evidence": "The goal is provide children with a large book collection in their home without having to pay for it themselves.",
+   "explanation": "Chương trình giúp các gia đình dần có nhiều sách cho con đọc ở nhà mà không phải trả tiền. Các gia đình được tặng sách hằng tháng, nên đây không phải là chương trình giảm giá tại hiệu sách."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why do some teenagers who play basketball in Wheaton also visit the library?",
+   "options": [
+    "Their team meets in one of the library’s study rooms.",
+    "They need to enter the library to reach the court.",
+    "Their coaches ask them to study after each game.",
+    "They are curious about activities in the adjoining library."
+   ],
+   "answer": [
+    "They are curious about activities in the adjoining library."
+   ],
+   "evidence": "For example, she said teenagers who use the recreation center’s basketball court will “step into the library to see what's going on.”",
+   "explanation": "Các bạn trẻ chơi bóng rổ ghé vào thư viện bên cạnh vì tò mò muốn biết ở đó đang có hoạt động gì. Hai cơ sở nối liền nhau, nhưng các bạn chủ động ghé vào thư viện chứ không phải đi qua đó để đến sân bóng."
+  },
+  {
+   "type": "gap",
+   "prompt": "Students in the local school system speak a total of ____ languages.",
+   "options": [],
+   "answer": [
+    "184",
+    "one hundred and eighty-four",
+    "one hundred eighty-four"
+   ],
+   "evidence": "The county’s school system has students from more than 164 countries speaking 184 languages.",
+   "explanation": "Học sinh trong hệ thống trường học của quận nói 184 ngôn ngữ. Con số hơn 164 chỉ số quốc gia mà các em đến từ."
+  },
+  {
+   "type": "gap",
+   "prompt": "The library runs ____ clubs where learners can practise speaking English in a relaxed atmosphere.",
+   "options": [],
+   "answer": [
+    "conversation",
+    "weekly"
+   ],
+   "evidence": "For English learners, the library holds weekly conversation clubs, where people can talk in English in an informal setting.",
+   "explanation": "Thư viện tổ chức các câu lạc bộ trò chuyện hằng tuần để người học luyện nói tiếng Anh trong không khí thoải mái. “Conversation” cho biết hoạt động chính của câu lạc bộ; “weekly” cũng được chấp nhận vì bài nghe nói các câu lạc bộ này họp hằng tuần."
+  },
+  {
+   "type": "gap",
+   "prompt": "People who lack the money to buy a portable computer can borrow a ____ from the library.",
+   "options": [],
+   "answer": [
+    "laptop",
+    "laptop computer"
+   ],
+   "evidence": "People who cannot afford to buy their own laptop computers can borrow one from the library.",
+   "explanation": "Thư viện cho những người không đủ tiền mua máy tính xách tay mượn máy. “Laptop” là cách gọi ngắn gọn của “laptop computer”."
+  },
+  {
+   "type": "gap",
+   "prompt": "Across the US, about ____ percent of libraries assist people with job applications.",
+   "options": [],
+   "answer": [
+    "73",
+    "seventy-three"
+   ],
+   "evidence": "About 73 percent help people apply for jobs.",
+   "explanation": "Khoảng 73% thư viện giúp người dân nộp đơn xin việc. Con số 76% nói về việc hỗ trợ người dân sử dụng các chương trình và dịch vụ của chính phủ."
+  }
+ ]
+}

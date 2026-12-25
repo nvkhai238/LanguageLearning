@@ -1,0 +1,191 @@
+{
+ "title": "Where Land Meets Water",
+ "topic": "Environment",
+ "paragraphs": [
+  "After a rainstorm, a patch of ground may be covered with pools of water. Yet the presence of these pools alone is insufficient to establish that the ground is a wetland. Much depends on how long the water remains there and what can grow as a consequence. In a wetland, the water table stays sufficiently close to the surface for aquatic plants to flourish for at least part of the year. In some cases, the ground remains saturated for decades, while in others, flooding is seasonal. What distinguishes these environments from the land and water on either side of them is particularly apparent beneath the vegetation. The roots of wetland plants have adapted to conditions in which flooding leaves the soil with little oxygen.",
+  "Given the variety of environments that meet this description, how might they be grouped? One approach is to examine which plants predominate. Reeds, cattails and sedges are characteristic of marshes, whereas trees and shrubs generally prevail in swamps. The terminology has its exceptions, however, as anyone familiar with the reed swamps of Europe will appreciate. An alternative approach is to trace the water to its origin. In an estuary, water brought in by the tide mingles with the flow from a river. A floodplain receives the surplus when a river or lake overflows its banks. For bogs and seasonal pools, the supply comes from rain or melting snow and ice, sometimes reaching them by way of underground springs.",
+  "The geographical distribution of wetlands gives some indication of the considerable range of climatic conditions under which they can develop. Antarctica is the only continent from which they are absent. Many lie in temperate regions, where the contrast between warm summers and cold winters is relatively moderate. Elsewhere, temperatures in wetlands on the Arabian Peninsula can rise above 50 °C, causing water to evaporate rapidly, while those in northeastern Siberia can fall to −50 °C. There is comparable variation in the amount of water that falls from the sky. Wetlands in Wales, Scotland and western Ireland typically receive around 1,500 mm of precipitation annually. The corresponding figure can be as low as 180 mm in dry regions and as high as 10,000 mm in parts of Southeast Asia.",
+  "The shortage of oxygen that shapes the development of plant roots also influences what becomes of the vegetation when it dies. In peatlands, which include bogs and fens, plants grow abundantly, yet their remains decompose so slowly in oxygen-poor conditions that organic matter accumulates as peat. In the Arctic and subarctic, this material provides insulation that can delay or even prevent the underlying frozen ground from thawing in summer. The wider implications of wetland processes for the climate are more complicated. Some wetlands absorb and store carbon, thereby helping to mitigate climate change, while others release it. The breakdown of waterlogged organic debris in the absence of oxygen can generate substantial quantities of methane. Certain wetlands also give off nitrous oxide.",
+  "For people living alongside wetlands, some of the benefits these environments provide are evident in the behaviour of the water itself. Wetlands help to keep shorelines stable, offer protection against storms and assist in controlling floods. Other benefits become apparent when the quality of the water is examined. Among the many aquatic and semi-aquatic organisms that inhabit wetlands are plants capable of removing excess nutrients from the water. By taking up substances such as nitrates and phosphorus, these plants often improve water quality. The vegetation that helps to identify a wetland thus plays a part in purifying its water. Wetlands also process other pollutants and, as habitats for an extensive range of plants and animals, rank among the most biologically diverse ecosystems.",
+  "Despite the benefits they confer, wetlands face considerable pressure from human activity. In 2005, the Millennium Ecosystem Assessment concluded that environmental degradation posed a greater threat to wetlands than to any other ecosystem on Earth. Some human activities alter the ground itself, as happens when wetlands are dredged or drained, infrastructure is built or oil and gas are extracted. Others include excessive grazing by livestock, overfishing and the pollution of water with nutrients. Efforts to protect these environments have extended across national boundaries. Since 1971, work under an international treaty has sought to identify and safeguard wetlands of international importance. Methods of evaluating the ecological health of wetlands have also contributed to their conservation by drawing public attention to the functions these areas perform."
+ ],
+ "questions": [
+  {
+   "type": "heading",
+   "prompt": "Paragraph A",
+   "options": [
+    "The contrasting effects of wetlands on climate",
+    "A regional exception to the naming of swamps",
+    "Human pressures and efforts to secure protection",
+    "The conditions that distinguish a wetland",
+    "Different ways of categorising wetland habitats",
+    "The contribution of springs to seasonal pools",
+    "Survival across extremes of temperature and precipitation"
+   ],
+   "answer": [
+    "The conditions that distinguish a wetland"
+   ],
+   "evidence": "Much depends on how long the water remains there and what can grow as a consequence.",
+   "explanation": "Đoạn A giải thích cách nhận biết một vùng đất ngập nước dựa vào thời gian nước lưu lại và khả năng sinh trưởng của thực vật trong điều kiện đó."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph B",
+   "options": [
+    "The contrasting effects of wetlands on climate",
+    "A regional exception to the naming of swamps",
+    "Human pressures and efforts to secure protection",
+    "The conditions that distinguish a wetland",
+    "Different ways of categorising wetland habitats",
+    "The contribution of springs to seasonal pools",
+    "Survival across extremes of temperature and precipitation"
+   ],
+   "answer": [
+    "Different ways of categorising wetland habitats"
+   ],
+   "evidence": "Given the variety of environments that meet this description, how might they be grouped?",
+   "explanation": "Đoạn B trình bày hai cách phân loại đất ngập nước dựa vào thực vật chiếm ưu thế hoặc nguồn cung cấp nước. Trường hợp đầm lầy lau sậy ở châu Âu chỉ là một ngoại lệ về tên gọi."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph C",
+   "options": [
+    "The contrasting effects of wetlands on climate",
+    "A regional exception to the naming of swamps",
+    "Human pressures and efforts to secure protection",
+    "The conditions that distinguish a wetland",
+    "Different ways of categorising wetland habitats",
+    "The contribution of springs to seasonal pools",
+    "Survival across extremes of temperature and precipitation"
+   ],
+   "answer": [
+    "Survival across extremes of temperature and precipitation"
+   ],
+   "evidence": "The geographical distribution of wetlands gives some indication of the considerable range of climatic conditions under which they can develop.",
+   "explanation": "Đoạn C dùng số liệu về nhiệt độ và lượng giáng thủy ở nhiều khu vực để cho thấy đất ngập nước có thể hình thành trong những điều kiện khí hậu rất khác nhau."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph D",
+   "options": [
+    "The contrasting effects of wetlands on climate",
+    "A regional exception to the naming of swamps",
+    "Human pressures and efforts to secure protection",
+    "The conditions that distinguish a wetland",
+    "Different ways of categorising wetland habitats",
+    "The contribution of springs to seasonal pools",
+    "Survival across extremes of temperature and precipitation"
+   ],
+   "answer": [
+    "The contrasting effects of wetlands on climate"
+   ],
+   "evidence": "Some wetlands absorb and store carbon, thereby helping to mitigate climate change, while others release it.",
+   "explanation": "Đoạn D phân tích những tác động trái chiều của đất ngập nước đối với khí hậu. Một số vùng lưu giữ carbon, trong khi những vùng khác giải phóng carbon hoặc phát thải các khí như mê-tan."
+  },
+  {
+   "type": "heading",
+   "prompt": "Paragraph F",
+   "options": [
+    "The contrasting effects of wetlands on climate",
+    "A regional exception to the naming of swamps",
+    "Human pressures and efforts to secure protection",
+    "The conditions that distinguish a wetland",
+    "Different ways of categorising wetland habitats",
+    "The contribution of springs to seasonal pools",
+    "Survival across extremes of temperature and precipitation"
+   ],
+   "answer": [
+    "Human pressures and efforts to secure protection"
+   ],
+   "evidence": "Efforts to protect these environments have extended across national boundaries.",
+   "explanation": "Nửa đầu đoạn F nêu các hoạt động của con người gây tổn hại đến đất ngập nước. Nửa sau trình bày những nỗ lực bảo tồn thông qua hợp tác quốc tế và đánh giá sức khỏe hệ sinh thái."
+  },
+  {
+   "type": "tfng",
+   "prompt": "An area must remain waterlogged throughout the year to qualify as a wetland.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "FALSE"
+   ],
+   "evidence": "In some cases, the ground remains saturated for decades, while in others, flooding is seasonal.",
+   "explanation": "Một số vùng đất ngập nước chỉ bị ngập theo mùa. Vì vậy, tình trạng ngập nước quanh năm không phải là điều kiện bắt buộc."
+  },
+  {
+   "type": "tfng",
+   "prompt": "The dominant vegetation in some European swamps is unusual for this category of wetland.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "The terminology has its exceptions, however, as anyone familiar with the reed swamps of Europe will appreciate.",
+   "explanation": "Đầm lầy thuộc nhóm này thường có cây thân gỗ và cây bụi chiếm ưu thế. Một số đầm lầy ở châu Âu lại chủ yếu có lau sậy nên được xem là ngoại lệ."
+  },
+  {
+   "type": "tfng",
+   "prompt": "Wetlands in Wales receive most of their annual precipitation during the winter months.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "NOT GIVEN"
+   ],
+   "evidence": "",
+   "explanation": "Bài đọc cho biết tổng lượng giáng thủy hằng năm ở các vùng đất ngập nước tại Wales nhưng không nêu lượng giáng thủy phân bố ra sao giữa các mùa."
+  },
+  {
+   "type": "tfng",
+   "prompt": "In northern regions, peat can keep the ground beneath it frozen throughout the summer.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": [
+    "TRUE"
+   ],
+   "evidence": "In the Arctic and subarctic, this material provides insulation that can delay or even prevent the underlying frozen ground from thawing in summer.",
+   "explanation": "Than bùn có tác dụng cách nhiệt, thậm chí có thể ngăn lớp đất đóng băng bên dưới tan ra trong mùa hè."
+  },
+  {
+   "type": "gap",
+   "prompt": "When oxygen is unavailable, the decay of soaked plant remains can produce large amounts of ____.",
+   "options": [],
+   "answer": [
+    "methane"
+   ],
+   "evidence": "The breakdown of waterlogged organic debris in the absence of oxygen can generate substantial quantities of methane.",
+   "explanation": "Bài đọc xác định mê-tan là khí có thể sinh ra với lượng lớn khi vật chất hữu cơ ngấm nước phân hủy trong điều kiện thiếu oxy."
+  },
+  {
+   "type": "gap",
+   "prompt": "Wetland plants can improve water quality by absorbing surplus ____ such as phosphorus.",
+   "options": [],
+   "answer": [
+    "nutrients"
+   ],
+   "evidence": "Among the many aquatic and semi-aquatic organisms that inhabit wetlands are plants capable of removing excess nutrients from the water.",
+   "explanation": "Thực vật ở vùng đất ngập nước có thể hấp thụ các chất dinh dưỡng dư thừa trong nước. Phốt pho là một ví dụ thuộc nhóm chất này."
+  },
+  {
+   "type": "gap",
+   "prompt": "An international ____ provides the basis for cooperation to locate and conserve wetlands of global significance.",
+   "options": [],
+   "answer": [
+    "treaty"
+   ],
+   "evidence": "Since 1971, work under an international treaty has sought to identify and safeguard wetlands of international importance.",
+   "explanation": "Các hoạt động xác định và bảo vệ những vùng đất ngập nước có tầm quan trọng quốc tế được tiến hành trong khuôn khổ một điều ước quốc tế."
+  }
+ ],
+ "level": "C1"
+}

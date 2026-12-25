@@ -1,0 +1,90 @@
+{
+ "level": "B2",
+ "topic": "History",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "Why was City Hall Station given such a grand design?",
+   "options": [
+    "To persuade wealthy people to use the subway",
+    "To help the trains run more efficiently",
+    "To show that New York could rival Europe's great cities",
+    "To make an exact copy of a famous station in Paris"
+   ],
+   "answer": ["To show that New York could rival Europe's great cities"],
+   "evidence": "The goal was to demonstrate that New York could compete culturally with great European cities, sometimes called metropolises.",
+   "explanation": "Nhà ga được xây lộng lẫy để chứng tỏ New York có thể sánh ngang các đô thị lớn của châu Âu về văn hóa. Paris chỉ được nhắc đến như một thành phố để so sánh, còn việc tàu chạy trơn tru là mối quan tâm của các nhà thiết kế ngày nay."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How did Polly Desjarlais react when she first saw the station?",
+   "options": [
+    "She was deeply impressed by it.",
+    "She was worried about its safety.",
+    "She thought it looked rather plain.",
+    "She was disappointed by its condition."
+   ],
+   "answer": ["She was deeply impressed by it."],
+   "evidence": "She said she was “blown away” when she first saw the old station.",
+   "explanation": "“Blown away” là cách nói thân mật, nghĩa là vô cùng ấn tượng, kinh ngạc. Cô còn khen nhà ga đẹp, thanh lịch và độc đáo nên các phương án mang nghĩa chê hoặc lo lắng đều sai."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why is the station no longer part of the normal subway service?",
+   "options": [
+    "Too few passengers were using the subway.",
+    "Its curved platform does not suit long trains.",
+    "Its lights and glass cost too much to repair.",
+    "The city wanted to turn it into a restaurant."
+   ],
+   "answer": ["Its curved platform does not suit long trains."],
+   "evidence": "Its rounded platform cannot fit long trains.",
+   "explanation": "Sân ga vừa cong vừa ngắn nên không đón được những đoàn tàu dài. Bài nghe nói tàu điện ngầm ngày càng đông khách, trái với phương án cho rằng có quá ít hành khách."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What happened to the ideas for giving the old station a new use?",
+   "options": [
+    "They are waiting for the museum's approval.",
+    "They failed because the space was too small.",
+    "They were carried out but soon proved unpopular.",
+    "They were dropped because of security worries."
+   ],
+   "answer": ["They were dropped because of security worries."],
+   "evidence": "However, security concerns put those ideas to rest.",
+   "explanation": "“Put those ideas to rest” nghĩa là chấm dứt, không bàn đến nữa, và lý do là lo ngại về an ninh. Nhà ga đúng là ngắn, nhưng đó là lý do nó ngừng đón khách chứ không phải lý do các ý tưởng này bị bỏ."
+  },
+  {
+   "type": "gap",
+   "prompt": "New York's subway system began operating in the year ____.",
+   "options": [],
+   "answer": ["1904"],
+   "evidence": "New York’s subway opened in 1904.",
+   "explanation": "Tàu điện ngầm New York mở cửa năm 1904. Năm này được đọc là “nineteen oh four”."
+  },
+  {
+   "type": "gap",
+   "prompt": "Glass squares known as ____ shine inside the station.",
+   "options": [],
+   "answer": ["tiles"],
+   "evidence": "Square pieces of glass, called tiles, shine.",
+   "explanation": "Bài nghe giải thích ngay rằng những mảnh kính hình vuông được gọi là “tiles” (gạch ốp)."
+  },
+  {
+   "type": "gap",
+   "prompt": "Members of the Transit Museum pay around ____ dollars to go into the station.",
+   "options": [],
+   "answer": ["50", "fifty", "$50"],
+   "evidence": "And while the public cannot enter the station from the street, the members of the New York Transit Museum can see the station a few times a year at a cost of about $50.",
+   "explanation": "Thành viên bảo tàng được vào xem vài lần mỗi năm với giá khoảng 50 đô la. Chú ý phân biệt “fifty” với “fifteen”."
+  },
+  {
+   "type": "gap",
+   "prompt": "Other people can see the station if they do not get off the No. 6 train at its ____.",
+   "options": [],
+   "answer": ["last stop"],
+   "evidence": "Today, the unofficial way for the public to see the old station is by taking the No. 6 train and staying on after the last stop.",
+   "explanation": "Hành khách ở lại trên tàu số 6 sau trạm cuối sẽ thấy nhà ga cũ khi tàu vòng lại."
+  }
+ ]
+}

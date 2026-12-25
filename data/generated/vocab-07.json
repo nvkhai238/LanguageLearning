@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "mile",
+   "topic": "Travel",
+   "def": "A unit of distance equal to about 1.6 kilometres.",
+   "vi": "dặm",
+   "example": "We walked three miles along the coast before reaching the village.",
+   "exampleVi": "Chúng tôi đi bộ ba dặm dọc bờ biển trước khi đến ngôi làng."
+  },
+  {
+   "word": "recovery",
+   "topic": "Health",
+   "def": "The process of becoming healthy again after an illness or injury.",
+   "vi": "sự hồi phục, quá trình phục hồi",
+   "example": "Regular exercise helped speed up his recovery after the operation.",
+   "exampleVi": "Việc tập thể dục đều đặn giúp anh ấy hồi phục nhanh hơn sau ca phẫu thuật."
+  },
+  {
+   "word": "resource",
+   "topic": "Environment",
+   "def": "Something useful that people can use to meet a need or achieve a goal.",
+   "vi": "tài nguyên, nguồn lực",
+   "example": "Fresh water is a limited resource in many dry regions.",
+   "exampleVi": "Nước ngọt là nguồn tài nguyên có hạn ở nhiều vùng khô hạn."
+  },
+  {
+   "word": "variety",
+   "topic": "General",
+   "def": "A range of different types of things.",
+   "vi": "sự đa dạng, nhiều loại",
+   "example": "The market offers a wide variety of fresh fruit and vegetables.",
+   "exampleVi": "Khu chợ bán rất nhiều loại trái cây và rau củ tươi."
+  },
+  {
+   "word": "stream",
+   "topic": "Environment",
+   "def": "A small, narrow river that flows through the countryside.",
+   "vi": "con suối, dòng suối",
+   "example": "A clear stream flows through the forest behind our house.",
+   "exampleVi": "Một dòng suối trong vắt chảy qua khu rừng phía sau nhà chúng tôi."
+  },
+  {
+   "word": "proposal",
+   "topic": "Work",
+   "def": "A plan or suggestion that people are asked to consider.",
+   "vi": "đề xuất, kiến nghị",
+   "example": "The council discussed a proposal to build more public parks.",
+   "exampleVi": "Hội đồng đã thảo luận về đề xuất xây thêm công viên công cộng."
+  },
+  {
+   "word": "cancel",
+   "topic": "General",
+   "def": "To decide that something planned will no longer happen.",
+   "vi": "hủy, hủy bỏ",
+   "example": "We had to cancel our picnic because of the heavy rain.",
+   "exampleVi": "Chúng tôi phải hủy buổi dã ngoại vì trời mưa to."
+  },
+  {
+   "word": "height",
+   "topic": "General",
+   "def": "The distance from the bottom to the top of someone or something.",
+   "vi": "chiều cao, độ cao",
+   "example": "The children measured the height of the plant every week.",
+   "exampleVi": "Bọn trẻ đo chiều cao của cây mỗi tuần."
+  },
+  {
+   "word": "instance",
+   "topic": "General",
+   "def": "An example of a particular situation or event.",
+   "vi": "ví dụ, trường hợp",
+   "example": "Some animals, for instance dolphins, communicate using a range of sounds.",
+   "exampleVi": "Một số loài động vật, chẳng hạn như cá heo, giao tiếp bằng nhiều âm thanh khác nhau."
+  },
+  {
+   "word": "commit",
+   "topic": "Society",
+   "def": "To do something wrong or illegal.",
+   "vi": "phạm, gây ra",
+   "example": "People who commit serious crimes may spend years in prison.",
+   "exampleVi": "Những người phạm tội nghiêm trọng có thể phải ngồi tù nhiều năm."
+  },
+  {
+   "word": "beast",
+   "topic": "Animals",
+   "def": "A large animal, especially a wild or dangerous one.",
+   "vi": "con thú, thú dữ",
+   "example": "The villagers feared a wild beast that attacked their sheep at night.",
+   "exampleVi": "Dân làng sợ một con thú dữ thường tấn công đàn cừu của họ vào ban đêm."
+  },
+  {
+   "word": "attend",
+   "topic": "Education",
+   "def": "To go to an event or place, often to take part in an activity.",
+   "vi": "tham dự, có mặt tại",
+   "example": "All students must attend the meeting about the school trip.",
+   "exampleVi": "Tất cả học sinh phải tham dự buổi họp về chuyến đi do trường tổ chức."
+  },
+  {
+   "word": "shame",
+   "topic": "Emotions",
+   "def": "An unpleasant feeling caused by knowing that you have done something wrong.",
+   "vi": "sự xấu hổ, cảm giác hổ thẹn",
+   "example": "He felt a deep sense of shame after lying to his parents.",
+   "exampleVi": "Anh ấy cảm thấy vô cùng hổ thẹn sau khi nói dối bố mẹ."
+  },
+  {
+   "word": "appeal",
+   "topic": "Society",
+   "def": "A formal request for a higher court to review a legal decision.",
+   "vi": "đơn kháng cáo, việc kháng cáo",
+   "example": "The court rejected his appeal against the five-year prison sentence.",
+   "exampleVi": "Tòa án đã bác đơn kháng cáo của anh ấy đối với bản án năm năm tù."
+  },
+  {
+   "word": "crisis",
+   "topic": "Society",
+   "def": "A serious and difficult situation that needs immediate action.",
+   "vi": "cuộc khủng hoảng, tình trạng khủng hoảng",
+   "example": "The housing crisis has left many families without a permanent home.",
+   "exampleVi": "Cuộc khủng hoảng nhà ở khiến nhiều gia đình không có chỗ ở ổn định."
+  },
+  {
+   "word": "prize",
+   "topic": "General",
+   "def": "Something given to someone for winning a competition or achieving something special.",
+   "vi": "giải thưởng, phần thưởng",
+   "example": "She won first prize in a national photography competition.",
+   "exampleVi": "Cô ấy đoạt giải nhất trong một cuộc thi nhiếp ảnh toàn quốc."
+  },
+  {
+   "word": "ordinary",
+   "topic": "General",
+   "def": "Normal or common, with nothing particularly special or unusual.",
+   "vi": "bình thường, thông thường",
+   "example": "It seemed like an ordinary Monday until we heard the news.",
+   "exampleVi": "Hôm đó tưởng chừng như một ngày thứ Hai bình thường cho đến khi chúng tôi nghe tin."
+  },
+  {
+   "word": "disaster",
+   "topic": "Environment",
+   "def": "A sudden event that causes great damage, suffering or loss of life.",
+   "vi": "thảm họa, tai họa",
+   "example": "The earthquake was the worst natural disaster in the country's history.",
+   "exampleVi": "Trận động đất là thảm họa thiên nhiên nghiêm trọng nhất trong lịch sử đất nước này."
+  },
+  {
+   "word": "rank",
+   "topic": "General",
+   "def": "A position in a list arranged according to quality, importance or achievement.",
+   "vi": "thứ hạng, vị trí xếp hạng",
+   "example": "The team improved its rank by winning three matches in a row.",
+   "exampleVi": "Đội đã cải thiện thứ hạng nhờ thắng ba trận liên tiếp."
+  },
+  {
+   "word": "swear",
+   "topic": "Communication",
+   "def": "To make a very serious promise or strongly say that something is true.",
+   "vi": "thề, xin thề",
+   "example": "I swear I put your keys on the kitchen table.",
+   "exampleVi": "Tôi thề là tôi đã để chìa khóa của bạn trên bàn bếp."
+  },
+  {
+   "word": "sand",
+   "topic": "Environment",
+   "def": "Very small pieces of rock commonly found on beaches and in deserts.",
+   "vi": "cát",
+   "example": "The children used wet sand to build a castle on the beach.",
+   "exampleVi": "Bọn trẻ dùng cát ướt để xây một lâu đài trên bãi biển."
+  },
+  {
+   "word": "deserve",
+   "topic": "General",
+   "def": "To be worthy of something because of what you have done.",
+   "vi": "xứng đáng, đáng được",
+   "example": "You deserve a good rest after working so hard all week.",
+   "exampleVi": "Bạn xứng đáng được nghỉ ngơi thoải mái sau cả tuần làm việc vất vả."
+  },
+  {
+   "word": "platform",
+   "topic": "Travel",
+   "def": "A raised area at a station where passengers get on and off trains.",
+   "vi": "sân ga",
+   "example": "Our train to London leaves from platform six in ten minutes.",
+   "exampleVi": "Tàu đi London của chúng tôi sẽ khởi hành từ sân ga số sáu sau mười phút nữa."
+  },
+  {
+   "word": "surely",
+   "topic": "Communication",
+   "def": "Used to show that you believe something is true and expect others to agree.",
+   "vi": "chắc hẳn, chắc chắn",
+   "example": "Surely there must be a cheaper way to travel across the city.",
+   "exampleVi": "Chắc hẳn phải có cách nào đó ít tốn kém hơn để đi từ đầu này sang đầu kia thành phố."
+  },
+  {
+   "word": "introduction",
+   "topic": "Education",
+   "def": "The opening part of a piece of writing that explains its main subject.",
+   "vi": "phần mở đầu, phần giới thiệu",
+   "example": "Your essay needs a clear introduction that explains the main issue.",
+   "exampleVi": "Bài luận của bạn cần có phần mở đầu rõ ràng, nêu được vấn đề chính."
+  },
+  {
+   "word": "element",
+   "topic": "General",
+   "def": "One of the basic or important parts of something.",
+   "vi": "yếu tố, thành phần",
+   "example": "Trust is an essential element of any successful relationship.",
+   "exampleVi": "Lòng tin là yếu tố thiết yếu trong mọi mối quan hệ tốt đẹp."
+  },
+  {
+   "word": "conduct",
+   "topic": "Society",
+   "def": "The way a person behaves, especially towards other people.",
+   "vi": "cách cư xử, hành vi",
+   "example": "The school has strict rules about student conduct during exams.",
+   "exampleVi": "Nhà trường có những quy định nghiêm ngặt về hành vi của học sinh trong giờ thi."
+  },
+  {
+   "word": "experienced",
+   "topic": "Work",
+   "def": "Having gained knowledge and skill by doing something many times.",
+   "vi": "có kinh nghiệm, dày dạn kinh nghiệm",
+   "example": "An experienced guide led us safely through the mountains.",
+   "exampleVi": "Một hướng dẫn viên dày dạn kinh nghiệm đã dẫn chúng tôi vượt qua vùng núi một cách an toàn."
+  },
+  {
+   "word": "respond",
+   "topic": "Communication",
+   "def": "To give an answer to something someone has said or written.",
+   "vi": "trả lời, phản hồi",
+   "example": "The company usually responds to customer emails within two working days.",
+   "exampleVi": "Công ty thường phản hồi email của khách hàng trong vòng hai ngày làm việc."
+  },
+  {
+   "word": "sword",
+   "topic": "History",
+   "def": "A weapon with a long, sharp metal blade and a handle.",
+   "vi": "kiếm, gươm",
+   "example": "The museum displays a sword that once belonged to a king.",
+   "exampleVi": "Bảo tàng trưng bày một thanh kiếm từng thuộc về một vị vua."
+  },
+  {
+   "word": "behalf",
+   "topic": "Communication",
+   "def": "Used in 'on behalf of' to mean acting or speaking for another person or group.",
+   "vi": "sự đại diện, tư cách đại diện",
+   "example": "On behalf of the whole team, I would like to thank our coach.",
+   "exampleVi": "Thay mặt cả đội, tôi xin cảm ơn huấn luyện viên của chúng tôi."
+  },
+  {
+   "word": "cultural",
+   "topic": "Culture",
+   "def": "Related to the customs, beliefs, arts or way of life of a group.",
+   "vi": "thuộc về văn hóa, mang tính văn hóa",
+   "example": "The festival celebrates the cultural traditions of several local communities.",
+   "exampleVi": "Lễ hội tôn vinh những truyền thống văn hóa của một số cộng đồng địa phương."
+  },
+  {
+   "word": "electrical",
+   "topic": "Technology",
+   "def": "Related to electricity or equipment that uses electricity.",
+   "vi": "thuộc về điện, chạy bằng điện",
+   "example": "An electrical fault caused all the lights in the building to go out.",
+   "exampleVi": "Một sự cố về điện khiến tất cả đèn trong tòa nhà đều tắt."
+  },
+  {
+   "word": "permanent",
+   "topic": "General",
+   "def": "Lasting for a very long time or expected to continue forever.",
+   "vi": "lâu dài, vĩnh viễn",
+   "example": "The flood caused permanent damage to several historic buildings.",
+   "exampleVi": "Trận lũ gây ra những hư hại không thể khắc phục cho một số công trình lịch sử."
+  },
+  {
+   "word": "aside",
+   "topic": "General",
+   "def": "To one side, away from the main area or out of someone's way.",
+   "vi": "sang một bên, qua một bên",
+   "example": "She stepped aside to let an elderly man through the door.",
+   "exampleVi": "Cô ấy bước sang một bên để nhường đường cho một cụ ông đi qua cửa."
+  },
+  {
+   "word": "essential",
+   "topic": "General",
+   "def": "Completely necessary for something to happen or work properly.",
+   "vi": "thiết yếu, cần thiết",
+   "example": "Clean water is essential for the health of every community.",
+   "exampleVi": "Nước sạch rất cần thiết cho sức khỏe của mọi cộng đồng."
+  },
+  {
+   "word": "initial",
+   "topic": "Communication",
+   "def": "The first letter of a word or a person's name.",
+   "vi": "chữ cái đầu, chữ cái đầu tên",
+   "example": "Please write your initials at the bottom of each page.",
+   "exampleVi": "Vui lòng viết các chữ cái đầu trong họ tên của bạn ở cuối mỗi trang."
+  },
+  {
+   "word": "publisher",
+   "topic": "Business",
+   "def": "A person or company that prepares books, magazines or other written material for sale.",
+   "vi": "nhà xuất bản, người xuất bản",
+   "example": "The publisher agreed to print five thousand copies of her first novel.",
+   "exampleVi": "Nhà xuất bản đồng ý in năm nghìn bản tiểu thuyết đầu tay của cô ấy."
+  },
+  {
+   "word": "silent",
+   "topic": "Communication",
+   "def": "Making no sound or saying nothing.",
+   "vi": "im lặng, yên lặng",
+   "example": "The students remained silent while the teacher explained the exam rules.",
+   "exampleVi": "Học sinh giữ im lặng trong khi giáo viên giải thích nội quy phòng thi."
+  },
+  {
+   "word": "chase",
+   "topic": "General",
+   "def": "An act of following someone or something quickly to catch them.",
+   "vi": "cuộc rượt đuổi, cuộc truy đuổi",
+   "example": "The police caught the thief after a short chase through the market.",
+   "exampleVi": "Cảnh sát bắt được tên trộm sau một cuộc rượt đuổi ngắn qua khu chợ."
+  },
+  {
+   "word": "tongue",
+   "topic": "Health",
+   "def": "The soft, moving part inside your mouth that helps you taste, eat and speak.",
+   "vi": "lưỡi",
+   "example": "I burned my tongue because the soup was still too hot.",
+   "exampleVi": "Tôi bị bỏng lưỡi vì món súp vẫn còn quá nóng."
+  },
+  {
+   "word": "possibility",
+   "topic": "General",
+   "def": "A chance that something may happen or be true.",
+   "vi": "khả năng, điều có thể xảy ra",
+   "example": "There is a strong possibility that the flight will be delayed.",
+   "exampleVi": "Rất có thể chuyến bay sẽ bị hoãn."
+  },
+  {
+   "word": "presentation",
+   "topic": "Education",
+   "def": "A talk given to an audience to explain a subject or share information.",
+   "vi": "bài thuyết trình, buổi thuyết trình",
+   "example": "Each student gave a short presentation on a different environmental issue.",
+   "exampleVi": "Mỗi sinh viên thuyết trình ngắn về một vấn đề môi trường khác nhau."
+  },
+  {
+   "word": "transportation",
+   "topic": "Travel",
+   "def": "The movement of people or goods from one place to another.",
+   "vi": "sự vận chuyển, việc đi lại",
+   "example": "The new railway has reduced the cost of goods transportation.",
+   "exampleVi": "Tuyến đường sắt mới đã giúp giảm chi phí vận chuyển hàng hóa."
+  },
+  {
+   "word": "poetry",
+   "topic": "Culture",
+   "def": "A form of writing that uses rhythm and carefully chosen words to express ideas or feelings.",
+   "vi": "thơ, thơ ca, thi ca",
+   "example": "She enjoys reading poetry aloud to hear the rhythm of the words.",
+   "exampleVi": "Cô ấy thích đọc thơ thành tiếng để cảm nhận nhịp điệu của câu chữ."
+  },
+  {
+   "word": "entirely",
+   "topic": "General",
+   "def": "Completely or in every way.",
+   "vi": "hoàn toàn, toàn bộ",
+   "example": "The two brothers have entirely different views on education.",
+   "exampleVi": "Hai anh em có quan điểm hoàn toàn khác nhau về giáo dục."
+  },
+  {
+   "word": "incident",
+   "topic": "General",
+   "def": "An event, especially one that is unusual, unpleasant or causes problems.",
+   "vi": "sự việc, vụ việc, sự cố",
+   "example": "The school reported an incident involving two students in the playground.",
+   "exampleVi": "Nhà trường đã báo cáo một vụ việc liên quan đến hai học sinh ở sân chơi."
+  },
+  {
+   "word": "wing",
+   "topic": "Animals",
+   "def": "One of the body parts that birds, bats and insects use to fly.",
+   "vi": "cánh",
+   "example": "The injured bird could not fly because its left wing was broken.",
+   "exampleVi": "Con chim bị thương không thể bay vì bị gãy cánh trái."
+  },
+  {
+   "word": "approval",
+   "topic": "Work",
+   "def": "Official permission for something to happen or be done.",
+   "vi": "sự chấp thuận, sự phê duyệt",
+   "example": "We need the manager's approval before we can start the project.",
+   "exampleVi": "Chúng tôi cần được quản lý phê duyệt trước khi có thể bắt đầu dự án."
+  },
+  {
+   "word": "combination",
+   "topic": "General",
+   "def": "Two or more things that are put together or used together.",
+   "vi": "sự kết hợp, tổ hợp",
+   "example": "The dish has an unusual combination of sweet and spicy flavours.",
+   "exampleVi": "Món ăn có sự kết hợp độc đáo giữa vị ngọt và vị cay."
+  },
+  {
+   "word": "historical",
+   "topic": "History",
+   "def": "Related to events, people or things from the past.",
+   "vi": "thuộc về lịch sử, liên quan đến lịch sử",
+   "example": "The library holds historical documents dating back more than two hundred years.",
+   "exampleVi": "Thư viện lưu giữ những tài liệu lịch sử có từ hơn hai trăm năm trước."
+  },
+  {
+   "word": "laughter",
+   "topic": "Emotions",
+   "def": "The sound people make when they find something funny or feel happy.",
+   "vi": "tiếng cười",
+   "example": "The room filled with laughter when he told a funny story.",
+   "exampleVi": "Căn phòng tràn ngập tiếng cười khi anh ấy kể một câu chuyện hài hước."
+  },
+  {
+   "word": "passion",
+   "topic": "Emotions",
+   "def": "A very strong feeling of love or interest in something.",
+   "vi": "niềm đam mê, lòng say mê",
+   "example": "Her passion for photography began when she received her first camera.",
+   "exampleVi": "Niềm đam mê nhiếp ảnh của cô ấy bắt đầu khi cô nhận được chiếc máy ảnh đầu tiên."
+  },
+  {
+   "word": "permit",
+   "topic": "Society",
+   "def": "To allow someone to do something or allow something to happen.",
+   "vi": "cho phép",
+   "example": "The museum does not permit visitors to take photographs inside.",
+   "exampleVi": "Bảo tàng không cho phép khách tham quan chụp ảnh bên trong."
+  },
+  {
+   "word": "promotion",
+   "topic": "Work",
+   "def": "A move to a higher position at work, usually with more responsibility and better pay.",
+   "vi": "sự thăng chức, sự thăng tiến",
+   "example": "She received a promotion after successfully managing three major projects.",
+   "exampleVi": "Cô ấy được thăng chức sau khi quản lý thành công ba dự án lớn."
+  },
+  {
+   "word": "fifth",
+   "topic": "General",
+   "def": "One of five equal parts of a whole.",
+   "vi": "một phần năm",
+   "example": "A fifth of the students in our class cycle to school.",
+   "exampleVi": "Một phần năm số học sinh trong lớp chúng tôi đi xe đạp đến trường."
+  },
+  {
+   "word": "valuable",
+   "topic": "General",
+   "def": "Very useful, important or worth a lot of money.",
+   "vi": "quý giá, quý báu, có giá trị",
+   "example": "The internship gave me valuable experience in dealing with customers.",
+   "exampleVi": "Kỳ thực tập giúp tôi tích lũy được kinh nghiệm quý báu trong việc tiếp xúc với khách hàng."
+  },
+  {
+   "word": "practical",
+   "topic": "General",
+   "def": "Useful and likely to work well in a real situation.",
+   "vi": "thiết thực, thực tế, khả thi",
+   "example": "The teacher gave us practical advice on managing our study time.",
+   "exampleVi": "Giáo viên cho chúng tôi những lời khuyên thiết thực về cách quản lý thời gian học tập."
+  },
+  {
+   "word": "ignore",
+   "topic": "Communication",
+   "def": "To deliberately pay no attention to someone or something.",
+   "vi": "phớt lờ, làm ngơ, bỏ ngoài tai",
+   "example": "He ignored the warning signs and continued driving into the flooded area.",
+   "exampleVi": "Anh ấy phớt lờ các biển cảnh báo và tiếp tục lái xe vào vùng ngập nước."
+  },
+  {
+   "word": "destination",
+   "topic": "Travel",
+   "def": "The place where someone or something is going.",
+   "vi": "điểm đến, nơi đến",
+   "example": "After eight hours on the road, we finally reached our destination.",
+   "exampleVi": "Sau tám tiếng di chuyển, cuối cùng chúng tôi cũng đến được nơi cần đến."
+  },
+  {
+   "word": "designer",
+   "topic": "Work",
+   "def": "Someone whose job is to plan how something will look or work.",
+   "vi": "nhà thiết kế, người thiết kế",
+   "example": "The designer created a new logo for our local football club.",
+   "exampleVi": "Nhà thiết kế đã tạo một biểu trưng mới cho câu lạc bộ bóng đá địa phương của chúng tôi."
+  },
+  {
+   "word": "definition",
+   "topic": "Education",
+   "def": "A statement that explains the meaning of a word or phrase.",
+   "vi": "định nghĩa, lời giải nghĩa",
+   "example": "The dictionary provides a simple definition for each new word.",
+   "exampleVi": "Từ điển cung cấp lời giải nghĩa đơn giản cho từng từ mới."
+  }
+ ]
+}

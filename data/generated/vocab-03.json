@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "secure",
+   "topic": "General",
+   "def": "Protected from danger, harm, or theft.",
+   "vi": "an toàn, được bảo vệ",
+   "example": "Keep your passport in a secure place while travelling abroad.",
+   "exampleVi": "Hãy cất hộ chiếu ở nơi an toàn khi đi du lịch nước ngoài."
+  },
+  {
+   "word": "vehicle",
+   "topic": "Travel",
+   "def": "Something used to carry people or goods, such as a car or truck.",
+   "vi": "phương tiện giao thông, xe",
+   "example": "Only emergency vehicles are allowed to enter this narrow street.",
+   "exampleVi": "Chỉ các phương tiện cứu hộ và cấp cứu mới được phép đi vào con phố hẹp này."
+  },
+  {
+   "word": "surgery",
+   "topic": "Health",
+   "def": "Medical treatment that involves cutting into the body to repair or remove something.",
+   "vi": "phẫu thuật, ca phẫu thuật",
+   "example": "She needed surgery to repair her knee after the accident.",
+   "exampleVi": "Cô ấy cần phẫu thuật để chữa chấn thương đầu gối sau tai nạn."
+  },
+  {
+   "word": "select",
+   "topic": "General",
+   "def": "Carefully chosen from a larger group for a special reason.",
+   "vi": "được tuyển chọn, được chọn lọc",
+   "example": "Only a select group of students received invitations to the event.",
+   "exampleVi": "Chỉ một nhóm sinh viên được tuyển chọn mới nhận được lời mời tham dự sự kiện."
+  },
+  {
+   "word": "grant",
+   "topic": "Education",
+   "def": "Money given by an organisation for a particular purpose, usually without requiring repayment.",
+   "vi": "khoản tài trợ, khoản trợ cấp",
+   "example": "She received a grant to study marine biology in Australia.",
+   "exampleVi": "Cô ấy nhận được một khoản tài trợ để học ngành sinh học biển tại Úc."
+  },
+  {
+   "word": "unique",
+   "topic": "General",
+   "def": "Different from everything else and the only one of its kind.",
+   "vi": "độc nhất, có một không hai",
+   "example": "Each person has a unique set of fingerprints.",
+   "exampleVi": "Mỗi người đều có một bộ dấu vân tay riêng biệt."
+  },
+  {
+   "word": "active",
+   "topic": "Health",
+   "def": "Moving around often and doing plenty of physical exercise.",
+   "vi": "năng động, thường xuyên vận động",
+   "example": "My grandfather stays active by swimming and gardening every day.",
+   "exampleVi": "Ông tôi duy trì thói quen vận động bằng cách bơi lội và làm vườn mỗi ngày."
+  },
+  {
+   "word": "currently",
+   "topic": "General",
+   "def": "At the present time.",
+   "vi": "hiện nay, hiện tại",
+   "example": "The library is currently closed for repairs to its roof.",
+   "exampleVi": "Thư viện hiện đang đóng cửa để sửa mái."
+  },
+  {
+   "word": "studio",
+   "topic": "Culture",
+   "def": "A place where people record music or make films, radio programmes, or television shows.",
+   "vi": "phòng thu, trường quay",
+   "example": "The band spent three weeks in the studio recording their first album.",
+   "exampleVi": "Ban nhạc đã dành ba tuần trong phòng thu để thu âm album đầu tay."
+  },
+  {
+   "word": "hang",
+   "topic": "General",
+   "def": "To fix something at a high point so that its lower part is free.",
+   "vi": "treo, mắc",
+   "example": "Please hang your coat on the hook behind the door.",
+   "exampleVi": "Bạn hãy treo áo khoác lên chiếc móc phía sau cửa."
+  },
+  {
+   "word": "various",
+   "topic": "General",
+   "def": "Several different kinds of people or things.",
+   "vi": "khác nhau, nhiều loại, đa dạng",
+   "example": "The museum displays traditional clothing from various regions of Vietnam.",
+   "exampleVi": "Bảo tàng trưng bày trang phục truyền thống của nhiều vùng miền khác nhau ở Việt Nam."
+  },
+  {
+   "word": "criminal",
+   "topic": "Society",
+   "def": "A person who has committed a crime.",
+   "vi": "tội phạm, người phạm tội",
+   "example": "The police caught the criminal who had robbed three banks.",
+   "exampleVi": "Cảnh sát đã bắt được tên tội phạm đã cướp ba ngân hàng."
+  },
+  {
+   "word": "document",
+   "topic": "General",
+   "def": "A paper or electronic file containing information, especially for official purposes.",
+   "vi": "tài liệu, giấy tờ",
+   "example": "You must bring the original documents to your visa interview.",
+   "exampleVi": "Bạn phải mang theo giấy tờ gốc khi đi phỏng vấn xin thị thực."
+  },
+  {
+   "word": "remove",
+   "topic": "General",
+   "def": "To take something away from a place or position.",
+   "vi": "lấy ra, loại bỏ, tháo ra",
+   "example": "Please remove the plastic cover before using the new printer.",
+   "exampleVi": "Vui lòng tháo lớp bọc nhựa trước khi sử dụng máy in mới."
+  },
+  {
+   "word": "authority",
+   "topic": "Society",
+   "def": "The power or right to give orders, make decisions, or enforce rules.",
+   "vi": "thẩm quyền, quyền hạn",
+   "example": "Only the manager has the authority to approve large purchases.",
+   "exampleVi": "Chỉ người quản lý mới có thẩm quyền phê duyệt các khoản mua sắm lớn."
+  },
+  {
+   "word": "switch",
+   "topic": "Technology",
+   "def": "A small device used to turn electrical equipment on or off.",
+   "vi": "công tắc",
+   "example": "The light switch is on the wall beside the door.",
+   "exampleVi": "Công tắc đèn nằm trên tường cạnh cửa ra vào."
+  },
+  {
+   "word": "transfer",
+   "topic": "General",
+   "def": "To move something from one place, person, or thing to another.",
+   "vi": "chuyển, chuyển giao",
+   "example": "You can transfer photos from your phone to your computer.",
+   "exampleVi": "Bạn có thể chuyển ảnh từ điện thoại sang máy tính."
+  },
+  {
+   "word": "prepared",
+   "topic": "General",
+   "def": "Ready and willing to do something or deal with a situation.",
+   "vi": "sẵn sàng, đã chuẩn bị sẵn",
+   "example": "We were fully prepared for the questions in the interview.",
+   "exampleVi": "Chúng tôi đã chuẩn bị kỹ để trả lời các câu hỏi trong buổi phỏng vấn."
+  },
+  {
+   "word": "journal",
+   "topic": "Education",
+   "def": "A magazine that publishes articles and research about a particular subject.",
+   "vi": "tạp chí chuyên ngành, tạp chí học thuật",
+   "example": "The researchers published their findings in a medical journal.",
+   "exampleVi": "Các nhà nghiên cứu đã công bố kết quả nghiên cứu trên một tạp chí y khoa."
+  },
+  {
+   "word": "option",
+   "topic": "General",
+   "def": "One of several things that you can choose from.",
+   "vi": "lựa chọn, phương án",
+   "example": "Taking the train is a cheaper option than flying.",
+   "exampleVi": "Đi tàu hỏa là một lựa chọn rẻ hơn đi máy bay."
+  },
+  {
+   "word": "surface",
+   "topic": "General",
+   "def": "The outside or top layer of something.",
+   "vi": "bề mặt, mặt ngoài",
+   "example": "A thin layer of ice covered the surface of the lake.",
+   "exampleVi": "Một lớp băng mỏng bao phủ mặt hồ."
+  },
+  {
+   "word": "proud",
+   "topic": "Emotions",
+   "def": "Feeling pleased about something you or someone close to you has achieved.",
+   "vi": "tự hào, hãnh diện",
+   "example": "Her parents were proud of her for winning the competition.",
+   "exampleVi": "Bố mẹ cô ấy rất tự hào vì cô đã giành chiến thắng trong cuộc thi."
+  },
+  {
+   "word": "category",
+   "topic": "General",
+   "def": "A group of people or things that share similar features.",
+   "vi": "nhóm, loại, hạng mục",
+   "example": "The website organises books into categories such as history and science.",
+   "exampleVi": "Trang web phân loại sách theo các nhóm như lịch sử và khoa học."
+  },
+  {
+   "word": "prison",
+   "topic": "Society",
+   "def": "A place where people are kept as punishment for breaking the law.",
+   "vi": "nhà tù, trại giam",
+   "example": "He spent five years in prison for stealing public money.",
+   "exampleVi": "Ông ta phải ngồi tù năm năm vì biển thủ công quỹ."
+  },
+  {
+   "word": "teaching",
+   "topic": "Education",
+   "def": "The work of helping people learn knowledge or skills.",
+   "vi": "việc giảng dạy, nghề dạy học",
+   "example": "She chose a career in teaching because she enjoys working with children.",
+   "exampleVi": "Cô ấy chọn nghề dạy học vì thích làm việc với trẻ em."
+  },
+  {
+   "word": "former",
+   "topic": "General",
+   "def": "Having had a particular position or role in the past.",
+   "vi": "cũ, trước đây, nguyên",
+   "example": "My former teacher now runs a small bookshop near the school.",
+   "exampleVi": "Giáo viên cũ của tôi hiện đang điều hành một hiệu sách nhỏ gần trường."
+  },
+  {
+   "word": "politics",
+   "topic": "Society",
+   "def": "Activities and debates about how a country is governed and who holds power.",
+   "vi": "chính trị, hoạt động chính trị",
+   "example": "Many young people became interested in politics during the election.",
+   "exampleVi": "Nhiều người trẻ bắt đầu quan tâm đến chính trị trong kỳ bầu cử."
+  },
+  {
+   "word": "entry",
+   "topic": "General",
+   "def": "The right or permission to go into a place.",
+   "vi": "quyền vào cửa, sự cho phép vào",
+   "example": "Entry to the museum is free for children under twelve.",
+   "exampleVi": "Trẻ em dưới mười hai tuổi được vào bảo tàng miễn phí."
+  },
+  {
+   "word": "weird",
+   "topic": "General",
+   "def": "Very strange or different from what you normally expect.",
+   "vi": "kỳ lạ, kỳ quặc",
+   "example": "I heard a weird noise coming from the empty room.",
+   "exampleVi": "Tôi nghe thấy một tiếng động kỳ lạ phát ra từ căn phòng trống."
+  },
+  {
+   "word": "firm",
+   "topic": "General",
+   "def": "Fairly hard and keeping its shape when pressed.",
+   "vi": "chắc, cứng",
+   "example": "Choose tomatoes that feel firm when you gently squeeze them.",
+   "exampleVi": "Hãy chọn những quả cà chua còn chắc khi bóp nhẹ."
+  },
+  {
+   "word": "damage",
+   "topic": "General",
+   "def": "Harm that makes something less useful, valuable, or attractive.",
+   "vi": "thiệt hại, hư hại",
+   "example": "The storm caused serious damage to houses along the coast.",
+   "exampleVi": "Cơn bão gây thiệt hại nghiêm trọng cho nhiều ngôi nhà ven biển."
+  },
+  {
+   "word": "suppose",
+   "topic": "Communication",
+   "def": "To think something is probably true without being completely certain.",
+   "vi": "cho rằng, nghĩ rằng, đoán rằng",
+   "example": "I suppose the bus is late because of the heavy rain.",
+   "exampleVi": "Tôi đoán xe buýt đến muộn vì trời mưa to."
+  },
+  {
+   "word": "debt",
+   "topic": "Business",
+   "def": "Money that you owe to another person or organisation.",
+   "vi": "khoản nợ, nợ",
+   "example": "It took her three years to pay off her student debt.",
+   "exampleVi": "Cô ấy mất ba năm để trả hết khoản nợ vay đi học."
+  },
+  {
+   "word": "device",
+   "topic": "Technology",
+   "def": "A piece of equipment designed to perform a particular task.",
+   "vi": "thiết bị, dụng cụ",
+   "example": "This small device measures how many steps you take each day.",
+   "exampleVi": "Thiết bị nhỏ này đếm số bước chân bạn đi mỗi ngày."
+  },
+  {
+   "word": "progress",
+   "topic": "Education",
+   "def": "Improvement or movement towards a goal.",
+   "vi": "sự tiến bộ, bước tiến",
+   "example": "She has made great progress in English since joining the class.",
+   "exampleVi": "Cô ấy đã tiến bộ rất nhiều về tiếng Anh kể từ khi tham gia lớp học."
+  },
+  {
+   "word": "signal",
+   "topic": "Communication",
+   "def": "A sound, movement, or light that gives information or tells someone to act.",
+   "vi": "tín hiệu, hiệu lệnh",
+   "example": "The coach blew a whistle as a signal to start running.",
+   "exampleVi": "Huấn luyện viên thổi còi làm hiệu cho mọi người bắt đầu chạy."
+  },
+  {
+   "word": "prove",
+   "topic": "General",
+   "def": "To show that something is true by providing facts or evidence.",
+   "vi": "chứng minh, chứng tỏ",
+   "example": "The security cameras helped prove that he was innocent.",
+   "exampleVi": "Hình ảnh từ camera an ninh đã giúp chứng minh anh ấy vô tội."
+  },
+  {
+   "word": "heaven",
+   "topic": "Culture",
+   "def": "A place where good people are believed to go after death in some religions.",
+   "vi": "thiên đường, thiên đàng",
+   "example": "She believes that she will see her grandparents again in heaven.",
+   "exampleVi": "Cô ấy tin rằng mình sẽ gặp lại ông bà trên thiên đàng."
+  },
+  {
+   "word": "server",
+   "topic": "Technology",
+   "def": "A computer that provides information or services to other computers over a network.",
+   "vi": "máy chủ",
+   "example": "The company keeps all customer records on a secure server.",
+   "exampleVi": "Công ty lưu trữ toàn bộ hồ sơ khách hàng trên một máy chủ được bảo mật."
+  },
+  {
+   "word": "effective",
+   "topic": "General",
+   "def": "Producing the result that you want or expect.",
+   "vi": "hiệu quả, có tác dụng",
+   "example": "Regular practice is an effective way to improve your pronunciation.",
+   "exampleVi": "Luyện tập thường xuyên là một cách hiệu quả để cải thiện phát âm."
+  },
+  {
+   "word": "edge",
+   "topic": "General",
+   "def": "The outer limit of an object, area, or surface.",
+   "vi": "mép, rìa, cạnh",
+   "example": "She moved the glass away from the edge of the table.",
+   "exampleVi": "Cô ấy dịch chiếc cốc ra xa mép bàn."
+  },
+  {
+   "word": "obviously",
+   "topic": "General",
+   "def": "In a way that is easy to see or understand.",
+   "vi": "rõ ràng, hiển nhiên",
+   "example": "He was obviously tired because he could barely keep his eyes open.",
+   "exampleVi": "Rõ ràng anh ấy rất mệt vì gần như không mở nổi mắt."
+  },
+  {
+   "word": "blog",
+   "topic": "Communication",
+   "def": "A website where someone regularly shares personal experiences, opinions, or information.",
+   "vi": "blog, trang nhật ký trực tuyến",
+   "example": "She writes a travel blog about her experiences in Southeast Asia.",
+   "exampleVi": "Cô ấy viết blog du lịch về những trải nghiệm của mình ở Đông Nam Á."
+  },
+  {
+   "word": "thus",
+   "topic": "General",
+   "def": "As a result of something that has just been mentioned.",
+   "vi": "do đó, vì vậy, nhờ đó",
+   "example": "The factory uses less water and thus reduces its operating costs.",
+   "exampleVi": "Nhà máy sử dụng ít nước hơn và nhờ đó giảm được chi phí vận hành."
+  },
+  {
+   "word": "pregnant",
+   "topic": "Health",
+   "def": "Having a baby developing inside the body.",
+   "vi": "mang thai, có thai",
+   "example": "My sister is six months pregnant and expecting a baby girl.",
+   "exampleVi": "Chị tôi đang mang thai tháng thứ sáu và sắp sinh một bé gái."
+  },
+  {
+   "word": "reality",
+   "topic": "General",
+   "def": "The way things actually are, rather than how people imagine them.",
+   "vi": "thực tế, hiện thực",
+   "example": "The reality of living abroad was different from what I had imagined.",
+   "exampleVi": "Thực tế cuộc sống ở nước ngoài khác với những gì tôi từng hình dung."
+  },
+  {
+   "word": "vision",
+   "topic": "Health",
+   "def": "The ability to see things with your eyes.",
+   "vi": "thị lực, khả năng nhìn",
+   "example": "His vision improved after he started wearing glasses.",
+   "exampleVi": "Thị lực của anh ấy được cải thiện sau khi bắt đầu đeo kính."
+  },
+  {
+   "word": "economic",
+   "topic": "Business",
+   "def": "Related to a country's production, trade, money, and jobs.",
+   "vi": "thuộc về kinh tế, về kinh tế",
+   "example": "The government hopes to encourage economic growth by supporting small businesses.",
+   "exampleVi": "Chính phủ hy vọng thúc đẩy tăng trưởng kinh tế bằng cách hỗ trợ các doanh nghiệp nhỏ."
+  },
+  {
+   "word": "concerned",
+   "topic": "Emotions",
+   "def": "Worried about someone or something.",
+   "vi": "lo lắng, lo ngại",
+   "example": "Parents are concerned about the amount of time children spend online.",
+   "exampleVi": "Các bậc phụ huynh lo ngại về lượng thời gian trẻ em dành cho việc lên mạng."
+  },
+  {
+   "word": "engineering",
+   "topic": "Technology",
+   "def": "The use of science and mathematics to design and build machines, structures, and systems.",
+   "vi": "ngành kỹ thuật, kỹ thuật",
+   "example": "He studied engineering because he wanted to design bridges.",
+   "exampleVi": "Anh ấy học ngành kỹ thuật vì muốn thiết kế cầu."
+  },
+  {
+   "word": "storage",
+   "topic": "General",
+   "def": "The act of keeping things in a place until they are needed.",
+   "vi": "việc lưu trữ, việc cất giữ, việc bảo quản",
+   "example": "Proper food storage helps keep fruit and vegetables fresh for longer.",
+   "exampleVi": "Bảo quản thực phẩm đúng cách giúp rau củ quả tươi lâu hơn."
+  },
+  {
+   "word": "civil",
+   "topic": "Society",
+   "def": "Relating to ordinary citizens and public life rather than the military or religion.",
+   "vi": "thuộc về dân sự, dân sự",
+   "example": "The airport handles both civil and military flights.",
+   "exampleVi": "Sân bay này phục vụ cả các chuyến bay dân sự lẫn quân sự."
+  },
+  {
+   "word": "electronic",
+   "topic": "Technology",
+   "def": "Using electrical circuits to process information or perform a task.",
+   "vi": "điện tử",
+   "example": "Passengers must switch off certain electronic devices during the flight.",
+   "exampleVi": "Hành khách phải tắt một số thiết bị điện tử trong chuyến bay."
+  },
+  {
+   "word": "investigation",
+   "topic": "Society",
+   "def": "A careful examination of facts to discover what happened or why.",
+   "vi": "cuộc điều tra, việc điều tra",
+   "example": "Police launched an investigation into the cause of the fire.",
+   "exampleVi": "Cảnh sát đã mở cuộc điều tra nguyên nhân vụ cháy."
+  },
+  {
+   "word": "update",
+   "topic": "Technology",
+   "def": "To change something by adding the latest information or improvements.",
+   "vi": "cập nhật",
+   "example": "You should update your phone regularly to get the latest security features.",
+   "exampleVi": "Bạn nên thường xuyên cập nhật điện thoại để có các tính năng bảo mật mới nhất."
+  },
+  {
+   "word": "ocean",
+   "topic": "Environment",
+   "def": "A very large area of salt water between continents.",
+   "vi": "đại dương",
+   "example": "Millions of tonnes of plastic enter the ocean every year.",
+   "exampleVi": "Mỗi năm, hàng triệu tấn nhựa trôi ra đại dương."
+  },
+  {
+   "word": "treat",
+   "topic": "General",
+   "def": "Something special that gives pleasure, such as a favourite food or an enjoyable outing.",
+   "vi": "món quà đặc biệt, món ngon, thú vui",
+   "example": "We took the children out for ice cream as a special treat.",
+   "exampleVi": "Chúng tôi dẫn bọn trẻ đi ăn kem để thưởng cho chúng."
+  },
+  {
+   "word": "proof",
+   "topic": "General",
+   "def": "Facts or information that show something is true.",
+   "vi": "bằng chứng, chứng cứ",
+   "example": "The bank asked for proof of my home address.",
+   "exampleVi": "Ngân hàng yêu cầu tôi cung cấp giấy tờ chứng minh địa chỉ cư trú."
+  },
+  {
+   "word": "aware",
+   "topic": "Psychology",
+   "def": "Knowing that something exists or is happening.",
+   "vi": "nhận thức được, biết rõ",
+   "example": "Drivers should be aware of the dangers of using a phone on the road.",
+   "exampleVi": "Người lái xe cần nhận thức được mối nguy hiểm khi dùng điện thoại trên đường."
+  },
+  {
+   "word": "mass",
+   "topic": "Society",
+   "def": "Involving or intended for a very large number of people or things.",
+   "vi": "hàng loạt, quy mô lớn, đại chúng",
+   "example": "Mass production has made many household products more affordable.",
+   "exampleVi": "Việc sản xuất hàng loạt đã giúp nhiều mặt hàng gia dụng có giá phải chăng hơn."
+  },
+  {
+   "word": "highly",
+   "topic": "General",
+   "def": "To a very great degree.",
+   "vi": "rất, hết sức, cực kỳ",
+   "example": "The course is highly popular among students preparing for international exams.",
+   "exampleVi": "Khóa học này rất được các học sinh đang ôn thi các kỳ thi quốc tế ưa chuộng."
+  },
+  {
+   "word": "advance",
+   "topic": "General",
+   "def": "To move forward towards someone or something.",
+   "vi": "tiến lên, tiến về phía trước",
+   "example": "The rescue team advanced slowly towards the injured climber.",
+   "exampleVi": "Đội cứu hộ từ từ tiến về phía người leo núi bị thương."
+  }
+ ]
+}

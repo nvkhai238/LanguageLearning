@@ -1,0 +1,90 @@
+{
+ "level": "B1",
+ "topic": "Travel",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What makes Yellowstone an unusual park?",
+   "options": [
+    "It is the only place on Earth with hot springs.",
+    "It surrounds a volcano that is no longer active.",
+    "It lies completely below the level of the sea.",
+    "It lies over a very old volcano that is still active."
+   ],
+   "answer": ["It lies over a very old volcano that is still active."],
+   "evidence": "It sits on top of an ancient super volcano, known as the Yellowstone Caldera.",
+   "explanation": "Công viên nằm trên một siêu núi lửa cổ đại và ngay sau đó người nói cho biết núi lửa này vẫn đang hoạt động. Yellowstone có nhiều suối nước nóng nhất thế giới chứ không phải nơi duy nhất có suối nước nóng."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why is Old Faithful the best-known geyser in the park?",
+   "options": [
+    "It was the first one that visitors found.",
+    "It erupts at fairly regular times.",
+    "It shoots water higher than the others.",
+    "It is the only one open all year."
+   ],
+   "answer": ["It erupts at fairly regular times."],
+   "evidence": "“Old Faithful” is the name of the park’s most famous geyser because it erupts about every 90 minutes.",
+   "explanation": "Old Faithful nổi tiếng vì cứ khoảng 90 phút lại phun một lần. Bài nghe không nói gì về độ cao của cột nước hay thời điểm nó được phát hiện."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does the speaker say about the park in winter?",
+   "options": [
+    "Some parts can still be visited in the cold.",
+    "The whole park closes because of the cold.",
+    "The heat below the ground keeps the air warm.",
+    "January is the most popular month for visitors."
+   ],
+   "answer": ["Some parts can still be visited in the cold."],
+   "evidence": "However, some areas of the park remain open to visitors throughout the year.",
+   "explanation": "Mùa đông ở đây rất lạnh nhưng một số khu vực vẫn mở cửa quanh năm. Từ “However” báo hiệu ý trái ngược, nên không thể hiểu là cả công viên đóng cửa."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What has happened to the land that burned in 1988?",
+   "options": [
+    "Most of it is still empty and black.",
+    "Most of it is now used for walking paths.",
+    "Most of it has become green again.",
+    "Most of it has been closed to animals."
+   ],
+   "answer": ["Most of it has become green again."],
+   "evidence": "Most of those areas are now covered with plants and young trees.",
+   "explanation": "Phần lớn các khu vực bị cháy nay đã phủ cây cối và cây non, tức là đã xanh trở lại. Điều này trái với phương án nói đất vẫn trơ trụi."
+  },
+  {
+   "type": "gap",
+   "prompt": "Yellowstone became a national park in the year ____.",
+   "options": [],
+   "answer": ["1872"],
+   "evidence": "Established in 1872, it is famous for its geothermal activity and wild animals.",
+   "explanation": "Công viên được thành lập năm 1872. Năm này được đọc thành hai cặp số: “eighteen seventy-two”."
+  },
+  {
+   "type": "gap",
+   "prompt": "About six kilometers below the park there is a lake of hot liquid ____.",
+   "options": [],
+   "answer": ["rock"],
+   "evidence": "A lake of hot liquid rock is about six kilometers under the park.",
+   "explanation": "Bên dưới công viên là một hồ đá nóng chảy. Chú ý đây là đá lỏng (rock) chứ không phải nước."
+  },
+  {
+   "type": "gap",
+   "prompt": "People can follow a ____ to get very near the top of the Lower Falls.",
+   "options": [],
+   "answer": ["path"],
+   "evidence": "Visitors can walk on a path that brings them very close to the top of the falls.",
+   "explanation": "Du khách đi bộ theo một lối mòn (path) để đến rất gần đỉnh thác."
+  },
+  {
+   "type": "gap",
+   "prompt": "In 2024, there were thought to be around ____ bison in Yellowstone.",
+   "options": [],
+   "answer": ["4,500", "4500", "four thousand five hundred"],
+   "evidence": "In 2024, park officials estimated the bison population to be about 4,500 animals.",
+   "explanation": "Ban quản lý công viên ước tính có khoảng 4.500 con bò rừng bizon vào năm 2024, là đàn bizon hoang dã lớn nhất thế giới."
+  }
+ ]
+}

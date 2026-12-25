@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "reconcile",
+   "topic": "General",
+   "def": "To make two ideas, needs or facts that seem opposed exist together without conflict.",
+   "vi": "dung hòa, điều hòa",
+   "example": "Many parents struggle to reconcile the demands of work with the needs of their children.",
+   "exampleVi": "Nhiều bậc cha mẹ chật vật dung hòa giữa đòi hỏi của công việc và nhu cầu của con cái."
+  },
+  {
+   "word": "grievance",
+   "topic": "Work",
+   "def": "A complaint or strong feeling that you have been treated unfairly.",
+   "vi": "nỗi bất bình, lời khiếu nại",
+   "example": "Workers met the manager to discuss their grievances about low pay and long hours.",
+   "exampleVi": "Công nhân đã gặp quản lý để trao đổi những bất bình về lương thấp và giờ làm kéo dài."
+  },
+  {
+   "word": "indulgence",
+   "topic": "General",
+   "def": "Something enjoyable that you allow yourself to have, although it is not necessary.",
+   "vi": "thú vui tự thưởng, sự nuông chiều bản thân",
+   "example": "An expensive coffee every Friday is her one small indulgence.",
+   "exampleVi": "Một ly cà phê đắt tiền vào mỗi thứ Sáu là thú vui tự thưởng nho nhỏ duy nhất của cô ấy."
+  },
+  {
+   "word": "agile",
+   "topic": "General",
+   "def": "Able to move quickly and easily.",
+   "vi": "nhanh nhẹn, lanh lẹ",
+   "example": "Monkeys are so agile that they can leap between trees without falling.",
+   "exampleVi": "Loài khỉ nhanh nhẹn đến mức có thể nhảy từ cây này sang cây khác mà không bị ngã."
+  },
+  {
+   "word": "kinetic",
+   "topic": "Science",
+   "def": "Relating to or produced by movement.",
+   "vi": "thuộc về chuyển động, thuộc về động năng",
+   "example": "Wind turbines convert the kinetic energy of moving air into electricity.",
+   "exampleVi": "Tua-bin gió biến động năng của không khí chuyển động thành điện năng."
+  },
+  {
+   "word": "swivel",
+   "topic": "General",
+   "def": "To turn around a fixed central point, or make something do this.",
+   "vi": "xoay, quay",
+   "example": "He swivelled his chair around to face the person sitting behind him.",
+   "exampleVi": "Anh ấy xoay ghế lại để đối diện với người ngồi phía sau."
+  },
+  {
+   "word": "tenacious",
+   "topic": "Psychology",
+   "def": "Very determined and unwilling to give up, even in difficult situations.",
+   "vi": "kiên trì, bền bỉ, ngoan cường",
+   "example": "The tenacious reporter spent three years investigating the case until she found the truth.",
+   "exampleVi": "Nữ phóng viên kiên trì ấy đã dành ba năm điều tra vụ việc cho đến khi tìm ra sự thật."
+  },
+  {
+   "word": "proportional",
+   "topic": "Science",
+   "def": "Having a size or amount that changes at the same rate as something else.",
+   "vi": "tỉ lệ thuận, tương ứng",
+   "example": "The tax is proportional to income, so people who earn more pay more.",
+   "exampleVi": "Thuế này tỉ lệ thuận với thu nhập, nên ai kiếm được nhiều hơn thì nộp nhiều hơn."
+  },
+  {
+   "word": "treacherous",
+   "topic": "Travel",
+   "def": "Very dangerous, especially when the danger is not easy to see.",
+   "vi": "hiểm trở, nguy hiểm khôn lường",
+   "example": "Overnight ice made the mountain roads treacherous, and several cars slid into ditches.",
+   "exampleVi": "Băng đóng qua đêm khiến đường núi trở nên nguy hiểm khôn lường, vài chiếc xe đã trượt xuống mương."
+  },
+  {
+   "word": "procedural",
+   "topic": "Work",
+   "def": "Relating to the official or usual way of doing something.",
+   "vi": "thuộc về thủ tục, thuộc về quy trình",
+   "example": "The trial was delayed because lawyers had made a procedural error in the paperwork.",
+   "exampleVi": "Phiên tòa bị hoãn vì các luật sư mắc lỗi thủ tục trong hồ sơ."
+  },
+  {
+   "word": "malice",
+   "topic": "Emotions",
+   "def": "The desire to harm or upset other people.",
+   "vi": "ác ý, lòng hiểm độc",
+   "example": "She told him the truth out of kindness, not out of malice.",
+   "exampleVi": "Cô ấy nói cho anh ta biết sự thật vì lòng tốt chứ không phải vì ác ý."
+  },
+  {
+   "word": "anonymity",
+   "topic": "Communication",
+   "def": "The situation in which someone's name or identity is not known.",
+   "vi": "sự ẩn danh, tình trạng giấu tên",
+   "example": "The witness agreed to speak to journalists only on condition of anonymity.",
+   "exampleVi": "Nhân chứng chỉ đồng ý nói chuyện với các nhà báo với điều kiện được giấu tên."
+  },
+  {
+   "word": "nostalgic",
+   "topic": "Emotions",
+   "def": "Feeling happy and slightly sad when you think about pleasant times in the past.",
+   "vi": "hoài niệm, luyến tiếc quá khứ",
+   "example": "Looking through old photographs always makes my grandmother nostalgic for her childhood village.",
+   "exampleVi": "Mỗi lần xem lại ảnh cũ, bà tôi lại hoài niệm về ngôi làng thời thơ ấu."
+  },
+  {
+   "word": "mercenary",
+   "topic": "History",
+   "def": "A soldier who fights for any country or group that pays them.",
+   "vi": "lính đánh thuê",
+   "example": "The king hired foreign mercenaries because his own army was too small.",
+   "exampleVi": "Nhà vua thuê lính đánh thuê nước ngoài vì quân đội của mình quá ít."
+  },
+  {
+   "word": "apostle",
+   "topic": "Society",
+   "def": "A person who strongly supports a belief or idea and tries to spread it.",
+   "vi": "người truyền bá, người tiên phong cổ xúy",
+   "example": "Gandhi is remembered around the world as an apostle of non-violent protest.",
+   "exampleVi": "Gandhi được cả thế giới nhớ đến như người truyền bá tư tưởng đấu tranh bất bạo động."
+  },
+  {
+   "word": "locomotive",
+   "topic": "Travel",
+   "def": "The railway engine that pulls a train.",
+   "vi": "đầu máy xe lửa",
+   "example": "Tourists took photos as the old steam locomotive pulled six carriages into the station.",
+   "exampleVi": "Du khách chụp ảnh khi chiếc đầu máy hơi nước cũ kéo sáu toa tàu vào ga."
+  },
+  {
+   "word": "embodiment",
+   "topic": "General",
+   "def": "A person or thing that represents an idea or quality perfectly.",
+   "vi": "hiện thân, biểu tượng sống",
+   "example": "With her calm voice and endless patience, the nurse was the embodiment of kindness.",
+   "exampleVi": "Với giọng nói điềm đạm và sự kiên nhẫn vô hạn, cô y tá là hiện thân của lòng nhân hậu."
+  },
+  {
+   "word": "sulphur",
+   "topic": "Science",
+   "def": "A yellow chemical element that smells unpleasant, like bad eggs, when it forms certain gases.",
+   "vi": "lưu huỳnh",
+   "example": "The hot springs smell of rotten eggs because the water contains sulphur.",
+   "exampleVi": "Suối nước nóng có mùi trứng thối vì trong nước có chứa lưu huỳnh."
+  },
+  {
+   "word": "cocoon",
+   "topic": "General",
+   "def": "To wrap or surround someone or something completely in order to protect them.",
+   "vi": "bao bọc, quấn kín",
+   "example": "The baby lay asleep, cocooned in soft blankets against the winter cold.",
+   "exampleVi": "Em bé nằm ngủ, được quấn kín trong những tấm chăn mềm để tránh cái lạnh mùa đông."
+  },
+  {
+   "word": "hoist",
+   "topic": "General",
+   "def": "To lift something heavy, often using ropes or a machine.",
+   "vi": "nâng lên, kéo lên, cẩu lên",
+   "example": "A crane hoisted the steel beams to the top of the unfinished tower.",
+   "exampleVi": "Cần cẩu nâng những thanh dầm thép lên đỉnh tòa tháp đang xây dở."
+  },
+  {
+   "word": "incumbent",
+   "topic": "Society",
+   "def": "The person who holds an official position at the present time.",
+   "vi": "người đương nhiệm",
+   "example": "The young candidate surprised everyone by defeating the incumbent in the election for mayor.",
+   "exampleVi": "Ứng viên trẻ khiến mọi người bất ngờ khi đánh bại người đương nhiệm trong cuộc bầu cử thị trưởng."
+  },
+  {
+   "word": "baroque",
+   "topic": "Culture",
+   "def": "Relating to the highly decorated European art, music and buildings of the 17th century.",
+   "vi": "thuộc phong cách ba-rốc",
+   "example": "The baroque church is famous for its golden ceiling and richly decorated walls.",
+   "exampleVi": "Nhà thờ phong cách ba-rốc này nổi tiếng với trần dát vàng và những bức tường trang trí cầu kỳ."
+  },
+  {
+   "word": "perch",
+   "topic": "Animals",
+   "def": "To sit on something high or narrow, as a bird sits on a branch.",
+   "vi": "đậu, ngồi vắt vẻo",
+   "example": "A small blue bird perched on the fence and began to sing.",
+   "exampleVi": "Một chú chim nhỏ màu xanh đậu trên hàng rào và bắt đầu cất tiếng hót."
+  },
+  {
+   "word": "hermit",
+   "topic": "Society",
+   "def": "A person who chooses to live alone, away from other people, often for religious reasons.",
+   "vi": "ẩn sĩ, người sống ẩn dật",
+   "example": "The old hermit lived in a cave for thirty years and rarely spoke to anyone.",
+   "exampleVi": "Vị ẩn sĩ già sống trong hang suốt ba mươi năm và hiếm khi nói chuyện với ai."
+  },
+  {
+   "word": "collide",
+   "topic": "Travel",
+   "def": "To hit something violently while moving.",
+   "vi": "va chạm, đâm vào nhau",
+   "example": "Two buses collided at the crossroads this morning, injuring at least ten passengers.",
+   "exampleVi": "Sáng nay hai chiếc xe buýt đâm vào nhau ở ngã tư khiến ít nhất mười hành khách bị thương."
+  },
+  {
+   "word": "knack",
+   "topic": "General",
+   "def": "A natural or learned skill at doing something easily and well.",
+   "vi": "tài, sự khéo léo, biệt tài",
+   "example": "Our teacher has a knack for explaining difficult ideas in simple words.",
+   "exampleVi": "Thầy giáo chúng tôi có tài giải thích những ý khó bằng lời lẽ đơn giản."
+  },
+  {
+   "word": "rhetorical",
+   "topic": "Communication",
+   "def": "Asked only to make a point or for effect, not to get an answer.",
+   "vi": "mang tính tu từ",
+   "example": "\"Do you think I was born yesterday?\" is a rhetorical question, so don't answer it.",
+   "exampleVi": "\"Anh tưởng tôi mới sinh hôm qua chắc?\" là câu hỏi tu từ, nên đừng trả lời."
+  },
+  {
+   "word": "hysteria",
+   "topic": "Psychology",
+   "def": "Extreme fear, excitement or anger that people cannot control, especially in a large group.",
+   "vi": "sự hoảng loạn, cơn cuồng loạn",
+   "example": "False news about the virus created mass hysteria, and people emptied supermarket shelves.",
+   "exampleVi": "Tin giả về vi-rút gây ra sự hoảng loạn trên diện rộng, người dân vơ vét sạch kệ hàng siêu thị."
+  },
+  {
+   "word": "impeccable",
+   "topic": "General",
+   "def": "Perfect, without any mistakes or faults.",
+   "vi": "hoàn hảo, không chê vào đâu được",
+   "example": "After five years in London, he speaks English with impeccable grammar.",
+   "exampleVi": "Sau năm năm ở Luân Đôn, anh ấy nói tiếng Anh với ngữ pháp không chê vào đâu được."
+  },
+  {
+   "word": "choreography",
+   "topic": "Culture",
+   "def": "The art of designing the steps and movements of a dance performance.",
+   "vi": "nghệ thuật biên đạo múa, phần biên đạo",
+   "example": "The music was ordinary, but the choreography made the dancers' performance unforgettable.",
+   "exampleVi": "Phần nhạc thì bình thường, nhưng phần biên đạo đã khiến màn trình diễn của các vũ công trở nên khó quên."
+  },
+  {
+   "word": "brood",
+   "topic": "Psychology",
+   "def": "To think for a long time about something that makes you sad or worried.",
+   "vi": "nghĩ ngợi ủ rũ, day dứt mãi",
+   "example": "Instead of brooding over your mistakes, learn from them and move on.",
+   "exampleVi": "Thay vì cứ day dứt mãi về những sai lầm, hãy rút kinh nghiệm và bước tiếp."
+  },
+  {
+   "word": "oblique",
+   "topic": "Communication",
+   "def": "Not expressed or done in a direct way.",
+   "vi": "gián tiếp, bóng gió",
+   "example": "He never criticised her openly but made oblique remarks about people who arrive late.",
+   "exampleVi": "Anh ta không bao giờ chê cô ấy thẳng mặt mà chỉ nói bóng gió về những người hay đi muộn."
+  },
+  {
+   "word": "diminish",
+   "topic": "General",
+   "def": "To become smaller, weaker or less important, or make something do this.",
+   "vi": "giảm bớt, suy giảm",
+   "example": "The pain will gradually diminish over the next few days as the wound heals.",
+   "exampleVi": "Cơn đau sẽ giảm dần trong vài ngày tới khi vết thương lành lại."
+  },
+  {
+   "word": "myriad",
+   "topic": "General",
+   "def": "Very large in number; too many to count.",
+   "vi": "vô số, muôn vàn",
+   "example": "The city offers myriad opportunities for young people looking for creative jobs.",
+   "exampleVi": "Thành phố mang đến vô số cơ hội cho những người trẻ muốn tìm công việc sáng tạo."
+  },
+  {
+   "word": "conjecture",
+   "topic": "Science",
+   "def": "To form an opinion about something without having enough proof.",
+   "vi": "phỏng đoán, ước đoán",
+   "example": "With so little evidence, historians can only conjecture about how the king died.",
+   "exampleVi": "Với quá ít bằng chứng, các sử gia chỉ có thể phỏng đoán về nguyên nhân cái chết của nhà vua."
+  },
+  {
+   "word": "agility",
+   "topic": "Health",
+   "def": "The ability to move your body quickly and easily.",
+   "vi": "sự nhanh nhẹn, sự linh hoạt",
+   "example": "Regular badminton practice improves your agility as well as your general fitness.",
+   "exampleVi": "Tập cầu lông đều đặn giúp bạn nhanh nhẹn hơn và cải thiện thể lực nói chung."
+  },
+  {
+   "word": "cinematography",
+   "topic": "Culture",
+   "def": "The art of using cameras, light and movement to film a movie.",
+   "vi": "nghệ thuật quay phim, kỹ thuật quay phim",
+   "example": "The film won an award for its cinematography, especially the beautiful desert scenes.",
+   "exampleVi": "Bộ phim giành giải thưởng về quay phim, đặc biệt nhờ những cảnh sa mạc tuyệt đẹp."
+  },
+  {
+   "word": "subsidy",
+   "topic": "Business",
+   "def": "Money paid by a government to reduce the cost of producing or buying something.",
+   "vi": "khoản trợ cấp, tiền trợ giá",
+   "example": "Without a government subsidy, many small farmers would not be able to survive.",
+   "exampleVi": "Nếu không có trợ cấp của chính phủ, nhiều nông dân nhỏ lẻ sẽ không trụ nổi."
+  },
+  {
+   "word": "calamity",
+   "topic": "Environment",
+   "def": "An event that causes great damage or suffering to many people.",
+   "vi": "thảm họa, tai ương",
+   "example": "The flood was a calamity that destroyed thousands of homes in a single night.",
+   "exampleVi": "Trận lụt là một thảm họa, cuốn trôi hàng nghìn ngôi nhà chỉ trong một đêm."
+  },
+  {
+   "word": "scholarly",
+   "topic": "Education",
+   "def": "Relating to serious academic study.",
+   "vi": "mang tính học thuật, uyên bác",
+   "example": "Use scholarly articles rather than blog posts as sources for your university essay.",
+   "exampleVi": "Hãy dùng các bài báo học thuật thay vì bài viết trên blog làm nguồn cho bài luận đại học của bạn."
+  },
+  {
+   "word": "hamper",
+   "topic": "General",
+   "def": "To make it difficult for someone to do something or for something to progress.",
+   "vi": "cản trở, gây trở ngại",
+   "example": "Heavy snow hampered the rescue team's efforts to reach the injured climbers.",
+   "exampleVi": "Tuyết rơi dày đã cản trở nỗ lực của đội cứu hộ trong việc tiếp cận những người leo núi bị thương."
+  },
+  {
+   "word": "hinder",
+   "topic": "General",
+   "def": "To delay progress or make it harder for something to happen.",
+   "vi": "cản trở, kìm hãm",
+   "example": "A lack of confidence can hinder students from speaking a foreign language fluently.",
+   "exampleVi": "Thiếu tự tin có thể cản trở học sinh nói trôi chảy một ngoại ngữ."
+  },
+  {
+   "word": "consignment",
+   "topic": "Business",
+   "def": "A quantity of goods that is sent or delivered to someone at one time.",
+   "vi": "lô hàng, chuyến hàng",
+   "example": "A consignment of medical supplies was sent to the hospital by air this morning.",
+   "exampleVi": "Một lô hàng vật tư y tế đã được gửi tới bệnh viện bằng đường hàng không sáng nay."
+  },
+  {
+   "word": "uncanny",
+   "topic": "General",
+   "def": "Strange and difficult to explain, sometimes in a slightly frightening way.",
+   "vi": "kỳ lạ, lạ lùng đến khó tin",
+   "example": "The boy bears an uncanny resemblance to a man in a 200-year-old painting.",
+   "exampleVi": "Cậu bé giống một cách kỳ lạ với người đàn ông trong bức tranh 200 năm tuổi."
+  },
+  {
+   "word": "verbatim",
+   "topic": "Communication",
+   "def": "Using exactly the same words that were originally spoken or written.",
+   "vi": "nguyên văn, đúng từng chữ",
+   "example": "The secretary produced a verbatim record of everything said during the meeting.",
+   "exampleVi": "Thư ký đã lập biên bản ghi nguyên văn mọi điều được nói trong cuộc họp."
+  },
+  {
+   "word": "promenade",
+   "topic": "Travel",
+   "def": "A wide path for walking, especially beside the sea.",
+   "vi": "đường dạo bộ ven biển, lối đi dạo",
+   "example": "In the evening, families stroll along the promenade and watch the sunset over the sea.",
+   "exampleVi": "Buổi tối, các gia đình thong thả đi dọc đường dạo bộ ven biển và ngắm hoàng hôn trên mặt nước."
+  },
+  {
+   "word": "exorcism",
+   "topic": "Culture",
+   "def": "A religious ceremony to force an evil spirit out of a person or place.",
+   "vi": "lễ trừ tà, nghi thức đuổi quỷ",
+   "example": "The villagers asked a priest to perform an exorcism because they believed the house was haunted.",
+   "exampleVi": "Dân làng nhờ một linh mục làm lễ trừ tà vì họ tin rằng ngôi nhà bị ma ám."
+  },
+  {
+   "word": "perverse",
+   "topic": "Psychology",
+   "def": "Deliberately behaving in a way that others find strange, unreasonable or unacceptable.",
+   "vi": "ngang ngược, trái khoáy",
+   "example": "He takes a perverse pleasure in arguing with everyone, even when he knows they are right.",
+   "exampleVi": "Anh ta có cái thú ngang ngược là cãi nhau với tất cả mọi người, kể cả khi biết họ đúng."
+  },
+  {
+   "word": "jargon",
+   "topic": "Communication",
+   "def": "Special words used by a particular group or profession that other people find hard to understand.",
+   "vi": "biệt ngữ, thuật ngữ chuyên ngành khó hiểu",
+   "example": "Good doctors avoid medical jargon when they explain an illness to patients.",
+   "exampleVi": "Bác sĩ giỏi tránh dùng thuật ngữ chuyên ngành khó hiểu khi giải thích bệnh cho bệnh nhân."
+  },
+  {
+   "word": "disperse",
+   "topic": "General",
+   "def": "To move apart and go in different directions, or make people or things do this.",
+   "vi": "giải tán, phân tán, tản ra",
+   "example": "The crowd dispersed quietly once the police announced that the match was cancelled.",
+   "exampleVi": "Đám đông lặng lẽ giải tán ngay khi cảnh sát thông báo trận đấu bị hủy."
+  },
+  {
+   "word": "redundancy",
+   "topic": "Work",
+   "def": "The situation of losing your job because your employer no longer needs you.",
+   "vi": "sự cắt giảm nhân sự, tình trạng mất việc do dôi dư",
+   "example": "The factory's closure led to the redundancy of more than 300 workers.",
+   "exampleVi": "Việc nhà máy đóng cửa khiến hơn 300 công nhân mất việc do dôi dư."
+  },
+  {
+   "word": "rapture",
+   "topic": "Emotions",
+   "def": "A feeling of extreme pleasure or happiness.",
+   "vi": "niềm vui sướng tột độ, sự ngây ngất",
+   "example": "The audience listened in rapture as the young pianist played her final piece.",
+   "exampleVi": "Khán giả lắng nghe trong ngây ngất khi nữ nghệ sĩ dương cầm trẻ chơi bản nhạc cuối cùng."
+  },
+  {
+   "word": "diffuse",
+   "topic": "General",
+   "def": "Spread over a wide area, not concentrated in one place.",
+   "vi": "phân tán, khuếch tán, tản mát",
+   "example": "Clouds turn direct sunlight into soft, diffuse light that is ideal for photography.",
+   "exampleVi": "Mây biến ánh nắng trực tiếp thành thứ ánh sáng khuếch tán dịu nhẹ, rất lý tưởng để chụp ảnh."
+  },
+  {
+   "word": "whirlwind",
+   "topic": "Environment",
+   "def": "A tall column of air that spins very fast and can cause damage.",
+   "vi": "gió lốc, cơn lốc xoáy",
+   "example": "A sudden whirlwind tore the roofs off several houses in the village.",
+   "exampleVi": "Một cơn gió lốc bất ngờ đã thổi bay mái của mấy ngôi nhà trong làng."
+  },
+  {
+   "word": "adept",
+   "topic": "Work",
+   "def": "Very good at doing something that needs skill.",
+   "vi": "thành thạo, tinh thông, giỏi",
+   "example": "She quickly became adept at dealing with difficult customers without losing her temper.",
+   "exampleVi": "Cô ấy nhanh chóng thành thạo cách xử lý những khách hàng khó tính mà không nổi nóng."
+  },
+  {
+   "word": "overlay",
+   "topic": "Technology",
+   "def": "To put one thing on top of another, especially so that it covers the surface.",
+   "vi": "phủ lên, chồng lên",
+   "example": "The app overlays street names on the live image from your phone's camera.",
+   "exampleVi": "Ứng dụng chồng tên đường lên hình ảnh trực tiếp từ camera điện thoại của bạn."
+  },
+  {
+   "word": "proliferation",
+   "topic": "Technology",
+   "def": "A fast increase in the number or amount of something.",
+   "vi": "sự gia tăng nhanh chóng, sự nở rộ",
+   "example": "The proliferation of social media platforms has changed the way people read news.",
+   "exampleVi": "Sự nở rộ của các nền tảng mạng xã hội đã thay đổi cách mọi người đọc tin tức."
+  },
+  {
+   "word": "angular",
+   "topic": "General",
+   "def": "Having sharp corners or clear, pointed shapes.",
+   "vi": "góc cạnh, có góc nhọn",
+   "example": "The building's angular design, full of sharp corners, contrasts with the round towers nearby.",
+   "exampleVi": "Thiết kế góc cạnh của tòa nhà tương phản với những ngọn tháp tròn gần đó."
+  },
+  {
+   "word": "constrained",
+   "topic": "General",
+   "def": "Limited by something, so that you cannot act or develop freely.",
+   "vi": "bị hạn chế, bị bó buộc",
+   "example": "Because of its constrained budget, the school could not buy new computers this year.",
+   "exampleVi": "Vì ngân sách bị hạn chế, năm nay nhà trường không thể mua máy tính mới."
+  },
+  {
+   "word": "treachery",
+   "topic": "Society",
+   "def": "Behaviour in which you betray someone who trusts you.",
+   "vi": "sự phản bội, sự bội tín",
+   "example": "The general was executed for his treachery after selling military secrets to the enemy.",
+   "exampleVi": "Vị tướng bị xử tử vì tội phản bội sau khi bán bí mật quân sự cho địch."
+  },
+  {
+   "word": "instantaneous",
+   "topic": "Technology",
+   "def": "Happening immediately, without any delay.",
+   "vi": "tức thời, ngay lập tức",
+   "example": "Thanks to the internet, communication between continents is now almost instantaneous.",
+   "exampleVi": "Nhờ có internet, việc liên lạc giữa các châu lục giờ đây gần như tức thời."
+  },
+  {
+   "word": "avian",
+   "topic": "Animals",
+   "def": "Relating to birds.",
+   "vi": "thuộc về chim, thuộc về gia cầm",
+   "example": "Farmers had to kill thousands of chickens to stop the spread of avian flu.",
+   "exampleVi": "Nông dân phải tiêu hủy hàng nghìn con gà để ngăn dịch cúm gia cầm lây lan."
+  }
+ ]
+}

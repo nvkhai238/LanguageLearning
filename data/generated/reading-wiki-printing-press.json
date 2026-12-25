@@ -1,0 +1,169 @@
+{
+  "level": "C2",
+  "title": "The Art of Assembly: Rethinking Gutenberg's Press",
+  "topic": "History",
+  "paragraphs": [
+    "It is tempting to picture the printing press as a thunderbolt: a machine that arrived from nowhere around 1440, in the workshop of a German goldsmith, and remade a continent. The second half of that picture is difficult to dispute. As presses multiplied, the cost of printed texts fell and their availability grew, helping more adults across Europe to read. Information travelled with a speed that contributed to both the Reformation and the Scientific Revolution; books increasingly appeared in vernacular languages rather than in Latin, and national languages were themselves standardised. It is the first half that deserves suspicion. Johannes Gutenberg's achievement rested on four technologies that already existed: the screw press, movable type, the codex and mechanised papermaking. Acknowledging this need not diminish him. It merely relocates his originality, which lay less in conjuring up components than in compelling them to work as one.",
+    "Consider how unglamorous the ancestry of these components was. The screw press, introduced by the Romans in the first century AD, had long served farmers, squeezing grapes for wine and olives for oil. Paper presses that operated in much the same way had been used across the German lands since the late fourteenth century, and Gutenberg may well have taken inspiration from them. The codex, with its left and right pages, was another Roman inheritance; more legible, more compact and cheaper than the scroll, it had won over Christian and Muslim scribes by 500 AD. As for paper, water-powered mills were at work by 1282, replacing tedious earlier processes and greatly increasing output. Papermaking centres multiplied in Italy in the late thirteenth century, making paper far cheaper than parchment, and became more common in Germany a century later. Each of these things had a history of its own long before Gutenberg drew on it.",
+    "Movable type, the component most readily associated with Gutenberg's name, has perhaps the most surprising pedigree. The principle of composing a text from individual, reusable characters was first put into practice in eleventh-century China, where the artisan Bi Sheng fashioned his from baked clay. Around 1300 Wang Zhen devised a wooden set, arranged on revolving tables, with which he printed a local gazetteer, and he described the invention in a treatise on agriculture. The oldest surviving book to incorporate metal type, the Jikji of 1377, was produced in the Korean state of Goryeo. Even so, woodblock printing remained the principal method in East Asia, and none of the alternatives came into widespread use. The obstacle was largely one of arithmetic: the script used in China comprised thousands of distinct characters, so the cost of producing a full set of type was high. The Latin alphabet demanded only a comparatively small set, an advantage that Gutenberg had done nothing to earn but from which his press plainly benefited.",
+    "Timing was equally kind to him. The economic and cultural changes of late medieval Europe had created conditions in which a press could be commercially viable. Trade and commerce were expanding, and with them an urban middle class; universities, increasingly numerous since the twelfth century, had sharpened the appetite for books. Scribes could not satisfy it. Copying by hand was slow and expensive, and by the fifteenth century the supply of manuscripts lagged far behind demand. Nor did the favours flow in only one direction. If the press needed paper, the growing use of paper depended every bit as much on the rise of movable-type printing. Yet economics did not dictate every choice: parchment was still prized as the finest of writing materials, and Gutenberg made considerable use of it for his 42-line Bible, however much cheaper the alternative may have been.",
+    "If the parts were borrowed and the moment propitious, what remained for Gutenberg to contribute? A great deal, as it turns out, because components that function separately do not necessarily cooperate. His work was under way by about 1436, when he went into partnership with a gemcutter, Andreas Dritzehn, and a paper miller, Andreas Heilmann; the first known mention of it occurs in a lawsuit against him in 1439, which describes his types, his moulds and his collection of metals. Those metals were crucial. Drawing on his knowledge as a goldsmith, he was the first to produce type from an alloy of lead, tin and antimony, which proved particularly durable, and he used a special matrix to mould new pieces rapidly and precisely from a uniform template. The water-based inks of the day were less long-lasting, so after much experimentation he settled on an oil-based one that suited metal. The screw press, too, had to be re-educated: its flat surface, the platen, now had to bear down evenly on paper with minimal smearing, while a movable undertable allowed sheets to be changed swiftly.",
+    "Whatever its borrowed origins, the basic design of the wooden handpress then stayed largely the same for more than three centuries. Its operation was a choreography of human effort. A compositor arranged metal letters into lines; the type was inked with leather pads stuffed with wool or horsehair; a dampened sheet was held between two thin frames, one of which had openings cut to match the type and so shielded the margins from ink. The bed was wound beneath the platen, and a long lever was pulled to make the impression. Only with the Industrial Revolution did this routine yield. By 1800 Lord Stanhope had built a press of iron; in 1814 The Times adopted Friedrich Koenig's machines, which harnessed steam power and rotary motion; and Richard Hoe's rotary press of 1843 raised output much further. In the twentieth century, offset, phototypesetting and digital methods largely supplanted letterpress in commercial work. These successors might appear to consign Gutenberg to the museum. Perhaps they confirm instead the pattern he exemplified, for his own workshop, too, was a place where inherited techniques were combined, adapted and improved."
+  ],
+  "questions": [
+    {
+      "type": "heading",
+      "prompt": "Paragraph B",
+      "options": [
+        "A market already hungry for books",
+        "Practical refinements rooted in a metalworker's skill",
+        "The court case that ruined a partnership",
+        "The long earlier careers of borrowed devices",
+        "A steady design finally overtaken by industry",
+        "Parchment's triumph over cheaper materials",
+        "How a writing system limited an invention"
+      ],
+      "answer": ["The long earlier careers of borrowed devices"],
+      "evidence": "Each of these things had a history of its own long before Gutenberg drew on it.",
+      "explanation": "Cả đoạn lần lượt kể gốc gác của máy ép trục vít, sách dạng codex và giấy, tức là những thứ đã được dùng từ rất lâu trước khi Gutenberg mượn lại. Câu cuối đoạn chốt đúng ý này."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph C",
+      "options": [
+        "A market already hungry for books",
+        "Practical refinements rooted in a metalworker's skill",
+        "The court case that ruined a partnership",
+        "The long earlier careers of borrowed devices",
+        "A steady design finally overtaken by industry",
+        "Parchment's triumph over cheaper materials",
+        "How a writing system limited an invention"
+      ],
+      "answer": ["How a writing system limited an invention"],
+      "evidence": "The obstacle was largely one of arithmetic: the script used in China comprised thousands of distinct characters, so the cost of producing a full set of type was high.",
+      "explanation": "Đoạn này giải thích vì sao chữ rời ra đời sớm ở Đông Á mà không phổ biến: chữ Hán có hàng nghìn ký tự nên làm trọn một bộ chữ rất tốn kém. Hệ chữ viết chính là thứ kìm hãm phát minh."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph D",
+      "options": [
+        "A market already hungry for books",
+        "Practical refinements rooted in a metalworker's skill",
+        "The court case that ruined a partnership",
+        "The long earlier careers of borrowed devices",
+        "A steady design finally overtaken by industry",
+        "Parchment's triumph over cheaper materials",
+        "How a writing system limited an invention"
+      ],
+      "answer": ["A market already hungry for books"],
+      "evidence": "Copying by hand was slow and expensive, and by the fifteenth century the supply of manuscripts lagged far behind demand.",
+      "explanation": "Đoạn nói về thời điểm thuận lợi: tầng lớp trung lưu và các trường đại học cần sách, trong khi chép tay không đáp ứng nổi. Giấy da chỉ là một chi tiết ở cuối đoạn, và bài cũng không nói nó thắng thế các vật liệu rẻ hơn."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph E",
+      "options": [
+        "A market already hungry for books",
+        "Practical refinements rooted in a metalworker's skill",
+        "The court case that ruined a partnership",
+        "The long earlier careers of borrowed devices",
+        "A steady design finally overtaken by industry",
+        "Parchment's triumph over cheaper materials",
+        "How a writing system limited an invention"
+      ],
+      "answer": ["Practical refinements rooted in a metalworker's skill"],
+      "evidence": "Drawing on his knowledge as a goldsmith, he was the first to produce type from an alloy of lead, tin and antimony",
+      "explanation": "Đoạn liệt kê những cải tiến do chính Gutenberg làm ra như hợp kim đúc chữ, khuôn, mực gốc dầu và mặt ép, dựa trên tay nghề thợ kim hoàn. Vụ kiện năm 1439 chỉ được nhắc thoáng qua, và bài không hề nói nó làm tan vỡ quan hệ hợp tác."
+    },
+    {
+      "type": "heading",
+      "prompt": "Paragraph F",
+      "options": [
+        "A market already hungry for books",
+        "Practical refinements rooted in a metalworker's skill",
+        "The court case that ruined a partnership",
+        "The long earlier careers of borrowed devices",
+        "A steady design finally overtaken by industry",
+        "Parchment's triumph over cheaper materials",
+        "How a writing system limited an invention"
+      ],
+      "answer": ["A steady design finally overtaken by industry"],
+      "evidence": "Only with the Industrial Revolution did this routine yield.",
+      "explanation": "Đoạn cuối cho biết máy in tay bằng gỗ gần như giữ nguyên thiết kế suốt hơn ba thế kỷ, rồi mới nhường chỗ cho máy bằng sắt, máy hơi nước và máy in quay của thời công nghiệp."
+    },
+    {
+      "type": "tfng",
+      "prompt": "Before Gutenberg began his work, equipment resembling the screw press was already in use in the German paper trade.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["TRUE"],
+      "evidence": "Paper presses that operated in much the same way had been used across the German lands since the late fourteenth century",
+      "explanation": "Máy ép giấy hoạt động gần giống máy ép trục vít đã có mặt ở các vùng đất Đức từ cuối thế kỷ 14, trong khi Gutenberg bắt tay vào việc khoảng năm 1436. Vì vậy nhận định này đúng."
+    },
+    {
+      "type": "tfng",
+      "prompt": "Once movable type had been invented, it replaced woodblocks as the dominant means of printing in East Asia.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["FALSE"],
+      "evidence": "Even so, woodblock printing remained the principal method in East Asia, and none of the alternatives came into widespread use.",
+      "explanation": "Bài nói ngược lại: in mộc bản vẫn là phương pháp chính ở Đông Á, còn các kiểu chữ rời không được dùng rộng rãi."
+    },
+    {
+      "type": "tfng",
+      "prompt": "The spread of printing was as important to the wider use of paper as paper was to printing.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["TRUE"],
+      "evidence": "If the press needed paper, the growing use of paper depended every bit as much on the rise of movable-type printing.",
+      "explanation": "Cụm “every bit as much” cho thấy quan hệ hai chiều ngang nhau: máy in cần giấy, và việc dùng giấy tăng lên cũng nhờ nghề in phát triển."
+    },
+    {
+      "type": "tfng",
+      "prompt": "The lawsuit of 1439 was started by one of Gutenberg's business partners.",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "answer": ["NOT GIVEN"],
+      "evidence": "",
+      "explanation": "Bài có nhắc hai người hợp tác và một vụ kiện chống lại Gutenberg năm 1439, nhưng không cho biết ai là người đứng ra kiện. Hai chi tiết nằm cạnh nhau rất dễ khiến ta tự suy diễn."
+    },
+    {
+      "type": "gap",
+      "prompt": "The chief merit of the metal mixture Gutenberg chose was that the type made from it was unusually ____.",
+      "options": [],
+      "answer": ["durable"],
+      "evidence": "he was the first to produce type from an alloy of lead, tin and antimony, which proved particularly durable",
+      "explanation": "“Metal mixture” ứng với “alloy”, còn “unusually” ứng với “particularly”. Từ cần điền là “durable”, nghĩa là bền."
+    },
+    {
+      "type": "gap",
+      "prompt": "Thanks to the holes cut in one of the frames, the ____ of the sheet stayed free of ink.",
+      "options": [],
+      "answer": ["margins"],
+      "evidence": "one of which had openings cut to match the type and so shielded the margins from ink",
+      "explanation": "Một trong hai khung có những ô khoét khớp với phần chữ, nhờ vậy che được phần lề giấy khỏi dính mực. “Stayed free of ink” diễn đạt lại “shielded ... from ink”."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why, according to the writer, did movable type make little headway in East Asia?",
+      "options": [
+        "Knowledge of the technique was never set down in writing.",
+        "Printers there did not progress from clay to metal type.",
+        "Making a complete set of characters was a costly business.",
+        "The individual characters could not be used a second time."
+      ],
+      "answer": ["Making a complete set of characters was a costly business."],
+      "evidence": "the script used in China comprised thousands of distinct characters, so the cost of producing a full set of type was high",
+      "explanation": "Chữ Hán có hàng nghìn ký tự nên làm đủ một bộ chữ rất tốn tiền. Phương án nói kỹ thuật không được ghi chép lại dễ gây nhầm, nhưng bài cho biết Vương Trinh (Wang Zhen) đã mô tả phát minh của mình trong một cuốn sách về nông nghiệp."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which statement best sums up the writer's view of Gutenberg?",
+      "options": [
+        "His talent lay in uniting and improving what others had left him.",
+        "His reputation is undeserved, since movable type was not his idea.",
+        "His press succeeded although the economic climate was against it.",
+        "His training in another craft proved of little use to him in printing."
+      ],
+      "answer": ["His talent lay in uniting and improving what others had left him."],
+      "evidence": "his own workshop, too, was a place where inherited techniques were combined, adapted and improved",
+      "explanation": "Xuyên suốt bài, tác giả cho rằng cái tài của Gutenberg là kết hợp và cải tiến những kỹ thuật có sẵn. Phương án nói danh tiếng của ông không xứng đáng nghe hợp lý vì chữ rời có từ trước, nhưng đoạn đầu khẳng định thừa nhận điều đó không làm giảm tầm vóc của ông."
+    }
+  ]
+}

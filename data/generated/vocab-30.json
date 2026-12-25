@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "smug",
+   "topic": "Emotions",
+   "def": "Too pleased with yourself or your success, in a way that annoys others.",
+   "vi": "tự mãn, đắc ý",
+   "example": "He gave a smug smile after proving that everyone else had been wrong.",
+   "exampleVi": "Anh ta nở nụ cười đắc ý sau khi chứng minh được rằng mọi người khác đều sai."
+  },
+  {
+   "word": "gruesome",
+   "topic": "Emotions",
+   "def": "Very unpleasant and shocking, usually because it involves death or injury.",
+   "vi": "rùng rợn, ghê rợn, khủng khiếp",
+   "example": "The film was too gruesome for me, with blood in almost every scene.",
+   "exampleVi": "Bộ phim quá rùng rợn đối với tôi, gần như cảnh nào cũng có máu."
+  },
+  {
+   "word": "harass",
+   "topic": "Society",
+   "def": "To annoy or threaten someone repeatedly over a period of time.",
+   "vi": "quấy rối, quấy nhiễu",
+   "example": "Photographers continued to harass the actress outside her home every day.",
+   "exampleVi": "Ngày nào các tay săn ảnh cũng tiếp tục quấy rối nữ diễn viên bên ngoài nhà cô."
+  },
+  {
+   "word": "temperament",
+   "topic": "Psychology",
+   "def": "A person's or animal's basic nature, which affects how they behave and react.",
+   "vi": "tính khí, khí chất, tính tình",
+   "example": "With his calm temperament, he is perfectly suited to working with young children.",
+   "exampleVi": "Với tính khí điềm đạm, anh ấy rất hợp làm việc với trẻ nhỏ."
+  },
+  {
+   "word": "reassure",
+   "topic": "Emotions",
+   "def": "To say or do something that makes a person feel less worried.",
+   "vi": "trấn an, làm yên lòng",
+   "example": "The doctor reassured her that the operation was simple and completely safe.",
+   "exampleVi": "Bác sĩ trấn an cô rằng ca phẫu thuật rất đơn giản và hoàn toàn an toàn."
+  },
+  {
+   "word": "mingle",
+   "topic": "Communication",
+   "def": "To move around and talk to different people at a social event.",
+   "vi": "hòa mình, giao lưu, trò chuyện với nhiều người",
+   "example": "The host encouraged guests to mingle and get to know one another before dinner.",
+   "exampleVi": "Chủ nhà khuyến khích khách giao lưu và làm quen với nhau trước bữa tối."
+  },
+  {
+   "word": "alleviate",
+   "topic": "Health",
+   "def": "To make pain or a problem less severe.",
+   "vi": "làm giảm bớt, xoa dịu",
+   "example": "The nurse gave him some medicine to alleviate the pain in his back.",
+   "exampleVi": "Y tá cho anh uống thuốc để giảm bớt cơn đau lưng."
+  },
+  {
+   "word": "consultancy",
+   "topic": "Business",
+   "def": "A company that gives expert advice on a particular subject to other businesses.",
+   "vi": "công ty tư vấn, hãng tư vấn",
+   "example": "She left the bank to set up her own management consultancy in Singapore.",
+   "exampleVi": "Cô ấy rời ngân hàng để mở công ty tư vấn quản lý riêng ở Singapore."
+  },
+  {
+   "word": "timid",
+   "topic": "Emotions",
+   "def": "Shy and nervous, without much courage or confidence.",
+   "vi": "rụt rè, nhút nhát",
+   "example": "The timid boy hid behind his mother whenever a stranger spoke to him.",
+   "exampleVi": "Cậu bé nhút nhát cứ nấp sau lưng mẹ mỗi khi có người lạ bắt chuyện."
+  },
+  {
+   "word": "eclectic",
+   "topic": "Culture",
+   "def": "Including a mixture of many different styles, ideas or types of things.",
+   "vi": "đa dạng, pha trộn nhiều phong cách",
+   "example": "Her eclectic music collection includes jazz, opera, rock and traditional folk songs.",
+   "exampleVi": "Bộ sưu tập nhạc đa dạng của cô ấy có cả jazz, opera, rock lẫn dân ca truyền thống."
+  },
+  {
+   "word": "ingenuity",
+   "topic": "Psychology",
+   "def": "The ability to invent things or solve problems in clever new ways.",
+   "vi": "óc sáng tạo, tài sáng chế, sự khéo léo",
+   "example": "With great ingenuity, the villagers built a water pump from old bicycle parts.",
+   "exampleVi": "Bằng óc sáng tạo tuyệt vời, dân làng đã chế máy bơm nước từ phụ tùng xe đạp cũ."
+  },
+  {
+   "word": "commercially",
+   "topic": "Business",
+   "def": "In a way that is connected with buying, selling and making a profit.",
+   "vi": "về mặt thương mại, trên phương diện thương mại",
+   "example": "The album was praised by critics but was not commercially successful.",
+   "exampleVi": "Album được giới phê bình khen ngợi nhưng không thành công về mặt thương mại."
+  },
+  {
+   "word": "inherently",
+   "topic": "General",
+   "def": "As a basic and permanent quality that cannot be separated from something.",
+   "vi": "vốn dĩ, về bản chất",
+   "example": "Mountain climbing is inherently dangerous, however carefully you prepare for it.",
+   "exampleVi": "Leo núi vốn dĩ đã nguy hiểm, dù bạn có chuẩn bị kỹ đến đâu."
+  },
+  {
+   "word": "revere",
+   "topic": "Culture",
+   "def": "To feel very deep respect and admiration for someone or something.",
+   "vi": "tôn kính, sùng kính",
+   "example": "Many Vietnamese people revere their ancestors and honour them on special days.",
+   "exampleVi": "Nhiều người Việt tôn kính tổ tiên và tưởng nhớ các cụ vào những ngày đặc biệt."
+  },
+  {
+   "word": "resilient",
+   "topic": "Psychology",
+   "def": "Able to recover quickly after something difficult or unpleasant.",
+   "vi": "kiên cường, có khả năng phục hồi nhanh",
+   "example": "Children are often remarkably resilient and adapt quickly after a difficult experience.",
+   "exampleVi": "Trẻ em thường kiên cường đến ngạc nhiên và thích nghi nhanh sau một trải nghiệm khó khăn."
+  },
+  {
+   "word": "apprenticeship",
+   "topic": "Work",
+   "def": "A period of learning a trade by working for a skilled person.",
+   "vi": "thời gian học việc, sự học nghề",
+   "example": "He completed a three-year apprenticeship with a local electrician before starting his own business.",
+   "exampleVi": "Anh ấy học việc ba năm với một thợ điện địa phương trước khi tự mở cơ sở kinh doanh."
+  },
+  {
+   "word": "exert",
+   "topic": "General",
+   "def": "To use power, influence or strength in order to have an effect.",
+   "vi": "gây (ảnh hưởng, sức ép), vận dụng",
+   "example": "Large companies often exert strong pressure on governments to change tax laws.",
+   "exampleVi": "Các công ty lớn thường gây sức ép mạnh lên chính phủ để thay đổi luật thuế."
+  },
+  {
+   "word": "formality",
+   "topic": "Society",
+   "def": "Something that must be done officially, although it may have little real importance.",
+   "vi": "thủ tục, hình thức",
+   "example": "The final interview was just a formality, because they had already chosen her.",
+   "exampleVi": "Buổi phỏng vấn cuối chỉ là hình thức, vì họ đã chọn cô ấy từ trước."
+  },
+  {
+   "word": "spontaneously",
+   "topic": "General",
+   "def": "Naturally and suddenly, without being planned or forced.",
+   "vi": "một cách tự phát, một cách ngẫu hứng",
+   "example": "The audience spontaneously stood up and sang along with the band.",
+   "exampleVi": "Khán giả ngẫu hứng đứng dậy và hát theo ban nhạc."
+  },
+  {
+   "word": "unconventional",
+   "topic": "Culture",
+   "def": "Different from what most people consider normal or usual.",
+   "vi": "khác thường, phá cách, độc đáo",
+   "example": "Her unconventional teaching methods include holding maths lessons in the park.",
+   "exampleVi": "Phương pháp dạy học khác thường của cô gồm cả việc dạy toán ngoài công viên."
+  },
+  {
+   "word": "assertion",
+   "topic": "Communication",
+   "def": "A statement that you strongly believe is true.",
+   "vi": "lời khẳng định, sự quả quyết",
+   "example": "He offered no evidence to support his assertion that the vaccine was harmful.",
+   "exampleVi": "Ông ta không đưa ra bằng chứng nào cho lời khẳng định rằng vắc-xin có hại."
+  },
+  {
+   "word": "nocturnal",
+   "topic": "Animals",
+   "def": "Active at night and resting during the day.",
+   "vi": "hoạt động về đêm, sống về đêm",
+   "example": "Owls are nocturnal birds that hunt small animals in the dark.",
+   "exampleVi": "Cú là loài chim hoạt động về đêm, săn những con vật nhỏ trong bóng tối."
+  },
+  {
+   "word": "tranquility",
+   "topic": "Emotions",
+   "def": "A state of peace, quiet and calm.",
+   "vi": "sự yên bình, sự thanh tĩnh",
+   "example": "We left the noisy city to enjoy the tranquility of a small mountain village.",
+   "exampleVi": "Chúng tôi rời thành phố ồn ào để tận hưởng sự yên bình của một ngôi làng nhỏ trên núi."
+  },
+  {
+   "word": "bureaucratic",
+   "topic": "Society",
+   "def": "Involving too many complicated official rules, forms and processes.",
+   "vi": "quan liêu, rườm rà thủ tục",
+   "example": "Getting a visa was a slow, bureaucratic process that required twelve different forms.",
+   "exampleVi": "Xin thị thực là một quy trình chậm chạp, quan liêu, đòi hỏi tới mười hai loại đơn khác nhau."
+  },
+  {
+   "word": "tranquil",
+   "topic": "Travel",
+   "def": "Quiet, calm and peaceful.",
+   "vi": "yên tĩnh, thanh bình",
+   "example": "The hotel stands beside a tranquil lake, far away from the traffic.",
+   "exampleVi": "Khách sạn nằm bên một hồ nước yên tĩnh, cách xa xe cộ."
+  },
+  {
+   "word": "ferocious",
+   "topic": "Animals",
+   "def": "Very violent, aggressive and frightening.",
+   "vi": "hung dữ, dữ tợn",
+   "example": "A ferocious dog guarded the gate and barked at everyone who came near.",
+   "exampleVi": "Một con chó hung dữ canh cổng và sủa tất cả những ai đến gần."
+  },
+  {
+   "word": "rarity",
+   "topic": "General",
+   "def": "Something that does not happen or is not found very often.",
+   "vi": "điều hiếm thấy, vật hiếm có",
+   "example": "Snow is a rarity in this part of the country, so children were thrilled.",
+   "exampleVi": "Tuyết là điều hiếm thấy ở vùng này nên bọn trẻ vô cùng thích thú."
+  },
+  {
+   "word": "depict",
+   "topic": "Culture",
+   "def": "To show or describe someone or something in a picture, book or film.",
+   "vi": "miêu tả, khắc họa",
+   "example": "The painting depicts a group of farmers harvesting rice at sunset.",
+   "exampleVi": "Bức tranh khắc họa một nhóm nông dân gặt lúa lúc hoàng hôn."
+  },
+  {
+   "word": "gushing",
+   "topic": "Communication",
+   "def": "Expressing so much praise or enthusiasm that it seems exaggerated or insincere.",
+   "vi": "tâng bốc, khen quá lời, vồ vập",
+   "example": "The actor received gushing reviews that called him the greatest talent of the century.",
+   "exampleVi": "Nam diễn viên nhận được những bài phê bình tâng bốc, gọi anh là tài năng lớn nhất thế kỷ."
+  },
+  {
+   "word": "misplace",
+   "topic": "General",
+   "def": "To put something somewhere and then be unable to remember where it is.",
+   "vi": "để thất lạc, để quên đâu đó",
+   "example": "I often misplace my keys, so I now keep them in a bowl by the door.",
+   "exampleVi": "Tôi hay để quên chìa khóa đâu đó, nên giờ tôi bỏ chúng vào cái bát cạnh cửa."
+  },
+  {
+   "word": "pendulum",
+   "topic": "Science",
+   "def": "A weight hanging from a fixed point that swings regularly from side to side.",
+   "vi": "con lắc, quả lắc",
+   "example": "The pendulum of the old clock swung slowly from side to side.",
+   "exampleVi": "Quả lắc của chiếc đồng hồ cổ chậm rãi đung đưa từ bên này sang bên kia."
+  },
+  {
+   "word": "daunting",
+   "topic": "Emotions",
+   "def": "Seeming so difficult that it makes you feel worried or less confident.",
+   "vi": "gây nản lòng, đáng ngại, khó nhằn",
+   "example": "Writing a whole book seemed a daunting task, so she started with one page a day.",
+   "exampleVi": "Viết cả một cuốn sách có vẻ là việc đáng ngại, nên cô bắt đầu với mỗi ngày một trang."
+  },
+  {
+   "word": "concur",
+   "topic": "Communication",
+   "def": "To have the same opinion as someone else.",
+   "vi": "đồng ý, đồng tình, nhất trí",
+   "example": "Most scientists concur that human activity is the main cause of global warming.",
+   "exampleVi": "Hầu hết các nhà khoa học đồng tình rằng hoạt động của con người là nguyên nhân chính gây ra tình trạng nóng lên toàn cầu."
+  },
+  {
+   "word": "anchored",
+   "topic": "General",
+   "def": "Held firmly in one place so that it cannot move.",
+   "vi": "được neo, được cố định chắc chắn",
+   "example": "Several fishing boats lay anchored in the bay, waiting for the storm to pass.",
+   "exampleVi": "Vài chiếc thuyền đánh cá neo trong vịnh, chờ cơn bão đi qua."
+  },
+  {
+   "word": "dispense",
+   "topic": "General",
+   "def": "To give out or provide something, especially in fixed amounts.",
+   "vi": "phân phát, cấp phát, cung cấp",
+   "example": "The machine in the lobby dispenses hot drinks and snacks around the clock.",
+   "exampleVi": "Chiếc máy ở sảnh cung cấp đồ uống nóng và đồ ăn nhẹ suốt ngày đêm."
+  },
+  {
+   "word": "ploy",
+   "topic": "Business",
+   "def": "A clever and often dishonest trick used to gain an advantage.",
+   "vi": "mánh khóe, chiêu trò, thủ đoạn",
+   "example": "The \"free gift\" was just a marketing ploy to make people buy more.",
+   "exampleVi": "\"Quà tặng miễn phí\" chỉ là chiêu trò tiếp thị để khiến người ta mua nhiều hơn."
+  },
+  {
+   "word": "circulate",
+   "topic": "Communication",
+   "def": "To pass or spread from one person or place to another.",
+   "vi": "lan truyền, lưu truyền, lưu thông",
+   "example": "Rumours about the company's closure began to circulate among the staff last week.",
+   "exampleVi": "Tin đồn công ty sắp đóng cửa bắt đầu lan truyền trong nhân viên từ tuần trước."
+  },
+  {
+   "word": "portray",
+   "topic": "Culture",
+   "def": "To show or describe someone or something in a particular way.",
+   "vi": "khắc họa, miêu tả",
+   "example": "The novel portrays the king as a lonely man who trusted nobody.",
+   "exampleVi": "Cuốn tiểu thuyết khắc họa nhà vua như một người cô độc không tin bất kỳ ai."
+  },
+  {
+   "word": "crumble",
+   "topic": "General",
+   "def": "To break or fall apart into small pieces.",
+   "vi": "vỡ vụn, đổ nát, sụp đổ dần",
+   "example": "The walls of the ancient castle are starting to crumble after centuries of rain.",
+   "exampleVi": "Tường của tòa lâu đài cổ bắt đầu đổ nát sau nhiều thế kỷ dầm mưa."
+  },
+  {
+   "word": "conformity",
+   "topic": "Society",
+   "def": "Behaviour that follows the accepted rules or the way most people behave.",
+   "vi": "sự tuân theo khuôn mẫu, sự tuân thủ",
+   "example": "The strict school demanded total conformity, from students' haircuts to their shoes.",
+   "exampleVi": "Ngôi trường nghiêm khắc đòi hỏi học sinh tuân theo khuôn mẫu tuyệt đối, từ kiểu tóc đến giày dép."
+  },
+  {
+   "word": "remedial",
+   "topic": "Education",
+   "def": "Intended to help students who have difficulty with basic skills.",
+   "vi": "phụ đạo, bổ túc kiến thức",
+   "example": "Students who failed the test must attend remedial maths classes after school.",
+   "exampleVi": "Những học sinh trượt bài kiểm tra phải học các lớp toán phụ đạo sau giờ học."
+  },
+  {
+   "word": "negligent",
+   "topic": "Work",
+   "def": "Failing to give enough care or attention to something you are responsible for.",
+   "vi": "cẩu thả, tắc trách, lơ là",
+   "example": "The court decided that the hospital had been negligent in caring for the patient.",
+   "exampleVi": "Tòa án kết luận bệnh viện đã tắc trách trong việc chăm sóc bệnh nhân."
+  },
+  {
+   "word": "trampoline",
+   "topic": "General",
+   "def": "A strong sheet attached to a frame by springs, used for jumping on.",
+   "vi": "bạt nhún, giàn nhún",
+   "example": "The kids spent the whole afternoon jumping on the trampoline in the garden.",
+   "exampleVi": "Bọn trẻ dành cả buổi chiều nhảy trên bạt nhún trong vườn."
+  },
+  {
+   "word": "formulate",
+   "topic": "Work",
+   "def": "To develop a plan or idea carefully and express it clearly.",
+   "vi": "xây dựng, hoạch định, đề ra",
+   "example": "The committee met several times to formulate a new policy on air pollution.",
+   "exampleVi": "Ủy ban đã họp nhiều lần để xây dựng chính sách mới về ô nhiễm không khí."
+  },
+  {
+   "word": "magnetism",
+   "topic": "Science",
+   "def": "The natural force that makes some metals attract or push away others.",
+   "vi": "từ tính, lực từ",
+   "example": "In physics class, we used iron and a compass to study magnetism.",
+   "exampleVi": "Trong giờ vật lý, chúng tôi dùng sắt và la bàn để tìm hiểu về từ tính."
+  },
+  {
+   "word": "darkroom",
+   "topic": "Technology",
+   "def": "A place with little or no light where photographs are developed from film.",
+   "vi": "phòng tối, buồng tối (rửa ảnh)",
+   "example": "Before digital cameras, photographers spent hours in the darkroom developing their pictures.",
+   "exampleVi": "Trước khi có máy ảnh kỹ thuật số, các nhiếp ảnh gia mất hàng giờ rửa ảnh trong phòng tối."
+  },
+  {
+   "word": "ludicrous",
+   "topic": "General",
+   "def": "So foolish or unreasonable that it deserves to be laughed at.",
+   "vi": "lố bịch, nực cười",
+   "example": "It is ludicrous to pay fifty dollars for a simple cup of coffee.",
+   "exampleVi": "Trả năm mươi đô la cho một tách cà phê bình thường thì thật nực cười."
+  },
+  {
+   "word": "loom",
+   "topic": "General",
+   "def": "To appear as a large, unclear and often frightening shape, or seem threateningly close.",
+   "vi": "lù lù hiện ra, đe dọa ập đến",
+   "example": "A huge ship suddenly loomed out of the fog, right in front of us.",
+   "exampleVi": "Một con tàu khổng lồ bất ngờ lù lù hiện ra từ màn sương, ngay trước mặt chúng tôi."
+  },
+  {
+   "word": "outset",
+   "topic": "General",
+   "def": "The very beginning of something.",
+   "vi": "lúc khởi đầu, ban đầu",
+   "example": "She made it clear from the outset that she would not work at weekends.",
+   "exampleVi": "Ngay từ đầu, cô ấy đã nói rõ rằng mình sẽ không làm việc cuối tuần."
+  },
+  {
+   "word": "conscientious",
+   "topic": "Work",
+   "def": "Careful to do your work or duty well and thoroughly.",
+   "vi": "tận tâm, chu đáo, có trách nhiệm",
+   "example": "She is a conscientious student who checks every answer before handing in her work.",
+   "exampleVi": "Em là một học sinh có trách nhiệm, luôn kiểm tra từng câu trả lời trước khi nộp bài."
+  },
+  {
+   "word": "twitch",
+   "topic": "Health",
+   "def": "To make a small, sudden movement that you cannot control.",
+   "vi": "giật giật, co giật nhẹ",
+   "example": "His left eye starts to twitch whenever he is tired or stressed.",
+   "exampleVi": "Mắt trái của anh ấy cứ giật giật mỗi khi mệt mỏi hoặc căng thẳng."
+  },
+  {
+   "word": "screenwriter",
+   "topic": "Culture",
+   "def": "A person who creates the stories and dialogue for films or television.",
+   "vi": "nhà biên kịch, biên kịch",
+   "example": "The screenwriter spent two years turning the popular novel into a film.",
+   "exampleVi": "Nhà biên kịch mất hai năm để chuyển thể cuốn tiểu thuyết ăn khách thành phim."
+  },
+  {
+   "word": "bulky",
+   "topic": "General",
+   "def": "Large and difficult to carry, move or store.",
+   "vi": "cồng kềnh, to kềnh càng",
+   "example": "The old printer was too bulky to fit on my small desk.",
+   "exampleVi": "Chiếc máy in cũ quá cồng kềnh, không đặt vừa cái bàn nhỏ của tôi."
+  },
+  {
+   "word": "stuffy",
+   "topic": "General",
+   "def": "Unpleasantly warm and lacking fresh air.",
+   "vi": "ngột ngạt, bí hơi",
+   "example": "The meeting room was so stuffy that someone had to open all the windows.",
+   "exampleVi": "Phòng họp ngột ngạt đến mức có người phải mở hết cửa sổ."
+  },
+  {
+   "word": "oblige",
+   "topic": "Society",
+   "def": "To make it necessary for someone to do something, by law or duty.",
+   "vi": "bắt buộc, buộc (ai phải làm gì)",
+   "example": "The contract obliges the tenant to repair any damage before moving out.",
+   "exampleVi": "Hợp đồng buộc người thuê phải sửa chữa mọi hư hỏng trước khi dọn đi."
+  },
+  {
+   "word": "honk",
+   "topic": "Travel",
+   "def": "To make a loud noise with a car horn.",
+   "vi": "bóp còi, bấm còi",
+   "example": "Drivers behind us started to honk as soon as the light turned green.",
+   "exampleVi": "Các tài xế phía sau bắt đầu bấm còi ngay khi đèn chuyển xanh."
+  },
+  {
+   "word": "expedite",
+   "topic": "Business",
+   "def": "To make a process or action happen more quickly.",
+   "vi": "đẩy nhanh, xúc tiến",
+   "example": "You can pay an extra fee to expedite the delivery of your passport.",
+   "exampleVi": "Bạn có thể trả thêm phí để đẩy nhanh việc giao hộ chiếu."
+  },
+  {
+   "word": "ghostly",
+   "topic": "General",
+   "def": "Pale, unclear or frightening, like the spirit of a dead person.",
+   "vi": "ma quái, như bóng ma, mờ ảo",
+   "example": "A ghostly figure in white seemed to float across the dark graveyard.",
+   "exampleVi": "Một bóng trắng ma quái dường như lướt qua nghĩa địa tối om."
+  },
+  {
+   "word": "limitless",
+   "topic": "General",
+   "def": "Having no end; as great as you can imagine.",
+   "vi": "vô hạn, vô tận, không giới hạn",
+   "example": "The internet gives students almost limitless access to information on any subject.",
+   "exampleVi": "Internet cho học sinh khả năng tiếp cận gần như vô hạn với thông tin về mọi lĩnh vực."
+  },
+  {
+   "word": "fiercely",
+   "topic": "Emotions",
+   "def": "In a very strong, intense or aggressive way.",
+   "vi": "quyết liệt, dữ dội, mãnh liệt",
+   "example": "The two supermarkets compete fiercely by cutting their prices every week.",
+   "exampleVi": "Hai siêu thị cạnh tranh quyết liệt bằng cách tuần nào cũng giảm giá."
+  },
+  {
+   "word": "respite",
+   "topic": "General",
+   "def": "A short period of rest from something difficult or unpleasant.",
+   "vi": "khoảng nghỉ ngắn, lúc tạm lắng",
+   "example": "The rain brought a brief respite from weeks of unbearable heat.",
+   "exampleVi": "Cơn mưa mang lại chút thời gian dễ thở sau nhiều tuần nóng không chịu nổi."
+  },
+  {
+   "word": "crumb",
+   "topic": "General",
+   "def": "A very small piece that has fallen off bread, cake or a biscuit.",
+   "vi": "mẩu vụn, vụn bánh",
+   "example": "He ate the whole cake and did not leave a single crumb on the plate.",
+   "exampleVi": "Anh ấy ăn hết cả cái bánh, không để lại một mẩu vụn nào trên đĩa."
+  }
+ ]
+}

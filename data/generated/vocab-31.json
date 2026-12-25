@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "antiquity",
+   "topic": "History",
+   "def": "The distant past, especially the time of the ancient Greeks and Romans.",
+   "vi": "thời cổ đại, thời xa xưa",
+   "example": "The museum displays statues and coins from Greek and Roman antiquity.",
+   "exampleVi": "Bảo tàng trưng bày các bức tượng và đồng tiền từ thời Hy Lạp và La Mã cổ đại."
+  },
+  {
+   "word": "lavatory",
+   "topic": "Travel",
+   "def": "A formal word for a toilet or a room containing one.",
+   "vi": "nhà vệ sinh, phòng vệ sinh",
+   "example": "Passengers may not use the lavatory while the plane is taking off or landing.",
+   "exampleVi": "Hành khách không được sử dụng nhà vệ sinh khi máy bay đang cất cánh hoặc hạ cánh."
+  },
+  {
+   "word": "motley",
+   "topic": "General",
+   "def": "Made up of many different types that do not seem to belong together.",
+   "vi": "hỗn tạp, ô hợp, đủ loại",
+   "example": "A motley group of students, retired teachers and musicians gathered to clean the beach.",
+   "exampleVi": "Một nhóm đủ mọi thành phần gồm sinh viên, giáo viên về hưu và nhạc công tụ tập để dọn bãi biển."
+  },
+  {
+   "word": "dismal",
+   "topic": "Emotions",
+   "def": "Sad, dark and without hope, or of very poor quality.",
+   "vi": "ảm đạm, tồi tệ, buồn thảm",
+   "example": "The team had a dismal season, losing almost every match they played.",
+   "exampleVi": "Đội bóng có một mùa giải ảm đạm, thua gần như mọi trận đã đấu."
+  },
+  {
+   "word": "sprout",
+   "topic": "Environment",
+   "def": "To begin to grow and produce new leaves or shoots.",
+   "vi": "nảy mầm, đâm chồi, mọc lên",
+   "example": "The seeds sprouted within a week because the soil was warm and wet.",
+   "exampleVi": "Hạt giống nảy mầm trong vòng một tuần vì đất ấm và ẩm."
+  },
+  {
+   "word": "reluctantly",
+   "topic": "Emotions",
+   "def": "In a way that shows you do not really want to do something.",
+   "vi": "một cách miễn cưỡng, bất đắc dĩ",
+   "example": "He reluctantly agreed to sell the house because he could no longer pay for it.",
+   "exampleVi": "Anh ấy miễn cưỡng đồng ý bán nhà vì không còn đủ khả năng chi trả."
+  },
+  {
+   "word": "prolific",
+   "topic": "Culture",
+   "def": "Producing a large amount of work, such as books, music or paintings.",
+   "vi": "sáng tác nhiều, có nhiều tác phẩm",
+   "example": "She is a prolific writer who has published more than sixty novels.",
+   "exampleVi": "Bà là một nhà văn viết rất khỏe, đã xuất bản hơn sáu mươi cuốn tiểu thuyết."
+  },
+  {
+   "word": "blister",
+   "topic": "Health",
+   "def": "A small swelling on the skin filled with liquid, caused by rubbing or burning.",
+   "vi": "vết phồng rộp, mụn nước",
+   "example": "My new shoes gave me a painful blister on the back of my heel.",
+   "exampleVi": "Đôi giày mới làm gót chân tôi bị phồng rộp rất đau."
+  },
+  {
+   "word": "fiddler",
+   "topic": "Culture",
+   "def": "A person who plays the violin, especially in folk or country music.",
+   "vi": "người chơi vĩ cầm, người kéo đàn vĩ cầm",
+   "example": "An old fiddler played cheerful folk tunes while the villagers danced.",
+   "exampleVi": "Một ông lão kéo vĩ cầm chơi những điệu dân ca vui tươi trong lúc dân làng nhảy múa."
+  },
+  {
+   "word": "detrimental",
+   "topic": "Health",
+   "def": "Harmful or likely to cause damage.",
+   "vi": "có hại, gây tổn hại",
+   "example": "Too much screen time can be detrimental to children's sleep and eyesight.",
+   "exampleVi": "Nhìn màn hình quá nhiều có thể gây hại cho giấc ngủ và thị lực của trẻ em."
+  },
+  {
+   "word": "physique",
+   "topic": "Health",
+   "def": "The shape, size and muscular development of a person's body.",
+   "vi": "vóc dáng, thể hình",
+   "example": "Years of swimming have given him a strong, athletic physique.",
+   "exampleVi": "Nhiều năm bơi lội đã cho anh ấy một vóc dáng khỏe khoắn, đậm chất thể thao."
+  },
+  {
+   "word": "scorn",
+   "topic": "Emotions",
+   "def": "A strong feeling that someone or something is stupid or worthless.",
+   "vi": "sự khinh miệt, sự khinh bỉ",
+   "example": "She looked at him with scorn when he admitted cheating in the exam.",
+   "exampleVi": "Cô nhìn anh ta đầy khinh miệt khi anh ta thừa nhận đã gian lận trong kỳ thi."
+  },
+  {
+   "word": "reminiscent",
+   "topic": "General",
+   "def": "Making you think of a similar person, thing or time in the past.",
+   "vi": "gợi nhớ, làm nhớ lại",
+   "example": "The smell of fresh bread was reminiscent of mornings in my grandmother's kitchen.",
+   "exampleVi": "Mùi bánh mì mới ra lò gợi nhớ những buổi sáng trong căn bếp của bà tôi."
+  },
+  {
+   "word": "panoramic",
+   "topic": "Travel",
+   "def": "Showing a wide view of a large area.",
+   "vi": "toàn cảnh, bao quát",
+   "example": "The rooftop restaurant offers panoramic views of the river and the old town.",
+   "exampleVi": "Nhà hàng trên sân thượng có tầm nhìn toàn cảnh ra dòng sông và khu phố cổ."
+  },
+  {
+   "word": "comprise",
+   "topic": "General",
+   "def": "To have particular people or things as its parts or members.",
+   "vi": "gồm có, bao gồm",
+   "example": "The committee comprises five teachers, two parents and one student representative.",
+   "exampleVi": "Ủy ban gồm có năm giáo viên, hai phụ huynh và một đại diện học sinh."
+  },
+  {
+   "word": "elevate",
+   "topic": "General",
+   "def": "To raise something or someone to a higher position, level or rank.",
+   "vi": "nâng lên, nâng cao, đề bạt",
+   "example": "Winning the prize elevated the young chef to international fame.",
+   "exampleVi": "Giải thưởng đã nâng tên tuổi vị đầu bếp trẻ lên tầm quốc tế."
+  },
+  {
+   "word": "speculative",
+   "topic": "General",
+   "def": "Based on guessing rather than on facts or complete information.",
+   "vi": "mang tính suy đoán, phỏng đoán",
+   "example": "Reports about the new phone's price are purely speculative at this stage.",
+   "exampleVi": "Các thông tin về giá chiếc điện thoại mới hiện hoàn toàn mang tính suy đoán."
+  },
+  {
+   "word": "carpentry",
+   "topic": "Work",
+   "def": "The skill or job of making and repairing wooden objects and structures.",
+   "vi": "nghề mộc, việc mộc",
+   "example": "He learned carpentry from his father and now makes tables and chairs himself.",
+   "exampleVi": "Anh ấy học nghề mộc từ bố và giờ tự tay đóng bàn ghế."
+  },
+  {
+   "word": "indefinite",
+   "topic": "General",
+   "def": "Having no fixed end or limit.",
+   "vi": "vô thời hạn, không xác định",
+   "example": "The museum will be closed for an indefinite period while the roof is repaired.",
+   "exampleVi": "Bảo tàng sẽ đóng cửa vô thời hạn trong lúc sửa mái."
+  },
+  {
+   "word": "abound",
+   "topic": "General",
+   "def": "To exist in very large numbers or amounts.",
+   "vi": "có rất nhiều, đầy rẫy, nhan nhản",
+   "example": "Stories abound about strange lights seen above the lake at night.",
+   "exampleVi": "Có rất nhiều câu chuyện về những ánh sáng lạ xuất hiện trên mặt hồ ban đêm."
+  },
+  {
+   "word": "bubbly",
+   "topic": "Emotions",
+   "def": "Cheerful, friendly and full of energy.",
+   "vi": "sôi nổi, hoạt bát, vui tươi",
+   "example": "Her bubbly personality makes her popular with customers and colleagues alike.",
+   "exampleVi": "Tính cách sôi nổi khiến cô ấy được cả khách hàng lẫn đồng nghiệp yêu mến."
+  },
+  {
+   "word": "individuality",
+   "topic": "Psychology",
+   "def": "The qualities that make one person or thing different from all others.",
+   "vi": "cá tính, nét riêng, bản sắc riêng",
+   "example": "Teenagers often express their individuality through the clothes and music they choose.",
+   "exampleVi": "Thanh thiếu niên thường thể hiện cá tính qua quần áo và âm nhạc mà họ chọn."
+  },
+  {
+   "word": "chisel",
+   "topic": "Work",
+   "def": "To cut or shape wood or stone with a sharp metal tool.",
+   "vi": "đục, chạm, khắc",
+   "example": "The artist chiselled the marble for months until a human face appeared.",
+   "exampleVi": "Người nghệ sĩ đục khối cẩm thạch suốt nhiều tháng cho đến khi hiện ra một gương mặt người."
+  },
+  {
+   "word": "tact",
+   "topic": "Communication",
+   "def": "The ability to deal with sensitive situations without upsetting or offending people.",
+   "vi": "sự tế nhị, sự khéo léo trong ứng xử",
+   "example": "It takes great tact to tell a friend that her cooking is terrible.",
+   "exampleVi": "Phải thật tế nhị mới có thể nói với bạn mình rằng cô ấy nấu ăn dở tệ."
+  },
+  {
+   "word": "overalls",
+   "topic": "Work",
+   "def": "A loose piece of clothing worn over other clothes to keep them clean.",
+   "vi": "quần áo bảo hộ, quần yếm",
+   "example": "The mechanic wiped his oily hands on his blue overalls and smiled.",
+   "exampleVi": "Người thợ máy chùi đôi tay dính dầu vào bộ đồ bảo hộ màu xanh rồi mỉm cười."
+  },
+  {
+   "word": "wares",
+   "topic": "Business",
+   "def": "Things that someone is selling, especially in the street or at a market.",
+   "vi": "hàng hóa bày bán, hàng bán rong",
+   "example": "Street sellers spread their wares on blankets along the busy pavement.",
+   "exampleVi": "Những người bán hàng rong bày hàng hóa trên các tấm chăn dọc vỉa hè đông đúc."
+  },
+  {
+   "word": "dissection",
+   "topic": "Science",
+   "def": "The act of cutting up a dead body or plant in order to study it.",
+   "vi": "sự mổ xẻ, sự giải phẫu",
+   "example": "In biology class, the dissection of a frog taught us about its organs.",
+   "exampleVi": "Trong giờ sinh học, việc mổ ếch giúp chúng tôi hiểu về các cơ quan của nó."
+  },
+  {
+   "word": "flicker",
+   "topic": "General",
+   "def": "A light that shines unsteadily, or a feeling that lasts only a moment.",
+   "vi": "ánh sáng chập chờn, tia (hy vọng) thoáng qua",
+   "example": "The only light in the cabin was the flicker of a single candle.",
+   "exampleVi": "Ánh sáng duy nhất trong căn nhà gỗ là ngọn nến chập chờn."
+  },
+  {
+   "word": "hypocritical",
+   "topic": "Society",
+   "def": "Pretending to have moral standards that your own behaviour does not match.",
+   "vi": "đạo đức giả, giả nhân giả nghĩa",
+   "example": "It is hypocritical to criticize others for being late when you never arrive on time.",
+   "exampleVi": "Chê người khác đi muộn trong khi mình chẳng bao giờ đúng giờ là đạo đức giả."
+  },
+  {
+   "word": "compulsion",
+   "topic": "Psychology",
+   "def": "A very strong desire to do something that is difficult to control.",
+   "vi": "sự thôi thúc khó cưỡng",
+   "example": "He felt a constant compulsion to check his phone every few minutes.",
+   "exampleVi": "Anh ấy luôn có một sự thôi thúc khó cưỡng, cứ vài phút lại phải kiểm tra điện thoại."
+  },
+  {
+   "word": "advantageous",
+   "topic": "Business",
+   "def": "Helpful and likely to put you in a better position.",
+   "vi": "có lợi, thuận lợi",
+   "example": "Speaking a second language is highly advantageous when you apply for international jobs.",
+   "exampleVi": "Biết ngoại ngữ là điều rất có lợi khi bạn ứng tuyển vào các công việc quốc tế."
+  },
+  {
+   "word": "protagonist",
+   "topic": "Culture",
+   "def": "The main character in a story, film or play.",
+   "vi": "nhân vật chính",
+   "example": "The protagonist of the novel is a young doctor working in a remote village.",
+   "exampleVi": "Nhân vật chính của cuốn tiểu thuyết là một bác sĩ trẻ làm việc ở ngôi làng hẻo lánh."
+  },
+  {
+   "word": "sanctity",
+   "topic": "Culture",
+   "def": "The quality of being holy or so important that it must be respected.",
+   "vi": "sự thiêng liêng, tính bất khả xâm phạm",
+   "example": "Visitors are asked to dress modestly out of respect for the sanctity of the temple.",
+   "exampleVi": "Du khách được yêu cầu ăn mặc kín đáo để tôn trọng sự thiêng liêng của ngôi đền."
+  },
+  {
+   "word": "negligible",
+   "topic": "General",
+   "def": "So small or unimportant that it is not worth considering.",
+   "vi": "không đáng kể",
+   "example": "The difference in price between the two hotels is negligible, only about one dollar.",
+   "exampleVi": "Chênh lệch giá giữa hai khách sạn là không đáng kể, chỉ khoảng một đô la."
+  },
+  {
+   "word": "contested",
+   "topic": "Society",
+   "def": "Causing disagreement or competition because people do not accept the same view or claim.",
+   "vi": "gây tranh cãi, bị tranh chấp",
+   "example": "Ownership of the small island remains a hotly contested issue between the two countries.",
+   "exampleVi": "Chủ quyền đối với hòn đảo nhỏ vẫn là vấn đề tranh chấp gay gắt giữa hai nước."
+  },
+  {
+   "word": "exhilarating",
+   "topic": "Emotions",
+   "def": "Making you feel very excited, happy and full of energy.",
+   "vi": "đầy phấn khích, gây hưng phấn",
+   "example": "Riding a motorbike along the coast was an exhilarating experience for all of us.",
+   "exampleVi": "Chạy xe máy dọc bờ biển là một trải nghiệm đầy phấn khích với tất cả chúng tôi."
+  },
+  {
+   "word": "fatality",
+   "topic": "Society",
+   "def": "A death caused by an accident, violence or disease.",
+   "vi": "ca tử vong, trường hợp tử vong",
+   "example": "The new speed limit has reduced the number of road fatalities by a third.",
+   "exampleVi": "Quy định tốc độ mới đã giảm một phần ba số ca tử vong do tai nạn giao thông."
+  },
+  {
+   "word": "occupant",
+   "topic": "General",
+   "def": "A person who lives in or is using a house, room, seat or vehicle.",
+   "vi": "người đang ở, người cư ngụ, người ngồi trong xe",
+   "example": "Firefighters helped every occupant of the building get out before the roof collapsed.",
+   "exampleVi": "Lính cứu hỏa giúp tất cả những người đang ở trong tòa nhà thoát ra trước khi mái sập."
+  },
+  {
+   "word": "readable",
+   "topic": "Education",
+   "def": "Easy and enjoyable to understand when written down.",
+   "vi": "dễ đọc, đọc cuốn hút",
+   "example": "He explains difficult science in a clear and readable style that anyone can follow.",
+   "exampleVi": "Ông giải thích những vấn đề khoa học khó bằng văn phong rõ ràng, dễ đọc mà ai cũng theo được."
+  },
+  {
+   "word": "unsettling",
+   "topic": "Emotions",
+   "def": "Making you feel nervous, worried or uncomfortable.",
+   "vi": "gây bất an, làm lo lắng",
+   "example": "There was an unsettling silence in the house, as if someone were watching us.",
+   "exampleVi": "Trong nhà có một sự im lặng gây bất an, như thể có ai đang theo dõi chúng tôi."
+  },
+  {
+   "word": "abstraction",
+   "topic": "Science",
+   "def": "A general idea that is not connected with a particular real object or situation.",
+   "vi": "khái niệm trừu tượng, sự trừu tượng hóa",
+   "example": "For young children, time is an abstraction that is hard to understand without a clock.",
+   "exampleVi": "Với trẻ nhỏ, thời gian là một khái niệm trừu tượng khó hiểu nếu không có đồng hồ."
+  },
+  {
+   "word": "stately",
+   "topic": "General",
+   "def": "Impressive, grand and dignified in appearance or style.",
+   "vi": "uy nghi, bề thế, trang nghiêm",
+   "example": "Tourists admired the stately palace with its tall columns and wide marble steps.",
+   "exampleVi": "Du khách trầm trồ trước cung điện uy nghi với những hàng cột cao và bậc thềm đá cẩm thạch rộng."
+  },
+  {
+   "word": "perceptive",
+   "topic": "Psychology",
+   "def": "Quick to notice and understand things that other people may miss.",
+   "vi": "tinh ý, nhạy bén, sắc sảo",
+   "example": "A perceptive teacher will notice when a quiet student is unhappy.",
+   "exampleVi": "Một giáo viên tinh ý sẽ nhận ra khi một học sinh ít nói đang có chuyện buồn."
+  },
+  {
+   "word": "supple",
+   "topic": "Health",
+   "def": "Able to bend and move easily; soft and not stiff.",
+   "vi": "dẻo dai, mềm mại, mềm dẻo",
+   "example": "Practising yoga every day keeps her body supple, even in her seventies.",
+   "exampleVi": "Tập yoga mỗi ngày giúp cơ thể bà dẻo dai dù đã ngoài bảy mươi."
+  },
+  {
+   "word": "tangle",
+   "topic": "General",
+   "def": "To become or make something become twisted together in an untidy mass.",
+   "vi": "làm rối, rối vào nhau, vướng vào nhau",
+   "example": "If you leave the cables loose in your bag, they will tangle.",
+   "exampleVi": "Nếu bạn để dây cáp lỏng lẻo trong túi, chúng sẽ rối vào nhau."
+  },
+  {
+   "word": "pleasurable",
+   "topic": "Emotions",
+   "def": "Giving enjoyment and a feeling of happiness.",
+   "vi": "thú vị, dễ chịu, đem lại niềm vui",
+   "example": "Listening to music makes long journeys much more pleasurable.",
+   "exampleVi": "Nghe nhạc khiến những chuyến đi dài thú vị hơn nhiều."
+  },
+  {
+   "word": "ornamental",
+   "topic": "Culture",
+   "def": "Used for decoration rather than for a practical purpose.",
+   "vi": "để trang trí, dùng làm cảnh",
+   "example": "The fireplace is purely ornamental, so the room is actually heated by electricity.",
+   "exampleVi": "Lò sưởi chỉ để trang trí, còn căn phòng thực ra được sưởi bằng điện."
+  },
+  {
+   "word": "acidic",
+   "topic": "Science",
+   "def": "Having a sour taste, or having a pH lower than seven.",
+   "vi": "có tính axit, chua",
+   "example": "Lemon juice is highly acidic, so it can damage your teeth over time.",
+   "exampleVi": "Nước chanh có tính axit cao nên lâu ngày có thể làm hỏng răng."
+  },
+  {
+   "word": "cessation",
+   "topic": "General",
+   "def": "The stopping of an activity or process.",
+   "vi": "sự chấm dứt, sự ngừng lại",
+   "example": "Both sides agreed to an immediate cessation of fighting so that food could arrive.",
+   "exampleVi": "Hai bên đồng ý ngừng giao tranh ngay lập tức để lương thực có thể được đưa đến."
+  },
+  {
+   "word": "depiction",
+   "topic": "Culture",
+   "def": "The way someone or something is shown in words, pictures or film.",
+   "vi": "sự miêu tả, sự khắc họa",
+   "example": "Critics praised the film for its honest depiction of life in a poor mining town.",
+   "exampleVi": "Giới phê bình khen bộ phim vì sự khắc họa chân thực cuộc sống ở một thị trấn mỏ nghèo."
+  },
+  {
+   "word": "degrade",
+   "topic": "Environment",
+   "def": "To make the quality of something worse, especially land, water or air.",
+   "vi": "làm suy thoái, làm giảm chất lượng",
+   "example": "Heavy use of chemicals can degrade the soil until almost nothing grows there.",
+   "exampleVi": "Lạm dụng hóa chất có thể làm đất suy thoái đến mức hầu như không cây gì mọc được."
+  },
+  {
+   "word": "impoverished",
+   "topic": "Society",
+   "def": "Very poor; having little money and few resources.",
+   "vi": "nghèo khó, bần cùng",
+   "example": "The charity builds schools in impoverished villages where most families earn very little.",
+   "exampleVi": "Tổ chức từ thiện xây trường ở những ngôi làng nghèo khó, nơi hầu hết gia đình có thu nhập rất thấp."
+  },
+  {
+   "word": "dynamically",
+   "topic": "Technology",
+   "def": "In a way that keeps changing or adapting to new conditions.",
+   "vi": "một cách linh hoạt, một cách năng động",
+   "example": "Ticket prices on the website change dynamically according to demand and time of day.",
+   "exampleVi": "Giá vé trên trang web thay đổi linh hoạt theo nhu cầu và thời điểm trong ngày."
+  },
+  {
+   "word": "connoisseur",
+   "topic": "Culture",
+   "def": "A person with expert knowledge of art, food, wine or similar things.",
+   "vi": "người sành sỏi, người am hiểu",
+   "example": "As a coffee connoisseur, he can tell where the beans were grown from one sip.",
+   "exampleVi": "Là người sành cà phê, anh ấy chỉ cần nhấp một ngụm là biết hạt được trồng ở đâu."
+  },
+  {
+   "word": "placid",
+   "topic": "Emotions",
+   "def": "Calm and peaceful, and not easily excited or made angry.",
+   "vi": "điềm tĩnh, hiền hòa, êm ả",
+   "example": "He is a placid baby who hardly ever cries, even when he is hungry.",
+   "exampleVi": "Bé rất hiền, hầu như không bao giờ khóc, kể cả khi đói."
+  },
+  {
+   "word": "drawback",
+   "topic": "General",
+   "def": "A feature that makes something less good or less useful.",
+   "vi": "nhược điểm, mặt hạn chế",
+   "example": "The main drawback of living in the countryside is the lack of public transport.",
+   "exampleVi": "Nhược điểm chính của việc sống ở nông thôn là thiếu phương tiện công cộng."
+  },
+  {
+   "word": "collaborator",
+   "topic": "Work",
+   "def": "Someone who works with another person to produce something together.",
+   "vi": "cộng sự, người cộng tác",
+   "example": "The scientist thanked her collaborators in Japan for their help with the research.",
+   "exampleVi": "Nhà khoa học cảm ơn các cộng sự ở Nhật Bản đã hỗ trợ nghiên cứu."
+  },
+  {
+   "word": "snooze",
+   "topic": "Health",
+   "def": "To sleep lightly for a short time, especially during the day.",
+   "vi": "chợp mắt, ngủ một giấc ngắn",
+   "example": "Grandpa often snoozes in his armchair after lunch with the newspaper on his knees.",
+   "exampleVi": "Ông thường chợp mắt trên ghế bành sau bữa trưa, tờ báo vẫn đặt trên đùi."
+  },
+  {
+   "word": "unmanned",
+   "topic": "Technology",
+   "def": "Working or controlled without any people on board or present.",
+   "vi": "không người lái, không có người điều khiển",
+   "example": "The agency sent an unmanned spacecraft to collect rocks from the surface of Mars.",
+   "exampleVi": "Cơ quan này đã phóng một tàu vũ trụ không người lái để thu thập đá trên bề mặt sao Hỏa."
+  },
+  {
+   "word": "unplug",
+   "topic": "Technology",
+   "def": "To disconnect a piece of electrical equipment from its power supply.",
+   "vi": "rút phích cắm, rút điện",
+   "example": "Always unplug the toaster before you clean it with a damp cloth.",
+   "exampleVi": "Hãy luôn rút phích cắm máy nướng bánh mì trước khi lau bằng khăn ẩm."
+  },
+  {
+   "word": "portrayal",
+   "topic": "Culture",
+   "def": "The way a person or thing is shown in a film, book or play.",
+   "vi": "sự khắc họa, sự thể hiện (vai diễn)",
+   "example": "Her moving portrayal of a single mother won her the best actress award.",
+   "exampleVi": "Vai người mẹ đơn thân được cô thể hiện đầy xúc động đã mang về giải nữ diễn viên xuất sắc nhất."
+  },
+  {
+   "word": "instinctively",
+   "topic": "Psychology",
+   "def": "In a natural and automatic way, without thinking or being taught.",
+   "vi": "theo bản năng, theo phản xạ tự nhiên",
+   "example": "When the ball flew towards his face, he instinctively raised his hands.",
+   "exampleVi": "Khi quả bóng bay về phía mặt, anh ấy đưa tay lên theo bản năng."
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "timing",
+   "topic": "General",
+   "def": "The particular time when something happens or is planned to happen.",
+   "vi": "thời điểm",
+   "example": "The timing of the announcement surprised everyone at the meeting.",
+   "exampleVi": "Thời điểm đưa ra thông báo khiến mọi người trong cuộc họp đều bất ngờ."
+  },
+  {
+   "word": "extension",
+   "topic": "Education",
+   "def": "An extra period of time allowed for completing something.",
+   "vi": "sự gia hạn, thời gian gia hạn",
+   "example": "My professor granted me a one-week extension on my research paper.",
+   "exampleVi": "Giảng viên cho tôi thêm một tuần để hoàn thành bài nghiên cứu."
+  },
+  {
+   "word": "consent",
+   "topic": "Society",
+   "def": "Permission or agreement given freely by someone.",
+   "vi": "sự đồng ý, sự chấp thuận",
+   "example": "The school needs parental consent before taking children on the trip.",
+   "exampleVi": "Nhà trường cần có sự đồng ý của phụ huynh trước khi đưa các em đi tham quan."
+  },
+  {
+   "word": "madam",
+   "topic": "Communication",
+   "def": "A polite way of addressing a woman whose name you do not know.",
+   "vi": "thưa bà, thưa cô",
+   "example": "Excuse me, madam, would you like some help with your luggage?",
+   "exampleVi": "Thưa bà, bà có cần tôi giúp mang hành lý không ạ?"
+  },
+  {
+   "word": "output",
+   "topic": "Business",
+   "def": "The amount of goods or work produced in a particular period.",
+   "vi": "sản lượng, khối lượng công việc hoàn thành",
+   "example": "The factory doubled its annual output after installing new machines.",
+   "exampleVi": "Nhà máy đã tăng gấp đôi sản lượng hằng năm sau khi lắp đặt máy móc mới."
+  },
+  {
+   "word": "transmission",
+   "topic": "Technology",
+   "def": "The process of sending signals, information or power from one place to another.",
+   "vi": "sự truyền tải, sự truyền dẫn",
+   "example": "Heavy rain can interfere with the transmission of satellite signals.",
+   "exampleVi": "Mưa lớn có thể gây nhiễu quá trình truyền tín hiệu vệ tinh."
+  },
+  {
+   "word": "punch",
+   "topic": "General",
+   "def": "A hard hit with a closed hand.",
+   "vi": "cú đấm",
+   "example": "The boxer avoided a powerful punch by stepping to the side.",
+   "exampleVi": "Võ sĩ né được một cú đấm mạnh bằng cách bước sang một bên."
+  },
+  {
+   "word": "costume",
+   "topic": "Culture",
+   "def": "A set of clothes worn to look like a particular person or character.",
+   "vi": "trang phục hóa trang, phục trang",
+   "example": "She wore a colourful butterfly costume to the school festival.",
+   "exampleVi": "Cô bé mặc bộ đồ hóa trang thành bướm sặc sỡ đến ngày hội của trường."
+  },
+  {
+   "word": "cheat",
+   "topic": "Education",
+   "def": "To break the rules to gain an unfair advantage.",
+   "vi": "gian lận, chơi gian",
+   "example": "Two students were caught cheating during the final exam.",
+   "exampleVi": "Hai sinh viên bị bắt quả tang gian lận trong kỳ thi cuối kỳ."
+  },
+  {
+   "word": "trunk",
+   "topic": "Environment",
+   "def": "The main thick stem of a tree between its roots and branches.",
+   "vi": "thân cây",
+   "example": "The old tree had a trunk almost two metres wide.",
+   "exampleVi": "Cây cổ thụ có thân rộng gần hai mét."
+  },
+  {
+   "word": "radar",
+   "topic": "Technology",
+   "def": "A system that uses radio waves to detect objects and determine their position.",
+   "vi": "ra đa, hệ thống ra đa",
+   "example": "The ship's radar detected another vessel in the thick fog.",
+   "exampleVi": "Ra đa của tàu phát hiện một con tàu khác trong màn sương mù dày đặc."
+  },
+  {
+   "word": "trailer",
+   "topic": "Culture",
+   "def": "A short video showing scenes from a film or television programme to attract viewers.",
+   "vi": "đoạn phim giới thiệu",
+   "example": "The trailer for the new film attracted millions of views online.",
+   "exampleVi": "Đoạn phim giới thiệu bộ phim mới thu hút hàng triệu lượt xem trên mạng."
+  },
+  {
+   "word": "blast",
+   "topic": "General",
+   "def": "A sudden, powerful explosion.",
+   "vi": "vụ nổ, tiếng nổ lớn",
+   "example": "The blast shattered windows in several buildings across the street.",
+   "exampleVi": "Vụ nổ làm vỡ cửa kính của nhiều tòa nhà bên kia đường."
+  },
+  {
+   "word": "surveillance",
+   "topic": "Society",
+   "def": "The careful and continuous observation of people or places, often for security reasons.",
+   "vi": "sự giám sát, sự theo dõi",
+   "example": "Police kept the building under surveillance for several weeks.",
+   "exampleVi": "Cảnh sát đã theo dõi tòa nhà suốt vài tuần."
+  },
+  {
+   "word": "manufacturer",
+   "topic": "Business",
+   "def": "A person or company that makes goods, usually in large quantities.",
+   "vi": "nhà sản xuất, hãng sản xuất",
+   "example": "The manufacturer recalled thousands of cars because of a brake problem.",
+   "exampleVi": "Nhà sản xuất đã thu hồi hàng nghìn chiếc ô tô do lỗi phanh."
+  },
+  {
+   "word": "scheduled",
+   "topic": "General",
+   "def": "Planned to happen at a particular time or date.",
+   "vi": "đã được lên lịch, theo lịch trình",
+   "example": "The train arrived ten minutes before its scheduled departure time.",
+   "exampleVi": "Tàu đến ga sớm mười phút so với giờ khởi hành theo lịch trình."
+  },
+  {
+   "word": "interior",
+   "topic": "General",
+   "def": "The inside part of a building, vehicle or other enclosed space.",
+   "vi": "phần bên trong, nội thất",
+   "example": "Large windows make the interior of the house bright and welcoming.",
+   "exampleVi": "Những ô cửa sổ lớn khiến không gian bên trong ngôi nhà sáng sủa và ấm cúng."
+  },
+  {
+   "word": "medication",
+   "topic": "Health",
+   "def": "Medicine used to treat or control an illness or medical condition.",
+   "vi": "thuốc, thuốc điều trị",
+   "example": "My grandfather takes medication every morning to control his blood pressure.",
+   "exampleVi": "Ông tôi uống thuốc mỗi sáng để kiểm soát huyết áp."
+  },
+  {
+   "word": "messenger",
+   "topic": "Communication",
+   "def": "A person who delivers information or letters to someone else.",
+   "vi": "người đưa tin, người chuyển thư",
+   "example": "The king sent a messenger to warn the neighbouring villages.",
+   "exampleVi": "Nhà vua cử người đưa tin đến cảnh báo các làng lân cận."
+  },
+  {
+   "word": "polish",
+   "topic": "General",
+   "def": "A substance used to make a surface smooth and shiny.",
+   "vi": "chất đánh bóng, xi đánh bóng",
+   "example": "He applied some shoe polish to his old leather boots.",
+   "exampleVi": "Anh ấy thoa một ít xi lên đôi bốt da cũ."
+  },
+  {
+   "word": "residence",
+   "topic": "Society",
+   "def": "The place where someone lives, especially their permanent home.",
+   "vi": "nơi cư trú, nơi ở",
+   "example": "Please provide your full name and current place of residence.",
+   "exampleVi": "Vui lòng cung cấp họ tên đầy đủ và nơi cư trú hiện tại của bạn."
+  },
+  {
+   "word": "concrete",
+   "topic": "Communication",
+   "def": "Clear and specific enough to be understood or dealt with directly.",
+   "vi": "cụ thể, rõ ràng",
+   "example": "The teacher asked us to give concrete examples to support our arguments.",
+   "exampleVi": "Giáo viên yêu cầu chúng tôi đưa ra những ví dụ cụ thể để củng cố lập luận."
+  },
+  {
+   "word": "peak",
+   "topic": "General",
+   "def": "The highest level or value reached during a particular period.",
+   "vi": "mức cao nhất, đỉnh",
+   "example": "Electricity demand reached a peak during the hottest week of summer.",
+   "exampleVi": "Nhu cầu sử dụng điện đạt đỉnh vào tuần nóng nhất mùa hè."
+  },
+  {
+   "word": "villa",
+   "topic": "Travel",
+   "def": "A large, comfortable house, often in the countryside or near the sea.",
+   "vi": "biệt thự",
+   "example": "We rented a beautiful villa overlooking the sea for our holiday.",
+   "exampleVi": "Chúng tôi thuê một căn biệt thự tuyệt đẹp nhìn ra biển cho kỳ nghỉ."
+  },
+  {
+   "word": "institution",
+   "topic": "Society",
+   "def": "An established organization that serves a particular purpose, especially in education or public services.",
+   "vi": "tổ chức, cơ quan, cơ sở",
+   "example": "The university is one of the country's oldest educational institutions.",
+   "exampleVi": "Trường đại học này là một trong những cơ sở giáo dục lâu đời nhất cả nước."
+  },
+  {
+   "word": "assure",
+   "topic": "Communication",
+   "def": "To tell someone confidently that something is true, especially to reduce their worries.",
+   "vi": "cam đoan, trấn an",
+   "example": "The doctor assured me that the operation had gone well.",
+   "exampleVi": "Bác sĩ trấn an tôi rằng ca phẫu thuật đã diễn ra tốt đẹp."
+  },
+  {
+   "word": "engagement",
+   "topic": "Society",
+   "def": "The period between agreeing to get married and the wedding.",
+   "vi": "thời gian đính hôn",
+   "example": "They had a short engagement before getting married in June.",
+   "exampleVi": "Họ đính hôn chưa lâu thì kết hôn vào tháng Sáu."
+  },
+  {
+   "word": "hood",
+   "topic": "General",
+   "def": "A part of a coat or jacket that covers your head.",
+   "vi": "mũ trùm đầu (của áo)",
+   "example": "She pulled up the hood of her jacket when it started to rain.",
+   "exampleVi": "Cô ấy kéo mũ áo khoác trùm lên đầu khi trời bắt đầu mưa."
+  },
+  {
+   "word": "improved",
+   "topic": "General",
+   "def": "Better than before because of changes that have been made.",
+   "vi": "được cải thiện, được cải tiến",
+   "example": "The improved design makes the chair more comfortable to sit on.",
+   "exampleVi": "Thiết kế được cải tiến giúp người ngồi trên ghế cảm thấy thoải mái hơn."
+  },
+  {
+   "word": "tunnel",
+   "topic": "Travel",
+   "def": "A passage built underground, underwater or through a mountain.",
+   "vi": "đường hầm, hầm",
+   "example": "The new tunnel connects two towns on opposite sides of the mountain.",
+   "exampleVi": "Đường hầm mới nối hai thị trấn ở hai bên ngọn núi."
+  },
+  {
+   "word": "underwear",
+   "topic": "General",
+   "def": "Clothes worn directly against the skin under other clothes.",
+   "vi": "đồ lót, quần áo lót",
+   "example": "She packed enough clean underwear for the entire week.",
+   "exampleVi": "Cô ấy mang theo đủ đồ lót sạch để dùng cả tuần."
+  },
+  {
+   "word": "accommodation",
+   "topic": "Travel",
+   "def": "A place to stay or live, especially while travelling or studying.",
+   "vi": "chỗ ở, nơi lưu trú",
+   "example": "Finding affordable accommodation near the university can be difficult.",
+   "exampleVi": "Tìm được chỗ ở có giá phải chăng gần trường đại học có thể khá khó khăn."
+  },
+  {
+   "word": "blade",
+   "topic": "General",
+   "def": "The sharp, flat part of a knife or tool used for cutting.",
+   "vi": "lưỡi dao, lưỡi cắt",
+   "example": "The blade of this knife is too blunt to cut tomatoes.",
+   "exampleVi": "Lưỡi dao này quá cùn nên không cắt được cà chua."
+  },
+  {
+   "word": "zoom",
+   "topic": "Technology",
+   "def": "A camera feature that makes distant objects appear closer and larger.",
+   "vi": "chức năng phóng to, khả năng phóng đại",
+   "example": "I used the camera's zoom to photograph birds across the lake.",
+   "exampleVi": "Tôi dùng chức năng phóng to của máy ảnh để chụp những con chim bên kia hồ."
+  },
+  {
+   "word": "cabinet",
+   "topic": "General",
+   "def": "A piece of furniture with doors and shelves or drawers for storing things.",
+   "vi": "tủ, tủ đựng đồ",
+   "example": "We keep our plates and bowls in the kitchen cabinet.",
+   "exampleVi": "Chúng tôi cất đĩa và bát trong tủ bếp."
+  },
+  {
+   "word": "convinced",
+   "topic": "Psychology",
+   "def": "Completely sure that something is true or correct.",
+   "vi": "tin chắc, hoàn toàn tin tưởng",
+   "example": "After seeing the evidence, she was convinced that he was innocent.",
+   "exampleVi": "Sau khi xem các bằng chứng, cô ấy tin chắc rằng anh ta vô tội."
+  },
+  {
+   "word": "commerce",
+   "topic": "Business",
+   "def": "The activity of buying and selling goods or services, especially on a large scale.",
+   "vi": "thương mại, hoạt động buôn bán",
+   "example": "The new railway encouraged commerce between the two regions.",
+   "exampleVi": "Tuyến đường sắt mới thúc đẩy hoạt động thương mại giữa hai khu vực."
+  },
+  {
+   "word": "packed",
+   "topic": "General",
+   "def": "So full of people that there is very little space left.",
+   "vi": "đông nghẹt, chật kín",
+   "example": "The train was packed with commuters heading home after work.",
+   "exampleVi": "Chuyến tàu chật kín người về nhà sau giờ làm."
+  },
+  {
+   "word": "consistent",
+   "topic": "General",
+   "def": "Staying at a similar level of quality or performance over time.",
+   "vi": "ổn định, đều đặn, nhất quán",
+   "example": "Her consistent performance throughout the season impressed the coaches.",
+   "exampleVi": "Phong độ ổn định của cô ấy trong suốt mùa giải khiến các huấn luyện viên ấn tượng."
+  },
+  {
+   "word": "vital",
+   "topic": "General",
+   "def": "Extremely important or necessary for something to succeed or continue.",
+   "vi": "thiết yếu, vô cùng quan trọng, sống còn",
+   "example": "Access to clean water is vital for the health of every community.",
+   "exampleVi": "Việc tiếp cận nguồn nước sạch có vai trò thiết yếu đối với sức khỏe của mọi cộng đồng."
+  },
+  {
+   "word": "memorial",
+   "topic": "History",
+   "def": "A structure or object built to help people remember a person or event.",
+   "vi": "đài tưởng niệm, công trình tưởng niệm",
+   "example": "The town built a memorial to those who died in the war.",
+   "exampleVi": "Thị trấn xây một đài tưởng niệm những người đã thiệt mạng trong chiến tranh."
+  },
+  {
+   "word": "flesh",
+   "topic": "Health",
+   "def": "The soft parts of a human or animal body, especially muscle and fat.",
+   "vi": "thịt, phần thịt",
+   "example": "The sharp thorn pierced the flesh of his thumb.",
+   "exampleVi": "Chiếc gai nhọn đâm vào phần thịt ở ngón tay cái của anh ấy."
+  },
+  {
+   "word": "carbon",
+   "topic": "Science",
+   "def": "A chemical element found in all living things, diamonds and coal.",
+   "vi": "cacbon",
+   "example": "Plants absorb carbon from the atmosphere as they grow.",
+   "exampleVi": "Thực vật hấp thụ cacbon từ khí quyển trong quá trình sinh trưởng."
+  },
+  {
+   "word": "solo",
+   "topic": "General",
+   "def": "Done by one person without a companion or help from others.",
+   "vi": "một mình, đơn (không có người đi cùng)",
+   "example": "She completed her first solo flight after months of training.",
+   "exampleVi": "Cô ấy hoàn thành chuyến bay một mình đầu tiên sau nhiều tháng huấn luyện."
+  },
+  {
+   "word": "identification",
+   "topic": "Society",
+   "def": "An official document that proves who someone is.",
+   "vi": "giấy tờ tùy thân, giấy tờ chứng minh danh tính",
+   "example": "You must show some form of identification when collecting your ticket.",
+   "exampleVi": "Bạn phải xuất trình giấy tờ tùy thân khi đến nhận vé."
+  },
+  {
+   "word": "toll",
+   "topic": "Travel",
+   "def": "A fee paid to use a particular road, bridge or tunnel.",
+   "vi": "phí cầu đường, phí qua trạm",
+   "example": "Drivers have to pay a toll to cross the bridge.",
+   "exampleVi": "Các tài xế phải trả phí để đi qua cầu."
+  },
+  {
+   "word": "stroke",
+   "topic": "Health",
+   "def": "A sudden, serious illness caused when blood stops reaching part of the brain.",
+   "vi": "đột quỵ, tai biến mạch máu não",
+   "example": "After his stroke, my grandfather had to learn to walk again.",
+   "exampleVi": "Sau cơn đột quỵ, ông tôi phải tập đi lại từ đầu."
+  },
+  {
+   "word": "pitch",
+   "topic": "General",
+   "def": "An area of ground marked out for playing a sport such as football.",
+   "vi": "sân bóng, sân thi đấu",
+   "example": "The players walked onto the pitch just before the match began.",
+   "exampleVi": "Các cầu thủ bước ra sân ngay trước khi trận đấu bắt đầu."
+  },
+  {
+   "word": "investigate",
+   "topic": "Society",
+   "def": "To examine a situation carefully to discover the facts or causes.",
+   "vi": "điều tra, tìm hiểu, xem xét",
+   "example": "Police are investigating the cause of the fire at the warehouse.",
+   "exampleVi": "Cảnh sát đang điều tra nguyên nhân vụ cháy tại nhà kho."
+  },
+  {
+   "word": "publication",
+   "topic": "Communication",
+   "def": "The act of making a book, article or other written work available to the public.",
+   "vi": "việc xuất bản, việc công bố",
+   "example": "The publication of the report led to widespread public debate.",
+   "exampleVi": "Việc công bố báo cáo đã làm dấy lên cuộc tranh luận rộng rãi trong dư luận."
+  },
+  {
+   "word": "exception",
+   "topic": "General",
+   "def": "A person, thing or situation that does not follow a general rule or pattern.",
+   "vi": "ngoại lệ, trường hợp ngoại lệ",
+   "example": "Everyone in the class passed the exam, with one exception.",
+   "exampleVi": "Cả lớp đều thi đỗ, chỉ có một trường hợp ngoại lệ."
+  },
+  {
+   "word": "cooperation",
+   "topic": "Work",
+   "def": "The act of working together to achieve a shared goal.",
+   "vi": "sự hợp tác, sự phối hợp",
+   "example": "The project requires close cooperation between engineers and local authorities.",
+   "exampleVi": "Dự án đòi hỏi sự phối hợp chặt chẽ giữa các kỹ sư và chính quyền địa phương."
+  },
+  {
+   "word": "somewhat",
+   "topic": "General",
+   "def": "To a certain degree, but not very much.",
+   "vi": "hơi, có phần, phần nào",
+   "example": "The final exam was somewhat harder than I had expected.",
+   "exampleVi": "Bài thi cuối kỳ có phần khó hơn tôi dự đoán."
+  },
+  {
+   "word": "destiny",
+   "topic": "General",
+   "def": "The future that someone is believed to be certain to experience.",
+   "vi": "số phận, định mệnh",
+   "example": "She believed it was her destiny to become a writer.",
+   "exampleVi": "Cô ấy tin rằng số phận đã định sẵn cho mình trở thành nhà văn."
+  },
+  {
+   "word": "laundry",
+   "topic": "General",
+   "def": "Clothes and other items that need washing or have just been washed.",
+   "vi": "quần áo cần giặt, đồ giặt",
+   "example": "I hung the wet laundry outside to dry in the sun.",
+   "exampleVi": "Tôi đem quần áo vừa giặt ra ngoài phơi nắng."
+  },
+  {
+   "word": "mighty",
+   "topic": "General",
+   "def": "Very strong or powerful.",
+   "vi": "hùng mạnh, mạnh mẽ",
+   "example": "The mighty empire once controlled much of the continent.",
+   "exampleVi": "Đế quốc hùng mạnh ấy từng kiểm soát phần lớn lục địa."
+  },
+  {
+   "word": "biological",
+   "topic": "Science",
+   "def": "Relating to living things or the study of how they function.",
+   "vi": "thuộc về sinh học, có tính sinh học",
+   "example": "Scientists are studying the biological processes that control sleep.",
+   "exampleVi": "Các nhà khoa học đang nghiên cứu những quá trình sinh học chi phối giấc ngủ."
+  },
+  {
+   "word": "cherry",
+   "topic": "General",
+   "def": "A small, round fruit, usually red, with a single hard stone inside.",
+   "vi": "quả anh đào, quả cherry",
+   "example": "She placed a fresh cherry on top of each cupcake.",
+   "exampleVi": "Cô ấy đặt một quả anh đào tươi lên trên mỗi chiếc bánh cupcake."
+  },
+  {
+   "word": "injured",
+   "topic": "Health",
+   "def": "Physically hurt or damaged, often in an accident.",
+   "vi": "bị thương, bị chấn thương",
+   "example": "The injured cyclist was taken to hospital by ambulance.",
+   "exampleVi": "Người đi xe đạp bị thương được xe cứu thương đưa đến bệnh viện."
+  },
+  {
+   "word": "dynamic",
+   "topic": "Business",
+   "def": "Active and continuously changing or developing.",
+   "vi": "năng động, luôn thay đổi",
+   "example": "Companies must adapt quickly to survive in a dynamic market.",
+   "exampleVi": "Các công ty phải nhanh chóng thích nghi để tồn tại trong một thị trường luôn biến đổi."
+  },
+  {
+   "word": "psychology",
+   "topic": "Psychology",
+   "def": "The scientific study of how people think, feel and behave.",
+   "vi": "tâm lý học",
+   "example": "She studied psychology to understand why people respond differently to stress.",
+   "exampleVi": "Cô ấy học tâm lý học để hiểu tại sao mỗi người lại phản ứng khác nhau trước căng thẳng."
+  },
+  {
+   "word": "penalty",
+   "topic": "Society",
+   "def": "A punishment given to someone for breaking a rule or law.",
+   "vi": "hình phạt, mức phạt",
+   "example": "Drivers face a heavy penalty for parking in disabled spaces without permission.",
+   "exampleVi": "Tài xế sẽ bị phạt nặng nếu tự ý đỗ xe ở chỗ dành cho người khuyết tật."
+  }
+ ]
+}

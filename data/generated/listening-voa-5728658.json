@@ -1,0 +1,90 @@
+{
+ "level": "B1",
+ "topic": "Education",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What did the 1982 study find about the tutors?",
+   "options": [
+    "They helped others but learned little themselves.",
+    "They lost interest in the subject they taught.",
+    "They understood the subject better and liked it more.",
+    "They found the subject harder than they had before."
+   ],
+   "answer": ["They understood the subject better and liked it more."],
+   "evidence": "“Like the children they helped, the tutors gained a better understanding of and developed more positive attitudes toward the subject matter covered in the tutorial program,”",
+   "explanation": "Người dạy kèm vừa hiểu bài hơn vừa có thái độ tích cực hơn với môn học. Bài nghe nói họ cũng được lợi giống như các em học sinh, nên phương án cho rằng họ gần như không học được gì là sai."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What did the 2013 study show?",
+   "options": [
+    "Preparing a lesson is just as useful as giving it.",
+    "Giving a lesson leads to longer-lasting understanding.",
+    "Preparing without teaching brings deeper understanding.",
+    "Teaching a lesson has very little effect on learning."
+   ],
+   "answer": ["Giving a lesson leads to longer-lasting understanding."],
+   "evidence": "“Overall, these findings suggest that when students actually teach the content of a lesson, they develop a deeper and more persistent understanding of the material than from solely preparing to teach,” the researchers wrote.",
+   "explanation": "Người thực sự đứng ra dạy hiểu bài sâu hơn và nhớ lâu hơn (persistent) so với người chỉ soạn bài. Vì vậy soạn bài mà không dạy không thể có hiệu quả ngang bằng hay cao hơn."
+  },
+  {
+   "type": "mcq",
+   "prompt": "According to the 2018 study, why might teaching help people learn?",
+   "options": [
+    "They have to keep recalling what they have learned.",
+    "They have to read more books about the subject.",
+    "They become more confident when speaking in public.",
+    "They get advice from experts while they are teaching."
+   ],
+   "answer": ["They have to keep recalling what they have learned."],
+   "evidence": "A 2018 study suggests that teaching may help your learning because you have to remember the information you have learned as you continue to teach.",
+   "explanation": "Khi dạy, ta phải liên tục nhớ lại kiến thức đã học, và các chuyên gia gọi việc này là “retrieval”. Chuyên gia chỉ được nhắc đến để giải thích thuật ngữ, không phải để góp ý cho người dạy."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What may people discover when they teach and ask for feedback?",
+   "options": [
+    "Their listeners are too young to follow the lesson.",
+    "Their lessons are already simple enough for everyone.",
+    "They know the subject better than they expected.",
+    "They do not know the subject as well as they believed."
+   ],
+   "answer": ["They do not know the subject as well as they believed."],
+   "evidence": "The process of teaching and asking for feedback will help you realize that you may not understand some things as well as you thought you did.",
+   "explanation": "Dạy và hỏi ý kiến người nghe giúp ta nhận ra những chỗ mình chưa hiểu kỹ như vẫn tưởng. Phương án “hiểu rõ hơn mình nghĩ” nói ngược lại nội dung này."
+  },
+  {
+   "type": "gap",
+   "prompt": "In the 1980s, a teacher in Germany developed a method in which students ____ one another.",
+   "options": [],
+   "answer": ["teach"],
+   "evidence": "Also in the 1980s, Jean-Pol Martin, a French teacher in Germany, developed a way of teaching that asked students to teach each other.",
+   "explanation": "Phương pháp của Jean-Pol Martin yêu cầu học sinh dạy lẫn nhau. “One another” ở đây đồng nghĩa với “each other”."
+  },
+  {
+   "type": "gap",
+   "prompt": "If you want a better ____ of what you have studied, you need to practice bringing it back to mind.",
+   "options": [],
+   "answer": ["memory"],
+   "evidence": "The basic idea is that if you want to improve your memory of what you have learned, you have to practice remembering that information.",
+   "explanation": "Muốn nhớ tốt hơn những gì đã học thì phải luyện việc nhớ lại, nên danh từ cần điền là “memory”."
+  },
+  {
+   "type": "gap",
+   "prompt": "The speaker gives the example of explaining English grammar to your ____.",
+   "options": [],
+   "answer": ["parents"],
+   "evidence": "For example, you could teach your parents about English grammar or vocabulary.",
+   "explanation": "Sau khi gợi ý dạy cho người thân hoặc bạn bè, người nói lấy ví dụ cụ thể là dạy bố mẹ ngữ pháp hay từ vựng tiếng Anh."
+  },
+  {
+   "type": "gap",
+   "prompt": "David Robson's idea is to put what you have learned into a detailed ____.",
+   "options": [],
+   "answer": ["email", "e-mail"],
+   "evidence": "In the Guardian newspaper, David Robson suggests that you could write an email describing what you have learned in great detail.",
+   "explanation": "David Robson gợi ý viết một email mô tả thật chi tiết những gì mình đã học."
+  }
+ ]
+}

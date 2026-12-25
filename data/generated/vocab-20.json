@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "keen",
+   "topic": "Emotions",
+   "def": "Very interested in something or eager to do something.",
+   "vi": "háo hức, hăng hái, say mê",
+   "example": "She is keen to learn more about traditional Vietnamese cooking.",
+   "exampleVi": "Cô ấy rất háo hức muốn tìm hiểu thêm về cách nấu các món ăn truyền thống Việt Nam."
+  },
+  {
+   "word": "wage",
+   "topic": "Work",
+   "def": "Money paid to someone for work, usually based on the number of hours worked.",
+   "vi": "tiền công, tiền lương",
+   "example": "The factory pays its workers a higher hourly wage than its competitors.",
+   "exampleVi": "Nhà máy trả lương theo giờ cho công nhân cao hơn các đối thủ cạnh tranh."
+  },
+  {
+   "word": "equity",
+   "topic": "Society",
+   "def": "Fair treatment that takes account of people's different needs and circumstances.",
+   "vi": "sự công bằng",
+   "example": "Providing free textbooks to disadvantaged students helps promote equity in education.",
+   "exampleVi": "Việc cấp sách giáo khoa miễn phí cho học sinh có hoàn cảnh khó khăn góp phần thúc đẩy công bằng trong giáo dục."
+  },
+  {
+   "word": "salon",
+   "topic": "General",
+   "def": "A business where people get their hair cut or receive beauty treatments.",
+   "vi": "tiệm làm tóc, tiệm làm đẹp",
+   "example": "I booked an appointment at the salon to get my hair cut.",
+   "exampleVi": "Tôi đã đặt lịch cắt tóc ở tiệm."
+  },
+  {
+   "word": "widow",
+   "topic": "Society",
+   "def": "A woman whose husband has died and who has not married again.",
+   "vi": "góa phụ, người phụ nữ góa chồng",
+   "example": "She became a widow at thirty and raised her two children alone.",
+   "exampleVi": "Cô góa chồng năm ba mươi tuổi và một mình nuôi hai con."
+  },
+  {
+   "word": "corruption",
+   "topic": "Society",
+   "def": "Dishonest use of power or authority for personal gain.",
+   "vi": "nạn tham nhũng, hành vi tham nhũng",
+   "example": "The government introduced stricter rules to prevent corruption among public officials.",
+   "exampleVi": "Chính phủ ban hành các quy định nghiêm ngặt hơn để ngăn chặn tham nhũng trong đội ngũ công chức."
+  },
+  {
+   "word": "drain",
+   "topic": "General",
+   "def": "A pipe or opening that carries away unwanted water or other liquids.",
+   "vi": "ống thoát nước, miệng cống",
+   "example": "Fallen leaves blocked the drain, causing water to flood the street.",
+   "exampleVi": "Lá rụng làm tắc miệng cống khiến đường bị ngập nước."
+  },
+  {
+   "word": "foul",
+   "topic": "General",
+   "def": "Extremely unpleasant or disgusting, especially in taste or smell.",
+   "vi": "hôi thối, khó chịu, kinh tởm",
+   "example": "A foul smell came from the rubbish left outside the restaurant.",
+   "exampleVi": "Đống rác để bên ngoài nhà hàng bốc mùi hôi thối."
+  },
+  {
+   "word": "discharge",
+   "topic": "Health",
+   "def": "The act of officially allowing a patient to leave hospital.",
+   "vi": "sự xuất viện, việc cho xuất viện",
+   "example": "The doctor approved her discharge from hospital after two weeks of treatment.",
+   "exampleVi": "Bác sĩ đồng ý cho cô ấy xuất viện sau hai tuần điều trị."
+  },
+  {
+   "word": "caring",
+   "topic": "Psychology",
+   "def": "Kind and concerned about the needs and feelings of others.",
+   "vi": "biết quan tâm, chu đáo, ân cần",
+   "example": "A caring teacher notices when a student is struggling and offers support.",
+   "exampleVi": "Một giáo viên tận tâm sẽ nhận ra khi học sinh gặp khó khăn và chủ động giúp đỡ."
+  },
+  {
+   "word": "donation",
+   "topic": "Society",
+   "def": "Money or goods given freely to help a person or support a cause.",
+   "vi": "khoản quyên góp, đồ quyên góp",
+   "example": "The charity received a generous donation to build a new children's library.",
+   "exampleVi": "Tổ chức từ thiện nhận được một khoản quyên góp lớn để xây thư viện mới cho trẻ em."
+  },
+  {
+   "word": "outlet",
+   "topic": "Business",
+   "def": "A shop that sells goods from a particular company or manufacturer.",
+   "vi": "cửa hàng, điểm bán hàng",
+   "example": "The sportswear company plans to open three new outlets in Hanoi.",
+   "exampleVi": "Công ty đồ thể thao dự định mở thêm ba cửa hàng ở Hà Nội."
+  },
+  {
+   "word": "execute",
+   "topic": "Work",
+   "def": "To carry out a plan, order, or task.",
+   "vi": "thực hiện, thi hành",
+   "example": "The team worked together to execute the plan within a tight deadline.",
+   "exampleVi": "Cả nhóm phối hợp để thực hiện kế hoạch trong thời hạn rất gấp."
+  },
+  {
+   "word": "bizarre",
+   "topic": "General",
+   "def": "Very strange or unusual in a surprising way.",
+   "vi": "kỳ lạ, kỳ quái",
+   "example": "I had a bizarre dream about a fish driving a bus.",
+   "exampleVi": "Tôi có một giấc mơ kỳ lạ về một con cá lái xe buýt."
+  },
+  {
+   "word": "virtually",
+   "topic": "General",
+   "def": "Almost completely or very nearly.",
+   "vi": "hầu như, gần như",
+   "example": "The two phones look virtually identical despite the difference in price.",
+   "exampleVi": "Hai chiếc điện thoại trông gần như giống hệt nhau dù giá bán khác nhau."
+  },
+  {
+   "word": "enhance",
+   "topic": "General",
+   "def": "To improve the quality, value, or effectiveness of something.",
+   "vi": "nâng cao, cải thiện, tăng cường",
+   "example": "Adding fresh herbs can enhance the flavour of a simple soup.",
+   "exampleVi": "Thêm rau thơm tươi có thể làm cho một món súp đơn giản thêm đậm đà."
+  },
+  {
+   "word": "infant",
+   "topic": "Health",
+   "def": "A very young child, especially a baby under one year old.",
+   "vi": "trẻ sơ sinh, trẻ nhỏ dưới một tuổi",
+   "example": "The clinic offers regular health checks for infants during their first year.",
+   "exampleVi": "Phòng khám tổ chức khám sức khỏe định kỳ cho trẻ trong năm đầu đời."
+  },
+  {
+   "word": "radical",
+   "topic": "Society",
+   "def": "A person who wants great and rapid social or political change.",
+   "vi": "người cấp tiến, người theo tư tưởng cấp tiến",
+   "example": "Newspapers called her a radical for demanding equal pay for women.",
+   "exampleVi": "Báo chí gọi bà là người cấp tiến vì bà đòi trả lương bình đẳng cho phụ nữ."
+  },
+  {
+   "word": "anchor",
+   "topic": "Travel",
+   "def": "A heavy object lowered into water to keep a boat in one place.",
+   "vi": "mỏ neo",
+   "example": "The crew dropped the anchor to stop the boat from drifting away.",
+   "exampleVi": "Thủy thủ đoàn thả neo để thuyền không bị trôi đi."
+  },
+  {
+   "word": "gateway",
+   "topic": "Travel",
+   "def": "A place that provides a main route into another area.",
+   "vi": "cửa ngõ",
+   "example": "This coastal town serves as a gateway to several nearby islands.",
+   "exampleVi": "Thị trấn ven biển này là cửa ngõ dẫn đến một số hòn đảo gần đó."
+  },
+  {
+   "word": "rebel",
+   "topic": "Society",
+   "def": "A person who fights against a government or other established authority.",
+   "vi": "người nổi dậy, quân nổi dậy",
+   "example": "The rebels took control of several towns near the border.",
+   "exampleVi": "Quân nổi dậy đã giành quyền kiểm soát một số thị trấn gần biên giới."
+  },
+  {
+   "word": "equation",
+   "topic": "Education",
+   "def": "A mathematical statement showing that two expressions have the same value.",
+   "vi": "phương trình",
+   "example": "Our teacher showed us how to solve an equation with two unknowns.",
+   "exampleVi": "Giáo viên hướng dẫn chúng tôi cách giải một phương trình có hai ẩn số."
+  },
+  {
+   "word": "privilege",
+   "topic": "Society",
+   "def": "A special right or advantage available only to certain people.",
+   "vi": "đặc quyền, đặc lợi",
+   "example": "In the past, higher education was a privilege enjoyed mainly by wealthy families.",
+   "exampleVi": "Trước đây, được học đại học là đặc quyền chủ yếu dành cho các gia đình giàu có."
+  },
+  {
+   "word": "rider",
+   "topic": "Travel",
+   "def": "A person who travels on a horse, bicycle, or motorcycle.",
+   "vi": "người cưỡi ngựa, người đi xe đạp, người đi xe máy",
+   "example": "Motorcycle riders must wear helmets when travelling on public roads.",
+   "exampleVi": "Người đi xe máy phải đội mũ bảo hiểm khi tham gia giao thông trên đường bộ."
+  },
+  {
+   "word": "potentially",
+   "topic": "General",
+   "def": "In a way that could happen or become true in the future.",
+   "vi": "có khả năng, có thể",
+   "example": "The new recycling system could potentially reduce household waste by half.",
+   "exampleVi": "Hệ thống tái chế mới có thể giúp giảm một nửa lượng rác thải sinh hoạt."
+  },
+  {
+   "word": "interpretation",
+   "topic": "Communication",
+   "def": "A particular way of understanding or explaining the meaning of something.",
+   "vi": "cách hiểu, cách diễn giải",
+   "example": "Each student offered a different interpretation of the poem's final lines.",
+   "exampleVi": "Mỗi học sinh đưa ra một cách hiểu khác nhau về những câu thơ cuối bài."
+  },
+  {
+   "word": "holder",
+   "topic": "General",
+   "def": "A person who owns or officially possesses something.",
+   "vi": "người sở hữu, người nắm giữ",
+   "example": "Ticket holders can enter the exhibition without waiting in the main queue.",
+   "exampleVi": "Người có vé có thể vào xem triển lãm mà không cần xếp hàng ở lối vào chính."
+  },
+  {
+   "word": "hail",
+   "topic": "Travel",
+   "def": "To call or signal to someone, especially a taxi driver, to attract their attention.",
+   "vi": "gọi, vẫy gọi",
+   "example": "We stood outside the station and tried to hail a taxi.",
+   "exampleVi": "Chúng tôi đứng bên ngoài nhà ga và cố vẫy một chiếc taxi."
+  },
+  {
+   "word": "hospitality",
+   "topic": "Culture",
+   "def": "Friendly and generous treatment of guests or visitors.",
+   "vi": "lòng hiếu khách, sự tiếp đón nồng hậu",
+   "example": "We thanked our hosts for their warm hospitality during our stay.",
+   "exampleVi": "Chúng tôi cảm ơn chủ nhà vì đã tiếp đón chúng tôi nồng hậu trong suốt thời gian lưu trú."
+  },
+  {
+   "word": "wheat",
+   "topic": "General",
+   "def": "A grain commonly used to make flour for bread, cakes, and pasta.",
+   "vi": "lúa mì",
+   "example": "Farmers grow wheat in these fields to supply the local flour mill.",
+   "exampleVi": "Nông dân trồng lúa mì trên những cánh đồng này để cung cấp cho nhà máy xay bột địa phương."
+  },
+  {
+   "word": "treaty",
+   "topic": "Society",
+   "def": "A formal agreement between countries that they are legally required to follow.",
+   "vi": "hiệp ước, điều ước quốc tế",
+   "example": "The two countries signed a peace treaty after years of conflict.",
+   "exampleVi": "Hai nước đã ký hiệp ước hòa bình sau nhiều năm xung đột."
+  },
+  {
+   "word": "probe",
+   "topic": "Society",
+   "def": "A careful investigation into a problem or suspected illegal activity.",
+   "vi": "cuộc điều tra",
+   "example": "Police launched a probe into the disappearance of public funds.",
+   "exampleVi": "Cảnh sát mở cuộc điều tra về số tiền công quỹ bị thất thoát."
+  },
+  {
+   "word": "revolutionary",
+   "topic": "Technology",
+   "def": "Introducing a completely new idea or method that causes major changes.",
+   "vi": "mang tính cách mạng, đột phá",
+   "example": "The invention of the printing press had a revolutionary impact on education.",
+   "exampleVi": "Việc phát minh ra máy in đã tạo nên những thay đổi mang tính cách mạng trong giáo dục."
+  },
+  {
+   "word": "presidential",
+   "topic": "Society",
+   "def": "Relating to a president or the position of president.",
+   "vi": "thuộc về tổng thống, liên quan đến chức tổng thống",
+   "example": "Millions of citizens voted in the country's latest presidential election.",
+   "exampleVi": "Hàng triệu công dân đã bỏ phiếu trong cuộc bầu cử tổng thống gần đây nhất của nước này."
+  },
+  {
+   "word": "publicity",
+   "topic": "Communication",
+   "def": "Public attention that someone or something receives, especially through the media.",
+   "vi": "sự chú ý của công chúng, sự quan tâm của truyền thông",
+   "example": "The festival attracted considerable publicity after a famous singer joined the programme.",
+   "exampleVi": "Lễ hội thu hút sự chú ý lớn của công chúng sau khi một ca sĩ nổi tiếng tham gia chương trình."
+  },
+  {
+   "word": "barrier",
+   "topic": "Society",
+   "def": "Something that prevents people from doing something or makes it more difficult.",
+   "vi": "rào cản, trở ngại",
+   "example": "High tuition fees remain a major barrier to higher education for many students.",
+   "exampleVi": "Học phí cao vẫn là rào cản lớn khiến nhiều học sinh khó theo học đại học."
+  },
+  {
+   "word": "respected",
+   "topic": "Society",
+   "def": "Admired by others because of good qualities, achievements, or abilities.",
+   "vi": "được kính trọng, có uy tín",
+   "example": "She is a highly respected scientist known for her research on climate change.",
+   "exampleVi": "Bà là một nhà khoa học rất có uy tín, nổi tiếng với các nghiên cứu về biến đổi khí hậu."
+  },
+  {
+   "word": "therapist",
+   "topic": "Health",
+   "def": "A trained professional who helps people deal with emotional or mental difficulties.",
+   "vi": "chuyên gia trị liệu tâm lý, nhà trị liệu tâm lý",
+   "example": "Talking to a therapist helped him manage his anxiety at work.",
+   "exampleVi": "Trò chuyện với chuyên gia trị liệu tâm lý giúp anh kiểm soát sự lo âu trong công việc."
+  },
+  {
+   "word": "dock",
+   "topic": "Travel",
+   "def": "A structure beside the water where boats stop to load or unload goods or passengers.",
+   "vi": "bến tàu, cầu tàu",
+   "example": "Workers unloaded boxes of fresh fish onto the dock early this morning.",
+   "exampleVi": "Sáng sớm nay, công nhân dỡ những thùng cá tươi từ tàu xuống bến."
+  },
+  {
+   "word": "prom",
+   "topic": "Culture",
+   "def": "A formal school dance, usually held near the end of the school year.",
+   "vi": "dạ hội cuối năm học",
+   "example": "Our school held its annual prom in a hotel near the beach.",
+   "exampleVi": "Trường chúng tôi tổ chức dạ hội cuối năm thường niên tại một khách sạn gần biển."
+  },
+  {
+   "word": "coincidence",
+   "topic": "General",
+   "def": "A surprising situation in which events seem connected but happen together by chance.",
+   "vi": "sự trùng hợp, sự trùng hợp ngẫu nhiên",
+   "example": "It was a strange coincidence that we booked the same hotel in Paris.",
+   "exampleVi": "Thật là một sự trùng hợp kỳ lạ khi chúng tôi đặt phòng ở cùng một khách sạn tại Paris."
+  },
+  {
+   "word": "genre",
+   "topic": "Culture",
+   "def": "A category of books, films, music, or other art with similar features.",
+   "vi": "thể loại",
+   "example": "Science fiction is my favourite genre because it explores possible futures.",
+   "exampleVi": "Khoa học viễn tưởng là thể loại tôi yêu thích nhất vì nó khám phá những viễn cảnh có thể xảy ra trong tương lai."
+  },
+  {
+   "word": "regime",
+   "topic": "Society",
+   "def": "A government or system of government, especially one that strictly controls its citizens.",
+   "vi": "chế độ, chính quyền",
+   "example": "The military regime banned public protests and restricted freedom of speech.",
+   "exampleVi": "Chế độ quân sự cấm biểu tình và hạn chế quyền tự do ngôn luận."
+  },
+  {
+   "word": "scandal",
+   "topic": "Society",
+   "def": "An event involving unacceptable behaviour that damages someone's or an organisation's reputation.",
+   "vi": "vụ bê bối, vụ tai tiếng",
+   "example": "The company lost many customers after a scandal involving false advertising.",
+   "exampleVi": "Công ty mất nhiều khách hàng sau vụ bê bối liên quan đến quảng cáo sai sự thật."
+  },
+  {
+   "word": "popularity",
+   "topic": "General",
+   "def": "The state of being liked or supported by many people.",
+   "vi": "sự yêu thích, mức độ được ưa chuộng",
+   "example": "The growing popularity of cycling has encouraged cities to build more bike lanes.",
+   "exampleVi": "Việc đạp xe ngày càng được ưa chuộng đã thúc đẩy các thành phố xây thêm làn đường dành cho xe đạp."
+  },
+  {
+   "word": "worm",
+   "topic": "Animals",
+   "def": "A small animal with a long, soft body and no legs, often found in soil.",
+   "vi": "con giun, con trùn",
+   "example": "The children found a worm while digging in the garden.",
+   "exampleVi": "Bọn trẻ tìm thấy một con giun khi đào đất trong vườn."
+  },
+  {
+   "word": "detect",
+   "topic": "Science",
+   "def": "To discover or notice something that is difficult to see or recognise.",
+   "vi": "phát hiện, dò ra",
+   "example": "These sensors can detect tiny changes in the temperature of the water.",
+   "exampleVi": "Những cảm biến này có thể phát hiện những thay đổi rất nhỏ về nhiệt độ nước."
+  },
+  {
+   "word": "bikini",
+   "topic": "General",
+   "def": "A women's swimsuit consisting of two separate pieces that leave the stomach uncovered.",
+   "vi": "áo tắm hai mảnh, bikini",
+   "example": "She packed a bikini and a towel for her beach holiday.",
+   "exampleVi": "Cô ấy mang theo một bộ áo tắm hai mảnh và một chiếc khăn cho kỳ nghỉ ở biển."
+  },
+  {
+   "word": "legitimate",
+   "topic": "Society",
+   "def": "Allowed by law or accepted under established rules.",
+   "vi": "hợp pháp, hợp lệ",
+   "example": "The company must prove that its income comes from legitimate sources.",
+   "exampleVi": "Công ty phải chứng minh rằng thu nhập của mình đến từ các nguồn hợp pháp."
+  },
+  {
+   "word": "opponent",
+   "topic": "General",
+   "def": "A person or team competing against another in a game or contest.",
+   "vi": "đối thủ",
+   "example": "The tennis player defeated her opponent in just two sets.",
+   "exampleVi": "Nữ vận động viên quần vợt đã đánh bại đối thủ chỉ sau hai séc."
+  },
+  {
+   "word": "hint",
+   "topic": "Communication",
+   "def": "A small piece of information that helps someone guess or understand something.",
+   "vi": "gợi ý, manh mối",
+   "example": "The teacher gave us a hint to help us solve the puzzle.",
+   "exampleVi": "Giáo viên cho chúng tôi một gợi ý để giúp cả lớp giải câu đố."
+  },
+  {
+   "word": "embrace",
+   "topic": "Emotions",
+   "def": "An act of holding someone close in your arms to show affection or comfort.",
+   "vi": "cái ôm, vòng tay ôm",
+   "example": "After months apart, the sisters greeted each other with a warm embrace.",
+   "exampleVi": "Sau nhiều tháng xa cách, hai chị em gặp lại nhau và ôm nhau thật ấm áp."
+  },
+  {
+   "word": "missile",
+   "topic": "Technology",
+   "def": "A weapon that flies towards a target under its own power and can be guided.",
+   "vi": "tên lửa, tên lửa dẫn đường",
+   "example": "The missile changed direction in flight and struck its target.",
+   "exampleVi": "Tên lửa đổi hướng khi đang bay và đánh trúng mục tiêu."
+  },
+  {
+   "word": "intimate",
+   "topic": "Communication",
+   "def": "Very personal and private, usually shared only with people you trust.",
+   "vi": "riêng tư, thầm kín",
+   "example": "She rarely shares intimate details of her personal life with colleagues.",
+   "exampleVi": "Cô hiếm khi chia sẻ những chuyện riêng tư trong cuộc sống với đồng nghiệp."
+  },
+  {
+   "word": "bankruptcy",
+   "topic": "Business",
+   "def": "A legal state in which a person or business cannot pay their debts.",
+   "vi": "tình trạng phá sản, sự phá sản",
+   "example": "The airline filed for bankruptcy after several years of heavy losses.",
+   "exampleVi": "Hãng hàng không nộp đơn xin phá sản sau nhiều năm thua lỗ nặng."
+  },
+  {
+   "word": "tray",
+   "topic": "General",
+   "def": "A flat object with raised edges used to carry food, drinks, or other items.",
+   "vi": "cái khay, cái mâm",
+   "example": "The waiter brought our drinks on a large wooden tray.",
+   "exampleVi": "Nhân viên phục vụ mang đồ uống của chúng tôi ra trên một chiếc khay gỗ lớn."
+  },
+  {
+   "word": "investigator",
+   "topic": "Work",
+   "def": "Someone whose job is to examine facts to discover what happened.",
+   "vi": "điều tra viên, người điều tra",
+   "example": "Investigators interviewed several witnesses to determine what caused the accident.",
+   "exampleVi": "Các điều tra viên đã lấy lời khai của một số nhân chứng để xác định nguyên nhân vụ tai nạn."
+  },
+  {
+   "word": "ballet",
+   "topic": "Culture",
+   "def": "A classical style of dance involving precise, graceful movements, usually performed to music.",
+   "vi": "múa ba lê, ba lê",
+   "example": "She started learning ballet at six and now dances professionally.",
+   "exampleVi": "Cô bắt đầu học múa ba lê từ năm sáu tuổi và hiện là vũ công chuyên nghiệp."
+  },
+  {
+   "word": "alternate",
+   "topic": "General",
+   "def": "To switch regularly between two different things or activities.",
+   "vi": "luân phiên, xen kẽ",
+   "example": "During my workouts, I alternate between running and walking every five minutes.",
+   "exampleVi": "Khi tập thể dục, tôi chạy bộ và đi bộ xen kẽ, cứ năm phút lại đổi một lần."
+  },
+  {
+   "word": "addiction",
+   "topic": "Health",
+   "def": "A strong, uncontrollable need to use a substance or repeat an activity despite harmful effects.",
+   "vi": "chứng nghiện, tình trạng nghiện",
+   "example": "His addiction to online gambling caused serious financial problems for his family.",
+   "exampleVi": "Chứng nghiện cờ bạc trực tuyến của anh khiến gia đình gặp khó khăn nghiêm trọng về tài chính."
+  },
+  {
+   "word": "extract",
+   "topic": "Education",
+   "def": "A short section taken from a longer book, document, or recording.",
+   "vi": "đoạn trích, trích đoạn",
+   "example": "We read an extract from the novel and discussed its main themes.",
+   "exampleVi": "Chúng tôi đọc một đoạn trích trong cuốn tiểu thuyết rồi thảo luận về các chủ đề chính của tác phẩm."
+  },
+  {
+   "word": "trainer",
+   "topic": "Work",
+   "def": "A person who teaches others particular skills or helps them improve their physical fitness.",
+   "vi": "huấn luyện viên, người đào tạo",
+   "example": "My personal trainer showed me how to lift weights safely.",
+   "exampleVi": "Huấn luyện viên cá nhân hướng dẫn tôi cách nâng tạ an toàn."
+  }
+ ]
+}

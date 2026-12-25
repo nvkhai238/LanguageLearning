@@ -1,0 +1,108 @@
+{
+ "level": "B2",
+ "topic": "Education",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "How did Diana Vicezar complete her first year of college?",
+   "options": [
+    "She lived on campus with other foreign students.",
+    "She took video classes from her home country.",
+    "She studied at a university in South Korea.",
+    "She attended evening classes in Philadelphia."
+   ],
+   "answer": [
+    "She took video classes from her home country."
+   ],
+   "evidence": "She spent her first year of college learning by video from the South American country.",
+   "explanation": "Vì đại dịch, Vicezar chưa thể sang Mỹ nên năm đầu cô học qua video từ Paraguay. Cô từng đến Philadelphia, nhưng đó là một khóa học hè khác."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Besides visa rules, what difficulty did international students describe to Vicezar?",
+   "options": [
+    "Companies refused to pay them for their work.",
+    "Teachers had trouble understanding their accents.",
+    "Their courses left them no time for part-time jobs.",
+    "Their schools gave too little help with careers."
+   ],
+   "answer": [
+    "Their schools gave too little help with careers."
+   ],
+   "evidence": "Besides visa restrictions, they said there was a lack of professional development resources at the schools.",
+   "explanation": "Sinh viên cho biết các trường thiếu nguồn lực hỗ trợ phát triển nghề nghiệp. Chuyện lương thực tập, giọng nói hay lịch học dày đều không được nhắc đến."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why does Professor Lee think that networks are so useful for job seekers?",
+   "options": [
+    "Publicly advertised jobs attract too many applicants.",
+    "Official job postings often contain false information.",
+    "Networks can help new students to get a work visa.",
+    "American firms no longer advertise their jobs online."
+   ],
+   "answer": [
+    "Publicly advertised jobs attract too many applicants."
+   ],
+   "evidence": "“If you don’t have that kind of network or mentoring, then the only resource you may have is just the official job posting which receives hundreds of resumes.",
+   "explanation": "Nếu không có mạng lưới quen biết, sinh viên chỉ còn cách nộp vào các tin tuyển dụng chính thức, nơi có hàng trăm hồ sơ nên rất khó nổi bật. Ông không nói các tin này sai sự thật."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does Vicezar say about learning English?",
+   "options": [
+    "It was harder for her than building a website.",
+    "It mattered less to her than technical skills.",
+    "It gave her opportunities she never had before.",
+    "It became useful only after she had graduated."
+   ],
+   "answer": [
+    "It gave her opportunities she never had before."
+   ],
+   "evidence": "Vicezar told VOA that learning English changed her life.",
+   "explanation": "Vicezar nói tiếng Anh đã thay đổi cuộc đời cô và mở ra nhiều cánh cửa, từ việc du học đến kỳ thực tập và trang Mapis. Cô vẫn đang học đại học nên phương án “after she had graduated” không đúng."
+  },
+  {
+   "type": "gap",
+   "prompt": "The OPT program lets international students work in the U.S. for a further year after ____.",
+   "options": [],
+   "answer": [
+    "graduation"
+   ],
+   "evidence": "It is a U.S. government program that permits international students to stay in the U.S. for one more year after graduation and work in their field of study.",
+   "explanation": "OPT cho phép sinh viên quốc tế ở lại Mỹ thêm một năm sau khi tốt nghiệp để làm việc đúng ngành học."
+  },
+  {
+   "type": "gap",
+   "prompt": "Vicezar met many students who could not write a ____ in the American style.",
+   "options": [],
+   "answer": [
+    "resume",
+    "résumé"
+   ],
+   "evidence": "“I have met with many students who didn’t know about OPT or who didn’t know how to write an American-style resume, who didn’t know who to reach out to for help.",
+   "explanation": "Nhiều sinh viên không biết viết hồ sơ xin việc theo kiểu Mỹ. “Resume” trong tiếng Anh Mỹ tương đương với “CV”."
+  },
+  {
+   "type": "gap",
+   "prompt": "While she develops the site, Vicezar is also doing an ____ at a technology company.",
+   "options": [],
+   "answer": [
+    "internship",
+    "internship program"
+   ],
+   "evidence": "And she is building the website while working on an internship program at the technology company Meta.",
+   "explanation": "Vicezar vừa xây dựng trang web vừa thực tập tại công ty công nghệ Meta. Mạo từ “an” cho biết từ cần điền bắt đầu bằng nguyên âm."
+  },
+  {
+   "type": "gap",
+   "prompt": "Lee advises students to meet more people by joining projects that serve the ____.",
+   "options": [],
+   "answer": [
+    "community"
+   ],
+   "evidence": "In fact, Lee, the Syracuse professor, said community service projects are a great way for international students to expand their networks and learn to work with Americans.",
+   "explanation": "Giáo sư Lee cho rằng các dự án phục vụ cộng đồng (community service projects) là cách rất tốt để sinh viên quốc tế mở rộng quan hệ."
+  }
+ ]
+}

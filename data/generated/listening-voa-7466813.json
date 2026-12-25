@@ -1,0 +1,109 @@
+{
+ "level": "B2",
+ "topic": "Business",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "What did the survey discover about workers in the United States?",
+   "options": [
+    "Only one in five would accept less pay for a better life.",
+    "Nearly all of them refuse to consider any cut in pay.",
+    "Most would give up free time in return for more money.",
+    "Slightly more than half would earn less to live better."
+   ],
+   "answer": [
+    "Slightly more than half would earn less to live better."
+   ],
+   "evidence": "Just over half of U.S. workers would be willing to take a 20 percent pay cut in exchange for a better quality of life, a recent survey found.",
+   "explanation": "Hơn một nửa người lao động Mỹ sẵn sàng giảm lương để có cuộc sống tốt hơn. Con số 20% là mức lương bị cắt giảm chứ không phải tỷ lệ người đồng ý, nên phương án “one in five” sai."
+  },
+  {
+   "type": "mcq",
+   "prompt": "How does Julia Toothacre describe younger workers?",
+   "options": [
+    "They have less ambition than their parents did.",
+    "They want flexibility but are still ambitious.",
+    "They would give up their health for a good career.",
+    "They are afraid to speak up about what they need."
+   ],
+   "answer": [
+    "They want flexibility but are still ambitious."
+   ],
+   "evidence": "It's important to note that it doesn't mean they are less ambitious.",
+   "explanation": "Bà nói người trẻ cần sự linh hoạt nhưng điều đó không có nghĩa là họ kém tham vọng. Họ cũng lên tiếng rất mạnh mẽ và không chịu hy sinh sức khỏe, nên các phương án còn lại đều trái với bài."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Which group was the least willing to accept the pay cut?",
+   "options": [
+    "Baby Boomers, aged 60 to 78",
+    "Generation X, aged 43 to 59",
+    "Millennials, aged 27 to 42",
+    "Generation Z, aged 18 to 26"
+   ],
+   "answer": [
+    "Baby Boomers, aged 60 to 78"
+   ],
+   "evidence": "But only 33 percent of Baby Boomers, those aged 60 to 78, would do the same.",
+   "explanation": "Chỉ 33% nhóm Baby Boomers đồng ý giảm lương, thấp nhất trong bốn nhóm. Thế hệ X là 45%, còn hai nhóm trẻ hơn đều trên 50%."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does Lynn Bufka say about people who see themselves only through their job?",
+   "options": [
+    "They usually perform better than their co-workers.",
+    "They find it easier to manage their family life.",
+    "They ignore their social and spiritual sides.",
+    "They feel more satisfied with their income."
+   ],
+   "answer": [
+    "They ignore their social and spiritual sides."
+   ],
+   "evidence": "“If our only definition of ourselves is what we do and our work, we are neglecting…our social sense of self, our spiritual sense of self,” Bufka said.",
+   "explanation": "Theo bà Bufka, nếu chỉ định nghĩa bản thân qua công việc, ta đang bỏ quên khía cạnh xã hội và tinh thần của mình. Bà còn cho rằng thiếu thời gian sẽ gây căng thẳng giữa gia đình và công việc, chứ không giúp lo việc nhà dễ hơn."
+  },
+  {
+   "type": "gap",
+   "prompt": "Among millennials, ____ percent would take less money for a better balance.",
+   "options": [],
+   "answer": [
+    "sixty",
+    "60"
+   ],
+   "evidence": "Sixty percent of millennials, people aged 27 to 42, said they would accept less money for a better work-life balance.",
+   "explanation": "Tỷ lệ ở nhóm millennials là 60%. Đừng nhầm với 56% của thế hệ Z được nhắc đến ngay sau đó."
+  },
+  {
+   "type": "gap",
+   "prompt": "Many of Toothacre's clients want to be free for life events or a visit to the ____.",
+   "options": [],
+   "answer": [
+    "doctor",
+    "doctor's"
+   ],
+   "evidence": "She said many of her clients want some flexibility for life events and things like doctor’s visits.",
+   "explanation": "Khách hàng của bà muốn có thời gian linh hoạt cho những việc trong đời sống, chẳng hạn đi khám bác sĩ (doctor’s visits)."
+  },
+  {
+   "type": "gap",
+   "prompt": "The interviews with adults from 16 countries were carried out ____ rather than in person.",
+   "options": [],
+   "answer": [
+    "online"
+   ],
+   "evidence": "The survey was carried out by Ford Motor Company in August and September 2023 and included 16,086 online interviews with adults in 16 countries, including the United States.",
+   "explanation": "Khảo sát gồm hơn 16.000 cuộc phỏng vấn trực tuyến. Trong câu hỏi, “online” là trạng từ, trái nghĩa với “in person” (gặp trực tiếp)."
+  },
+  {
+   "type": "gap",
+   "prompt": "According to Bufka, people need time off so that their ____ can run properly.",
+   "options": [],
+   "answer": [
+    "households",
+    "household"
+   ],
+   "evidence": "Bufka said people need time away from work to keep their households operating.",
+   "explanation": "Bà Bufka nói mọi người cần thời gian ngoài công việc để lo cho gia đình, nhà cửa. “Run properly” diễn đạt lại ý “operating”."
+  }
+ ]
+}

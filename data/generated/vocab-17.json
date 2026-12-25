@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "narrator",
+   "topic": "Culture",
+   "def": "The person who tells a story in a book, film, or play.",
+   "vi": "người kể chuyện, người dẫn chuyện",
+   "example": "The narrator describes her childhood in a small fishing village.",
+   "exampleVi": "Người kể chuyện miêu tả tuổi thơ của mình ở một làng chài nhỏ."
+  },
+  {
+   "word": "resume",
+   "topic": "General",
+   "def": "To start doing something again after a pause or interruption.",
+   "vi": "tiếp tục, làm tiếp",
+   "example": "The students resumed their discussion after a short lunch break.",
+   "exampleVi": "Các sinh viên tiếp tục thảo luận sau giờ nghỉ trưa ngắn."
+  },
+  {
+   "word": "spray",
+   "topic": "General",
+   "def": "A mass of very small drops of liquid moving through the air.",
+   "vi": "bụi nước, màn sương nước",
+   "example": "We felt the cold spray as waves crashed against the rocks.",
+   "exampleVi": "Chúng tôi cảm nhận được bụi nước lạnh khi sóng đập vào những tảng đá."
+  },
+  {
+   "word": "tribe",
+   "topic": "Society",
+   "def": "A group of people who share common ancestors, customs, and often a language.",
+   "vi": "bộ lạc, bộ tộc",
+   "example": "Members of the tribe gather every year to celebrate their shared traditions.",
+   "exampleVi": "Các thành viên trong bộ tộc tụ họp hằng năm để tôn vinh những truyền thống chung."
+  },
+  {
+   "word": "charming",
+   "topic": "General",
+   "def": "Very pleasant and attractive in a way that makes people like someone or something.",
+   "vi": "duyên dáng, cuốn hút, đáng yêu",
+   "example": "We stayed in a charming little hotel overlooking the river.",
+   "exampleVi": "Chúng tôi ở trong một khách sạn nhỏ xinh xắn nhìn ra sông."
+  },
+  {
+   "word": "welfare",
+   "topic": "Society",
+   "def": "The health, safety, and happiness of a person or group.",
+   "vi": "phúc lợi, sự an lành",
+   "example": "Schools have a responsibility to protect the welfare of their students.",
+   "exampleVi": "Nhà trường có trách nhiệm bảo đảm sức khỏe, sự an toàn và hạnh phúc của học sinh."
+  },
+  {
+   "word": "estimated",
+   "topic": "General",
+   "def": "Calculated approximately using the information available.",
+   "vi": "ước tính, dự tính",
+   "example": "The estimated cost of repairing the bridge is two million dollars.",
+   "exampleVi": "Chi phí sửa cầu ước tính là hai triệu đô la."
+  },
+  {
+   "word": "impressed",
+   "topic": "Emotions",
+   "def": "Feeling admiration for someone or something because of their qualities or achievements.",
+   "vi": "ấn tượng, thán phục",
+   "example": "I was impressed by how confidently she answered every question.",
+   "exampleVi": "Tôi rất ấn tượng với cách cô ấy tự tin trả lời từng câu hỏi."
+  },
+  {
+   "word": "testimony",
+   "topic": "Society",
+   "def": "A formal statement made in court by someone who gives evidence.",
+   "vi": "lời khai, lời chứng",
+   "example": "The witness gave testimony about what she saw that night.",
+   "exampleVi": "Nhân chứng đã khai trước tòa về những gì bà nhìn thấy đêm hôm đó."
+  },
+  {
+   "word": "secondary",
+   "topic": "General",
+   "def": "Less important than something else.",
+   "vi": "thứ yếu, phụ",
+   "example": "For most parents, cost is secondary to their children's safety.",
+   "exampleVi": "Đối với hầu hết các bậc cha mẹ, chi phí chỉ là vấn đề thứ yếu so với sự an toàn của con cái."
+  },
+  {
+   "word": "upgrade",
+   "topic": "Technology",
+   "def": "An improvement or replacement that makes a device or system work better.",
+   "vi": "bản nâng cấp, sự nâng cấp",
+   "example": "The latest software upgrade has made my laptop much faster.",
+   "exampleVi": "Bản nâng cấp phần mềm mới nhất đã giúp máy tính xách tay của tôi chạy nhanh hơn nhiều."
+  },
+  {
+   "word": "booth",
+   "topic": "Business",
+   "def": "A small stand where people sell goods or provide information.",
+   "vi": "gian hàng, quầy",
+   "example": "Several local farmers shared a booth at the food festival.",
+   "exampleVi": "Một số nông dân địa phương cùng sử dụng một gian hàng tại lễ hội ẩm thực."
+  },
+  {
+   "word": "rocky",
+   "topic": "Environment",
+   "def": "Covered with rocks or made mainly of rock.",
+   "vi": "nhiều đá, đầy đá",
+   "example": "We followed a narrow path along the rocky coast.",
+   "exampleVi": "Chúng tôi đi theo một con đường nhỏ dọc bờ biển đầy đá."
+  },
+  {
+   "word": "worship",
+   "topic": "Culture",
+   "def": "The act of showing deep respect and love for a god.",
+   "vi": "sự thờ phụng, việc thờ cúng",
+   "example": "The temple remains an important place of worship for local families.",
+   "exampleVi": "Ngôi đền vẫn là nơi thờ cúng quan trọng của các gia đình địa phương."
+  },
+  {
+   "word": "dental",
+   "topic": "Health",
+   "def": "Relating to teeth or the care and treatment of teeth.",
+   "vi": "thuộc về răng, thuộc nha khoa",
+   "example": "Regular dental checkups can help detect problems before they become serious.",
+   "exampleVi": "Khám răng định kỳ có thể giúp phát hiện các vấn đề trước khi chúng trở nên nghiêm trọng."
+  },
+  {
+   "word": "copper",
+   "topic": "Science",
+   "def": "A reddish-brown metal that carries electricity and heat well.",
+   "vi": "đồng, kim loại đồng",
+   "example": "Electrical wires often contain copper because it conducts electricity well.",
+   "exampleVi": "Dây điện thường có lõi bằng đồng vì đồng dẫn điện tốt."
+  },
+  {
+   "word": "reform",
+   "topic": "Society",
+   "def": "A change intended to improve a system, organisation, or law.",
+   "vi": "sự cải cách, biện pháp cải cách",
+   "example": "The government introduced several reforms to improve access to education.",
+   "exampleVi": "Chính phủ đã thực hiện một số biện pháp cải cách nhằm giúp người dân dễ dàng tiếp cận giáo dục hơn."
+  },
+  {
+   "word": "manufacturing",
+   "topic": "Business",
+   "def": "The process of making goods from raw materials, usually in large quantities in factories.",
+   "vi": "hoạt động sản xuất, ngành chế tạo",
+   "example": "Car manufacturing provides thousands of jobs in this region.",
+   "exampleVi": "Ngành sản xuất ô tô tạo ra hàng nghìn việc làm ở khu vực này."
+  },
+  {
+   "word": "recognition",
+   "topic": "Work",
+   "def": "Public appreciation of someone's achievements, efforts, or abilities.",
+   "vi": "sự công nhận, sự ghi nhận",
+   "example": "The research team received international recognition for its groundbreaking discovery.",
+   "exampleVi": "Nhóm nghiên cứu được quốc tế ghi nhận nhờ phát hiện mang tính đột phá."
+  },
+  {
+   "word": "genuine",
+   "topic": "General",
+   "def": "Real and exactly what it claims to be.",
+   "vi": "thật, chính hiệu, đích thực",
+   "example": "An expert confirmed that the painting was a genuine work by the artist.",
+   "exampleVi": "Một chuyên gia xác nhận bức tranh đúng là tác phẩm của họa sĩ đó."
+  },
+  {
+   "word": "fleet",
+   "topic": "Business",
+   "def": "A group of ships, aircraft, or vehicles operated by the same organisation.",
+   "vi": "đội tàu, đội xe, đội máy bay",
+   "example": "The delivery company plans to replace its entire fleet of vans.",
+   "exampleVi": "Công ty giao hàng dự định thay mới toàn bộ đội xe tải nhỏ của mình."
+  },
+  {
+   "word": "fabric",
+   "topic": "General",
+   "def": "Material made from fibres, used for making clothes, curtains, and similar items.",
+   "vi": "vải, chất liệu vải",
+   "example": "This soft cotton fabric is ideal for making summer clothes.",
+   "exampleVi": "Loại vải bông mềm mại này rất thích hợp để may quần áo mùa hè."
+  },
+  {
+   "word": "beam",
+   "topic": "General",
+   "def": "A long, strong piece of wood, steel, or concrete that supports a building.",
+   "vi": "dầm, xà",
+   "example": "Thick wooden beams support the roof of the old farmhouse.",
+   "exampleVi": "Những thanh xà gỗ lớn đỡ phần mái của ngôi nhà cổ ở nông trại."
+  },
+  {
+   "word": "freak",
+   "topic": "Emotions",
+   "def": "To suddenly become extremely frightened, worried, or upset.",
+   "vi": "hoảng hốt, hoảng loạn, mất bình tĩnh",
+   "example": "I freaked out when I realised my passport was missing.",
+   "exampleVi": "Tôi hoảng hốt khi nhận ra hộ chiếu của mình đã biến mất."
+  },
+  {
+   "word": "functional",
+   "topic": "General",
+   "def": "Designed to be useful and practical for a particular purpose.",
+   "vi": "thiết thực, tiện dụng",
+   "example": "The kitchen is small but functional, with plenty of storage space.",
+   "exampleVi": "Căn bếp tuy nhỏ nhưng tiện dụng, có nhiều chỗ để đồ."
+  },
+  {
+   "word": "nightmare",
+   "topic": "Psychology",
+   "def": "A frightening or very unpleasant dream.",
+   "vi": "ác mộng",
+   "example": "She woke up sweating after a nightmare about being trapped in a lift.",
+   "exampleVi": "Cô ấy tỉnh giấc, mồ hôi đầm đìa sau cơn ác mộng bị mắc kẹt trong thang máy."
+  },
+  {
+   "word": "specialty",
+   "topic": "Work",
+   "def": "A subject or activity that someone knows a lot about or does particularly well.",
+   "vi": "chuyên môn, sở trường",
+   "example": "She teaches several subjects, but environmental science is her specialty.",
+   "exampleVi": "Cô ấy dạy nhiều môn, nhưng khoa học môi trường là chuyên môn của cô."
+  },
+  {
+   "word": "compensation",
+   "topic": "Business",
+   "def": "Money given to someone for loss, damage, or injury they have suffered.",
+   "vi": "tiền bồi thường, khoản đền bù",
+   "example": "Passengers received compensation after the airline lost their luggage.",
+   "exampleVi": "Hành khách đã nhận được tiền bồi thường sau khi hãng hàng không làm thất lạc hành lý của họ."
+  },
+  {
+   "word": "snap",
+   "topic": "General",
+   "def": "To break suddenly, often with a short, sharp sound.",
+   "vi": "gãy, đứt, gãy rắc",
+   "example": "The branch snapped under the weight of the heavy snow.",
+   "exampleVi": "Cành cây gãy rắc dưới sức nặng của lớp tuyết dày."
+  },
+  {
+   "word": "mill",
+   "topic": "Business",
+   "def": "A building where grain is crushed into flour.",
+   "vi": "nhà máy xay bột, xưởng xay bột",
+   "example": "Local farmers take their wheat to the mill to make flour.",
+   "exampleVi": "Nông dân địa phương mang lúa mì đến xưởng để xay thành bột."
+  },
+  {
+   "word": "employer",
+   "topic": "Work",
+   "def": "A person or organisation that pays people to work for them.",
+   "vi": "người sử dụng lao động, chủ lao động",
+   "example": "My employer offers free language courses to all full-time staff.",
+   "exampleVi": "Công ty tôi cung cấp các khóa học ngoại ngữ miễn phí cho toàn bộ nhân viên làm việc toàn thời gian."
+  },
+  {
+   "word": "hairy",
+   "topic": "General",
+   "def": "Having a lot of hair growing on the body or a particular part of it.",
+   "vi": "nhiều lông, rậm lông",
+   "example": "He rolled up his sleeves, revealing a pair of hairy arms.",
+   "exampleVi": "Anh ấy xắn tay áo lên, để lộ hai cánh tay rậm lông."
+  },
+  {
+   "word": "initiative",
+   "topic": "Society",
+   "def": "A new plan or action intended to solve a problem or improve a situation.",
+   "vi": "sáng kiến, chương trình mới",
+   "example": "The city launched an initiative to reduce plastic waste in schools.",
+   "exampleVi": "Thành phố đã triển khai một sáng kiến nhằm giảm rác thải nhựa trong trường học."
+  },
+  {
+   "word": "revenue",
+   "topic": "Business",
+   "def": "The total money a business or government receives before costs are taken away.",
+   "vi": "doanh thu, nguồn thu",
+   "example": "Online sales now account for half of the company's annual revenue.",
+   "exampleVi": "Doanh số bán hàng trực tuyến hiện chiếm một nửa doanh thu hằng năm của công ty."
+  },
+  {
+   "word": "physician",
+   "topic": "Health",
+   "def": "A medical doctor trained to diagnose and treat illnesses.",
+   "vi": "bác sĩ, bác sĩ y khoa",
+   "example": "The physician examined my throat and asked about my symptoms.",
+   "exampleVi": "Bác sĩ khám họng và hỏi tôi về các triệu chứng."
+  },
+  {
+   "word": "heritage",
+   "topic": "Culture",
+   "def": "The traditions, beliefs, and customs passed down from earlier generations.",
+   "vi": "di sản, di sản văn hóa",
+   "example": "Traditional folk songs are an important part of our cultural heritage.",
+   "exampleVi": "Những bài dân ca truyền thống là một phần quan trọng trong di sản văn hóa của chúng ta."
+  },
+  {
+   "word": "parliament",
+   "topic": "Society",
+   "def": "A group of representatives who debate national issues and make laws for a country.",
+   "vi": "quốc hội, nghị viện",
+   "example": "The country's parliament voted to introduce stricter limits on air pollution.",
+   "exampleVi": "Quốc hội nước này đã bỏ phiếu thông qua các quy định nghiêm ngặt hơn về giới hạn ô nhiễm không khí."
+  },
+  {
+   "word": "component",
+   "topic": "Technology",
+   "def": "One of the parts that together make up a larger object or system.",
+   "vi": "bộ phận, thành phần, linh kiện",
+   "example": "The battery is one of the most expensive components in an electric car.",
+   "exampleVi": "Pin là một trong những bộ phận đắt nhất của ô tô điện."
+  },
+  {
+   "word": "portion",
+   "topic": "General",
+   "def": "A part or share of a larger amount or whole.",
+   "vi": "phần, một phần",
+   "example": "A large portion of our monthly income goes towards rent.",
+   "exampleVi": "Phần lớn thu nhập hằng tháng của chúng tôi được dùng để trả tiền thuê nhà."
+  },
+  {
+   "word": "nerve",
+   "topic": "Health",
+   "def": "A bundle of fibres that carries signals between the brain, spinal cord, and body.",
+   "vi": "dây thần kinh",
+   "example": "A damaged nerve caused her to lose feeling in two fingers.",
+   "exampleVi": "Một dây thần kinh bị tổn thương khiến cô ấy mất cảm giác ở hai ngón tay."
+  },
+  {
+   "word": "substance",
+   "topic": "Science",
+   "def": "A particular type of material with its own physical or chemical properties.",
+   "vi": "chất, vật chất",
+   "example": "Scientists found a harmful substance in several samples of drinking water.",
+   "exampleVi": "Các nhà khoa học phát hiện một chất có hại trong một số mẫu nước uống."
+  },
+  {
+   "word": "rocket",
+   "topic": "Science",
+   "def": "A vehicle that travels through air or space by forcing hot gases out behind it.",
+   "vi": "tên lửa",
+   "example": "The rocket carried three satellites into orbit around the Earth.",
+   "exampleVi": "Tên lửa đã đưa ba vệ tinh vào quỹ đạo quanh Trái Đất."
+  },
+  {
+   "word": "fame",
+   "topic": "Society",
+   "def": "The state of being known and talked about by many people.",
+   "vi": "sự nổi tiếng, danh tiếng",
+   "example": "The young singer rose to fame after winning a national competition.",
+   "exampleVi": "Nữ ca sĩ trẻ trở nên nổi tiếng sau khi giành chiến thắng trong một cuộc thi toàn quốc."
+  },
+  {
+   "word": "cemetery",
+   "topic": "Society",
+   "def": "A place where people who have died are buried.",
+   "vi": "nghĩa trang, nghĩa địa",
+   "example": "We visited the cemetery to put flowers on my grandfather's grave.",
+   "exampleVi": "Chúng tôi đến nghĩa trang để đặt hoa lên mộ ông tôi."
+  },
+  {
+   "word": "intellectual",
+   "topic": "Education",
+   "def": "Relating to the ability to think, reason, and understand ideas.",
+   "vi": "thuộc về trí tuệ, thuộc về tư duy",
+   "example": "Reading widely can support children's intellectual development from an early age.",
+   "exampleVi": "Đọc nhiều loại sách có thể giúp trẻ phát triển trí tuệ từ nhỏ."
+  },
+  {
+   "word": "tattoo",
+   "topic": "Culture",
+   "def": "A permanent picture or design made by putting ink under the skin.",
+   "vi": "hình xăm",
+   "example": "She has a small tattoo of a butterfly on her wrist.",
+   "exampleVi": "Cô ấy có một hình xăm con bướm nhỏ trên cổ tay."
+  },
+  {
+   "word": "reed",
+   "topic": "Environment",
+   "def": "A tall, thin plant that grows in groups near or in water.",
+   "vi": "cây sậy",
+   "example": "Several ducks were hiding among the tall reeds beside the lake.",
+   "exampleVi": "Vài con vịt đang ẩn mình trong đám sậy cao bên hồ."
+  },
+  {
+   "word": "discipline",
+   "topic": "Psychology",
+   "def": "The ability to control your behaviour and make yourself do what is necessary.",
+   "vi": "tính kỷ luật, sự tự giác",
+   "example": "It takes discipline to study regularly when nobody is checking your progress.",
+   "exampleVi": "Bạn cần có tính kỷ luật để học đều đặn khi không ai theo dõi tiến độ của mình."
+  },
+  {
+   "word": "lease",
+   "topic": "Business",
+   "def": "A legal agreement allowing someone to use property for a fixed period in return for payment.",
+   "vi": "hợp đồng thuê",
+   "example": "We signed a two-year lease on a flat near the university.",
+   "exampleVi": "Chúng tôi đã ký hợp đồng thuê một căn hộ gần trường đại học trong hai năm."
+  },
+  {
+   "word": "province",
+   "topic": "Society",
+   "def": "One of the main areas into which some countries are divided for government purposes.",
+   "vi": "tỉnh, tỉnh bang",
+   "example": "Each province has its own budget for schools and hospitals.",
+   "exampleVi": "Mỗi tỉnh đều có ngân sách riêng dành cho trường học và bệnh viện."
+  },
+  {
+   "word": "administrative",
+   "topic": "Work",
+   "def": "Relating to the work of organising and managing an organisation or its activities.",
+   "vi": "thuộc hành chính, thuộc công tác quản lý",
+   "example": "Teachers spend several hours each week on administrative tasks such as updating records.",
+   "exampleVi": "Giáo viên dành vài giờ mỗi tuần cho các công việc hành chính như cập nhật hồ sơ."
+  },
+  {
+   "word": "dose",
+   "topic": "Health",
+   "def": "A measured amount of medicine taken at one time.",
+   "vi": "liều thuốc, liều",
+   "example": "The nurse recorded the time of each dose of medicine.",
+   "exampleVi": "Y tá ghi lại thời điểm dùng từng liều thuốc."
+  },
+  {
+   "word": "ridge",
+   "topic": "Environment",
+   "def": "A long, narrow area of high ground along the top of a mountain or hill.",
+   "vi": "sống núi, gờ núi",
+   "example": "We walked along the ridge and enjoyed views of both valleys.",
+   "exampleVi": "Chúng tôi đi dọc sống núi và ngắm cảnh hai thung lũng."
+  },
+  {
+   "word": "regardless",
+   "topic": "General",
+   "def": "Despite what has happened or what someone has said.",
+   "vi": "dù vậy, bất chấp, dù sao đi nữa",
+   "example": "The weather forecast was terrible, but we decided to go camping regardless.",
+   "exampleVi": "Dự báo thời tiết rất xấu, nhưng chúng tôi vẫn quyết định đi cắm trại."
+  },
+  {
+   "word": "buzz",
+   "topic": "General",
+   "def": "A continuous low sound like the noise made by a flying bee.",
+   "vi": "tiếng vo ve, tiếng ù ù",
+   "example": "The constant buzz of a mosquito kept me awake all night.",
+   "exampleVi": "Tiếng muỗi vo ve không ngớt khiến tôi mất ngủ cả đêm."
+  },
+  {
+   "word": "percentage",
+   "topic": "General",
+   "def": "An amount expressed as a number out of one hundred.",
+   "vi": "tỷ lệ phần trăm",
+   "example": "What percentage of students travel to school by public transport?",
+   "exampleVi": "Bao nhiêu phần trăm học sinh đến trường bằng phương tiện công cộng?"
+  },
+  {
+   "word": "adoption",
+   "topic": "Society",
+   "def": "The act of legally taking another person's child into your family as your own.",
+   "vi": "việc nhận con nuôi, sự nhận nuôi",
+   "example": "The couple celebrated when their daughter's adoption became legally official.",
+   "exampleVi": "Hai vợ chồng đã ăn mừng khi việc nhận nuôi con gái của họ chính thức được pháp luật công nhận."
+  },
+  {
+   "word": "shield",
+   "topic": "History",
+   "def": "A large piece of armour held in front of the body for protection.",
+   "vi": "cái khiên, tấm khiên",
+   "example": "The soldiers raised their shields to protect themselves from incoming arrows.",
+   "exampleVi": "Những người lính giơ khiên lên để đỡ những mũi tên đang bay tới."
+  },
+  {
+   "word": "rural",
+   "topic": "Society",
+   "def": "Relating to the countryside and the people who live there.",
+   "vi": "thuộc vùng nông thôn, ở nông thôn",
+   "example": "Many rural communities have limited access to public transport.",
+   "exampleVi": "Người dân ở nhiều vùng nông thôn ít có điều kiện sử dụng phương tiện công cộng."
+  },
+  {
+   "word": "precisely",
+   "topic": "General",
+   "def": "In an exact and accurate way.",
+   "vi": "chính xác, một cách chính xác",
+   "example": "The train arrived at precisely nine o'clock, as the timetable stated.",
+   "exampleVi": "Tàu đến đúng chín giờ như ghi trên lịch chạy tàu."
+  },
+  {
+   "word": "rainbow",
+   "topic": "Environment",
+   "def": "A curved band of colours seen in the sky when sunlight passes through raindrops.",
+   "vi": "cầu vồng",
+   "example": "A bright rainbow appeared over the hills after the rain stopped.",
+   "exampleVi": "Một cầu vồng rực rỡ xuất hiện trên những ngọn đồi sau khi trời tạnh mưa."
+  },
+  {
+   "word": "availability",
+   "topic": "General",
+   "def": "The extent to which something can be obtained or used when needed.",
+   "vi": "tình trạng sẵn có, khả năng cung ứng",
+   "example": "The availability of affordable housing varies greatly from city to city.",
+   "exampleVi": "Nguồn cung nhà ở giá phải chăng rất khác nhau giữa các thành phố."
+  }
+ ]
+}

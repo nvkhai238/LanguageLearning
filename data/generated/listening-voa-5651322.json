@@ -1,0 +1,107 @@
+{
+ "level": "B1",
+ "topic": "Environment",
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "According to the 2014 survey, what would lead many more Americans to compost?",
+   "options": [
+    "Getting money for their food waste",
+    "Hearing about it from their friends",
+    "Finding a simpler way of doing it",
+    "Facing fines for throwing food away"
+   ],
+   "answer": [
+    "Finding a simpler way of doing it"
+   ],
+   "evidence": "However, 67 percent said they would do so if it were easier.",
+   "explanation": "67% số người được hỏi nói họ sẽ ủ phân nếu việc này dễ làm hơn. Bài có nhắc đến luật ở một vài nơi, nhưng đó không phải là lý do người tham gia khảo sát đưa ra."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why is Katie Ablard worried about piles of garbage?",
+   "options": [
+    "They release a gas that helps to warm the planet.",
+    "They bring wild animals close to people's homes.",
+    "They take up land that is needed for new gardens.",
+    "They make the soil around them too hard to use."
+   ],
+   "answer": [
+    "They release a gas that helps to warm the planet."
+   ],
+   "evidence": "“Garbage piles contribute to global warming.",
+   "explanation": "Katie nói các bãi rác thải ra nhiều khí methane, góp phần làm Trái Đất nóng lên. Động vật và đất bị nén cứng chỉ được nhắc đến trong phần hướng dẫn cách ủ phân."
+  },
+  {
+   "type": "mcq",
+   "prompt": "What does the story say about food waste in South Korea?",
+   "options": [
+    "Most of it is still being sent to landfills.",
+    "Nearly all of it was already recycled in 1995.",
+    "Less of it is recycled than in the United States.",
+    "Far more of it is recycled now than in the 1990s."
+   ],
+   "answer": [
+    "Far more of it is recycled now than in the 1990s."
+   ],
+   "evidence": "In 1995, South Koreans only recycled two percent of their food waste.",
+   "explanation": "Năm 1995 Hàn Quốc chỉ tái chế 2% rác thực phẩm, còn theo báo cáo năm 2019 con số này là 95%. Phương án nói gần như toàn bộ đã được tái chế từ năm 1995 là nhầm hai mốc thời gian."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Why should people mix their compost often?",
+   "options": [
+    "To stop it from getting too wet",
+    "To let air in and keep it light",
+    "To make it hard and compact",
+    "To keep insects out of the pile"
+   ],
+   "answer": [
+    "To let air in and keep it light"
+   ],
+   "evidence": "This adds air to keep it light, or as Katie says, fluffy.",
+   "explanation": "Đảo phân thường xuyên giúp không khí lọt vào, giữ cho phân tơi xốp. Katie nhấn mạnh không nên để phân bị cứng và nén chặt; còn chống ướt thì phải che đống phân lại khi mưa nhiều."
+  },
+  {
+   "type": "gap",
+   "prompt": "An outdoor compost pile should be in a dry place that gets hardly any ____.",
+   "options": [],
+   "answer": [
+    "sunshine"
+   ],
+   "evidence": "The area should receive very little sunshine.",
+   "explanation": "EPA khuyên chọn chỗ khô ráo và có rất ít ánh nắng. “Hardly any” trong câu hỏi tương đương với “very little” trong bài."
+  },
+  {
+   "type": "gap",
+   "prompt": "The pile needs ____ amounts of green and brown materials.",
+   "options": [],
+   "answer": [
+    "equal"
+   ],
+   "evidence": "Next, add green and brown materials, in equal amounts, as they are collected.",
+   "explanation": "Nguyên liệu xanh và nguyên liệu nâu phải được cho vào với lượng bằng nhau, vì vậy từ cần điền là “equal”."
+  },
+  {
+   "type": "gap",
+   "prompt": "In places with heavy ____, it is best to put a cover over the pile.",
+   "options": [],
+   "answer": [
+    "rain"
+   ],
+   "evidence": "If your area gets a lot of rain, cover up the compost pile.",
+   "explanation": "Nếu nơi bạn ở mưa nhiều thì nên che đống phân lại. “Heavy rain” là cụm từ tự nhiên để nói về mưa lớn."
+  },
+  {
+   "type": "gap",
+   "prompt": "Compost made inside the home should be ready in ____ weeks at the most.",
+   "options": [],
+   "answer": [
+    "five",
+    "5"
+   ],
+   "evidence": "And your indoor compost should be ready in two to five weeks.",
+   "explanation": "Phân ủ trong nhà dùng được sau hai đến năm tuần. Câu hỏi có “at the most” (nhiều nhất) nên phải chọn con số lớn hơn là năm."
+  }
+ ]
+}

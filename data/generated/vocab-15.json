@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "seal",
+   "topic": "Animals",
+   "def": "A sea animal with smooth fur and flat limbs that help it swim.",
+   "vi": "hải cẩu",
+   "example": "We watched a seal resting on a rock near the shore.",
+   "exampleVi": "Chúng tôi ngắm một con hải cẩu đang nằm nghỉ trên tảng đá gần bờ."
+  },
+  {
+   "word": "lighting",
+   "topic": "General",
+   "def": "The equipment that provides light in a place, or the light it produces.",
+   "vi": "hệ thống chiếu sáng, ánh sáng",
+   "example": "Good lighting makes it easier to read without tiring your eyes.",
+   "exampleVi": "Ánh sáng tốt giúp bạn đọc sách mà không bị mỏi mắt."
+  },
+  {
+   "word": "salary",
+   "topic": "Work",
+   "def": "A fixed amount of money paid regularly to someone for their work.",
+   "vi": "tiền lương, lương",
+   "example": "The company offers a competitive salary and generous holiday benefits.",
+   "exampleVi": "Công ty đưa ra mức lương cạnh tranh và chế độ nghỉ phép hậu hĩnh."
+  },
+  {
+   "word": "fate",
+   "topic": "General",
+   "def": "What happens to someone or something, especially when it seems beyond their control.",
+   "vi": "số phận, vận mệnh",
+   "example": "The fate of the historic building depends on the council's decision.",
+   "exampleVi": "Số phận của tòa nhà lịch sử này phụ thuộc vào quyết định của hội đồng."
+  },
+  {
+   "word": "resistance",
+   "topic": "Society",
+   "def": "Opposition to something that someone wants to introduce or change.",
+   "vi": "sự phản đối, sự chống đối",
+   "example": "The proposed tax increase met with strong resistance from local businesses.",
+   "exampleVi": "Đề xuất tăng thuế vấp phải sự phản đối mạnh mẽ từ các doanh nghiệp địa phương."
+  },
+  {
+   "word": "constant",
+   "topic": "General",
+   "def": "Staying the same over a period of time.",
+   "vi": "không đổi, ổn định",
+   "example": "The temperature inside the laboratory must remain constant throughout the experiment.",
+   "exampleVi": "Nhiệt độ trong phòng thí nghiệm phải được giữ ổn định trong suốt quá trình thử nghiệm."
+  },
+  {
+   "word": "operator",
+   "topic": "Work",
+   "def": "A person whose job is to control a machine or piece of equipment.",
+   "vi": "người vận hành, nhân viên vận hành",
+   "example": "The crane operator carefully lifted the steel beams onto the roof.",
+   "exampleVi": "Người vận hành cần cẩu cẩn thận nâng các dầm thép lên mái nhà."
+  },
+  {
+   "word": "resolution",
+   "topic": "Society",
+   "def": "A formal decision made by a group, usually through a vote.",
+   "vi": "nghị quyết",
+   "example": "The council passed a resolution to protect the city's remaining green spaces.",
+   "exampleVi": "Hội đồng đã thông qua nghị quyết bảo vệ những không gian xanh còn lại của thành phố."
+  },
+  {
+   "word": "swing",
+   "topic": "General",
+   "def": "A hanging seat that moves backwards and forwards, often found in a playground.",
+   "vi": "xích đu",
+   "example": "The little girl asked her father to push her on the swing.",
+   "exampleVi": "Cô bé nhờ bố đẩy xích đu cho mình."
+  },
+  {
+   "word": "originally",
+   "topic": "General",
+   "def": "At the beginning, before something changed.",
+   "vi": "ban đầu, lúc đầu, vốn dĩ",
+   "example": "The building was originally a factory but now houses an art gallery.",
+   "exampleVi": "Tòa nhà này ban đầu là một nhà máy nhưng nay được dùng làm phòng trưng bày nghệ thuật."
+  },
+  {
+   "word": "lifetime",
+   "topic": "General",
+   "def": "The entire period during which a person is alive.",
+   "vi": "cuộc đời, đời người",
+   "example": "My grandmother has witnessed remarkable changes in technology during her lifetime.",
+   "exampleVi": "Trong cuộc đời mình, bà tôi đã chứng kiến những thay đổi đáng kinh ngạc về công nghệ."
+  },
+  {
+   "word": "existing",
+   "topic": "General",
+   "def": "Already present or in use at the current time.",
+   "vi": "hiện có, hiện hành, đang tồn tại",
+   "example": "The city plans to improve existing roads before building new ones.",
+   "exampleVi": "Thành phố dự định nâng cấp các tuyến đường hiện có trước khi xây đường mới."
+  },
+  {
+   "word": "scheme",
+   "topic": "Society",
+   "def": "An organised plan designed to achieve a particular goal.",
+   "vi": "chương trình, kế hoạch, đề án",
+   "example": "The government introduced a scheme to help young people buy their first homes.",
+   "exampleVi": "Chính phủ triển khai một chương trình giúp người trẻ mua căn nhà đầu tiên."
+  },
+  {
+   "word": "aircraft",
+   "topic": "Travel",
+   "def": "A vehicle that can fly, such as a plane or helicopter.",
+   "vi": "máy bay, tàu bay",
+   "example": "The airport can handle several large aircraft at the same time.",
+   "exampleVi": "Sân bay có thể tiếp nhận nhiều máy bay lớn cùng một lúc."
+  },
+  {
+   "word": "universal",
+   "topic": "Society",
+   "def": "Applying to or shared by everyone in a group or society.",
+   "vi": "phổ quát, chung cho tất cả mọi người",
+   "example": "The desire to feel loved is a universal human experience.",
+   "exampleVi": "Mong muốn được yêu thương là trải nghiệm chung của mọi người."
+  },
+  {
+   "word": "input",
+   "topic": "Communication",
+   "def": "Ideas, advice or information that someone contributes to a discussion or project.",
+   "vi": "ý kiến đóng góp, sự đóng góp",
+   "example": "The teachers asked students for their input on the new school rules.",
+   "exampleVi": "Các giáo viên xin ý kiến đóng góp của học sinh về nội quy mới của trường."
+  },
+  {
+   "word": "alliance",
+   "topic": "Society",
+   "def": "An agreement between countries or groups to work together for a common purpose.",
+   "vi": "liên minh, sự liên kết",
+   "example": "Several environmental groups formed an alliance to protect the coastal forests.",
+   "exampleVi": "Một số tổ chức môi trường đã thành lập liên minh để bảo vệ rừng ven biển."
+  },
+  {
+   "word": "solar",
+   "topic": "Environment",
+   "def": "Relating to the sun or the energy it provides.",
+   "vi": "thuộc về mặt trời, từ mặt trời",
+   "example": "Solar energy can reduce our dependence on coal and natural gas.",
+   "exampleVi": "Năng lượng mặt trời có thể giúp chúng ta giảm sự phụ thuộc vào than đá và khí tự nhiên."
+  },
+  {
+   "word": "mask",
+   "topic": "Health",
+   "def": "A covering worn over part or all of the face for protection or disguise.",
+   "vi": "khẩu trang, mặt nạ",
+   "example": "The dentist wore a mask to cover her nose and mouth.",
+   "exampleVi": "Nữ nha sĩ đeo khẩu trang để che mũi và miệng."
+  },
+  {
+   "word": "faculty",
+   "topic": "Education",
+   "def": "A department or group of related departments within a university.",
+   "vi": "khoa",
+   "example": "The university's faculty of education offers several courses for future teachers.",
+   "exampleVi": "Khoa Giáo dục của trường đại học có nhiều khóa học dành cho những sinh viên muốn trở thành giáo viên."
+  },
+  {
+   "word": "tail",
+   "topic": "Animals",
+   "def": "The part of an animal's body that extends from its back end.",
+   "vi": "đuôi",
+   "example": "The dog wagged its tail excitedly when its owner came home.",
+   "exampleVi": "Con chó mừng rỡ vẫy đuôi khi chủ về nhà."
+  },
+  {
+   "word": "candidate",
+   "topic": "Work",
+   "def": "A person who applies for a job or seeks an elected position.",
+   "vi": "ứng viên, ứng cử viên",
+   "example": "We interviewed five candidates for the position of marketing manager.",
+   "exampleVi": "Chúng tôi đã phỏng vấn năm ứng viên cho vị trí trưởng phòng tiếp thị."
+  },
+  {
+   "word": "deputy",
+   "topic": "Work",
+   "def": "A person authorised to act for someone in a higher position when necessary.",
+   "vi": "cấp phó, người được ủy quyền thay mặt",
+   "example": "The director asked her deputy to chair the meeting in her absence.",
+   "exampleVi": "Giám đốc yêu cầu cấp phó chủ trì cuộc họp khi bà vắng mặt."
+  },
+  {
+   "word": "recipe",
+   "topic": "General",
+   "def": "A set of instructions explaining how to prepare a particular dish.",
+   "vi": "công thức nấu ăn, công thức chế biến",
+   "example": "This recipe explains how to make fresh bread without an oven.",
+   "exampleVi": "Công thức này hướng dẫn cách làm bánh mì tươi mà không cần lò nướng."
+  },
+  {
+   "word": "urban",
+   "topic": "Society",
+   "def": "Relating to cities or towns and the people who live there.",
+   "vi": "thuộc đô thị, ở thành thị",
+   "example": "Rapid population growth has increased the demand for housing in urban areas.",
+   "exampleVi": "Dân số tăng nhanh đã làm tăng nhu cầu nhà ở tại các khu vực đô thị."
+  },
+  {
+   "word": "noble",
+   "topic": "General",
+   "def": "Showing admirable moral qualities such as kindness, courage or honesty.",
+   "vi": "cao thượng, cao quý, cao đẹp",
+   "example": "Helping children escape poverty is a noble goal worth pursuing.",
+   "exampleVi": "Giúp trẻ em thoát nghèo là một mục tiêu cao đẹp đáng để theo đuổi."
+  },
+  {
+   "word": "ease",
+   "topic": "General",
+   "def": "The quality of being able to do something without difficulty or much effort.",
+   "vi": "sự dễ dàng, sự nhẹ nhàng",
+   "example": "After months of practice, she could perform the difficult piece with ease.",
+   "exampleVi": "Sau nhiều tháng luyện tập, cô ấy có thể chơi bản nhạc khó đó một cách dễ dàng."
+  },
+  {
+   "word": "revenge",
+   "topic": "Emotions",
+   "def": "An action intended to hurt someone because they have hurt you.",
+   "vi": "sự trả thù, sự báo thù",
+   "example": "He wanted revenge on the people who had destroyed his business.",
+   "exampleVi": "Anh ấy muốn trả thù những người đã phá hoại việc kinh doanh của mình."
+  },
+  {
+   "word": "assembly",
+   "topic": "General",
+   "def": "The process of putting separate parts together to make a complete object.",
+   "vi": "sự lắp ráp, việc lắp ráp",
+   "example": "The desk comes with clear instructions for assembly and all the necessary tools.",
+   "exampleVi": "Bàn được bán kèm hướng dẫn lắp ráp rõ ràng và đầy đủ dụng cụ cần thiết."
+  },
+  {
+   "word": "translation",
+   "topic": "Communication",
+   "def": "A written text that expresses the meaning of another text in a different language.",
+   "vi": "bản dịch",
+   "example": "I read the Vietnamese translation of the novel before reading the original.",
+   "exampleVi": "Tôi đã đọc bản dịch tiếng Việt của cuốn tiểu thuyết trước khi đọc nguyên tác."
+  },
+  {
+   "word": "genius",
+   "topic": "Psychology",
+   "def": "A person with exceptional intelligence or outstanding ability in a particular area.",
+   "vi": "thiên tài",
+   "example": "Many musicians consider Mozart a genius because of his extraordinary musical talent.",
+   "exampleVi": "Nhiều nhạc sĩ coi Mozart là một thiên tài vì tài năng âm nhạc phi thường của ông."
+  },
+  {
+   "word": "navigation",
+   "topic": "Travel",
+   "def": "The process of finding your position and planning a route to your destination.",
+   "vi": "việc định hướng, việc dẫn đường",
+   "example": "Before modern technology, sailors relied on the stars for navigation.",
+   "exampleVi": "Trước khi có công nghệ hiện đại, các thủy thủ dựa vào những vì sao để xác định phương hướng."
+  },
+  {
+   "word": "plot",
+   "topic": "Culture",
+   "def": "The series of connected events that make up a story.",
+   "vi": "cốt truyện",
+   "example": "The film has a complicated plot with several unexpected twists.",
+   "exampleVi": "Bộ phim có cốt truyện phức tạp với nhiều tình tiết bất ngờ."
+  },
+  {
+   "word": "convention",
+   "topic": "Culture",
+   "def": "A way of behaving that is widely accepted within a society or group.",
+   "vi": "quy ước, thông lệ, tập quán",
+   "example": "Social conventions about how to greet strangers vary from country to country.",
+   "exampleVi": "Các quy ước xã hội về cách chào hỏi người lạ khác nhau tùy từng quốc gia."
+  },
+  {
+   "word": "replacement",
+   "topic": "General",
+   "def": "A person or thing that takes the place of another.",
+   "vi": "người thay thế, vật thay thế",
+   "example": "The school is looking for a replacement for our retiring science teacher.",
+   "exampleVi": "Nhà trường đang tìm người thay thế giáo viên môn khoa học sắp nghỉ hưu của chúng tôi."
+  },
+  {
+   "word": "rear",
+   "topic": "General",
+   "def": "Located at or near the back of something.",
+   "vi": "ở phía sau, đằng sau",
+   "example": "Passengers should leave the bus through the rear door.",
+   "exampleVi": "Hành khách nên xuống xe buýt bằng cửa sau."
+  },
+  {
+   "word": "external",
+   "topic": "General",
+   "def": "Located on the outside of something.",
+   "vi": "bên ngoài, ở phía ngoài",
+   "example": "The external walls of the house need a fresh coat of paint.",
+   "exampleVi": "Các bức tường bên ngoài ngôi nhà cần được sơn lại."
+  },
+  {
+   "word": "torture",
+   "topic": "Society",
+   "def": "To deliberately cause someone severe pain, often to punish them or obtain information.",
+   "vi": "tra tấn, hành hạ",
+   "example": "The guards tortured prisoners to force them to reveal sensitive information.",
+   "exampleVi": "Lính canh tra tấn tù nhân để ép họ tiết lộ thông tin nhạy cảm."
+  },
+  {
+   "word": "decent",
+   "topic": "General",
+   "def": "Of a reasonably good or acceptable standard.",
+   "vi": "tươm tất, khá tốt, tạm ổn",
+   "example": "It is becoming harder to find decent housing at an affordable price.",
+   "exampleVi": "Ngày càng khó tìm được chỗ ở tươm tất với giá phải chăng."
+  },
+  {
+   "word": "reverse",
+   "topic": "General",
+   "def": "To change something so that it develops in the opposite direction.",
+   "vi": "đảo ngược, làm đảo chiều",
+   "example": "The government hopes to reverse the decline in public transport use.",
+   "exampleVi": "Chính phủ hy vọng có thể đảo ngược xu hướng suy giảm số người sử dụng phương tiện công cộng."
+  },
+  {
+   "word": "walker",
+   "topic": "Travel",
+   "def": "A person who travels on foot, especially for pleasure or exercise.",
+   "vi": "người đi bộ",
+   "example": "The mountain trail attracts hundreds of walkers every weekend.",
+   "exampleVi": "Con đường mòn trên núi thu hút hàng trăm người đi bộ mỗi cuối tuần."
+  },
+  {
+   "word": "pearl",
+   "topic": "General",
+   "def": "A small, smooth, usually round object formed inside certain shellfish and valued as jewellery.",
+   "vi": "ngọc trai, viên ngọc trai",
+   "example": "Her necklace was made of small white pearls from a local farm.",
+   "exampleVi": "Chiếc vòng cổ của cô ấy được làm từ những viên ngọc trai trắng nhỏ ở một cơ sở nuôi trai địa phương."
+  },
+  {
+   "word": "eagle",
+   "topic": "Animals",
+   "def": "A large hunting bird with excellent eyesight, strong claws and a curved beak.",
+   "vi": "đại bàng, chim đại bàng",
+   "example": "An eagle flew high above the valley, searching for prey.",
+   "exampleVi": "Một con đại bàng bay cao trên thung lũng để tìm con mồi."
+  },
+  {
+   "word": "mercy",
+   "topic": "Emotions",
+   "def": "Kindness shown by forgiving someone or choosing not to punish them severely.",
+   "vi": "lòng khoan dung, lòng thương xót",
+   "example": "The judge showed mercy by giving the young offender a lighter sentence.",
+   "exampleVi": "Vị thẩm phán thể hiện lòng khoan dung khi tuyên mức án nhẹ hơn cho người phạm tội trẻ tuổi."
+  },
+  {
+   "word": "squad",
+   "topic": "General",
+   "def": "A group of players chosen to represent a team in a competition.",
+   "vi": "đội hình, đội tuyển",
+   "example": "The coach named three new players in the national squad.",
+   "exampleVi": "Huấn luyện viên đã gọi ba cầu thủ mới vào đội tuyển quốc gia."
+  },
+  {
+   "word": "circuit",
+   "topic": "Science",
+   "def": "A complete path through which an electric current can flow.",
+   "vi": "mạch điện",
+   "example": "Closing the switch completes the circuit and lights the bulb.",
+   "exampleVi": "Khi đóng công tắc, mạch điện khép kín và bóng đèn sáng lên."
+  },
+  {
+   "word": "perspective",
+   "topic": "Psychology",
+   "def": "A particular way of thinking about or understanding a situation.",
+   "vi": "góc nhìn, quan điểm, cách nhìn nhận",
+   "example": "Living abroad gave me a different perspective on my own culture.",
+   "exampleVi": "Việc sống ở nước ngoài đã cho tôi một góc nhìn khác về văn hóa của chính mình."
+  },
+  {
+   "word": "execution",
+   "topic": "Work",
+   "def": "The process of carrying out a plan, task or action.",
+   "vi": "sự thực hiện, việc triển khai",
+   "example": "Successful execution of the project requires close cooperation between all departments.",
+   "exampleVi": "Việc triển khai dự án thành công đòi hỏi sự phối hợp chặt chẽ giữa tất cả các phòng ban."
+  },
+  {
+   "word": "massage",
+   "topic": "Health",
+   "def": "A treatment that involves rubbing or pressing muscles to relieve pain or help someone relax.",
+   "vi": "sự xoa bóp, liệu pháp mát-xa",
+   "example": "A gentle massage helped relieve the tension in my shoulders.",
+   "exampleVi": "Việc xoa bóp nhẹ nhàng giúp tôi giảm cảm giác căng cứng ở vai."
+  },
+  {
+   "word": "fraud",
+   "topic": "Society",
+   "def": "The crime of deliberately deceiving someone to obtain money or another benefit.",
+   "vi": "hành vi lừa đảo, tội gian lận",
+   "example": "The manager was accused of fraud after submitting false expense claims.",
+   "exampleVi": "Người quản lý bị cáo buộc gian lận sau khi nộp các bản kê chi phí sai sự thật."
+  },
+  {
+   "word": "evaluation",
+   "topic": "Education",
+   "def": "The process of judging the quality, value or effectiveness of something.",
+   "vi": "sự đánh giá, việc đánh giá",
+   "example": "An independent evaluation found that the reading programme improved students' vocabulary.",
+   "exampleVi": "Một đợt đánh giá độc lập cho thấy chương trình đọc sách đã giúp học sinh mở rộng vốn từ."
+  },
+  {
+   "word": "retirement",
+   "topic": "Work",
+   "def": "The period of life after someone permanently stops working, usually because of their age.",
+   "vi": "thời gian nghỉ hưu, những năm tháng về hưu",
+   "example": "My parents plan to spend their retirement travelling around the country.",
+   "exampleVi": "Bố mẹ tôi dự định dành những năm tháng nghỉ hưu để đi du lịch khắp đất nước."
+  },
+  {
+   "word": "programming",
+   "topic": "Technology",
+   "def": "The activity of writing instructions that tell a computer what to do.",
+   "vi": "việc lập trình, lập trình máy tính",
+   "example": "Students learn basic programming by creating simple games in class.",
+   "exampleVi": "Học sinh học lập trình cơ bản bằng cách tạo các trò chơi đơn giản trên lớp."
+  },
+  {
+   "word": "valentine",
+   "topic": "Culture",
+   "def": "A card, gift or message expressing romantic affection, especially on February 14.",
+   "vi": "thiệp Valentine, quà Valentine",
+   "example": "She sent him a handmade valentine with a short poem inside.",
+   "exampleVi": "Cô ấy gửi anh một tấm thiệp Valentine tự làm có viết một bài thơ ngắn bên trong."
+  },
+  {
+   "word": "browse",
+   "topic": "General",
+   "def": "To look through things casually to see whether anything interests you.",
+   "vi": "xem qua, xem lướt, lướt xem",
+   "example": "I like to browse the shelves before choosing a book to buy.",
+   "exampleVi": "Tôi thích xem qua các kệ sách trước khi chọn mua một cuốn."
+  },
+  {
+   "word": "assault",
+   "topic": "Society",
+   "def": "A violent physical attack on another person.",
+   "vi": "vụ hành hung, cuộc tấn công",
+   "example": "Police are investigating an assault outside the railway station last night.",
+   "exampleVi": "Cảnh sát đang điều tra một vụ hành hung xảy ra bên ngoài nhà ga tối qua."
+  },
+  {
+   "word": "literally",
+   "topic": "Communication",
+   "def": "In the exact meaning of the words used, without exaggeration or a figurative meaning.",
+   "vi": "theo nghĩa đen, đúng nghĩa",
+   "example": "The phrase 'break the ice' should rarely be understood literally in conversation.",
+   "exampleVi": "Trong giao tiếp, hiếm khi nên hiểu cụm từ 'break the ice' theo nghĩa đen là 'phá băng'."
+  },
+  {
+   "word": "headquarters",
+   "topic": "Business",
+   "def": "The main office or building from which an organisation is managed.",
+   "vi": "trụ sở chính, tổng hành dinh",
+   "example": "The company moved its headquarters to a larger building in Hanoi.",
+   "exampleVi": "Công ty đã chuyển trụ sở chính đến một tòa nhà lớn hơn ở Hà Nội."
+  },
+  {
+   "word": "evolution",
+   "topic": "General",
+   "def": "The gradual development or change of something over a long period.",
+   "vi": "sự phát triển, quá trình biến đổi, sự tiến hóa",
+   "example": "The museum traces the evolution of transport from horse-drawn carts to electric cars.",
+   "exampleVi": "Bảo tàng tái hiện quá trình phát triển của phương tiện giao thông từ xe ngựa đến ô tô điện."
+  },
+  {
+   "word": "necessarily",
+   "topic": "General",
+   "def": "In a way that is certain to happen or be true.",
+   "vi": "nhất thiết, tất yếu",
+   "example": "A higher price does not necessarily mean better quality.",
+   "exampleVi": "Giá cao hơn không nhất thiết đồng nghĩa với chất lượng tốt hơn."
+  },
+  {
+   "word": "spin",
+   "topic": "General",
+   "def": "To turn around a central point quickly.",
+   "vi": "quay, xoay tròn",
+   "example": "The wheels continued to spin after the bicycle fell over.",
+   "exampleVi": "Hai bánh xe vẫn tiếp tục quay sau khi chiếc xe đạp bị đổ."
+  },
+  {
+   "word": "partnership",
+   "topic": "Business",
+   "def": "An arrangement in which people or organisations work together towards a shared goal.",
+   "vi": "quan hệ đối tác, sự hợp tác",
+   "example": "The university formed a partnership with local businesses to offer student internships.",
+   "exampleVi": "Trường đại học thiết lập quan hệ hợp tác với các doanh nghiệp địa phương để tạo cơ hội thực tập cho sinh viên."
+  }
+ ]
+}
