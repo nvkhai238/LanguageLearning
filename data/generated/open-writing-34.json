@@ -1,0 +1,164 @@
+{
+ "items": [
+  {
+   "id": "wp_t2pa16_advantages_disadvantages_hosting_games",
+   "title": "Hosting Major International Sporting Events",
+   "topic": "Society",
+   "outline": [
+    "Mở bài nêu rõ bất lợi thường lớn hơn lợi ích, trừ khi mỗi địa điểm thi đấu đã có đơn vị thuê và kinh phí vận hành sau sự kiện.",
+    "Thân bài 1 thừa nhận thời hạn tổ chức cố định có thể giúp thành phố vượt qua những trở ngại chính trị và hoàn thành các dự án giao thông đúng hạn.",
+    "Phân tích thêm cơ hội nhận vốn từ ngân sách quốc gia cho những dự án vượt quá khả năng tài chính của thành phố.",
+    "Thân bài 2 đối chiếu hai tuần thi đấu với hàng chục năm bảo trì công trình, đồng thời chỉ ra rằng khu vực chịu ảnh hưởng của việc xây dựng có thể không được hưởng nhiều lợi ích.",
+    "So sánh trực tiếp hai mặt bằng cách lập luận rằng thành phố có thể tự đặt thời hạn hoàn thành tuyến đường sắt, nhưng khó tránh việc xây sân vận động quá lớn nếu đăng cai.",
+    "Kết bài nhắc lại lập trường và điều kiện ngoại lệ. Tránh tự đặt ra những con số hàng tỷ đô la để minh họa chi phí."
+   ],
+   "phrases": [
+    {
+     "en": "bid to host a sporting event",
+     "vi": "tham gia tranh quyền đăng cai một sự kiện thể thao"
+    },
+    {
+     "en": "meet a deadline",
+     "vi": "hoàn thành đúng thời hạn"
+    },
+    {
+     "en": "the maintenance burden of large stadiums",
+     "vi": "gánh nặng bảo trì các sân vận động lớn"
+    },
+    {
+     "en": "stand empty after the event",
+     "vi": "bị bỏ không sau sự kiện"
+    },
+    {
+     "en": "make way for new arenas",
+     "vi": "nhường chỗ cho các nhà thi đấu mới"
+    },
+    {
+     "en": "public funds",
+     "vi": "nguồn ngân sách nhà nước"
+    },
+    {
+     "en": "a lasting legacy",
+     "vi": "di sản có giá trị lâu dài"
+    },
+    {
+     "en": "at the taxpayer's expense",
+     "vi": "bằng tiền của người đóng thuế"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_t2pa17_advantages_disadvantages_cashless_payment",
+   "title": "A Society Without Cash Payments",
+   "topic": "Business",
+   "outline": [
+    "Mở bài giới thiệu xu hướng chỉ nhận thanh toán bằng thẻ hoặc điện thoại và nêu rõ người bán được hưởng nhiều lợi ích, trong khi một bộ phận người mua gặp khó khăn.",
+    "Thân bài 1 giải thích việc đếm, cất giữ và mang tiền mặt đến ngân hàng tốn thời gian ngoài giờ làm và có nguy cơ thất thoát tiền.",
+    "Nêu thêm lợi ích của việc trả lương qua chuyển khoản vì người lao động có bằng chứng để kiểm tra xem mình đã được trả đủ lương chưa.",
+    "Thân bài 2 lấy ví dụ về người không có tài khoản ngân hàng hoặc thiết bị phù hợp nên không thể lên xe buýt hay mua hàng.",
+    "Phân tích tình huống mất điện hoặc mất kết nối mạng khiến cả dãy cửa hàng không thể nhận thanh toán và không còn tiền mặt để dùng thay thế.",
+    "Dùng thì hiện tại đơn để trình bày hai mặt với dung lượng tương đương. Tránh sa đà vào vấn đề lừa đảo trực tuyến nói chung."
+   ],
+   "phrases": [
+    {
+     "en": "accept payment by card",
+     "vi": "chấp nhận thanh toán bằng thẻ"
+    },
+    {
+     "en": "handle cash",
+     "vi": "thực hiện các công việc liên quan đến thu chi tiền mặt"
+    },
+    {
+     "en": "leave a record of each payment",
+     "vi": "lưu lại thông tin về từng khoản thanh toán"
+    },
+    {
+     "en": "be shut out of essential services",
+     "vi": "không thể tiếp cận các dịch vụ thiết yếu"
+    },
+    {
+     "en": "fall back on cash",
+     "vi": "dùng tiền mặt khi các cách thanh toán khác không hoạt động"
+    },
+    {
+     "en": "bank branch closures",
+     "vi": "việc đóng cửa các chi nhánh ngân hàng"
+    },
+    {
+     "en": "be paid in full",
+     "vi": "được trả đủ tiền"
+    },
+    {
+     "en": "pay wages by bank transfer",
+     "vi": "trả lương qua chuyển khoản ngân hàng"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "leaves a proof",
+     "right": "leaves proof",
+     "reason": "Proof is uncountable when it means evidence of a payment."
+    },
+    {
+     "wrong": "in that moment the cash is the only solution",
+     "right": "at that moment cash is the only solution",
+     "reason": "The standard expression for a specific point in time is 'at that moment', and cash used in a general sense takes no article."
+    },
+    {
+     "wrong": "creates a proof of every payment",
+     "right": "provides proof of every payment",
+     "reason": "Proof is uncountable when it refers to evidence that a transaction took place."
+    }
+   ]
+  },
+  {
+   "id": "wp_t2pa18_advantages_disadvantages_global_streaming",
+   "title": "Global Streaming and National Television",
+   "topic": "Culture",
+   "outline": [
+    "Mở bài giới thiệu sự chuyển dịch từ truyền hình trong nước sang một số ít nền tảng quốc tế, rồi nêu cả lợi ích cho người xem lẫn bất lợi đối với việc sản xuất và thưởng thức phim.",
+    "Thân bài 1 so sánh lịch phát sóng cố định trước đây với kho phim hiện nay, nơi người xem có thể tự chọn nội dung và thời điểm xem.",
+    "Minh họa cách một bộ phim bằng ngôn ngữ ít người sử dụng có thể tiếp cận khán giả ở hàng chục thị trường nhờ nền tảng quốc tế và phụ đề.",
+    "Thân bài 2 giải thích vì sao quyền quyết định sản xuất phim tập trung vào vài công ty lớn khi các đài trong nước mất nguồn thu quảng cáo và khó tài trợ cho dự án mới.",
+    "Phân tích việc khán giả ít có dịp cùng xem một chương trình vào buổi tối và trò chuyện về chương trình đó vào hôm sau. Tránh sa vào kể chuyện hoài niệm.",
+    "Dùng thì quá khứ đơn khi nói về thói quen xem truyền hình trước đây và hiện tại đơn khi mô tả xu hướng hiện nay. Dành dung lượng tương đương cho hai mặt."
+   ],
+   "phrases": [
+    {
+     "en": "commission a series",
+     "vi": "đặt hàng sản xuất một bộ phim dài tập"
+    },
+    {
+     "en": "reach an international audience",
+     "vi": "tiếp cận khán giả quốc tế"
+    },
+    {
+     "en": "at prime time",
+     "vi": "vào khung giờ vàng"
+    },
+    {
+     "en": "concentrate decisions in a few hands",
+     "vi": "tập trung quyền quyết định vào tay một số ít người"
+    },
+    {
+     "en": "compete for viewers",
+     "vi": "cạnh tranh để thu hút người xem"
+    },
+    {
+     "en": "a shared point of reference",
+     "vi": "một chủ đề chung mà mọi người đều biết và có thể bàn luận"
+    },
+    {
+     "en": "be available on demand",
+     "vi": "có thể xem bất cứ lúc nào theo yêu cầu"
+    },
+    {
+     "en": "keep subscribers paying",
+     "vi": "giữ chân người dùng để họ tiếp tục trả phí thuê bao"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "items": [
+  {
+   "id": "set_r2pa_a_fair_rule_905",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "bring in a rule",
+     "vi": "đưa ra một quy định mới"
+    },
+    {
+     "en": "stick to the rules",
+     "vi": "tuân thủ đúng quy định"
+    },
+    {
+     "en": "turn a blind eye",
+     "vi": "nhắm mắt làm ngơ"
+    },
+    {
+     "en": "get away with something",
+     "vi": "làm sai mà không bị phát hiện"
+    },
+    {
+     "en": "put up with something",
+     "vi": "chịu đựng điều gì đó"
+    },
+    {
+     "en": "for the sake of",
+     "vi": "vì (lợi ích của), để giữ gìn"
+    },
+    {
+     "en": "the greater good",
+     "vi": "lợi ích chung"
+    },
+    {
+     "en": "jump the queue",
+     "vi": "chen hàng"
+    },
+    {
+     "en": "enforce",
+     "vi": "thực thi, buộc tuân thủ (quy định)"
+    }
+   ]
+  },
+  {
+   "id": "set_r2pa_a_cheap_change_906",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "cost next to nothing",
+     "vi": "gần như không tốn đồng nào"
+    },
+    {
+     "en": "make a difference",
+     "vi": "tạo ra sự thay đổi đáng kể"
+    },
+    {
+     "en": "get round to something",
+     "vi": "cuối cùng cũng bắt tay vào làm việc đã trì hoãn"
+    },
+    {
+     "en": "fall through the cracks",
+     "vi": "bị bỏ sót vì không ai chịu trách nhiệm"
+    },
+    {
+     "en": "a drop in the ocean",
+     "vi": "như muối bỏ bể"
+    },
+    {
+     "en": "be worth the effort",
+     "vi": "đáng công sức bỏ ra"
+    },
+    {
+     "en": "put something off",
+     "vi": "trì hoãn việc gì đó"
+    },
+    {
+     "en": "red tape",
+     "vi": "thủ tục hành chính rườm rà"
+    },
+    {
+     "en": "long overdue",
+     "vi": "đáng lẽ phải làm từ lâu"
+    }
+   ]
+  },
+  {
+   "id": "set_r2pa_unfinished_ambition_907",
+   "topic": "Psychology",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "put something on the back burner",
+     "vi": "tạm gác việc gì đó lại"
+    },
+    {
+     "en": "keep at something",
+     "vi": "kiên trì làm việc gì đó"
+    },
+    {
+     "en": "give something up",
+     "vi": "từ bỏ việc gì đó"
+    },
+    {
+     "en": "have your heart set on something",
+     "vi": "hết lòng mong muốn điều gì đó"
+    },
+    {
+     "en": "make headway",
+     "vi": "đạt được tiến triển"
+    },
+    {
+     "en": "stick with it",
+     "vi": "kiên trì theo đuổi đến cùng"
+    },
+    {
+     "en": "in fits and starts",
+     "vi": "thất thường, lúc làm lúc nghỉ"
+    },
+    {
+     "en": "a long-term goal",
+     "vi": "mục tiêu dài hạn"
+    },
+    {
+     "en": "half-hearted",
+     "vi": "hời hợt, thiếu nhiệt tình"
+    },
+    {
+     "en": "daunting",
+     "vi": "khiến người ta nản lòng, e ngại"
+    }
+   ]
+  },
+  {
+   "id": "set_r2pa_advice_ignored_908",
+   "topic": "Psychology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "take somebody's advice",
+     "vi": "nghe theo lời khuyên của ai đó"
+    },
+    {
+     "en": "go your own way",
+     "vi": "làm theo ý mình"
+    },
+    {
+     "en": "have second thoughts",
+     "vi": "bắt đầu thấy phân vân về quyết định của mình"
+    },
+    {
+     "en": "kick yourself",
+     "vi": "tự trách mình"
+    },
+    {
+     "en": "talk somebody out of something",
+     "vi": "thuyết phục ai đó đừng làm việc gì"
+    },
+    {
+     "en": "come round to something",
+     "vi": "dần dần đổi ý và chấp nhận điều gì đó"
+    },
+    {
+     "en": "a word of warning",
+     "vi": "một lời cảnh báo"
+    },
+    {
+     "en": "live with a decision",
+     "vi": "chấp nhận hậu quả của quyết định"
+    },
+    {
+     "en": "well-intentioned",
+     "vi": "có ý tốt"
+    },
+    {
+     "en": "stubborn",
+     "vi": "bướng bỉnh, cố chấp"
+    }
+   ]
+  },
+  {
+   "id": "set_thinking_place_r2pa1",
+   "topic": "Psychology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "mull something over",
+     "vi": "nghiền ngẫm, suy nghĩ kỹ về điều gì đó"
+    },
+    {
+     "en": "weigh something up",
+     "vi": "cân nhắc thiệt hơn"
+    },
+    {
+     "en": "go round in circles",
+     "vi": "nghĩ luẩn quẩn mãi không ra"
+    },
+    {
+     "en": "sit on the fence",
+     "vi": "lưỡng lự, không chịu ngả về bên nào"
+    },
+    {
+     "en": "sleep on it",
+     "vi": "để qua một đêm rồi mới quyết định"
+    },
+    {
+     "en": "have second thoughts",
+     "vi": "bắt đầu thấy phân vân về quyết định của mình"
+    },
+    {
+     "en": "a change of scene",
+     "vi": "sự thay đổi không khí, đổi môi trường"
+    },
+    {
+     "en": "make a snap decision",
+     "vi": "quyết định chớp nhoáng"
+    },
+    {
+     "en": "put something off",
+     "vi": "trì hoãn việc gì đó"
+    },
+    {
+     "en": "talk yourself into something",
+     "vi": "tự thuyết phục mình làm việc gì đó"
+    }
+   ]
+  },
+  {
+   "id": "set_interesting_building_r2pa2",
+   "topic": "Culture",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "date back to",
+     "vi": "có từ (thời điểm nào đó trong quá khứ)"
+    },
+    {
+     "en": "an eyesore",
+     "vi": "công trình chướng mắt, làm xấu cảnh quan"
+    },
+    {
+     "en": "blend in with",
+     "vi": "hòa hợp với (cảnh quan xung quanh)"
+    },
+    {
+     "en": "stand out",
+     "vi": "nổi bật"
+    },
+    {
+     "en": "out of keeping with",
+     "vi": "lạc lõng, không hài hòa với"
+    },
+    {
+     "en": "fall into disrepair",
+     "vi": "xuống cấp do không được tu sửa"
+    },
+    {
+     "en": "knock something down",
+     "vi": "phá dỡ công trình nào đó"
+    },
+    {
+     "en": "worth a second look",
+     "vi": "đáng để dừng lại ngắm kỹ hơn"
+    },
+    {
+     "en": "put a building up",
+     "vi": "xây dựng một tòa nhà"
+    },
+    {
+     "en": "have a bit of character",
+     "vi": "có nét riêng"
+    }
+   ]
+  }
+ ]
+}

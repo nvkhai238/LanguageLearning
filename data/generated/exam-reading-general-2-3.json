@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 28,
+   "explanation": "Đoạn C giải thích rằng khi nền đất chuyển động, các viên đá dịch chuyển vài milimét rồi lại khớp chặt vào nhau. Nhờ vậy, tường không dùng vữa bền hơn tường có vữa trên nền đất thiếu ổn định. Đoạn F chỉ nói về việc một chỗ hở rộng dần do thiếu bảo dưỡng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 29,
+   "explanation": "Đoạn F cho biết \"Nobody counted the walls, so nobody could say what was being lost\". Vì không ai từng thống kê số lượng tường nên không có số liệu ban đầu để xác định mức độ tổn thất. Đoạn E chỉ giải thích nguyên nhân khiến việc bảo dưỡng tường giảm đi.",
+   "keyProblem": ""
+  },
+  {
+   "n": 30,
+   "explanation": "Đoạn B mô tả cách người thợ đặt một viên đá dài xuyên suốt chiều rộng của tường để liên kết hai mặt tường với nhau. Đoạn C chỉ giải thích cách hai mặt tường nghiêng vào nhau để nâng đỡ nhau.",
+   "keyProblem": ""
+  },
+  {
+   "n": 31,
+   "explanation": "Đoạn G cho biết trước đây người ta học nghề từ người thân, còn nay hệ thống cấp chứng chỉ giúp cả những người ngoài gia đình cũng có thể vào nghề. Đoạn H nói về sự thay đổi trong lý do sửa tường, không đề cập đến việc ai có thể học nghề.",
+   "keyProblem": ""
+  },
+  {
+   "n": 32,
+   "explanation": "Đáp án B vì đoạn D khẳng định \"What the wall looks like is decided by the stone, not by the builder's taste.\" Đá dạng phiến tạo thành các hàng đều, còn đá tròn khiến các hàng đá nhấp nhô. D dễ gây nhầm vì người đi bộ có thể nhìn tường để nhận ra địa phương, nhưng chính loại đá quyết định hình dáng tường.",
+   "keyProblem": ""
+  },
+  {
+   "n": 33,
+   "explanation": "Đáp án C vì đoạn E nêu hai thay đổi diễn ra cùng lúc là \"wages rose and wire became cheap\". Nông dân chuyển sang dùng cọc và dây thép để tiết kiệm chi phí. B sai vì đá bên cạnh chỗ hở chỉ bị lấy đi dùng vào việc khác sau khi chỗ đó đã được sửa bằng dây thép.",
+   "keyProblem": ""
+  },
+  {
+   "n": 34,
+   "explanation": "Đáp án A vì đoạn H cho biết nhiều bức tường nay được sửa bằng ngân sách công để bảo vệ môi trường sống của các loài sinh vật, điều mà người xây ban đầu chưa từng nghĩ tới. B sai vì bài đọc không cho rằng sự quan tâm của công chúng đến nghề truyền thống là lý do cấp kinh phí.",
+   "keyProblem": ""
+  },
+  {
+   "n": 35,
+   "explanation": "Đáp án là \"friction\" (lực ma sát). Đoạn A cho biết cả bức tường đứng vững nhờ lực ma sát và sự cẩn thận khi chọn đá. Cụm \"the care\" nói về khâu chọn đá, còn câu hỏi yêu cầu yếu tố vật lý giúp giữ các viên đá tại chỗ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 36,
+   "explanation": "Đoạn B viết \"small stone called hearting\", nên tên gọi cần điền là \"hearting\". Từ \"rubble\" xuất hiện ngay sau đó nhưng bị loại trừ rõ ràng qua cụm \"which is not rubble\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 37,
+   "explanation": "Đoạn C viết \"a dry wall accommodates it\", nghĩa là tường không dùng vữa có thể thích ứng với sự chuyển động. Động từ \"resists\" dùng cho tường có vữa. Vì chủ ngữ \"a dry wall\" ở số ít nên phải điền \"accommodates\", có đuôi -s.",
+   "keyProblem": ""
+  },
+  {
+   "n": 38,
+   "explanation": "Đoạn D mô tả hàng đá đặt nghiêng trên đỉnh tường bằng cụm \"the top resembles a saw\", nên đáp án là \"saw\" (cái cưa). Từ \"brick-built\" mô tả vẻ ngoài của cả bức tường xây bằng đá dạng phiến, không phải hình dáng hàng đá trên đỉnh.",
+   "keyProblem": ""
+  },
+  {
+   "n": 39,
+   "explanation": "Đoạn E cho biết nông dân \"began to repair the gaps with posts and wire\", tức là dùng cọc và dây thép để vá những chỗ hở. Nếu chỉ trả lời \"wire\" thì sẽ thiếu một trong hai vật liệu được nêu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 40,
+   "explanation": "Đoạn G viết \"usually paid by the metre\", nghĩa là tiền trợ cấp thường được tính theo số mét tường, nên đáp án là \"by the metre\". Yêu cầu công trình đạt tiêu chuẩn là điều kiện để được nhận trợ cấp, còn \"a set length\" là chiều dài đoạn tường phải xây lại khi thi lấy chứng chỉ.",
+   "keyProblem": ""
+  }
+ ]
+}

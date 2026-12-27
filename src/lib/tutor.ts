@@ -1,7 +1,7 @@
 import type { Mistake, TutorRequest, TutorTurn } from '../types.ts'
 
 /** Splits the learner's sentence into plain parts and the parts that belong to a mistake. */
-export function markMistakes(text: string, mistakes: Mistake[]): { text: string; wrong: boolean }[] {
+export function markMistakes(text: string, mistakes: Pick<Mistake, 'wrong'>[]): { text: string; wrong: boolean }[] {
   const parts: { text: string; wrong: boolean }[] = []
   const lower = text.toLowerCase()
   let from = 0
@@ -27,10 +27,19 @@ export class TutorError extends Error {
   constructor(code: string, detail = '') { super(detail); this.code = code }
 }
 
-export async function askTutor(request: TutorRequest, signal: AbortSignal): Promise<TutorTurn> {
-  const response = await fetch('api/tutor', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(request), signal })
+export async function callApi<T>(path: string, request: unknown, signal: AbortSignal): Promise<T> {
+  const response = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(request), signal })
   // A static host answers with its own page instead of JSON.
   const body = await response.json().catch(() => ({ error: 'no_server' }))
   if (!response.ok || body.error) throw new TutorError(body.error ?? 'failed', body.detail)
   return body
 }
+
+export const askTutor = (request: TutorRequest, signal: AbortSignal) => callApi<TutorTurn>('api/tutor', request, signal)
+
+/** Vietnamese names of the mistake types, including the ones only essays have. */
+export const MISTAKE_NAMES: Record<string, string> = {
+  tense: 'Thì', 'verb form': 'Dạng động từ', agreement: 'Hòa hợp chủ ngữ, động từ', article: 'Mạo từ', plural: 'Số nhiều', preposition: 'Giới từ',
+  'word order': 'Trật tự từ', 'word form': 'Từ loại', 'word choice': 'Chọn từ', 'missing word': 'Thiếu từ', 'extra word': 'Thừa từ',
+  spelling: 'Chính tả', punctuation: 'Dấu câu', linking: 'Liên kết ý', style: 'Văn phong', 'wrong data': 'Sai số liệu',
+} satisfies Record<Mistake['type'], string> & Record<string, string>

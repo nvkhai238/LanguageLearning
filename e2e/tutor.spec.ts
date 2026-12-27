@@ -43,6 +43,30 @@ test('a spoken sentence is corrected and its mistakes are kept', async ({ page }
   await expect(page.getByRole('complementary').getByText('bought')).toBeVisible()
 })
 
+test('where the speech service is blocked, the recording is turned into text on the device', async ({ page }) => {
+  await answerWith(page, 200, turn)
+  await page.addInitScript((text) => {
+    class Blocked extends EventTarget {
+      onerror: ((e: unknown) => void) | null = null
+      onend: (() => void) | null = null
+      start() { setTimeout(() => { this.onerror?.({ error: 'network' }); this.onend?.() }) }
+    }
+    // Stands in for the model, which is a 63 MB download; it still checks that real sound arrives.
+    class Model extends EventTarget {
+      postMessage({ id, sound }: { id: number; sound?: Float32Array }) {
+        if (sound) setTimeout(() => this.dispatchEvent(new MessageEvent('message', { data: sound.length > 4000 ? { id, text } : { id, failed: true } })))
+      }
+    }
+    Object.assign(window, { SpeechRecognition: Blocked, webkitSpeechRecognition: Blocked, Worker: Model })
+  }, said)
+  await page.goto('#/tutor')
+  await page.getByRole('button', { name: 'Nói', exact: true }).click()
+  await expect(page.getByText('Chữ hiện ra khi bạn dừng')).toBeVisible()
+  await page.waitForTimeout(600)
+  await page.getByRole('button', { name: 'Dừng và gửi' }).click()
+  await expect(page.getByText(turn.corrected)).toBeVisible()
+})
+
 test('a failed request gives the sentence back', async ({ page }) => {
   await answerWith(page, 502, { error: 'failed' })
   await page.goto('#/tutor')

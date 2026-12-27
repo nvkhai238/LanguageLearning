@@ -1,0 +1,231 @@
+{
+ "items": [
+  {
+   "id": "wp_t2od_04_opinion_translation_apps_school_languages",
+   "title": "Translation Apps and School Language Lessons",
+   "topic": "Education",
+   "outline": [
+    "Mở bài: nêu rõ bạn không đồng ý với việc bỏ môn ngoại ngữ, nhưng cho rằng mục tiêu dạy nên chuyển từ dịch để thi sang giao tiếp thật.",
+    "Thân bài 1: thừa nhận điểm mạnh của phía bên kia, ví dụ ứng dụng xử lý việc gọi món tốt hơn nhiều học sinh mới ra trường và thời khóa biểu có hạn.",
+    "Thân bài 2: phản biện rằng ứng dụng chỉ chuyển được từ ngữ chứ không xây dựng được mối quan hệ; thêm ý học ngoại ngữ giúp hiểu rõ ngữ pháp tiếng mẹ đẻ.",
+    "Dùng thì hiện tại đơn cho các nhận định chung, và dùng danh từ số nhiều không có \"the\" khi nói khái quát (students, languages, teachers).",
+    "Tránh lập luận kiểu \"ứng dụng là xấu\" và không bịa số liệu về số người học ngoại ngữ.",
+    "Kết bài: khẳng định lại quan điểm và đề xuất dành nhiều thời gian hơn cho kỹ năng nói."
+   ],
+   "phrases": [
+    {
+     "en": "get by in a language",
+     "vi": "giao tiếp tạm đủ dùng bằng một ngôn ngữ"
+    },
+    {
+     "en": "a working knowledge of",
+     "vi": "kiến thức đủ dùng về"
+    },
+    {
+     "en": "make room in the timetable for",
+     "vi": "dành chỗ trong thời khóa biểu cho"
+    },
+    {
+     "en": "take language skills for granted",
+     "vi": "coi kỹ năng ngôn ngữ là điều hiển nhiên"
+    },
+    {
+     "en": "in real time",
+     "vi": "theo thời gian thực, ngay tức thì"
+    },
+    {
+     "en": "build a rapport with",
+     "vi": "tạo dựng mối quan hệ gần gũi với"
+    },
+    {
+     "en": "a by-product of",
+     "vi": "kết quả phụ của"
+    },
+    {
+     "en": "translation software",
+     "vi": "phần mềm dịch thuật"
+    },
+    {
+     "en": "a compulsory subject",
+     "vi": "môn học bắt buộc"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "the students should not be obliged to study a foreign language in the school",
+     "right": "students should no longer be obliged to study a foreign language at school",
+     "reason": "General plural nouns take no article, and the usual phrase for being a pupil is \"at school\"."
+    },
+    {
+     "wrong": "the reason of it",
+     "right": "the reason for it",
+     "reason": "The noun \"reason\" is followed by the preposition \"for\", not \"of\"."
+    },
+    {
+     "wrong": "write the exercises",
+     "right": "do written exercises",
+     "reason": "The natural collocation is \"do exercises\", and no article is needed for exercises in general."
+    },
+    {
+     "wrong": "open their mouth",
+     "right": "open their mouths",
+     "reason": "Several people have several mouths, so the noun should be plural."
+    },
+    {
+     "wrong": "is doing this job perfectly",
+     "right": "can do this job perfectly",
+     "reason": "A general ability needs \"can\" or the present simple, not the present continuous."
+    },
+    {
+     "wrong": "like the mathematics or the science",
+     "right": "such as mathematics or science",
+     "reason": "Names of school subjects do not take \"the\", and \"such as\" is the more formal way to introduce examples."
+    },
+    {
+     "wrong": "the languages are not only for the tourists",
+     "right": "foreign languages are not only useful for tourists",
+     "reason": "Plural nouns used in a general sense do not take \"the\"."
+    },
+    {
+     "wrong": "an exchange of the informations",
+     "right": "an exchange of information",
+     "reason": "\"Information\" is uncountable, so it has no plural form, and no article is needed here."
+    },
+    {
+     "wrong": "you cannot become a friend in this way",
+     "right": "you cannot become close friends in this way",
+     "reason": "The expression for two people forming a friendship uses the plural, \"become friends\"."
+    },
+    {
+     "wrong": "he understands better his own language also",
+     "right": "he also understands his own language better",
+     "reason": "The object should follow the verb directly, with \"also\" before the verb and \"better\" at the end."
+    },
+    {
+     "wrong": "the teachers should change the way of teaching",
+     "right": "teachers should change the way in which they teach",
+     "reason": "Teachers in general take no article, and \"the way in which they teach\" is the natural structure."
+    },
+    {
+     "wrong": "importance to the speaking",
+     "right": "importance to speaking skills",
+     "reason": "A language skill mentioned in general does not take \"the\"."
+    }
+   ]
+  },
+  {
+   "id": "wp_t2od_05_opinion_clean_energy_transfers",
+   "title": "Who Should Fund Poorer Nations' Clean Energy",
+   "topic": "Environment",
+   "outline": [
+    "Mở bài: đồng ý rằng nước giàu nên trả phần lớn chi phí, nhưng vì hiệu quả và mức độ thiệt hại chứ không phải vì lỗi trong quá khứ.",
+    "Thân bài 1: chỉ ra điểm yếu của lập luận đổ lỗi, vì khí thải khi đó là hợp pháp, người hưởng lợi đã mất và tiền bồi thường dễ bị ngân sách nuốt mất.",
+    "Thân bài 2: lập luận rằng lưới điện chưa xây là nơi cắt giảm khí thải rẻ nhất, còn hạn hán và mất mùa lại giáng xuống những nước phát thải ít nhất.",
+    "Dùng thì quá khứ cho giai đoạn công nghiệp hóa và thì hiện tại cho lập luận về chính sách ngày nay.",
+    "Không bịa số liệu khí thải hay nêu tên nước cụ thể; tập trung giải thích cơ chế nguyên nhân và kết quả.",
+    "Kết bài: nhắc lại mức độ đồng ý và nêu hình thức hỗ trợ như thiết bị, chuyên môn và vốn giá rẻ."
+   ],
+   "phrases": [
+    {
+     "en": "bear the greatest share of",
+     "vi": "gánh phần lớn nhất của"
+    },
+    {
+     "en": "be traced back to",
+     "vi": "có nguồn gốc từ, bắt nguồn từ"
+    },
+    {
+     "en": "be held accountable for",
+     "vi": "phải chịu trách nhiệm về"
+    },
+    {
+     "en": "the cheapest way to avoid",
+     "vi": "cách ít tốn kém nhất để tránh"
+    },
+    {
+     "en": "lock in",
+     "vi": "khiến một tình trạng bị cố định lâu dài"
+    },
+    {
+     "en": "fall hardest on",
+     "vi": "giáng nặng nhất xuống"
+    },
+    {
+     "en": "in the form of",
+     "vi": "dưới hình thức"
+    },
+    {
+     "en": "up-front capital cost",
+     "vi": "chi phí vốn ban đầu"
+    },
+    {
+     "en": "historical emissions",
+     "vi": "lượng khí thải trong quá khứ"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_t2od_06_opinion_community_sentences",
+   "title": "Community Sentences Instead of Short Prison Terms",
+   "topic": "Society",
+   "outline": [
+    "Mở bài: đồng ý thay án tù ngắn bằng án phục vụ cộng đồng cho tội không bạo lực, với điều kiện có giám sát thật và công việc người dân nhìn thấy được.",
+    "Thân bài 1: thừa nhận rằng bản án không ai thấy sẽ làm giảm niềm tin của công chúng, và thiếu nhân viên giám sát thì án gần như vô nghĩa.",
+    "Thân bài 2: giải thích chuỗi hậu quả của án tù ngắn, gồm mất việc, mất chỗ thuê nhà và đứt liên lạc với con cái, khiến người ra tù dễ phạm tội lại.",
+    "Đối chiếu trực tiếp với án cộng đồng: người phạm tội vẫn đi làm, vẫn bị giám sát và có thể khắc phục thiệt hại.",
+    "Dùng thì hiện tại đơn cho lập luận chung; không lan sang tội bạo lực và không bịa tỷ lệ tái phạm.",
+    "Kết bài: nhắc lại quan điểm cùng điều kiện đi kèm, không thêm ý mới."
+   ],
+   "phrases": [
+    {
+     "en": "serve a sentence",
+     "vi": "chấp hành bản án"
+    },
+    {
+     "en": "a custodial sentence",
+     "vi": "án tù giam"
+    },
+    {
+     "en": "reoffend within a year",
+     "vi": "tái phạm trong vòng một năm"
+    },
+    {
+     "en": "lose a tenancy",
+     "vi": "mất quyền thuê nhà"
+    },
+    {
+     "en": "make good the harm",
+     "vi": "khắc phục thiệt hại đã gây ra"
+    },
+    {
+     "en": "act as a deterrent",
+     "vi": "có tác dụng răn đe"
+    },
+    {
+     "en": "under supervision",
+     "vi": "dưới sự giám sát"
+    },
+    {
+     "en": "a suspended sentence in all but name",
+     "vi": "thực chất chẳng khác gì án treo"
+    },
+    {
+     "en": "non-violent offences",
+     "vi": "các tội không dùng bạo lực"
+    },
+    {
+     "en": "public confidence",
+     "vi": "niềm tin của công chúng"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "lapse a tenancy",
+     "right": "terminate a tenancy",
+     "reason": "\"Lapse\" is normally intransitive (a tenancy lapses), so it cannot take \"a tenancy\" as its object."
+    }
+   ]
+  }
+ ]
+}

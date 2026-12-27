@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "n": 27,
+   "explanation": "Đoạn A viết \"few visitors think of it as an invention at all\", nghĩa là rất ít khách tham quan từng nghĩ rằng nhãn thuyết minh là một phát minh. Điều này đồng nghĩa với việc phần lớn khách chưa từng nghĩ đến điều đó, nên đáp án là YES.",
+   "keyProblem": ""
+  },
+  {
+   "n": 28,
+   "explanation": "Đoạn C khẳng định \"Gilman was not wrong about the fatigue\", cho thấy tác giả công nhận tình trạng mệt mỏi mà Gilman mô tả là có thật. Tác giả chỉ bác bỏ giải pháp loại bỏ phần chữ mà Gilman đề xuất, nên đáp án là NO.",
+   "keyProblem": ""
+  },
+  {
+   "n": 29,
+   "explanation": "Đoạn D nói về cách von Bode bài trí phòng trưng bày để cung cấp bối cảnh lịch sử, còn đoạn E nhắc đến thiết bị thuyết minh bằng âm thanh. Tác giả không so sánh hiệu quả giải thích hiện vật của hai phương pháp này, nên đáp án là NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 30,
+   "explanation": "Đoạn E cho biết quan điểm càng giải thích nhiều thì khách càng hiểu rõ đã được nhắc đi nhắc lại dù có \"remarkably little evidence\". Chính tác giả nhận xét rằng có rất ít bằng chứng ủng hộ quan điểm này, thể hiện sự hoài nghi, nên chọn YES.",
+   "keyProblem": ""
+  },
+  {
+   "n": 31,
+   "explanation": "Đoạn G khẳng định những bảo tàng công khai việc nhãn thuyết minh thể hiện quan điểm của người viết sẽ \"lose nothing that matters\". Tác giả còn cho rằng điều này giúp người đọc có thể phản biện, trái với nhận định rằng bảo tàng sẽ mất uy tín, nên chọn NO.",
+   "keyProblem": ""
+  },
+  {
+   "n": 32,
+   "explanation": "Đoạn C mô tả tình trạng kiệt sức do khách liên tục cúi xuống, đọc rồi đứng thẳng lên trước từng hiện vật. Đoạn E chỉ đề cập đến thời gian và mức độ tập trung của khách, không mô tả tác động lên cơ thể.",
+   "keyProblem": ""
+  },
+  {
+   "n": 33,
+   "explanation": "Đoạn B có cụm \"charging twenty-five cents for admission\", cho biết Peale thu 25 xu tiền vé vào bảo tàng. Các số liệu ở đoạn E không đề cập đến giá vé.",
+   "keyProblem": ""
+  },
+  {
+   "n": 34,
+   "explanation": "Trong đoạn G, tác giả trực tiếp định nghĩa nhãn thuyết minh là \"a compressed argument, made by identifiable people\", tức một lập luận cô đọng do những người có thể xác định được danh tính đưa ra. Đoạn A chỉ liệt kê những gì nhãn thuyết minh quyết định về hiện vật.",
+   "keyProblem": ""
+  },
+  {
+   "n": 35,
+   "explanation": "Đoạn C cho biết Benjamin Ives Gilman là người diễn đạt rõ quan điểm \"anything placed between the eye and the canvas is an obstruction\". Ông cho rằng phần chữ cản trở người xem cảm nhận tác phẩm trực tiếp, nên chọn C. Von Bode (B) lại dùng cách bài trí phòng để truyền tải lời giải thích.",
+   "keyProblem": ""
+  },
+  {
+   "n": 36,
+   "explanation": "Đoạn F cho biết Duncan Cameron đặt câu hỏi liệu bảo tàng là \"a temple or a forum\", tức nơi đưa ra phán quyết hay nơi mọi người có thể tranh luận. Đây là hai vai trò đối lập của bảo tàng, nên chọn D. Gilman (C) chỉ bàn về việc có nên giữ phần chữ trong phòng trưng bày.",
+   "keyProblem": ""
+  },
+  {
+   "n": 37,
+   "explanation": "Đoạn D cho biết Wilhelm von Bode đặt tranh giữa đồ nội thất, vải vóc và các tấm ốp tường cùng thời để cách bài trí tự cung cấp bối cảnh lịch sử, nên chọn B. Peale (A) cũng sắp xếp hiện vật có chủ đích nhưng vẫn dùng thêm lời mô tả bằng văn bản.",
+   "keyProblem": ""
+  },
+  {
+   "n": 38,
+   "explanation": "Đoạn E cho biết đến thập niên 1990, phần thuyết minh trên tường có khả năng do bộ phận giáo dục soạn ngang với khả năng do người phụ trách bộ sưu tập soạn. Cụm \"an education department\" cho thấy từ cần điền là \"education\" (A). Bài đọc không nhắc đến bộ phận bảo tồn (B).",
+   "keyProblem": ""
+  },
+  {
+   "n": 39,
+   "explanation": "Đoạn G nêu rõ điều tác giả phản đối là \"the pretence of neutrality\", tức việc bảo tàng làm ra vẻ lời diễn giải của mình hoàn toàn trung lập, nên chọn C. Tác giả không phản đối sự đơn giản (H) và cũng không đề nghị giảm lượng chữ trên tường.",
+   "keyProblem": ""
+  },
+  {
+   "n": 40,
+   "explanation": "Câu cuối đoạn G có cụm \"not less text but visible authorship\", nên chọn D. Khách tham quan cần biết ai đang đưa ra lời diễn giải và dựa trên căn cứ nào. Quyền sở hữu hiện vật (G) không cho biết ai viết nhãn thuyết minh.",
+   "keyProblem": ""
+  }
+ ]
+}

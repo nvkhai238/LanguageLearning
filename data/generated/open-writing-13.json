@@ -1,0 +1,164 @@
+{
+ "items": [
+  {
+   "id": "wp_a2_03_process_can_recycling",
+   "title": "Recycling Aluminium Drinks Cans in Norland",
+   "topic": "Environment",
+   "outline": [
+    "Dùng thì hiện tại đơn, chủ yếu ở thể bị động vì sơ đồ mô tả quy trình thường xuyên và không nêu người thực hiện.",
+    "Trong phần tổng quan, nêu đây là một chu trình khép kín gồm ba giai đoạn chính là thu gom và phân loại, nấu chảy nhôm và sản xuất lon mới.",
+    "Ở đoạn thân bài thứ nhất, mô tả việc thu gom lon từ thùng rác ven đường và các điểm tập kết, sau đó dùng nam châm để tách lon thép.",
+    "Nêu rõ lon thép được đưa sang quy trình tái chế riêng, còn lon nhôm được ép thành các kiện đặc.",
+    "Ở đoạn thân bài thứ hai, trình bày lần lượt các bước cắt vụn, đốt bỏ lớp sơn, nấu chảy nhôm ở khoảng 700°C, đúc thành thỏi và cán thành tấm mỏng để làm lon mới. Cuối cùng, lon được rót đầy đồ uống và đưa trở lại cửa hàng.",
+    "Chú ý dùng dạng bị động “is cast” vì quá khứ phân từ của “cast” vẫn là “cast”."
+   ],
+   "phrases": [
+    {
+     "en": "be sorted into two groups",
+     "vi": "được phân thành hai nhóm"
+    },
+    {
+     "en": "be crushed into dense bales",
+     "vi": "được ép thành các kiện đặc"
+    },
+    {
+     "en": "be melted down in a furnace",
+     "vi": "được nấu chảy trong lò luyện"
+    },
+    {
+     "en": "be cast into large ingots",
+     "vi": "được đúc thành các thỏi lớn"
+    },
+    {
+     "en": "be rolled into thin sheet",
+     "vi": "được cán thành tấm mỏng"
+    },
+    {
+     "en": "divert steel cans to a separate recycling stream",
+     "vi": "chuyển lon thép sang quy trình tái chế riêng"
+    },
+    {
+     "en": "re-enter the cycle",
+     "vi": "quay trở lại chu trình"
+    },
+    {
+     "en": "burn off the paint",
+     "vi": "đốt bỏ lớp sơn"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_a2_04_process_dried_pasta",
+   "title": "Making Dried Pasta from Durum Wheat",
+   "topic": "Technology",
+   "outline": [
+    "Dùng thì hiện tại đơn, chủ yếu ở thể bị động để mô tả quy trình sản xuất thường ngày tại nhà máy ở Verdon.",
+    "Trong phần tổng quan, nêu quy trình diễn ra theo một chiều, từ lúa mì đến mì được đóng thùng. Có thể chia thành ba giai đoạn chính là xay bột, tạo hình và hoàn thiện sản phẩm.",
+    "Ở đoạn thân bài thứ nhất, mô tả cách lúa mì được chuyển đến cơ sở xay xát, làm sạch và xay thành bột semolina thô, sau đó trộn với nước ấm để tạo thành khối bột chắc.",
+    "Ở đoạn thân bài thứ hai, mô tả cách bột được ép qua khuôn kim loại và cắt thành từng đoạn bằng lưỡi dao quay. Mì được sấy bằng không khí ấm trong khoảng tám giờ rồi cân, đóng túi và đóng thùng.",
+    "Chỉ trình bày thông tin có trong sơ đồ, không tự đánh giá tầm quan trọng của từng bước hoặc suy đoán nơi giao hàng.",
+    "Không dùng mạo từ “a” trước “warm air” hoặc “warm water” vì “air” và “water” là danh từ không đếm được trong ngữ cảnh này."
+   ],
+   "phrases": [
+    {
+     "en": "be ground into coarse flour",
+     "vi": "được xay thành bột thô"
+    },
+    {
+     "en": "be mixed with warm water",
+     "vi": "được trộn với nước ấm"
+    },
+    {
+     "en": "form a stiff dough",
+     "vi": "tạo thành một khối bột chắc"
+    },
+    {
+     "en": "be forced through a metal die",
+     "vi": "được ép qua khuôn kim loại"
+    },
+    {
+     "en": "be cut to length",
+     "vi": "được cắt theo chiều dài quy định"
+    },
+    {
+     "en": "be dried in warm air",
+     "vi": "được sấy bằng không khí ấm"
+    },
+    {
+     "en": "be weighed and bagged",
+     "vi": "được cân và đóng túi"
+    },
+    {
+     "en": "in the region of eight hours",
+     "vi": "khoảng tám giờ"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "which give the pasta its shape",
+     "right": "which gives the pasta its shape",
+     "reason": "The relative pronoun “which” refers to the singular noun “a metal die”, so the verb must be “gives”."
+    },
+    {
+     "wrong": "cut to the length",
+     "right": "cut to length",
+     "reason": "The standard expression is “cut to length” when no specific length has been identified."
+    },
+    {
+     "wrong": "in a warm air",
+     "right": "in warm air",
+     "reason": "“Air” is uncountable in this context and cannot take the indefinite article “a”."
+    }
+   ]
+  },
+  {
+   "id": "wp_a2_05_process_heat_pump",
+   "title": "How a Ground-Source Heat Pump Works",
+   "topic": "Technology",
+   "outline": [
+    "Dùng thì hiện tại đơn, kết hợp thể bị động khi mô tả hoạt động của máy và thể chủ động khi mô tả cách chất lỏng hấp thụ hoặc truyền nhiệt.",
+    "Trong phần tổng quan, nêu hệ thống gồm hai vòng tuần hoàn khép kín. Nhiệt được thu từ đất, nhiệt độ của môi chất tăng lên khi bị nén, rồi nhiệt được truyền cho nước trong nhà.",
+    "Ở đoạn thân bài thứ nhất, mô tả chất lỏng được bơm qua các đường ống chôn trong vườn, hấp thụ nhiệt từ đất xung quanh, truyền nhiệt tại bộ bay hơi rồi quay lại đường ống dưới đất.",
+    "Ở đoạn thân bài thứ hai, giải thích cách môi chất lạnh nhận nhiệt, chuyển sang thể khí và được nén khiến nhiệt độ tăng mạnh.",
+    "Mô tả quá trình khí nóng truyền nhiệt cho nước tại bộ ngưng tụ. Nước nóng được dẫn đến các bộ tản nhiệt và vòi nước, còn môi chất lạnh đi qua van tiết lưu rồi trở về bộ bay hơi.",
+    "Nêu rõ đường quay về của cả hai vòng tuần hoàn và dùng cấu trúc chủ động “the fluid absorbs heat” khi diễn tả sự hấp thụ nhiệt."
+   ],
+   "phrases": [
+    {
+     "en": "be pumped through buried pipes",
+     "vi": "được bơm qua các đường ống chôn dưới đất"
+    },
+    {
+     "en": "absorb heat from the surrounding soil",
+     "vi": "hấp thụ nhiệt từ đất xung quanh"
+    },
+    {
+     "en": "give up its heat to water",
+     "vi": "truyền nhiệt cho nước"
+    },
+    {
+     "en": "turn to gas",
+     "vi": "chuyển sang thể khí"
+    },
+    {
+     "en": "raise the temperature of the refrigerant",
+     "vi": "làm tăng nhiệt độ của môi chất lạnh"
+    },
+    {
+     "en": "be circulated through radiators",
+     "vi": "được dẫn tuần hoàn qua các bộ tản nhiệt"
+    },
+    {
+     "en": "return to its starting point",
+     "vi": "quay về điểm xuất phát"
+    },
+    {
+     "en": "pass through an expansion valve",
+     "vi": "đi qua van tiết lưu"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

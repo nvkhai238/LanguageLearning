@@ -1,0 +1,174 @@
+{
+ "items": [
+  {
+   "id": "wp_core_gt1_formal_bus_service_complaint",
+   "title": "Unreliable Bus Service After Timetable Changes",
+   "topic": "Travel",
+   "outline": [
+    "Mở thư bằng “Dear Sir or Madam,” và kết thư bằng “Yours faithfully,” vì không biết tên người nhận.",
+    "Nêu thói quen đi xe buýt năm buổi sáng mỗi tuần và nhu cầu đến trung tâm trước 8 giờ 30. Giải thích vì sao việc bỏ chuyến 7 giờ 20 và thay bằng chuyến 7 giờ 50 khiến bạn đi làm muộn hai đến ba lần mỗi tuần.",
+    "Dùng thì quá khứ đơn để kể hai sự cố trong tháng vừa qua. Ngày 6 tháng 5, xe không đến nên bạn phải đợi 40 phút rồi đi taxi. Ngày 22 tháng 5, xe kết thúc hành trình sớm, cách điểm dừng dự kiến gần một dặm.",
+    "Đề nghị khôi phục một chuyến trước 7 giờ 30 hoặc bổ sung chuyến sớm vào các ngày trong tuần cho người đi làm.",
+    "Yêu cầu công ty trả lời bằng văn bản trong vòng 14 ngày. Giữ giọng văn trang trọng, trình bày sự việc khách quan, tránh viết tắt và dùng dấu chấm than."
+   ],
+   "phrases": [
+    {
+     "en": "write to complain about",
+     "vi": "viết thư để phản ánh về"
+    },
+    {
+     "en": "rely on a service",
+     "vi": "phụ thuộc vào một dịch vụ"
+    },
+    {
+     "en": "be withdrawn from the timetable",
+     "vi": "bị loại khỏi lịch chạy xe"
+    },
+    {
+     "en": "on a weekday morning",
+     "vi": "vào một buổi sáng trong tuần, từ thứ Hai đến thứ Sáu"
+    },
+    {
+     "en": "arrive too late to be of use",
+     "vi": "đến quá muộn nên không đáp ứng được nhu cầu"
+    },
+    {
+     "en": "terminate early",
+     "vi": "kết thúc hành trình trước điểm cuối"
+    },
+    {
+     "en": "restore an early departure",
+     "vi": "khôi phục một chuyến xe khởi hành sớm"
+    },
+    {
+     "en": "I would be grateful if you could",
+     "vi": "Tôi rất cảm kích nếu quý công ty có thể"
+    },
+    {
+     "en": "reply in writing",
+     "vi": "trả lời bằng văn bản"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_core_gt1_formal_course_start_date",
+   "title": "Postponing an Environmental Management Course",
+   "topic": "Education",
+   "outline": [
+    "Mở thư bằng “Dear Sir or Madam,” và kết thư bằng “Yours faithfully,” để giữ đúng văn phong trang trọng.",
+    "Giới thiệu tên Petar Novak, mã hồ sơ 4417 và chương trình Quản lý môi trường hệ toàn thời gian. Nêu rõ bạn đã nhận lời nhập học vào tháng 4, đã đóng tiền đặt cọc và dự kiến bắt đầu học ngày 14 tháng 9.",
+    "Giải thích ngắn gọn rằng mẹ bạn sẽ phẫu thuật vào tháng 8 và cần được chăm sóc hằng ngày trong khoảng ba tháng. Bạn là người thân duy nhất ở trong nước có thể đảm nhận việc này.",
+    "Đề nghị lùi ngày nhập học đúng ba tháng, từ ngày 14 tháng 9 đến ngày 14 tháng 12, và chuyển khoản tiền đặt cọc sang kỳ học mới.",
+    "Nếu trường không thể bảo lưu chỗ học, đề nghị được nộp lại hồ sơ mà không phải đóng phí lần nữa. Xin trường xác nhận bằng văn bản trước ngày 30 tháng 6.",
+    "Viết đoạn giải thích lý do ngắn hơn đoạn trình bày các đề nghị. Dùng cấu trúc yêu cầu lịch sự khi đề cập đến việc bảo lưu và chuyển tiền đặt cọc."
+   ],
+   "phrases": [
+    {
+     "en": "take up a place on a course",
+     "vi": "nhập học một khóa học đã được nhận vào"
+    },
+    {
+     "en": "request a deferral of my start date",
+     "vi": "xin lùi ngày nhập học"
+    },
+    {
+     "en": "defer my start date until December",
+     "vi": "hoãn ngày nhập học đến tháng 12"
+    },
+    {
+     "en": "be due to begin on 14 September",
+     "vi": "dự kiến bắt đầu vào ngày 14 tháng 9"
+    },
+    {
+     "en": "be responsible for the care of a relative",
+     "vi": "chịu trách nhiệm chăm sóc người thân"
+    },
+    {
+     "en": "make alternative arrangements",
+     "vi": "thu xếp phương án khác"
+    },
+    {
+     "en": "transfer the deposit to the next term",
+     "vi": "chuyển khoản tiền đặt cọc sang kỳ học tiếp theo"
+    },
+    {
+     "en": "attract a further fee",
+     "vi": "phát sinh thêm một khoản phí"
+    },
+    {
+     "en": "provide written confirmation",
+     "vi": "xác nhận bằng văn bản"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "to which I was offered a place",
+     "right": "on which I was offered a place",
+     "reason": "The correct preposition in British English is “on” in the expression “be offered a place on a course”."
+    },
+    {
+     "wrong": "the January intake, which I understand begins on 12 January",
+     "right": "14 December, three months after the original start date",
+     "reason": "The task requires a three-month postponement from 14 September, whereas 12 January is nearly four months later."
+    }
+   ]
+  },
+  {
+   "id": "wp_core_gt1_semiformal_landlord_repairs",
+   "title": "Heating and Kitchen Window Repairs",
+   "topic": "Society",
+   "outline": [
+    "Mở thư bằng “Dear Mrs Aliyev,” và kết thư bằng “Kind regards,”. Giữ giọng văn lịch sự, thân thiện vì bạn đã thuê nhà của bà Aliyev được ba năm.",
+    "Dùng thì quá khứ đơn để kể việc nồi hơi hỏng ngày 8 tháng 11, được sửa vào tuần sau rồi lại hỏng ngày 3 tháng 1. Dùng thì hiện tại hoàn thành để nói về tình trạng hoạt động thất thường từ đó đến nay.",
+    "Nêu rõ chốt cửa sổ nhà bếp không đóng khít từ giữa tháng 12, khiến cửa luôn hé mở.",
+    "Giải thích ảnh hưởng đến gia đình. Căn hộ lạnh vào buổi tối, nhà bếp gần như không dùng được sau khi trời tối, gió lùa ảnh hưởng đến con gái mắc bệnh hen và việc dùng máy sưởi điện làm tăng tiền điện.",
+    "Đề xuất thợ sửa hệ thống sưởi đến vào thứ Bảy ngày 18 hoặc 25 tháng 1. Cho biết bạn có thể ở nhà cả ngày và đề nghị bố trí thợ mộc đến sửa chốt cửa cùng hôm đó.",
+    "Nhờ bà Aliyev chọn ngày thuận tiện. Tránh đe dọa hoặc dùng những cách diễn đạt gây áp lực phải sửa ngay."
+   ],
+   "phrases": [
+    {
+     "en": "break down for the second time",
+     "vi": "bị hỏng lần thứ hai"
+    },
+    {
+     "en": "be without heating for several days",
+     "vi": "không có hệ thống sưởi để dùng trong vài ngày"
+    },
+    {
+     "en": "put the faults right",
+     "vi": "khắc phục các hư hỏng"
+    },
+    {
+     "en": "close properly",
+     "vi": "đóng khít"
+    },
+    {
+     "en": "make matters worse",
+     "vi": "khiến tình hình trở nên tồi tệ hơn"
+    },
+    {
+     "en": "run electric heaters",
+     "vi": "sử dụng máy sưởi điện"
+    },
+    {
+     "en": "push up the electricity bill",
+     "vi": "làm tăng tiền điện"
+    },
+    {
+     "en": "arrange for a joiner to visit",
+     "vi": "thu xếp để thợ mộc đến nhà"
+    },
+    {
+     "en": "at your convenience",
+     "vi": "vào lúc bà thấy thuận tiện"
+    },
+    {
+     "en": "spare the engineer a second visit",
+     "vi": "giúp thợ sửa chữa đỡ phải đến lần thứ hai"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

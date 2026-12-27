@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_future_plan_505",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "have something in mind",
+     "vi": "đang nghĩ đến, đã có sẵn ý định về điều gì"
+    },
+    {
+     "en": "fall through",
+     "vi": "đổ bể, không thành (kế hoạch đã sắp xếp)"
+    },
+    {
+     "en": "put money aside",
+     "vi": "để dành tiền"
+    },
+    {
+     "en": "in the pipeline",
+     "vi": "đang được triển khai, sắp thành hiện thực"
+    },
+    {
+     "en": "chip away at something",
+     "vi": "làm dần từng chút một (việc lớn)"
+    },
+    {
+     "en": "come off",
+     "vi": "thành công (nói về kế hoạch)"
+    },
+    {
+     "en": "a stepping stone",
+     "vi": "bước đệm, bàn đạp"
+    },
+    {
+     "en": "for the foreseeable future",
+     "vi": "trong tương lai gần, trong thời gian tới"
+    },
+    {
+     "en": "hold someone back",
+     "vi": "kìm hãm, cản trở ai tiến bộ"
+    },
+    {
+     "en": "map something out",
+     "vi": "vạch ra kế hoạch chi tiết cho việc gì"
+    }
+   ]
+  },
+  {
+   "id": "set_a_piece_advice_506",
+   "topic": "Psychology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "a piece of advice",
+     "vi": "một lời khuyên"
+    },
+    {
+     "en": "take somebody's advice",
+     "vi": "nghe theo lời khuyên của ai"
+    },
+    {
+     "en": "act on something",
+     "vi": "hành động theo (lời khuyên, thông tin)"
+    },
+    {
+     "en": "slip up",
+     "vi": "mắc lỗi nhỏ, sơ suất"
+    },
+    {
+     "en": "take somebody aside",
+     "vi": "kéo ai ra nói chuyện riêng"
+    },
+    {
+     "en": "hit home",
+     "vi": "khiến ai thấm thía, đánh trúng tâm lý"
+    },
+    {
+     "en": "a blind spot",
+     "vi": "điểm mù, khuyết điểm mà bản thân không nhận ra"
+    },
+    {
+     "en": "get into the habit of doing something",
+     "vi": "hình thành thói quen làm gì"
+    },
+    {
+     "en": "unsolicited",
+     "vi": "không được yêu cầu, tự ý đưa ra"
+    },
+    {
+     "en": "well-intentioned",
+     "vi": "có ý tốt, có thiện ý"
+    }
+   ]
+  },
+  {
+   "id": "set_a_long_wait_507",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "hang about",
+     "vi": "đứng chờ vơ vẩn, không có việc gì làm"
+    },
+    {
+     "en": "kill time",
+     "vi": "giết thời gian"
+    },
+    {
+     "en": "at a standstill",
+     "vi": "đứng yên, tê liệt hoàn toàn"
+    },
+    {
+     "en": "put up with something",
+     "vi": "chịu đựng điều gì"
+    },
+    {
+     "en": "lose patience",
+     "vi": "mất kiên nhẫn"
+    },
+    {
+     "en": "drag on",
+     "vi": "kéo dài lê thê"
+    },
+    {
+     "en": "jump the queue",
+     "vi": "chen hàng, chen ngang"
+    },
+    {
+     "en": "the last straw",
+     "vi": "giọt nước tràn ly"
+    },
+    {
+     "en": "sit tight",
+     "vi": "kiên nhẫn chờ, cứ yên tâm đợi"
+    },
+    {
+     "en": "worth the wait",
+     "vi": "đáng để chờ đợi"
+    }
+   ]
+  },
+  {
+   "id": "set_a_conversation_508",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "get talking to somebody",
+     "vi": "tình cờ bắt chuyện với ai"
+    },
+    {
+     "en": "in passing",
+     "vi": "nhân tiện, thoáng qua (khi nhắc đến điều gì)"
+    },
+    {
+     "en": "strike up a conversation",
+     "vi": "bắt chuyện (với người lạ)"
+    },
+    {
+     "en": "small talk",
+     "vi": "chuyện phiếm, chuyện xã giao"
+    },
+    {
+     "en": "hit it off",
+     "vi": "hợp nhau ngay từ đầu"
+    },
+    {
+     "en": "come up",
+     "vi": "được nhắc đến (trong cuộc trò chuyện)"
+    },
+    {
+     "en": "open up",
+     "vi": "mở lòng, trải lòng"
+    },
+    {
+     "en": "on nodding terms",
+     "vi": "chỉ quen sơ, gặp thì gật đầu chào"
+    },
+    {
+     "en": "make conversation",
+     "vi": "nói chuyện cho có, để khỏi im lặng"
+    },
+    {
+     "en": "awkward",
+     "vi": "ngượng ngùng, gượng gạo"
+    }
+   ]
+  },
+  {
+   "id": "set_oldest_friend_101",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "go back years",
+     "vi": "quen biết nhau từ rất lâu"
+    },
+    {
+     "en": "drift apart",
+     "vi": "dần dần xa cách"
+    },
+    {
+     "en": "keep in touch",
+     "vi": "giữ liên lạc"
+    },
+    {
+     "en": "pick up where you left off",
+     "vi": "lại thân thiết như chưa hề xa cách"
+    },
+    {
+     "en": "down-to-earth",
+     "vi": "giản dị, thực tế, dễ gần"
+    },
+    {
+     "en": "have a lot in common",
+     "vi": "có nhiều điểm chung"
+    },
+    {
+     "en": "put up with someone",
+     "vi": "chịu đựng ai, chấp nhận tính xấu của ai"
+    },
+    {
+     "en": "make an effort",
+     "vi": "nỗ lực, chủ động vun đắp"
+    },
+    {
+     "en": "fall out with someone",
+     "vi": "cãi nhau rồi giận, bất hòa với ai"
+    },
+    {
+     "en": "take someone for granted",
+     "vi": "coi sự có mặt của ai là hiển nhiên, không biết trân trọng"
+    }
+   ]
+  },
+  {
+   "id": "set_someone_helped_102",
+   "topic": "Psychology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "go through a rough patch",
+     "vi": "trải qua giai đoạn khó khăn"
+    },
+    {
+     "en": "get back on your feet",
+     "vi": "vực dậy, gượng dậy sau khó khăn"
+    },
+    {
+     "en": "fall behind with something",
+     "vi": "bị chậm trễ, không theo kịp (công việc, các khoản phải trả)"
+    },
+    {
+     "en": "make a big deal of something",
+     "vi": "làm quá lên, quan trọng hóa chuyện gì"
+    },
+    {
+     "en": "check in on someone",
+     "vi": "hỏi thăm xem ai có ổn không"
+    },
+    {
+     "en": "out of the blue",
+     "vi": "bất ngờ, đột ngột"
+    },
+    {
+     "en": "a helping hand",
+     "vi": "sự giúp đỡ, một tay giúp sức"
+    },
+    {
+     "en": "keep something to yourself",
+     "vi": "giữ kín chuyện gì trong lòng"
+    },
+    {
+     "en": "be snowed under",
+     "vi": "ngập đầu trong công việc"
+    },
+    {
+     "en": "put things in perspective",
+     "vi": "nhìn nhận mọi việc đúng mức độ của nó"
+    }
+   ]
+  }
+ ]
+}

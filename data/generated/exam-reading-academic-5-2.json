@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 14,
+   "explanation": "Đoạn B cho biết các hạt xi măng sâu bên trong bê tông vẫn chưa được hydrat hóa suốt nhiều năm vì nước không tiếp xúc được với chúng. Bài đọc dùng từ \"unhydrated\", còn \"dormant\" ở đoạn C mô tả trạng thái của bào tử vi khuẩn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 15,
+   "explanation": "Đoạn B cho biết canxi hòa tan kết hợp với khí cacbon đioxit và tạo ra lớp \"calcium carbonate\" trên hai bề mặt của vết nứt. Còn \"calcium lactate\" ở đoạn C là chất dinh dưỡng cung cấp cho vi khuẩn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 16,
+   "explanation": "Đoạn B gọi quá trình tự liền vết nứt này là \"autogenous healing\" và cho biết nó chỉ xử lý được các vết nứt rộng tối đa khoảng 0,2 mm. Vì đề đã có sẵn từ \"healing\" sau chỗ trống, bạn chỉ cần điền \"autogenous\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 17,
+   "explanation": "Đoạn C cho biết vi khuẩn tạo ra các bào tử có thể sống hàng chục năm mà không cần thức ăn hay nước. Vì vậy, đáp án là \"spores\", không phải \"bacteria\". Dạng số nhiều cũng phù hợp với động từ \"stay\" trong câu hỏi.",
+   "keyProblem": ""
+  },
+  {
+   "n": 18,
+   "explanation": "Đoạn C cho biết phương pháp dùng vi khuẩn có thể khép kín vết nứt rộng gần 1 mm, gấp khoảng năm lần mức mà quá trình tự nhiên xử lý được. Vì vậy, điền \"five\". Cụm \"a fifth\" ở đoạn B chỉ độ rộng tính bằng milimét của vết nứt mà quá trình tự nhiên có thể khép kín.",
+   "keyProblem": ""
+  },
+  {
+   "n": 19,
+   "explanation": "Đáp án là A vì đoạn này giải thích cách nước chứa clorua thấm qua vết nứt và làm cốt thép bị ăn mòn. Thép bị ăn mòn chiếm nhiều thể tích hơn, khiến bê tông xung quanh bị đẩy tách ra từ bên trong. Đoạn D chỉ nói đến việc vỏ nang cần vỡ khi xuất hiện vết nứt.",
+   "keyProblem": ""
+  },
+  {
+   "n": 20,
+   "explanation": "Đoạn D cho biết các viên nang yếu hơn phần cốt liệu mà chúng thay thế, nên càng tăng lượng chất tự liền vết nứt thì bê tông càng giảm độ bền. Đoạn C nói đến việc vi khuẩn dùng hết chất dinh dưỡng, điều này chỉ giới hạn số lần tự phục hồi.",
+   "keyProblem": ""
+  },
+  {
+   "n": 21,
+   "explanation": "Đoạn G cho biết do chưa có tiêu chuẩn được công nhận, kỹ sư vẫn phải thiết kế với giả định rằng bê tông sẽ không tự liền vết nứt. Đoạn F chỉ nói rằng bằng chứng nghiên cứu còn ít, không đề cập đến những gì kỹ sư được phép giả định khi thiết kế.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Đoạn E mô tả cách dây có khả năng nhớ hình dạng co lại khi được nung nóng, kéo hai mặt của vết nứt sát vào nhau bằng lực cơ học. Quá trình tự liền ở đoạn B lại dựa vào các phản ứng hóa học như hydrat hóa và tạo canxi cacbonat.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Chọn B vì đoạn D cho biết vỏ nang đủ chắc để chịu được quá trình trộn có thể vẫn không vỡ khi xuất hiện vết nứt. Ngược lại, vỏ dễ vỡ khi bê tông nứt thường đã vỡ trong lúc trộn. C sai vì bài đọc nói môi trường kiềm gây hại cho bào tử, không nói cả ba vật liệu làm vỏ đều phản ứng với môi trường này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Chọn C vì đoạn E khẳng định chỉ hệ thống dùng sợi rỗng mới có thể được bơm thêm chất bịt kín và xử lý hư hại nhiều lần tại cùng một vị trí. B trái với bài đọc vì mạng lưới này phải được đưa vào thiết kế ngay từ đầu. Khả năng hoạt động trong vài giờ ở A thuộc về polyme siêu hấp thụ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Chọn A vì đoạn F cho biết một mẫu bê tông có thể phục hồi gần như hoàn toàn độ kín nhưng chỉ phục hồi được rất ít khả năng chịu lực. Hai chỉ số này có thể chênh lệch rất lớn. D sai vì tác giả không so sánh tần suất đo hai chỉ số.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Chọn B vì đoạn G cho biết khi chưa có tiêu chuẩn được công nhận, kỹ sư vẫn phải trả tiền mua phụ gia nhưng không được tính đến khả năng tự liền vết nứt khi thiết kế. D sai vì bài đọc có đề cập đến mức giá cao hơn của bê tông tự phục hồi nhưng không quy nguyên nhân cho việc thiếu tiêu chuẩn.",
+   "keyProblem": ""
+  }
+ ]
+}

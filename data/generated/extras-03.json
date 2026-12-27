@@ -1,0 +1,1015 @@
+{
+ "items": [
+  {
+   "word": "former",
+   "image": true,
+   "collocations": [
+    "former colleague",
+    "former president"
+   ],
+   "family": [
+    "formerly (adv.)"
+   ],
+   "synonyms": [
+    "previous"
+   ]
+  },
+  {
+   "word": "politics",
+   "image": true,
+   "collocations": [
+    "local politics",
+    "enter politics",
+    "discuss politics",
+    "party politics"
+   ],
+   "family": [
+    "political (adj.)",
+    "politically (adv.)",
+    "politician (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "entry",
+   "image": true,
+   "collocations": [
+    "entry requirements",
+    "free entry"
+   ],
+   "family": [
+    "enter (v.)",
+    "entrance (n.)",
+    "entrant (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "firm",
+   "image": false,
+   "collocations": [
+    "firm ground"
+   ],
+   "family": [
+    "firmly (adv.)",
+    "firmness (n.)"
+   ],
+   "synonyms": [
+    "solid"
+   ]
+  },
+  {
+   "word": "damage",
+   "image": true,
+   "collocations": [
+    "cause damage",
+    "damage to property",
+    "environmental damage"
+   ],
+   "family": [
+    "damaged (adj.)",
+    "damaging (adj.)"
+   ],
+   "synonyms": [
+    "harm"
+   ]
+  },
+  {
+   "word": "suppose",
+   "image": true,
+   "collocations": [
+    "I suppose so",
+    "suppose that"
+   ],
+   "family": [
+    "supposition (n.)",
+    "supposed (adj.)",
+    "supposedly (adv.)"
+   ],
+   "synonyms": [
+    "assume",
+    "presume"
+   ]
+  },
+  {
+   "word": "debt",
+   "image": true,
+   "collocations": [
+    "pay off a debt",
+    "be in debt",
+    "national debt"
+   ],
+   "family": [
+    "debtor (n.)",
+    "indebted (adj.)",
+    "indebtedness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "device",
+   "image": true,
+   "collocations": [
+    "an electronic device",
+    "a medical device",
+    "a safety device"
+   ],
+   "family": [],
+   "synonyms": [
+    "gadget",
+    "instrument"
+   ]
+  },
+  {
+   "word": "progress",
+   "image": true,
+   "collocations": [
+    "make progress",
+    "steady progress"
+   ],
+   "family": [
+    "progressive (adj.)",
+    "progression (n.)"
+   ],
+   "synonyms": [
+    "advancement"
+   ]
+  },
+  {
+   "word": "signal",
+   "image": true,
+   "collocations": [
+    "give a signal"
+   ],
+   "family": [
+    "signalling (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "prove",
+   "image": true,
+   "collocations": [
+    "prove a point",
+    "prove someone wrong"
+   ],
+   "family": [
+    "proof (n.)",
+    "proven (adj.)",
+    "provable (adj.)"
+   ],
+   "synonyms": [
+    "demonstrate",
+    "establish"
+   ]
+  },
+  {
+   "word": "effective",
+   "image": true,
+   "collocations": [
+    "effective treatment",
+    "effective in doing something",
+    "highly effective"
+   ],
+   "family": [
+    "effect (n.)",
+    "effectively (adv.)",
+    "effectiveness (n.)",
+    "ineffective (adj.)"
+   ],
+   "synonyms": [
+    "successful"
+   ]
+  },
+  {
+   "word": "edge",
+   "image": true,
+   "collocations": [
+    "on the edge of"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "obviously",
+   "image": true,
+   "collocations": [
+    "obviously pleased",
+    "obviously wrong",
+    "obviously important"
+   ],
+   "family": [
+    "obvious (adj.)"
+   ],
+   "synonyms": [
+    "clearly",
+    "evidently"
+   ]
+  },
+  {
+   "word": "blog",
+   "image": true,
+   "collocations": [
+    "write a blog",
+    "blog post",
+    "travel blog"
+   ],
+   "family": [
+    "blogger (n.)",
+    "blogging (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "thus",
+   "image": true,
+   "collocations": [
+    "thus reducing costs",
+    "thus enabling"
+   ],
+   "family": [],
+   "synonyms": [
+    "therefore",
+    "hence"
+   ]
+  },
+  {
+   "word": "pregnant",
+   "image": true,
+   "collocations": [
+    "become pregnant",
+    "pregnant women",
+    "heavily pregnant"
+   ],
+   "family": [
+    "pregnancy (n.)"
+   ],
+   "synonyms": [
+    "expectant"
+   ]
+  },
+  {
+   "word": "reality",
+   "image": true,
+   "collocations": [
+    "in reality",
+    "face reality",
+    "become a reality"
+   ],
+   "family": [
+    "real (adj.)",
+    "realistic (adj.)",
+    "realistically (adv.)",
+    "unreal (adj.)"
+   ],
+   "synonyms": [
+    "actuality"
+   ]
+  },
+  {
+   "word": "vision",
+   "image": true,
+   "collocations": [
+    "blurred vision",
+    "peripheral vision"
+   ],
+   "family": [
+    "visual (adj.)"
+   ],
+   "synonyms": [
+    "sight",
+    "eyesight"
+   ]
+  },
+  {
+   "word": "economic",
+   "image": true,
+   "collocations": [
+    "economic growth",
+    "economic development",
+    "economic policy",
+    "economic recession"
+   ],
+   "family": [
+    "economy (n.)",
+    "economics (n.)",
+    "economist (n.)",
+    "economically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "concerned",
+   "image": true,
+   "collocations": [
+    "concerned about"
+   ],
+   "family": [
+    "concern (n.)",
+    "concern (v.)",
+    "unconcerned (adj.)"
+   ],
+   "synonyms": [
+    "worried",
+    "anxious"
+   ]
+  },
+  {
+   "word": "engineering",
+   "image": true,
+   "collocations": [
+    "civil engineering",
+    "mechanical engineering",
+    "electrical engineering",
+    "an engineering project"
+   ],
+   "family": [
+    "engineer (n.)",
+    "engineer (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "storage",
+   "image": true,
+   "collocations": [
+    "storage space",
+    "energy storage",
+    "cloud storage",
+    "in storage"
+   ],
+   "family": [
+    "store (v.)",
+    "storable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "civil",
+   "image": true,
+   "collocations": [
+    "civil rights",
+    "civil aviation",
+    "civil law"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "electronic",
+   "image": true,
+   "collocations": [
+    "electronic devices",
+    "electronic records",
+    "electronic payment",
+    "electronic waste"
+   ],
+   "family": [
+    "electron (n.)",
+    "electronics (n.)",
+    "electronically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "investigation",
+   "image": true,
+   "collocations": [
+    "conduct an investigation",
+    "launch an investigation",
+    "an investigation into",
+    "under investigation"
+   ],
+   "family": [
+    "investigate (v.)",
+    "investigator (n.)",
+    "investigative (adj.)"
+   ],
+   "synonyms": [
+    "inquiry"
+   ]
+  },
+  {
+   "word": "update",
+   "image": true,
+   "collocations": [
+    "update software"
+   ],
+   "family": [
+    "updated (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ocean",
+   "image": true,
+   "collocations": [
+    "ocean currents",
+    "the ocean floor",
+    "ocean pollution"
+   ],
+   "family": [
+    "oceanic (adj.)",
+    "oceanography (n.)",
+    "oceanographer (n.)"
+   ],
+   "synonyms": [
+    "sea"
+   ]
+  },
+  {
+   "word": "treat",
+   "image": false,
+   "collocations": [
+    "a special treat"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "proof",
+   "image": true,
+   "collocations": [
+    "proof of identity",
+    "conclusive proof",
+    "burden of proof"
+   ],
+   "family": [
+    "prove (v.)",
+    "proven (adj.)",
+    "provable (adj.)"
+   ],
+   "synonyms": [
+    "evidence"
+   ]
+  },
+  {
+   "word": "mass",
+   "image": false,
+   "collocations": [
+    "mass production",
+    "mass media"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "advance",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "advancement (n.)",
+    "advanced (adj.)"
+   ],
+   "synonyms": [
+    "progress"
+   ]
+  },
+  {
+   "word": "fund",
+   "image": true,
+   "collocations": [
+    "a pension fund"
+   ],
+   "family": [
+    "funding (n.)",
+    "funded (adj.)",
+    "fundraiser (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "calm",
+   "image": true,
+   "collocations": [
+    "stay calm"
+   ],
+   "family": [
+    "calmly (adv.)",
+    "calmness (n.)",
+    "calming (adj.)"
+   ],
+   "synonyms": [
+    "composed"
+   ]
+  },
+  {
+   "word": "steel",
+   "image": true,
+   "collocations": [
+    "stainless steel",
+    "steel production"
+   ],
+   "family": [
+    "steely (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "taste",
+   "image": true,
+   "collocations": [
+    "a bitter taste"
+   ],
+   "family": [
+    "tasty (adj.)",
+    "tasteless (adj.)",
+    "taster (n.)"
+   ],
+   "synonyms": [
+    "flavour"
+   ]
+  },
+  {
+   "word": "demand",
+   "image": true,
+   "collocations": [
+    "demand for housing",
+    "meet demand",
+    "in high demand"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "goods",
+   "image": true,
+   "collocations": [
+    "consumer goods",
+    "luxury goods",
+    "household goods",
+    "transport goods"
+   ],
+   "family": [],
+   "synonyms": [
+    "merchandise",
+    "products"
+   ]
+  },
+  {
+   "word": "awesome",
+   "image": true,
+   "collocations": [
+    "an awesome experience",
+    "an awesome view"
+   ],
+   "family": [
+    "awe (n.)",
+    "awestruck (adj.)"
+   ],
+   "synonyms": [
+    "amazing",
+    "fantastic"
+   ]
+  },
+  {
+   "word": "edition",
+   "image": true,
+   "collocations": [
+    "first edition",
+    "revised edition",
+    "limited edition",
+    "evening edition"
+   ],
+   "family": [
+    "edit (v.)",
+    "editor (n.)",
+    "editorial (adj.)"
+   ],
+   "synonyms": [
+    "version"
+   ]
+  },
+  {
+   "word": "income",
+   "image": true,
+   "collocations": [
+    "low income",
+    "household income",
+    "disposable income",
+    "source of income"
+   ],
+   "family": [],
+   "synonyms": [
+    "earnings"
+   ]
+  },
+  {
+   "word": "session",
+   "image": true,
+   "collocations": [
+    "a training session",
+    "a revision session",
+    "a question-and-answer session"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "iron",
+   "image": true,
+   "collocations": [
+    "iron ore",
+    "cast iron"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "independent",
+   "image": true,
+   "collocations": [
+    "financially independent",
+    "independent of"
+   ],
+   "family": [
+    "independence (n.)",
+    "independently (adv.)",
+    "dependent (adj.)",
+    "dependence (n.)"
+   ],
+   "synonyms": [
+    "self-reliant",
+    "autonomous"
+   ]
+  },
+  {
+   "word": "rise",
+   "image": false,
+   "collocations": [
+    "a sharp rise",
+    "a rise in prices"
+   ],
+   "family": [
+    "rising (adj.)"
+   ],
+   "synonyms": [
+    "increase",
+    "climb"
+   ]
+  },
+  {
+   "word": "growth",
+   "image": true,
+   "collocations": [
+    "economic growth",
+    "population growth",
+    "rapid growth"
+   ],
+   "family": [
+    "grow (v.)",
+    "growing (adj.)"
+   ],
+   "synonyms": [
+    "increase",
+    "expansion"
+   ]
+  },
+  {
+   "word": "honest",
+   "image": true,
+   "collocations": [
+    "an honest person",
+    "an honest answer",
+    "to be honest"
+   ],
+   "family": [
+    "honesty (n.)",
+    "honestly (adv.)",
+    "dishonest (adj.)",
+    "dishonesty (n.)"
+   ],
+   "synonyms": [
+    "truthful",
+    "sincere"
+   ]
+  },
+  {
+   "word": "guarantee",
+   "image": false,
+   "collocations": [
+    "under guarantee",
+    "money-back guarantee"
+   ],
+   "family": [
+    "guaranteed (adj.)",
+    "guarantor (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "finance",
+   "image": false,
+   "collocations": [
+    "finance a project"
+   ],
+   "family": [
+    "financial (adj.)",
+    "financially (adv.)",
+    "financing (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "annual",
+   "image": true,
+   "collocations": [
+    "annual report",
+    "annual event"
+   ],
+   "family": [
+    "annually (adv.)"
+   ],
+   "synonyms": [
+    "yearly"
+   ]
+  },
+  {
+   "word": "basis",
+   "image": true,
+   "collocations": [
+    "on the basis of",
+    "form the basis of",
+    "a sound basis"
+   ],
+   "family": [],
+   "synonyms": [
+    "foundation"
+   ]
+  },
+  {
+   "word": "hire",
+   "image": true,
+   "collocations": [
+    "hire staff"
+   ],
+   "family": [
+    "hiring (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "universe",
+   "image": true,
+   "collocations": [
+    "the expanding universe",
+    "the origins of the universe",
+    "the observable universe"
+   ],
+   "family": [
+    "universal (adj.)",
+    "universally (adv.)"
+   ],
+   "synonyms": [
+    "cosmos"
+   ]
+  },
+  {
+   "word": "parking",
+   "image": false,
+   "collocations": [
+    "a parking space",
+    "free parking",
+    "underground parking"
+   ],
+   "family": [
+    "park (v.)",
+    "parked (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "drunk",
+   "image": true,
+   "collocations": [
+    "get drunk",
+    "drunk driving"
+   ],
+   "family": [
+    "drink (v.)",
+    "drunken (adj.)",
+    "drunkenness (n.)"
+   ],
+   "synonyms": [
+    "intoxicated"
+   ]
+  },
+  {
+   "word": "balance",
+   "image": false,
+   "collocations": [
+    "strike a balance",
+    "work-life balance"
+   ],
+   "family": [
+    "balanced (adj.)",
+    "unbalanced (adj.)",
+    "imbalance (n.)"
+   ],
+   "synonyms": [
+    "equilibrium"
+   ]
+  },
+  {
+   "word": "enemy",
+   "image": true,
+   "collocations": [
+    "bitter enemy",
+    "common enemy"
+   ],
+   "family": [],
+   "synonyms": [
+    "foe",
+    "adversary"
+   ]
+  },
+  {
+   "word": "benefit",
+   "image": true,
+   "collocations": [
+    "health benefits",
+    "mutual benefit"
+   ],
+   "family": [
+    "beneficial (adj.)",
+    "beneficiary (n.)"
+   ],
+   "synonyms": [
+    "advantage"
+   ]
+  },
+  {
+   "word": "complex",
+   "image": true,
+   "collocations": [
+    "complex issue",
+    "complex system"
+   ],
+   "family": [
+    "complexity (n.)"
+   ],
+   "synonyms": [
+    "complicated"
+   ]
+  },
+  {
+   "word": "administration",
+   "image": true,
+   "collocations": [
+    "public administration",
+    "business administration",
+    "school administration"
+   ],
+   "family": [
+    "administer (v.)",
+    "administrator (n.)",
+    "administrative (adj.)",
+    "administratively (adv.)"
+   ],
+   "synonyms": [
+    "management"
+   ]
+  },
+  {
+   "word": "solid",
+   "image": true,
+   "collocations": [
+    "solid waste"
+   ],
+   "family": [
+    "solidify (v.)",
+    "solidification (n.)",
+    "solidity (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "league",
+   "image": true,
+   "collocations": [
+    "a football league",
+    "top of the league"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "movement",
+   "image": true,
+   "collocations": [
+    "freedom of movement",
+    "sudden movement"
+   ],
+   "family": [
+    "move (v.)",
+    "movable (adj.)",
+    "moving (adj.)"
+   ],
+   "synonyms": [
+    "motion"
+   ]
+  },
+  {
+   "word": "southern",
+   "image": true,
+   "collocations": [
+    "southern coast",
+    "southern hemisphere",
+    "southern regions",
+    "southern border"
+   ],
+   "family": [
+    "south (n.)",
+    "southward (adv.)",
+    "southerly (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "scared",
+   "image": true,
+   "collocations": [
+    "scared of",
+    "scared to ask",
+    "scared stiff"
+   ],
+   "family": [
+    "scare (v.)",
+    "scary (adj.)"
+   ],
+   "synonyms": [
+    "afraid",
+    "frightened"
+   ]
+  },
+  {
+   "word": "mental",
+   "image": true,
+   "collocations": [
+    "mental health",
+    "mental wellbeing",
+    "mental arithmetic",
+    "mental effort"
+   ],
+   "family": [
+    "mentally (adv.)"
+   ],
+   "synonyms": [
+    "psychological"
+   ]
+  },
+  {
+   "word": "failure",
+   "image": true,
+   "collocations": [
+    "end in failure"
+   ],
+   "family": [
+    "fail (v.)",
+    "failed (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "flow",
+   "image": false,
+   "collocations": [
+    "traffic flow",
+    "flow rate"
+   ],
+   "family": [
+    "flowing (adj.)",
+    "inflow (n.)",
+    "outflow (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "joint",
+   "image": true,
+   "collocations": [
+    "joint effort",
+    "joint venture",
+    "joint decision"
+   ],
+   "family": [
+    "jointly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "victim",
+   "image": true,
+   "collocations": [
+    "victim of crime",
+    "fall victim to",
+    "flood victims"
+   ],
+   "family": [
+    "victimise (v.)",
+    "victimisation (n.)"
+   ],
+   "synonyms": []
+  }
+ ]
+}

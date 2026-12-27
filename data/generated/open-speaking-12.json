@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_programme_you_follow_r2om07",
+   "topic": "Culture",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "keep up with something",
+     "vi": "theo kịp, cập nhật kịp cái gì"
+    },
+    {
+     "en": "hold your attention",
+     "vi": "giữ được sự chú ý của bạn"
+    },
+    {
+     "en": "drift off",
+     "vi": "lơ đãng, mất tập trung lúc nào không hay"
+    },
+    {
+     "en": "an acquired taste",
+     "vi": "thứ phải quen dần mới thấy thích"
+    },
+    {
+     "en": "in the background",
+     "vi": "(bật) làm nền trong lúc làm việc khác"
+    },
+    {
+     "en": "get into something",
+     "vi": "bắt đầu thấy hứng thú, mê cái gì"
+    },
+    {
+     "en": "stick with something",
+     "vi": "kiên trì theo đuổi, không bỏ dở cái gì"
+    },
+    {
+     "en": "a slow burn",
+     "vi": "thứ ngấm dần, càng về sau càng cuốn hút"
+    },
+    {
+     "en": "be worth your while",
+     "vi": "đáng để bạn bỏ thời gian"
+    },
+    {
+     "en": "niche",
+     "vi": "kén người nghe, dành cho một nhóm nhỏ riêng biệt"
+    }
+   ]
+  },
+  {
+   "id": "set_advert_you_remember_r2om08",
+   "topic": "Business",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "stick in your mind",
+     "vi": "in sâu trong tâm trí bạn"
+    },
+    {
+     "en": "give something away",
+     "vi": "để lộ, tiết lộ điều gì"
+    },
+    {
+     "en": "cut through",
+     "vi": "nổi bật lên giữa vô vàn thông tin nhiễu"
+    },
+    {
+     "en": "draw somebody in",
+     "vi": "lôi cuốn, thu hút ai"
+    },
+    {
+     "en": "make an impression on somebody",
+     "vi": "để lại ấn tượng sâu sắc với ai"
+    },
+    {
+     "en": "over the top",
+     "vi": "lố, quá đà"
+    },
+    {
+     "en": "the hard sell",
+     "vi": "kiểu chào hàng chèo kéo, ép mua"
+    },
+    {
+     "en": "wear thin",
+     "vi": "trở nên nhàm chán, gây khó chịu vì lặp lại quá nhiều"
+    },
+    {
+     "en": "a punchline",
+     "vi": "câu chốt tạo điểm nhấn cho toàn bộ câu chuyện"
+    },
+    {
+     "en": "a brand",
+     "vi": "thương hiệu"
+    }
+   ]
+  },
+  {
+   "id": "set_r2pa_taught_a_skill_901",
+   "topic": "Education",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "pick something up",
+     "vi": "tự học được, học lỏm được điều gì"
+    },
+    {
+     "en": "get the hang of something",
+     "vi": "quen tay, nắm được cách làm việc gì"
+    },
+    {
+     "en": "walk somebody through something",
+     "vi": "hướng dẫn ai từng bước làm việc gì"
+    },
+    {
+     "en": "have a go at something",
+     "vi": "thử tự tay làm việc gì"
+    },
+    {
+     "en": "second nature",
+     "vi": "việc đã thành phản xạ tự nhiên, không cần nghĩ"
+    },
+    {
+     "en": "trial and error",
+     "vi": "thử đi thử lại, sai đâu sửa đó"
+    },
+    {
+     "en": "a knack for something",
+     "vi": "năng khiếu, sự khéo léo bẩm sinh trong việc gì"
+    },
+    {
+     "en": "show somebody the ropes",
+     "vi": "chỉ cho ai những điều cơ bản của công việc"
+    },
+    {
+     "en": "hands-on",
+     "vi": "mang tính thực hành, trực tiếp bắt tay vào làm"
+    },
+    {
+     "en": "learn something the hard way",
+     "vi": "tự rút ra bài học sau khi mắc sai lầm"
+    }
+   ]
+  },
+  {
+   "id": "set_r2pa_good_at_their_job_902",
+   "topic": "Business",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "know your stuff",
+     "vi": "giỏi chuyên môn, nắm vững việc mình làm"
+    },
+    {
+     "en": "keep your head",
+     "vi": "giữ bình tĩnh"
+    },
+    {
+     "en": "run off your feet",
+     "vi": "bận tối mắt tối mũi"
+    },
+    {
+     "en": "deal with somebody",
+     "vi": "tiếp xúc và xử lý yêu cầu của ai"
+    },
+    {
+     "en": "take something in your stride",
+     "vi": "bình thản đón nhận và xử lý việc khó khăn"
+    },
+    {
+     "en": "a safe pair of hands",
+     "vi": "người đáng tin cậy, giao việc là yên tâm"
+    },
+    {
+     "en": "under pressure",
+     "vi": "chịu áp lực"
+    },
+    {
+     "en": "make a fuss",
+     "vi": "làm ầm lên, làm to chuyện"
+    },
+    {
+     "en": "hold the place together",
+     "vi": "là trụ cột giữ cho mọi việc ở đó vận hành"
+    },
+    {
+     "en": "efficient",
+     "vi": "làm việc hiệu quả, nhanh gọn"
+    }
+   ]
+  },
+  {
+   "id": "set_r2pa_older_person_903",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "look up to somebody",
+     "vi": "ngưỡng mộ, kính trọng ai"
+    },
+    {
+     "en": "set in your ways",
+     "vi": "cố hữu trong nếp nghĩ, thói quen, khó thay đổi"
+    },
+    {
+     "en": "worth listening to",
+     "vi": "đáng để lắng nghe"
+    },
+    {
+     "en": "have a lot of time for somebody",
+     "vi": "quý trọng và thích trò chuyện, gần gũi với ai"
+    },
+    {
+     "en": "speak your mind",
+     "vi": "nói thẳng suy nghĩ của mình"
+    },
+    {
+     "en": "the benefit of hindsight",
+     "vi": "lợi thế của việc nhìn lại khi chuyện đã qua"
+    },
+    {
+     "en": "sound advice",
+     "vi": "lời khuyên đúng đắn, hợp lý"
+    },
+    {
+     "en": "put things in perspective",
+     "vi": "nhìn nhận sự việc đúng với mức độ thật của nó"
+    },
+    {
+     "en": "talk down to somebody",
+     "vi": "nói chuyện với ai bằng giọng bề trên, coi thường"
+    },
+    {
+     "en": "blunt",
+     "vi": "thẳng thừng, không rào đón"
+    }
+   ]
+  },
+  {
+   "id": "set_r2pa_leading_a_group_904",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "take charge",
+     "vi": "đứng ra chỉ huy, đảm nhận việc quyết định"
+    },
+    {
+     "en": "pull your weight",
+     "vi": "làm tròn phần việc của mình"
+    },
+    {
+     "en": "keep everybody on side",
+     "vi": "giữ được sự ủng hộ, hợp tác của mọi người"
+    },
+    {
+     "en": "lead by example",
+     "vi": "làm gương cho người khác noi theo"
+    },
+    {
+     "en": "step in",
+     "vi": "đứng ra can thiệp, giải quyết vấn đề"
+    },
+    {
+     "en": "throw your weight around",
+     "vi": "cậy quyền, ra oai với người khác"
+    },
+    {
+     "en": "get people on board",
+     "vi": "thuyết phục mọi người đồng lòng tham gia"
+    },
+    {
+     "en": "run something",
+     "vi": "điều hành, quản lý tổ chức hoặc hoạt động nào đó"
+    },
+    {
+     "en": "cover for somebody",
+     "vi": "làm thay việc cho ai khi họ vắng mặt"
+    },
+    {
+     "en": "level-headed",
+     "vi": "điềm tĩnh, sáng suốt"
+    }
+   ]
+  }
+ ]
+}

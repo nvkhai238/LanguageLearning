@@ -1,0 +1,1041 @@
+{
+ "items": [
+  {
+   "word": "organic",
+   "image": true,
+   "collocations": [
+    "organic food",
+    "organic farming"
+   ],
+   "family": [
+    "organically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "lecture",
+   "image": true,
+   "collocations": [
+    "attend a lecture",
+    "give a lecture",
+    "lecture on biology"
+   ],
+   "family": [
+    "lecturer (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "conclusion",
+   "image": true,
+   "collocations": [
+    "reach a conclusion",
+    "draw a conclusion",
+    "jump to conclusions"
+   ],
+   "family": [
+    "conclude (v.)",
+    "conclusive (adj.)",
+    "conclusively (adv.)",
+    "inconclusive (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "reception",
+   "image": true,
+   "collocations": [
+    "reception desk"
+   ],
+   "family": [
+    "receptionist (n.)",
+    "receive (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "sacred",
+   "image": true,
+   "collocations": [
+    "sacred site",
+    "sacred music"
+   ],
+   "family": [
+    "sacredness (n.)"
+   ],
+   "synonyms": [
+    "holy"
+   ]
+  },
+  {
+   "word": "insane",
+   "image": true,
+   "collocations": [
+    "an insane idea",
+    "an insane risk"
+   ],
+   "family": [
+    "insanity (n.)",
+    "insanely (adv.)",
+    "sane (adj.)",
+    "sanity (n.)"
+   ],
+   "synonyms": [
+    "irrational",
+    "absurd"
+   ]
+  },
+  {
+   "word": "reservation",
+   "image": true,
+   "collocations": [
+    "make a reservation",
+    "cancel a reservation"
+   ],
+   "family": [
+    "reserve (v.)",
+    "reserved (adj.)"
+   ],
+   "synonyms": [
+    "booking"
+   ]
+  },
+  {
+   "word": "miracle",
+   "image": true,
+   "collocations": [
+    "a medical miracle"
+   ],
+   "family": [
+    "miraculous (adj.)",
+    "miraculously (adv.)"
+   ],
+   "synonyms": [
+    "wonder"
+   ]
+  },
+  {
+   "word": "closely",
+   "image": true,
+   "collocations": [
+    "closely monitor",
+    "look closely"
+   ],
+   "family": [
+    "close (adj.)",
+    "closeness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "radiation",
+   "image": true,
+   "collocations": [
+    "ultraviolet radiation",
+    "exposure to radiation",
+    "radiation therapy",
+    "solar radiation"
+   ],
+   "family": [
+    "radiate (v.)",
+    "radioactive (adj.)",
+    "radioactivity (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "arrival",
+   "image": true,
+   "collocations": [
+    "on arrival",
+    "arrival time",
+    "arrival at the airport"
+   ],
+   "family": [
+    "arrive (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "tissue",
+   "image": true,
+   "collocations": [
+    "a box of tissues"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "promote",
+   "image": true,
+   "collocations": [
+    "promote economic growth",
+    "promote awareness"
+   ],
+   "family": [
+    "promotion (n.)",
+    "promotional (adj.)",
+    "promoter (n.)"
+   ],
+   "synonyms": [
+    "encourage",
+    "advance"
+   ]
+  },
+  {
+   "word": "steady",
+   "image": true,
+   "collocations": [
+    "steady growth",
+    "a steady pace",
+    "a steady income"
+   ],
+   "family": [
+    "steadily (adv.)",
+    "steadiness (n.)",
+    "unsteady (adj.)"
+   ],
+   "synonyms": [
+    "stable",
+    "constant"
+   ]
+  },
+  {
+   "word": "obtain",
+   "image": true,
+   "collocations": [
+    "obtain permission",
+    "obtain information",
+    "obtain a qualification",
+    "obtain consent"
+   ],
+   "family": [
+    "obtainable (adj.)",
+    "unobtainable (adj.)"
+   ],
+   "synonyms": [
+    "get",
+    "acquire",
+    "secure"
+   ]
+  },
+  {
+   "word": "dial",
+   "image": false,
+   "collocations": [
+    "turn the dial"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "guidance",
+   "image": true,
+   "collocations": [
+    "career guidance",
+    "provide guidance",
+    "seek guidance",
+    "under someone's guidance"
+   ],
+   "family": [
+    "guide (v.)",
+    "guide (n.)"
+   ],
+   "synonyms": [
+    "advice",
+    "direction"
+   ]
+  },
+  {
+   "word": "useless",
+   "image": true,
+   "collocations": [
+    "completely useless",
+    "render something useless"
+   ],
+   "family": [
+    "use (v.)",
+    "useful (adj.)",
+    "uselessly (adv.)",
+    "uselessness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "objective",
+   "image": true,
+   "collocations": [
+    "achieve an objective",
+    "primary objective"
+   ],
+   "family": [],
+   "synonyms": [
+    "goal",
+    "aim"
+   ]
+  },
+  {
+   "word": "poison",
+   "image": true,
+   "collocations": [
+    "contain poison"
+   ],
+   "family": [
+    "poisonous (adj.)",
+    "poisoning (n.)"
+   ],
+   "synonyms": [
+    "toxin"
+   ]
+  },
+  {
+   "word": "principle",
+   "image": true,
+   "collocations": [
+    "basic principle",
+    "on principle",
+    "guiding principle"
+   ],
+   "family": [
+    "principled (adj.)",
+    "unprincipled (adj.)"
+   ],
+   "synonyms": [
+    "rule"
+   ]
+  },
+  {
+   "word": "reliable",
+   "image": true,
+   "collocations": [
+    "reliable source",
+    "reliable information",
+    "reliable service"
+   ],
+   "family": [
+    "rely (v.)",
+    "reliability (n.)",
+    "reliably (adv.)",
+    "unreliable (adj.)"
+   ],
+   "synonyms": [
+    "dependable",
+    "trustworthy"
+   ]
+  },
+  {
+   "word": "extent",
+   "image": true,
+   "collocations": [
+    "to some extent",
+    "the full extent of",
+    "to a large extent"
+   ],
+   "family": [
+    "extend (v.)",
+    "extension (n.)",
+    "extensive (adj.)",
+    "extensively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "impression",
+   "image": true,
+   "collocations": [
+    "first impression",
+    "make an impression on",
+    "be under the impression that"
+   ],
+   "family": [
+    "impress (v.)",
+    "impressive (adj.)",
+    "impressed (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "thunder",
+   "image": true,
+   "collocations": [
+    "a clap of thunder",
+    "a rumble of thunder",
+    "thunder and lightning"
+   ],
+   "family": [
+    "thunderous (adj.)",
+    "thunderstorm (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "folk",
+   "image": true,
+   "collocations": [
+    "local folk"
+   ],
+   "family": [
+    "folklore (n.)"
+   ],
+   "synonyms": [
+    "people"
+   ]
+  },
+  {
+   "word": "deny",
+   "image": true,
+   "collocations": [
+    "deny doing something",
+    "deny an allegation"
+   ],
+   "family": [
+    "denial (n.)",
+    "deniable (adj.)",
+    "undeniable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "frozen",
+   "image": true,
+   "collocations": [
+    "frozen lake",
+    "frozen food",
+    "frozen solid"
+   ],
+   "family": [
+    "freeze (v.)",
+    "freezing (adj.)",
+    "freezer (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "nail",
+   "image": false,
+   "collocations": [
+    "hammer a nail"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "poverty",
+   "image": true,
+   "collocations": [
+    "live in poverty",
+    "reduce poverty",
+    "extreme poverty"
+   ],
+   "family": [
+    "poor (adj.)",
+    "impoverish (v.)",
+    "impoverished (adj.)"
+   ],
+   "synonyms": [
+    "destitution"
+   ]
+  },
+  {
+   "word": "illness",
+   "image": true,
+   "collocations": [
+    "serious illness",
+    "mental illness",
+    "recover from an illness",
+    "due to illness"
+   ],
+   "family": [
+    "ill (adj.)"
+   ],
+   "synonyms": [
+    "sickness"
+   ]
+  },
+  {
+   "word": "explosion",
+   "image": true,
+   "collocations": [
+    "a gas explosion"
+   ],
+   "family": [
+    "explode (v.)",
+    "explosive (adj.)"
+   ],
+   "synonyms": [
+    "blast"
+   ]
+  },
+  {
+   "word": "motorcycle",
+   "image": true,
+   "collocations": [
+    "ride a motorcycle",
+    "motorcycle helmet",
+    "motorcycle licence"
+   ],
+   "family": [
+    "motorcyclist (n.)",
+    "motorcycling (n.)"
+   ],
+   "synonyms": [
+    "motorbike"
+   ]
+  },
+  {
+   "word": "infection",
+   "image": true,
+   "collocations": [
+    "prevent infection",
+    "risk of infection",
+    "bacterial infection",
+    "spread of infection"
+   ],
+   "family": [
+    "infect (v.)",
+    "infected (adj.)",
+    "infectious (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "cabin",
+   "image": false,
+   "collocations": [
+    "cabin crew",
+    "a passenger cabin",
+    "cabin baggage"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "announcement",
+   "image": true,
+   "collocations": [
+    "make an announcement",
+    "official announcement",
+    "public announcement"
+   ],
+   "family": [
+    "announce (v.)",
+    "announcer (n.)"
+   ],
+   "synonyms": [
+    "statement"
+   ]
+  },
+  {
+   "word": "efficient",
+   "image": true,
+   "collocations": [
+    "energy-efficient buildings",
+    "efficient use of resources",
+    "highly efficient",
+    "efficient service"
+   ],
+   "family": [
+    "efficiency (n.)",
+    "efficiently (adv.)",
+    "inefficient (adj.)",
+    "inefficiency (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "genetic",
+   "image": true,
+   "collocations": [
+    "genetic factors",
+    "genetic variation",
+    "genetic engineering",
+    "genetic disorder"
+   ],
+   "family": [
+    "gene (n.)",
+    "genetics (n.)",
+    "genetically (adv.)",
+    "geneticist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "arrange",
+   "image": true,
+   "collocations": [
+    "arrange a meeting",
+    "arrange to meet",
+    "arrange for someone to do something"
+   ],
+   "family": [
+    "arrangement (n.)",
+    "rearrange (v.)"
+   ],
+   "synonyms": [
+    "organise",
+    "plan"
+   ]
+  },
+  {
+   "word": "cave",
+   "image": true,
+   "collocations": [
+    "explore a cave",
+    "cave entrance",
+    "cave paintings"
+   ],
+   "family": [],
+   "synonyms": [
+    "cavern"
+   ]
+  },
+  {
+   "word": "shelter",
+   "image": true,
+   "collocations": [
+    "take shelter",
+    "temporary shelter",
+    "shelter from the rain",
+    "animal shelter"
+   ],
+   "family": [
+    "sheltered (adj.)"
+   ],
+   "synonyms": [
+    "refuge",
+    "protection"
+   ]
+  },
+  {
+   "word": "vast",
+   "image": true,
+   "collocations": [
+    "the vast majority",
+    "vast amounts of",
+    "a vast area",
+    "vast resources"
+   ],
+   "family": [
+    "vastly (adv.)",
+    "vastness (n.)"
+   ],
+   "synonyms": [
+    "enormous",
+    "immense",
+    "huge"
+   ]
+  },
+  {
+   "word": "expand",
+   "image": true,
+   "collocations": [
+    "expand rapidly",
+    "expand access to",
+    "expand a business"
+   ],
+   "family": [
+    "expansion (n.)",
+    "expandable (adj.)",
+    "expansive (adj.)"
+   ],
+   "synonyms": [
+    "extend",
+    "grow"
+   ]
+  },
+  {
+   "word": "urgent",
+   "image": true,
+   "collocations": [
+    "urgent action",
+    "an urgent need",
+    "urgent medical attention"
+   ],
+   "family": [
+    "urgency (n.)",
+    "urgently (adv.)"
+   ],
+   "synonyms": [
+    "pressing"
+   ]
+  },
+  {
+   "word": "constantly",
+   "image": true,
+   "collocations": [
+    "constantly changing",
+    "constantly monitor",
+    "constantly remind"
+   ],
+   "family": [
+    "constant (adj.)",
+    "constancy (n.)"
+   ],
+   "synonyms": [
+    "continually",
+    "incessantly"
+   ]
+  },
+  {
+   "word": "relation",
+   "image": true,
+   "collocations": [
+    "in relation to",
+    "bear no relation to"
+   ],
+   "family": [
+    "relate (v.)",
+    "related (adj.)",
+    "relationship (n.)",
+    "relational (adj.)"
+   ],
+   "synonyms": [
+    "connection",
+    "link"
+   ]
+  },
+  {
+   "word": "overnight",
+   "image": false,
+   "collocations": [
+    "overnight flight"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "examination",
+   "image": true,
+   "collocations": [
+    "take an examination",
+    "pass an examination"
+   ],
+   "family": [
+    "examine (v.)",
+    "examiner (n.)",
+    "examinee (n.)"
+   ],
+   "synonyms": [
+    "exam"
+   ]
+  },
+  {
+   "word": "inspection",
+   "image": true,
+   "collocations": [
+    "carry out an inspection",
+    "safety inspection"
+   ],
+   "family": [
+    "inspect (v.)",
+    "inspector (n.)"
+   ],
+   "synonyms": [
+    "examination"
+   ]
+  },
+  {
+   "word": "outstanding",
+   "image": true,
+   "collocations": [
+    "outstanding achievement",
+    "outstanding performance"
+   ],
+   "family": [
+    "outstandingly (adv.)"
+   ],
+   "synonyms": [
+    "excellent",
+    "exceptional"
+   ]
+  },
+  {
+   "word": "passport",
+   "image": true,
+   "collocations": [
+    "valid passport",
+    "renew a passport",
+    "passport control"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "emperor",
+   "image": true,
+   "collocations": [
+    "a Roman emperor",
+    "the reigning emperor",
+    "crown someone emperor"
+   ],
+   "family": [
+    "empire (n.)",
+    "empress (n.)",
+    "imperial (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "regard",
+   "image": true,
+   "collocations": [
+    "regard as"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "pharmacy",
+   "image": true,
+   "collocations": [
+    "community pharmacy",
+    "hospital pharmacy"
+   ],
+   "family": [
+    "pharmacist (n.)",
+    "pharmaceutical (adj.)"
+   ],
+   "synonyms": [
+    "chemist's",
+    "drugstore"
+   ]
+  },
+  {
+   "word": "tale",
+   "image": true,
+   "collocations": [
+    "a fairy tale",
+    "a folk tale",
+    "a cautionary tale",
+    "tell a tale"
+   ],
+   "family": [],
+   "synonyms": [
+    "story"
+   ]
+  },
+  {
+   "word": "necklace",
+   "image": true,
+   "collocations": [
+    "wear a necklace",
+    "a pearl necklace",
+    "a silver necklace"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "competitive",
+   "image": true,
+   "collocations": [
+    "a competitive market",
+    "highly competitive"
+   ],
+   "family": [
+    "compete (v.)",
+    "competition (n.)",
+    "competitor (n.)",
+    "competitiveness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "frequently",
+   "image": true,
+   "collocations": [
+    "frequently asked questions",
+    "occur frequently",
+    "frequently used"
+   ],
+   "family": [
+    "frequent (adj.)",
+    "frequency (n.)",
+    "infrequently (adv.)"
+   ],
+   "synonyms": [
+    "often",
+    "regularly"
+   ]
+  },
+  {
+   "word": "scratch",
+   "image": false,
+   "collocations": [
+    "a deep scratch"
+   ],
+   "family": [
+    "scratchy (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "warrior",
+   "image": true,
+   "collocations": [
+    "ancient warrior",
+    "brave warrior",
+    "warrior culture"
+   ],
+   "family": [
+    "war (n.)"
+   ],
+   "synonyms": [
+    "fighter",
+    "soldier"
+   ]
+  },
+  {
+   "word": "intend",
+   "image": true,
+   "collocations": [
+    "intend to do something"
+   ],
+   "family": [
+    "intention (n.)",
+    "intentional (adj.)",
+    "intentionally (adv.)",
+    "unintentional (adj.)"
+   ],
+   "synonyms": [
+    "plan",
+    "mean"
+   ]
+  },
+  {
+   "word": "silk",
+   "image": true,
+   "collocations": [
+    "silk scarf",
+    "pure silk",
+    "silk production"
+   ],
+   "family": [
+    "silky (adj.)",
+    "silkworm (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "terror",
+   "image": true,
+   "collocations": [
+    "in terror",
+    "sheer terror",
+    "a sense of terror"
+   ],
+   "family": [
+    "terrify (v.)",
+    "terrified (adj.)",
+    "terrifying (adj.)",
+    "terrorism (n.)"
+   ],
+   "synonyms": [
+    "horror"
+   ]
+  },
+  {
+   "word": "consideration",
+   "image": true,
+   "collocations": [
+    "careful consideration",
+    "take into consideration",
+    "under consideration"
+   ],
+   "family": [
+    "consider (v.)",
+    "considered (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "defeat",
+   "image": true,
+   "collocations": [
+    "defeat an opponent"
+   ],
+   "family": [
+    "defeated (adj.)",
+    "undefeated (adj.)"
+   ],
+   "synonyms": [
+    "beat",
+    "overcome"
+   ]
+  },
+  {
+   "word": "strategic",
+   "image": true,
+   "collocations": [
+    "strategic planning",
+    "strategic decision",
+    "strategic investment"
+   ],
+   "family": [
+    "strategy (n.)",
+    "strategically (adv.)",
+    "strategist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "basement",
+   "image": true,
+   "collocations": [
+    "in the basement",
+    "basement flat",
+    "basement storage"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "depression",
+   "image": true,
+   "collocations": [
+    "suffer from depression",
+    "severe depression",
+    "treat depression"
+   ],
+   "family": [
+    "depress (v.)",
+    "depressed (adj.)",
+    "depressing (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "absence",
+   "image": true,
+   "collocations": [
+    "absence from work",
+    "in someone's absence",
+    "leave of absence"
+   ],
+   "family": [
+    "absent (adj.)"
+   ],
+   "synonyms": [
+    "non-attendance"
+   ]
+  },
+  {
+   "word": "acceptance",
+   "image": false,
+   "collocations": [
+    "gain acceptance",
+    "widespread acceptance",
+    "social acceptance"
+   ],
+   "family": [
+    "accept (v.)",
+    "acceptable (adj.)",
+    "unacceptable (adj.)"
+   ],
+   "synonyms": [
+    "approval",
+    "recognition"
+   ]
+  }
+ ]
+}

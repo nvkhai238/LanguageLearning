@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_festival_celebration_801",
+   "topic": "Culture",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "take part in something",
+     "vi": "tham gia một hoạt động"
+    },
+    {
+     "en": "give someone a hand",
+     "vi": "giúp ai đó một tay"
+    },
+    {
+     "en": "in full swing",
+     "vi": "đang lúc nhộn nhịp nhất"
+    },
+    {
+     "en": "put on an event",
+     "vi": "tổ chức một sự kiện cho công chúng"
+    },
+    {
+     "en": "turnout",
+     "vi": "số người đến tham dự"
+    },
+    {
+     "en": "die out",
+     "vi": "dần mai một rồi biến mất"
+    },
+    {
+     "en": "keep something up",
+     "vi": "duy trì một phong tục hoặc thói quen"
+    },
+    {
+     "en": "a sense of occasion",
+     "vi": "cảm giác đây là một dịp đặc biệt"
+    },
+    {
+     "en": "go all out",
+     "vi": "dốc hết sức, không tiếc công sức hay tiền bạc"
+    },
+    {
+     "en": "handed down",
+     "vi": "được truyền từ thế hệ này sang thế hệ khác"
+    }
+   ]
+  },
+  {
+   "id": "set_music_and_memory_802",
+   "topic": "Culture",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "be into something",
+     "vi": "rất thích và thường xuyên tìm hiểu về điều gì đó"
+    },
+    {
+     "en": "grow on you",
+     "vi": "khiến bạn dần thấy thích sau vài lần nghe"
+    },
+    {
+     "en": "on repeat",
+     "vi": "được phát đi phát lại liên tục"
+    },
+    {
+     "en": "take you back",
+     "vi": "gợi lại những ký ức sống động về một thời đã qua"
+    },
+    {
+     "en": "background music",
+     "vi": "nhạc nền"
+    },
+    {
+     "en": "catchy",
+     "vi": "bắt tai, dễ nhớ"
+    },
+    {
+     "en": "an acquired taste",
+     "vi": "thứ phải nghe quen rồi mới thấy hay"
+    },
+    {
+     "en": "strike a chord",
+     "vi": "khơi gợi sự đồng cảm"
+    },
+    {
+     "en": "come on",
+     "vi": "bắt đầu vang lên"
+    },
+    {
+     "en": "a passing fad",
+     "vi": "trào lưu nhất thời"
+    }
+   ]
+  },
+  {
+   "id": "set_book_you_recommend_803",
+   "topic": "Education",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "get through a book",
+     "vi": "đọc hết một cuốn sách"
+    },
+    {
+     "en": "put a book down",
+     "vi": "ngừng đọc và đặt sách xuống"
+    },
+    {
+     "en": "a page-turner",
+     "vi": "cuốn sách hấp dẫn đến mức khiến người đọc cứ muốn đọc tiếp"
+    },
+    {
+     "en": "be set in",
+     "vi": "lấy bối cảnh ở"
+    },
+    {
+     "en": "it follows someone",
+     "vi": "câu chuyện xoay quanh một nhân vật xuyên suốt tác phẩm"
+    },
+    {
+     "en": "gripping",
+     "vi": "lôi cuốn đến mức khó rời mắt"
+    },
+    {
+     "en": "read between the lines",
+     "vi": "hiểu được hàm ý ẩn sau câu chữ"
+    },
+    {
+     "en": "spoon-feed someone",
+     "vi": "giảng giải mọi thứ sẵn cho ai đó đến mức họ không cần tự suy nghĩ"
+    },
+    {
+     "en": "dip into something",
+     "vi": "đọc chọn lọc một vài phần"
+    },
+    {
+     "en": "a slow burn",
+     "vi": "tác phẩm càng đọc càng thấy hay"
+    }
+   ]
+  },
+  {
+   "id": "set_dish_you_learned_804",
+   "topic": "Health",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "from scratch",
+     "vi": "tự nấu từ nguyên liệu thô, không dùng đồ làm sẵn"
+    },
+    {
+     "en": "knock something up",
+     "vi": "nấu nhanh một món mà không cần chuẩn bị nhiều"
+    },
+    {
+     "en": "a staple",
+     "vi": "thực phẩm thiết yếu trong bữa ăn hằng ngày"
+    },
+    {
+     "en": "batch cook",
+     "vi": "nấu nhiều phần ăn cùng một lúc để dành ăn dần"
+    },
+    {
+     "en": "have a sweet tooth",
+     "vi": "rất thích ăn đồ ngọt"
+    },
+    {
+     "en": "be reduced",
+     "vi": "được giảm giá khi sắp hết hạn sử dụng"
+    },
+    {
+     "en": "eat out",
+     "vi": "đi ăn ở ngoài"
+    },
+    {
+     "en": "comfort food",
+     "vi": "món ăn giúp mình cảm thấy dễ chịu hơn"
+    },
+    {
+     "en": "cut corners",
+     "vi": "bỏ bớt công đoạn để tiết kiệm thời gian hoặc tiền bạc"
+    },
+    {
+     "en": "leftovers",
+     "vi": "thức ăn còn thừa để dành cho hôm sau"
+    }
+   ]
+  },
+  {
+   "id": "set_place_to_eat_805",
+   "topic": "Business",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "tucked away",
+     "vi": "nằm khuất ở một nơi khó để ý"
+    },
+    {
+     "en": "a hole in the wall",
+     "vi": "quán ăn nhỏ xíu, bình dân nhưng đồ ăn ngon"
+    },
+    {
+     "en": "off the beaten track",
+     "vi": "nằm xa những nơi du khách thường lui tới"
+    },
+    {
+     "en": "run a place",
+     "vi": "làm chủ và trực tiếp quản lý một quán"
+    },
+    {
+     "en": "the specials board",
+     "vi": "bảng ghi các món đặc biệt trong ngày"
+    },
+    {
+     "en": "pricey",
+     "vi": "hơi đắt so với giá trị thực"
+    },
+    {
+     "en": "value for money",
+     "vi": "đáng đồng tiền bỏ ra"
+    },
+    {
+     "en": "cater for someone",
+     "vi": "đáp ứng nhu cầu của một nhóm khách cụ thể"
+    },
+    {
+     "en": "get a table",
+     "vi": "kiếm được bàn ở một quán đông khách"
+    },
+    {
+     "en": "a regular",
+     "vi": "khách quen"
+    }
+   ]
+  },
+  {
+   "id": "set_sport_to_improve_806",
+   "topic": "Health",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "take something up",
+     "vi": "bắt đầu tập một môn nào đó thường xuyên"
+    },
+    {
+     "en": "get into shape",
+     "vi": "cải thiện thể lực rõ rệt"
+    },
+    {
+     "en": "be out of practice",
+     "vi": "xuống phong độ vì lâu không tập"
+    },
+    {
+     "en": "stick at something",
+     "vi": "kiên trì theo đuổi điều gì đó dù gặp khó khăn"
+    },
+    {
+     "en": "work on something",
+     "vi": "tập trung luyện tập để khắc phục một điểm yếu"
+    },
+    {
+     "en": "have a go at something",
+     "vi": "thử sức với một hoạt động mới"
+    },
+    {
+     "en": "give something up",
+     "vi": "từ bỏ một hoạt động từng làm"
+    },
+    {
+     "en": "clear your head",
+     "vi": "thư giãn đầu óc, tạm quên những điều khiến mình bận tâm"
+    },
+    {
+     "en": "plateau",
+     "vi": "giai đoạn chững lại, không còn tiến bộ"
+    },
+    {
+     "en": "in the long run",
+     "vi": "về lâu dài"
+    }
+   ]
+  }
+ ]
+}

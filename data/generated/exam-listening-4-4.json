@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "n": 31,
+   "explanation": "Người nói gọi quá trình đưa hàng ngược trở lại chuỗi cung ứng là \"reverse logistics\", rồi nhắc lại từ \"Reverse\" để giải thích hướng di chuyển của hàng hóa. Đề đã có sẵn \"logistics\" nên chỉ cần điền \"reverse\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 32,
+   "explanation": "Người nói ban đầu đưa ra tỷ lệ một phần tư (25%) nhưng sau đó đính chính rằng đây là số liệu của hai mùa trước. Số liệu năm ngoái là \"closer to thirty per cent\", nên điền \"30\" hoặc \"thirty\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 33,
+   "explanation": "Người nói mô tả việc khách hàng đặt cùng một mẫu áo với ba kích cỡ khác nhau và ngay từ đầu đã định chỉ giữ lại một chiếc. Câu \"It's called bracketing\" cho biết tên của hành vi này là \"bracketing\", cần viết đủ đuôi -ing.",
+   "keyProblem": ""
+  },
+  {
+   "n": 34,
+   "explanation": "Người nói nhắc đến \"quality\" trước nhưng cho biết lý do này chỉ đứng thứ hai, cách xa lý do phổ biến nhất. Khoảng hai phần ba số trường hợp trả lại quần áo là do mặc không vừa, nên đáp án là \"fit\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 35,
+   "explanation": "Chi phí xử lý một món quần áo bị trả lại là từ 8 đến 14 đô la. Với nhiều mặt hàng thời trang nhanh, chi phí này còn cao hơn phần lợi nhuận ban đầu của món hàng, được gọi là \"margin\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 36,
+   "explanation": "Người nói bác bỏ yếu tố chi phí vận chuyển vì vận chuyển ngày càng rẻ. Khi tiền công kiểm tra vượt quá lợi nhuận từ món hàng, doanh nghiệp sẽ chọn đưa hàng đi chôn lấp, như trong câu \"the rational move for the firm is landfill\". Đáp án là \"landfill\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 37,
+   "explanation": "Việc thu phí trả hàng khiến tỷ lệ trả hàng giảm khoảng một phần năm. Tuy nhiên, người nói cho biết \"total customer spending fell as well\", tức tổng chi tiêu của khách hàng cũng giảm đến mức làm mất hết khoản tiết kiệm được vì khách đặt mua ít hơn. Đáp án là \"spending\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 38,
+   "explanation": "Khoảng một nửa số quần áo bị trả lại không thể bán như hàng mới. Thay vì bị tiêu hủy, chúng được chuyển đến các cửa hàng thanh lý, như trong cụm \"they go to clearance outlets\". Cần điền đủ hai từ \"clearance outlets\" ở dạng số nhiều.",
+   "keyProblem": ""
+  },
+  {
+   "n": 39,
+   "explanation": "Số hàng bị trả lại giảm mạnh nhất khi Kellwood công bố \"accurate measurements\" trên từng trang sản phẩm. Người nói loại trừ \"size labels\" vì mỗi thương hiệu có quy ước kích cỡ khác nhau. Đáp án là \"measurements\", tức số đo thực tế tính bằng xăng-ti-mét của từng món đồ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 40,
+   "explanation": "Ở phần lớn doanh nghiệp, chi phí trả hàng được gộp vào chi phí hoạt động chung. Tại Kellwood, tình hình chỉ thay đổi khi khoản này được ghi thành một mục riêng trong sổ sách kế toán, tức \"a separate line in the accounts\". Đáp án là \"accounts\", có đuôi -s.",
+   "keyProblem": ""
+  }
+ ]
+}

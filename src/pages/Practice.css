@@ -1,0 +1,47 @@
+.le-hub { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+.le-hub .pagehead { margin: 0; }
+.le-hub section:not(.hero) > h2 { margin-bottom: 0.875rem; }
+
+.le-skills { display: grid; gap: 1rem; }
+.le-skills a { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 0.75rem 0.875rem; align-content: start; align-items: center; height: 100%; }
+.le-skills strong { font-size: 1.1875rem; font-weight: 700; }
+.le-skills a:hover strong { color: var(--tint); }
+.le-skills .bar, .le-skills .le-what, .le-skills .le-upnext { grid-column: 1 / -1; }
+.le-skills .le-what { font-size: 0.9375rem; }
+.le-skills .le-upnext { font-size: 0.875rem; color: var(--muted); }
+.le-skills .le-num { font-size: 0.875rem; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.le-weak li { --tint: var(--red); display: grid; gap: 0.5rem; padding: 0.875rem 0; border-top: 1px solid var(--line); }
+.le-weak li > span:first-child { font-weight: 600; }
+.le-weak li > a { justify-self: start; display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
+.le-hub .le-more { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: 0.25rem; font-weight: 600; }
+
+/* Lists */
+.le-list > .hero { margin-bottom: 1.5rem; }
+.le-list .filters .count { display: flex; flex-wrap: wrap; gap: 0 1rem; align-items: center; }
+.le-group { margin-top: 2rem; }
+.le-group h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.75rem; margin-bottom: 0.875rem; }
+.le-group h2 small { font-size: 0.875rem; font-weight: 500; letter-spacing: 0; color: var(--muted); }
+.le-group ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 0.75rem; }
+.le-group li a { display: grid; grid-template-columns: 5rem minmax(0, 1fr); grid-template-rows: 1fr auto; gap: 0.375rem 0.875rem; height: 100%; padding: 0.625rem; }
+.le-group .cover { grid-row: 1 / -1; align-self: start; }
+.le-group .le-title { align-self: center; font: 600 1.0625rem/1.35 var(--text); overflow-wrap: anywhere; }
+.le-group a:hover .le-title { color: var(--pen); }
+.le-group .meta { gap: 0.25rem 0.625rem; font-size: 0.8125rem; }
+.le-group > .link { min-height: 2.75rem; margin-top: 0.5rem; }
+
+@media (min-width: 640px) {
+  .le-skills { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 1000px) {
+  .le-hub { grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); gap: 2rem 1.5rem; align-items: start; }
+  .le-hub > .pagehead, .le-hub > .hero { grid-column: 1 / -1; }
+  /* Lines the card up with the skill cards, which sit below their heading. */
+  .le-hub > section.card { margin-top: 2.5rem; }
+}
+@media (max-width: 479px) {
+  /* All four skills fit without scrolling. */
+  .le-list .segments { width: 100%; }
+  .le-list .segments a { flex: 1 1 auto; justify-content: center; padding: 0 0.375rem; font-size: 0.875rem; }
+  .le-list .segments .icon { display: none; }
+}

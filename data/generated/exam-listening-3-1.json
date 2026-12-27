@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Mateo đánh vần họ của mình là \"V. A. S. Q. U. E. Z. Vasquez.\" Dana đọc lại chữ cuối là S, nhưng Mateo sửa ngay thành Z. Vì vậy, đáp án là Vasquez.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Mateo đọc số điện thoại là \"Two one four, five five five, oh nine eight three\", tức 214 555 0983. Chú ý \"oh\" ở đầu nhóm cuối là số 0. Dana cũng đọc lại đúng cả ba nhóm số.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Ban đầu Mateo nói \"The water safety one.\" nhưng ngay sau đó anh sửa lại là \"It's first aid I need.\" Chứng chỉ mà nơi anh làm việc yêu cầu là chứng chỉ sơ cứu, nên điền first aid.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Dana nói \"First aid meets Wednesdays.\", nghĩa là lớp sơ cứu diễn ra vào tối thứ Tư hằng tuần. Có thể điền Wednesday hoặc Wednesdays.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Ngày 9 tháng 9 là ngày khai giảng dự kiến ban đầu. Dana nói \"so we pushed it back to the sixteenth\", nghĩa là trung tâm đã dời ngày khai giảng sang ngày 16. Đề đã có sẵn tháng nên chỉ cần điền 16.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Mateo hỏi về việc trả bằng thẻ, nhưng máy đọc thẻ đang hỏng. Dana cho biết anh có thể trả bằng tiền mặt hoặc séc, và anh chọn séc khi nói \"I'll write you a check, then.\"",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Chọn A vì Dana nói \"That one's in the price\", nghĩa là học phí đã bao gồm sách bài tập. Cô dặn \"Don't buy one online\" để học viên tránh trả tiền hai lần, nên B sai. Cô cũng không yêu cầu trả lại sách như ở C.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Chọn B vì Dana nói \"That one you get from us, twelve dollars\", nghĩa là học viên phải mua mặt nạ tại trung tâm với giá 12 đô la. Trung tâm chỉ phát miễn phí trước đây nên A sai. Cụm \"it's yours to keep afterwards\" cho biết học viên được giữ mặt nạ, nên C sai.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Chọn C vì mô hình thực hành thuộc về trung tâm và học viên phải cất trả vào thùng sau mỗi buổi học, như Dana nói \"they go back in the crate at the end of every night\". Cụm \"at no charge\" chỉ có nghĩa là học viên được mượn miễn phí, nên không chọn A hay B.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Chọn B vì Dana nói \"You buy one at the front desk, five dollars.\", nghĩa là học viên phải mua thẻ đỗ xe tại quầy lễ tân với giá 5 đô la. Trung tâm không phát thẻ kèm theo khóa học nên A sai. Dana cũng nói học viên không cần trả lại thẻ, nên C sai.",
+   "keyProblem": ""
+  }
+ ]
+}

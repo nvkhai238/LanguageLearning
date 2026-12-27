@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_exercise_place_r2pa3",
+   "topic": "Health",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "work up a sweat",
+     "vi": "vận động đến toát mồ hôi"
+    },
+    {
+     "en": "get into a rhythm",
+     "vi": "bắt được nhịp đều đặn"
+    },
+    {
+     "en": "keep something up",
+     "vi": "duy trì việc gì đó lâu dài"
+    },
+    {
+     "en": "off-peak",
+     "vi": "ngoài giờ cao điểm"
+    },
+    {
+     "en": "be shattered",
+     "vi": "mệt rã rời"
+    },
+    {
+     "en": "build up to something",
+     "vi": "tăng dần cho đến khi đạt mục tiêu"
+    },
+    {
+     "en": "on your doorstep",
+     "vi": "ngay gần nhà"
+    },
+    {
+     "en": "give something a go",
+     "vi": "thử làm việc gì đó xem có hợp không"
+    },
+    {
+     "en": "stick at something",
+     "vi": "kiên trì theo đuổi việc gì đó"
+    },
+    {
+     "en": "out of breath",
+     "vi": "thở không ra hơi, hụt hơi"
+    }
+   ]
+  },
+  {
+   "id": "set_noisy_place_r2pa4",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "background noise",
+     "vi": "tiếng ồn nền"
+    },
+    {
+     "en": "put up with something",
+     "vi": "chịu đựng điều gì đó khó chịu"
+    },
+    {
+     "en": "drown something out",
+     "vi": "át đi một âm thanh khác"
+    },
+    {
+     "en": "tune something out",
+     "vi": "bỏ ngoài tai, không để ý đến âm thanh nào đó"
+    },
+    {
+     "en": "raise your voice",
+     "vi": "nói to lên, cao giọng"
+    },
+    {
+     "en": "a constant hum",
+     "vi": "tiếng rì rầm không dứt"
+    },
+    {
+     "en": "get used to something",
+     "vi": "quen dần với điều gì đó"
+    },
+    {
+     "en": "deafening",
+     "vi": "ồn đến điếc tai"
+    },
+    {
+     "en": "peace and quiet",
+     "vi": "sự yên tĩnh, không bị quấy rầy"
+    },
+    {
+     "en": "within earshot",
+     "vi": "trong tầm nghe"
+    }
+   ]
+  },
+  {
+   "id": "set_outdoor_activity_r2pa5",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "get into something",
+     "vi": "bắt đầu yêu thích và thường xuyên làm việc gì đó"
+    },
+    {
+     "en": "take something up",
+     "vi": "bắt đầu một sở thích hoặc hoạt động mới"
+    },
+    {
+     "en": "come rain or shine",
+     "vi": "dù mưa hay nắng"
+    },
+    {
+     "en": "get some fresh air",
+     "vi": "ra ngoài hít thở không khí trong lành"
+    },
+    {
+     "en": "muck in",
+     "vi": "xắn tay vào làm cùng mọi người"
+    },
+    {
+     "en": "a plot of land",
+     "vi": "một mảnh đất nhỏ"
+    },
+    {
+     "en": "potter about",
+     "vi": "thong thả làm mấy việc lặt vặt"
+    },
+    {
+     "en": "from scratch",
+     "vi": "từ con số không, từ đầu"
+    },
+    {
+     "en": "keep on top of something",
+     "vi": "làm đều đặn để việc gì đó không vượt tầm kiểm soát"
+    },
+    {
+     "en": "worth the effort",
+     "vi": "đáng công sức bỏ ra"
+    }
+   ]
+  },
+  {
+   "id": "set_relaxing_activity_r2pa6",
+   "topic": "Psychology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "switch off",
+     "vi": "ngừng nghĩ về công việc, để đầu óc nghỉ ngơi"
+    },
+    {
+     "en": "wind down",
+     "vi": "thư giãn dần dần"
+    },
+    {
+     "en": "take your mind off something",
+     "vi": "giúp bạn tạm quên đi điều đang bận tâm"
+    },
+    {
+     "en": "on autopilot",
+     "vi": "làm theo quán tính, không cần suy nghĩ"
+    },
+    {
+     "en": "a chore",
+     "vi": "việc nhà nhàm chán phải làm"
+    },
+    {
+     "en": "put your feet up",
+     "vi": "ngồi nghỉ ngơi thoải mái"
+    },
+    {
+     "en": "have a lot on",
+     "vi": "có nhiều việc phải lo"
+    },
+    {
+     "en": "get through something",
+     "vi": "làm xong việc gì đó hoặc vượt qua giai đoạn khó khăn"
+    },
+    {
+     "en": "be worn out",
+     "vi": "kiệt sức, mệt lử"
+    },
+    {
+     "en": "unwind",
+     "vi": "xả hơi, giải tỏa căng thẳng"
+    }
+   ]
+  },
+  {
+   "id": "set_practised_skill_r2pa7",
+   "topic": "Education",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "get the hang of something",
+     "vi": "nắm được cách làm việc gì đó sau khi luyện tập"
+    },
+    {
+     "en": "pick something up",
+     "vi": "tự học được điều gì đó mà không cần ai dạy bài bản"
+    },
+    {
+     "en": "be rusty",
+     "vi": "bị lụt nghề, cứng tay do lâu không luyện"
+    },
+    {
+     "en": "hit a plateau",
+     "vi": "chững lại, không tiến bộ thêm dù vẫn luyện tập"
+    },
+    {
+     "en": "muscle memory",
+     "vi": "trí nhớ cơ bắp"
+    },
+    {
+     "en": "from memory",
+     "vi": "theo trí nhớ, không nhìn tài liệu"
+    },
+    {
+     "en": "at your own pace",
+     "vi": "theo tốc độ phù hợp với bản thân"
+    },
+    {
+     "en": "chip away at something",
+     "vi": "kiên trì làm từng chút một"
+    },
+    {
+     "en": "have a knack for something",
+     "vi": "có năng khiếu làm việc gì đó"
+    },
+    {
+     "en": "keep at it",
+     "vi": "kiên trì tiếp tục, không bỏ cuộc"
+    }
+   ]
+  },
+  {
+   "id": "set_regular_journey_r2pa8",
+   "topic": "Travel",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "get a connection",
+     "vi": "bắt chuyến nối tiếp"
+    },
+    {
+     "en": "door to door",
+     "vi": "tính trọn quãng đường từ điểm đi đến điểm đến"
+    },
+    {
+     "en": "the rush hour",
+     "vi": "giờ cao điểm"
+    },
+    {
+     "en": "set off",
+     "vi": "khởi hành, lên đường"
+    },
+    {
+     "en": "break the journey",
+     "vi": "dừng chân giữa chặng đường dài"
+    },
+    {
+     "en": "a stone's throw from",
+     "vi": "rất gần, chỉ cách vài bước chân"
+    },
+    {
+     "en": "be stuck in traffic",
+     "vi": "bị kẹt xe"
+    },
+    {
+     "en": "make good time",
+     "vi": "đi nhanh hơn dự kiến"
+    },
+    {
+     "en": "a trek",
+     "vi": "chuyến đi dài và mệt mỏi"
+    },
+    {
+     "en": "run late",
+     "vi": "bị trễ giờ"
+    }
+   ]
+  }
+ ]
+}

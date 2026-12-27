@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 28,
+   "explanation": "Đoạn B giải thích rằng mỗi dải màu đánh dấu khoảng độ cao mà một nhóm loài có thể sinh sống, nên chọn i. Tiêu đề vii nói về sự thay đổi hai lần mỗi ngày, nội dung được trình bày ở đoạn A.",
+   "keyProblem": ""
+  },
+  {
+   "n": 29,
+   "explanation": "Đoạn C mô tả cách từng loài giữ nước trong cơ thể để sống sót khi thủy triều rút, nên chọn ii. Tiêu đề iii không phù hợp vì đoạn này không đề cập đến sự tương tác giữa các loài.",
+   "keyProblem": ""
+  },
+  {
+   "n": 30,
+   "explanation": "Đoạn D cho biết ở phần thấp của bờ đá, sự cạnh tranh và hoạt động săn mồi quyết định giới hạn phân bố phía dưới của hầu hết các loài, nên chọn iii. Dù bài có nhắc đến nóng và khô hạn, đây lại là những yếu tố ít ảnh hưởng ở khu vực này, nên loại ii.",
+   "keyProblem": ""
+  },
+  {
+   "n": 31,
+   "explanation": "Đoạn E giải thích vì sao cùng một bãi biển có thể trông rất khác vào cùng một giờ ở những cuối tuần liên tiếp do biên độ thủy triều thay đổi. Vì vậy, chọn iv. Tiêu đề i nói về giới hạn sinh tồn của các loài, trong khi đoạn này tập trung vào những gì du khách có thể nhìn thấy.",
+   "keyProblem": ""
+  },
+  {
+   "n": 32,
+   "explanation": "Đoạn F cho biết tác hại của mỗi lần ghé thăm đều khó nhận thấy nên cứ tích tụ dần theo thời gian, đúng với tiêu đề v. Tiêu đề vi nói về công việc ghi chép của tình nguyện viên ở đoạn G.",
+   "keyProblem": ""
+  },
+  {
+   "n": 33,
+   "explanation": "Đoạn E cho biết nếu lần nào du khách cũng đến vào kỳ triều kém, khi biên độ thủy triều nhỏ nhất, họ có thể không bao giờ thấy phần thấp của bờ đá, nên chọn B. D đúng về việc giờ thủy triều thay đổi mỗi ngày nhưng không giải thích được vì sao khu vực này luôn chìm dưới nước mỗi lần họ đến.",
+   "keyProblem": ""
+  },
+  {
+   "n": 34,
+   "explanation": "Đoạn F viết \"None of these pressures is dramatic on any single visit\", nghĩa là tác hại của từng lần ghé thăm đều nhỏ nên khó nhận ra khi chúng tích tụ dần. Vì vậy, chọn A. Việc đặt đá lại như cũ ở B chỉ là lời khuyên, bài không nói rằng đa số du khách làm theo.",
+   "keyProblem": ""
+  },
+  {
+   "n": 35,
+   "explanation": "Đoạn G cho biết một buổi khảo sát riêng lẻ có ít giá trị, nhưng hàng nghìn buổi khảo sát được ghi chép theo cùng một cách lại rất có giá trị, nên chọn B. D sai vì một số loài phía nam đang di chuyển về phía bắc, còn một số loài phía bắc đang thu hẹp phạm vi phân bố.",
+   "keyProblem": ""
+  },
+  {
+   "n": 36,
+   "explanation": "Đoạn A viết \"They are specialists in the boundary itself\", nghĩa là các sinh vật này thích nghi đặc biệt với vùng tiếp giáp giữa biển và đất liền. Vì vậy, điền \"boundary\". Từ \"shore\" chỉ nơi chúng sinh sống, còn \"boundary\" diễn đạt đặc điểm của môi trường mà chúng thích nghi.",
+   "keyProblem": ""
+  },
+  {
+   "n": 37,
+   "explanation": "Đoạn B viết \"This banding is called zonation\". Cụm \"is known as\" trong câu hỏi có nghĩa tương đương với \"is called\", nên điền \"zonation\". Từ \"banding\" mô tả hiện tượng phân thành các dải, còn câu hỏi yêu cầu tên gọi của hiện tượng đó.",
+   "keyProblem": ""
+  },
+  {
+   "n": 38,
+   "explanation": "Đoạn C viết \"sealing a teaspoon of sea inside until the tide returns\", nghĩa là con hà giữ lại một lượng nước biển bằng một thìa cà phê. Vì vậy, điền \"teaspoon\". Từ \"trapdoor\" chỉ dùng để ví von cách các tấm vỏ khép lại, không phải đơn vị đo lượng nước.",
+   "keyProblem": ""
+  },
+  {
+   "n": 39,
+   "explanation": "Đoạn D cho biết đá ở phần thấp của bờ chỉ lộ ra trong một đến hai giờ nên nguy cơ bị khô không đáng kể, và yếu tố giới hạn là \"other organisms\". Cụm \"competition and predation\" cũng diễn đạt đúng ý nhưng có ba từ, vượt quá giới hạn hai từ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 40,
+   "explanation": "Đoạn H viết \"What makes the rocky shore worth the wet feet is that it is legible.\", nên điền \"legible\". Từ này cho thấy người quan sát dễ nhận ra các yếu tố chi phối sự phân bố của sinh vật trên bờ đá. Từ \"invisible\" lại mô tả những yếu tố đó ở phần lớn các môi trường sống khác.",
+   "keyProblem": ""
+  }
+ ]
+}

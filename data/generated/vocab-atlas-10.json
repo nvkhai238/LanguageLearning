@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "expertise",
+   "topic": "Work",
+   "def": "Special knowledge or skills gained through training and experience.",
+   "vi": "chuyên môn, kiến thức chuyên sâu",
+   "example": "The hospital needs doctors with expertise in treating rare diseases.",
+   "exampleVi": "Bệnh viện cần những bác sĩ có chuyên môn về điều trị các bệnh hiếm gặp."
+  },
+  {
+   "word": "explanation",
+   "topic": "Communication",
+   "def": "Information that helps someone understand something more clearly.",
+   "vi": "lời giải thích, sự giải thích",
+   "example": "The teacher gave us a clear explanation of the grammar rule.",
+   "exampleVi": "Giáo viên đã giải thích rõ cho chúng tôi về quy tắc ngữ pháp đó."
+  },
+  {
+   "word": "explicit",
+   "topic": "Communication",
+   "def": "Stated clearly and directly so that the meaning is certain.",
+   "vi": "rõ ràng, cụ thể, minh bạch",
+   "example": "The teacher gave explicit instructions on how to complete the assignment.",
+   "exampleVi": "Giáo viên đã hướng dẫn cụ thể cách hoàn thành bài tập."
+  },
+  {
+   "word": "explore",
+   "topic": "Travel",
+   "def": "To travel around a place to discover what it is like.",
+   "vi": "khám phá, thám hiểm",
+   "example": "We rented bicycles to explore the villages along the river.",
+   "exampleVi": "Chúng tôi thuê xe đạp để khám phá những ngôi làng ven sông."
+  },
+  {
+   "word": "expose",
+   "topic": "Health",
+   "def": "To bring someone or something into contact with a particular influence or condition.",
+   "vi": "khiến tiếp xúc với, để tiếp xúc với",
+   "example": "Working outdoors can expose your skin to harmful sunlight.",
+   "exampleVi": "Làm việc ngoài trời có thể khiến da bạn tiếp xúc với ánh nắng có hại."
+  },
+  {
+   "word": "express",
+   "topic": "Communication",
+   "def": "To show or communicate your thoughts, feelings, or opinions.",
+   "vi": "bày tỏ, diễn đạt, thể hiện",
+   "example": "Some children find it easier to express their feelings through drawing.",
+   "exampleVi": "Một số trẻ cảm thấy dễ bày tỏ cảm xúc hơn qua việc vẽ tranh."
+  },
+  {
+   "word": "expression",
+   "topic": "Communication",
+   "def": "The act of showing thoughts or feelings through words or actions.",
+   "vi": "sự biểu đạt, sự bày tỏ, sự thể hiện",
+   "example": "Music can be a powerful form of emotional expression.",
+   "exampleVi": "Âm nhạc có thể là một hình thức biểu đạt cảm xúc đầy sức mạnh."
+  },
+  {
+   "word": "expressly",
+   "topic": "Communication",
+   "def": "In a clear and direct way that leaves no room for doubt.",
+   "vi": "một cách rõ ràng, một cách dứt khoát",
+   "example": "The contract expressly states that tenants cannot keep pets.",
+   "exampleVi": "Hợp đồng quy định rõ rằng người thuê nhà không được nuôi thú cưng."
+  },
+  {
+   "word": "extend",
+   "topic": "General",
+   "def": "To make something last longer or increase its size or range.",
+   "vi": "kéo dài, gia hạn, mở rộng",
+   "example": "The university agreed to extend the application deadline by two weeks.",
+   "exampleVi": "Trường đại học đồng ý gia hạn nộp hồ sơ thêm hai tuần."
+  },
+  {
+   "word": "extinct",
+   "topic": "Animals",
+   "def": "Having no living members of a species left anywhere.",
+   "vi": "đã tuyệt chủng",
+   "example": "The species became extinct after decades of excessive hunting.",
+   "exampleVi": "Loài này đã tuyệt chủng sau nhiều thập kỷ bị săn bắt quá mức."
+  },
+  {
+   "word": "extinction",
+   "topic": "Environment",
+   "def": "The complete disappearance of a species when its last member dies.",
+   "vi": "sự tuyệt chủng",
+   "example": "Habitat loss is pushing many animal species towards extinction.",
+   "exampleVi": "Tình trạng mất môi trường sống đang đẩy nhiều loài động vật đến bờ vực tuyệt chủng."
+  },
+  {
+   "word": "extraction",
+   "topic": "Science",
+   "def": "The process of removing a substance from something else.",
+   "vi": "sự khai thác, sự chiết xuất, sự tách lấy",
+   "example": "Oil extraction can cause serious damage to marine ecosystems.",
+   "exampleVi": "Hoạt động khai thác dầu có thể gây tổn hại nghiêm trọng cho các hệ sinh thái biển."
+  },
+  {
+   "word": "facet",
+   "topic": "General",
+   "def": "One particular part of a complex subject or situation.",
+   "vi": "khía cạnh, phương diện",
+   "example": "The study examines several facets of life in large cities.",
+   "exampleVi": "Nghiên cứu xem xét nhiều khía cạnh của cuộc sống ở các thành phố lớn."
+  },
+  {
+   "word": "facilitate",
+   "topic": "General",
+   "def": "To make an activity or process easier to carry out.",
+   "vi": "tạo điều kiện thuận lợi cho, giúp cho dễ dàng hơn",
+   "example": "Online platforms facilitate communication between teachers and students outside the classroom.",
+   "exampleVi": "Các nền tảng trực tuyến tạo điều kiện thuận lợi cho việc trao đổi giữa giáo viên và học sinh ngoài giờ học."
+  },
+  {
+   "word": "factual",
+   "topic": "Communication",
+   "def": "Based on real information that can be checked and proven.",
+   "vi": "dựa trên sự thật, đúng với thực tế",
+   "example": "The report should contain factual information and avoid personal opinions.",
+   "exampleVi": "Báo cáo nên cung cấp thông tin dựa trên sự thật và tránh đưa ra ý kiến cá nhân."
+  },
+  {
+   "word": "faint",
+   "topic": "General",
+   "def": "Very weak or difficult to see, hear, or notice.",
+   "vi": "mờ nhạt, yếu ớt, thoang thoảng",
+   "example": "We heard a faint sound coming from the empty room.",
+   "exampleVi": "Chúng tôi nghe thấy một âm thanh rất khẽ vọng ra từ căn phòng trống."
+  },
+  {
+   "word": "familiar",
+   "topic": "General",
+   "def": "Easy to recognise because you have seen or experienced it before.",
+   "vi": "quen thuộc, quen",
+   "example": "Her voice sounded familiar, but I could not remember her name.",
+   "exampleVi": "Giọng cô ấy nghe rất quen nhưng tôi không thể nhớ ra tên cô ấy."
+  },
+  {
+   "word": "famine",
+   "topic": "Society",
+   "def": "A severe shortage of food that causes widespread hunger.",
+   "vi": "nạn đói",
+   "example": "Years of drought led to a devastating famine in the region.",
+   "exampleVi": "Nhiều năm hạn hán đã dẫn đến một nạn đói thảm khốc trong khu vực."
+  },
+  {
+   "word": "farming",
+   "topic": "Environment",
+   "def": "The activity of growing crops or raising animals for food and other products.",
+   "vi": "nghề nông, hoạt động sản xuất nông nghiệp",
+   "example": "Many families in this village depend on farming for their income.",
+   "exampleVi": "Nhiều gia đình trong làng này sống dựa vào nghề nông."
+  },
+  {
+   "word": "feasible",
+   "topic": "General",
+   "def": "Possible and practical to achieve with the time, money, and resources available.",
+   "vi": "khả thi, có thể thực hiện được",
+   "example": "Building a new railway is not financially feasible at present.",
+   "exampleVi": "Hiện nay, việc xây dựng một tuyến đường sắt mới chưa khả thi về mặt tài chính."
+  },
+  {
+   "word": "feature",
+   "topic": "General",
+   "def": "An important or noticeable part of something.",
+   "vi": "đặc điểm, nét nổi bật, tính năng",
+   "example": "One useful feature of this app is its offline dictionary.",
+   "exampleVi": "Một tính năng hữu ích của ứng dụng này là từ điển ngoại tuyến."
+  },
+  {
+   "word": "fee",
+   "topic": "Business",
+   "def": "An amount of money charged for a service or course.",
+   "vi": "phí, lệ phí",
+   "example": "The museum charges a small entrance fee for adult visitors.",
+   "exampleVi": "Bảo tàng thu một khoản phí vào cửa nhỏ đối với khách tham quan là người lớn."
+  },
+  {
+   "word": "fertilizer",
+   "topic": "Environment",
+   "def": "A substance added to soil to help plants grow better.",
+   "vi": "phân bón",
+   "example": "Farmers use organic fertilizer to improve the quality of the soil.",
+   "exampleVi": "Nông dân sử dụng phân bón hữu cơ để cải thiện chất lượng đất."
+  },
+  {
+   "word": "fibre",
+   "topic": "Science",
+   "def": "A thin thread that forms part of a material or living tissue.",
+   "vi": "sợi, thớ",
+   "example": "Cotton fibres are spun into thread before being woven into fabric.",
+   "exampleVi": "Sợi bông được xe thành chỉ trước khi dệt thành vải."
+  },
+  {
+   "word": "figure",
+   "topic": "General",
+   "def": "A number that represents an amount, especially in official reports.",
+   "vi": "con số, số liệu",
+   "example": "The latest figures show a sharp increase in housing costs.",
+   "exampleVi": "Các số liệu mới nhất cho thấy chi phí nhà ở tăng mạnh."
+  },
+  {
+   "word": "financing",
+   "topic": "Business",
+   "def": "The provision of money to pay for a purchase, business, or project.",
+   "vi": "việc cấp vốn, nguồn vốn, sự tài trợ",
+   "example": "The company secured financing from a bank to expand its factory.",
+   "exampleVi": "Công ty đã huy động được vốn từ một ngân hàng để mở rộng nhà máy."
+  },
+  {
+   "word": "finding",
+   "topic": "Science",
+   "def": "A piece of information discovered through research or investigation.",
+   "vi": "phát hiện, kết quả nghiên cứu",
+   "example": "One surprising finding was that younger participants slept less.",
+   "exampleVi": "Một phát hiện đáng ngạc nhiên là những người tham gia trẻ tuổi hơn lại ngủ ít hơn."
+  },
+  {
+   "word": "findings",
+   "topic": "Science",
+   "def": "Information or conclusions obtained through research or an investigation.",
+   "vi": "các phát hiện, kết quả nghiên cứu, kết quả điều tra",
+   "example": "The researchers published their findings in a leading medical journal.",
+   "exampleVi": "Các nhà nghiên cứu đã công bố kết quả nghiên cứu trên một tạp chí y khoa hàng đầu."
+  },
+  {
+   "word": "finite",
+   "topic": "General",
+   "def": "Limited in size, amount, or duration.",
+   "vi": "hữu hạn, có giới hạn",
+   "example": "We must use natural resources wisely because they are finite.",
+   "exampleVi": "Chúng ta phải sử dụng tài nguyên thiên nhiên một cách hợp lý vì chúng có hạn."
+  },
+  {
+   "word": "fixed",
+   "topic": "General",
+   "def": "Set at a particular level or value that does not change.",
+   "vi": "cố định, không thay đổi",
+   "example": "The restaurant offers a three-course meal at a fixed price.",
+   "exampleVi": "Nhà hàng phục vụ một bữa ăn gồm ba món với mức giá cố định."
+  },
+  {
+   "word": "flavour",
+   "topic": "General",
+   "def": "The particular taste of a food or drink.",
+   "vi": "hương vị, vị",
+   "example": "Fresh herbs give the soup a rich and distinctive flavour.",
+   "exampleVi": "Các loại rau thơm tươi tạo cho món súp hương vị đậm đà và đặc trưng."
+  },
+  {
+   "word": "flaw",
+   "topic": "General",
+   "def": "A fault that makes something imperfect or less effective.",
+   "vi": "thiếu sót, khiếm khuyết, lỗi",
+   "example": "A serious flaw in the design made the bridge unsafe.",
+   "exampleVi": "Một lỗi nghiêm trọng trong thiết kế khiến cây cầu không đảm bảo an toàn."
+  },
+  {
+   "word": "flexibility",
+   "topic": "Work",
+   "def": "The ability to change or adapt to different needs and situations.",
+   "vi": "sự linh hoạt, khả năng thích ứng",
+   "example": "Working from home gives parents greater flexibility in managing their time.",
+   "exampleVi": "Làm việc tại nhà giúp các bậc cha mẹ linh hoạt hơn trong việc sắp xếp thời gian."
+  },
+  {
+   "word": "flock",
+   "topic": "Animals",
+   "def": "A group of birds, sheep, or goats that stay together.",
+   "vi": "đàn, bầy",
+   "example": "A large flock of birds flew over the lake at sunset.",
+   "exampleVi": "Một đàn chim lớn bay qua hồ lúc hoàng hôn."
+  },
+  {
+   "word": "flood",
+   "topic": "Environment",
+   "def": "A large amount of water covering land that is normally dry.",
+   "vi": "lũ lụt, trận lũ",
+   "example": "The flood destroyed hundreds of homes after several days of heavy rain.",
+   "exampleVi": "Trận lũ đã phá hủy hàng trăm ngôi nhà sau nhiều ngày mưa lớn."
+  },
+  {
+   "word": "flora",
+   "topic": "Environment",
+   "def": "All the plants that grow naturally in a particular area.",
+   "vi": "hệ thực vật, thảm thực vật",
+   "example": "The island's unique flora attracts botanists from around the world.",
+   "exampleVi": "Hệ thực vật độc đáo của hòn đảo thu hút các nhà thực vật học từ khắp thế giới."
+  },
+  {
+   "word": "fluency",
+   "topic": "Education",
+   "def": "The ability to speak or write a language easily and smoothly.",
+   "vi": "sự lưu loát, khả năng sử dụng ngôn ngữ trôi chảy",
+   "example": "Regular conversations with native speakers can improve your fluency in English.",
+   "exampleVi": "Thường xuyên trò chuyện với người bản ngữ có thể giúp bạn nói tiếng Anh lưu loát hơn."
+  },
+  {
+   "word": "fluent",
+   "topic": "Education",
+   "def": "Able to speak or write a language easily and smoothly.",
+   "vi": "lưu loát, trôi chảy, thông thạo",
+   "example": "She became fluent in Spanish after living in Madrid for three years.",
+   "exampleVi": "Cô ấy đã nói tiếng Tây Ban Nha lưu loát sau ba năm sống ở Madrid."
+  },
+  {
+   "word": "fluorescent",
+   "topic": "Science",
+   "def": "Producing visible light by absorbing energy from another source, such as ultraviolet light.",
+   "vi": "huỳnh quang, phát huỳnh quang",
+   "example": "The fluorescent paint glows brightly when exposed to ultraviolet light.",
+   "exampleVi": "Lớp sơn huỳnh quang phát sáng rực rỡ khi được chiếu tia cực tím."
+  },
+  {
+   "word": "focus",
+   "topic": "Education",
+   "def": "To direct your attention or effort towards one particular thing.",
+   "vi": "tập trung, chú trọng",
+   "example": "Students should focus on understanding the main ideas of the passage.",
+   "exampleVi": "Học sinh nên tập trung vào việc hiểu những ý chính của đoạn văn."
+  },
+  {
+   "word": "forbid",
+   "topic": "Society",
+   "def": "To officially or firmly tell someone that they cannot do something.",
+   "vi": "cấm, không cho phép",
+   "example": "School rules forbid students from using phones during exams.",
+   "exampleVi": "Nội quy nhà trường cấm học sinh sử dụng điện thoại trong giờ thi."
+  },
+  {
+   "word": "force",
+   "topic": "Science",
+   "def": "Physical power that can move an object or change its shape.",
+   "vi": "lực, sức mạnh",
+   "example": "The force of the wind knocked several trees to the ground.",
+   "exampleVi": "Sức gió đã quật đổ nhiều cây."
+  },
+  {
+   "word": "forecast",
+   "topic": "General",
+   "def": "A statement about what is likely to happen in the future.",
+   "vi": "dự báo, lời dự đoán",
+   "example": "The weather forecast suggests heavy rain across the region tomorrow.",
+   "exampleVi": "Theo dự báo thời tiết, ngày mai toàn khu vực có thể có mưa lớn."
+  },
+  {
+   "word": "foresee",
+   "topic": "General",
+   "def": "To expect or recognise that something will happen before it does.",
+   "vi": "thấy trước, lường trước, dự đoán",
+   "example": "Few experts could foresee how quickly the market would change.",
+   "exampleVi": "Ít chuyên gia có thể lường trước được thị trường sẽ thay đổi nhanh đến mức nào."
+  },
+  {
+   "word": "formerly",
+   "topic": "General",
+   "def": "In the past, although no longer true now.",
+   "vi": "trước đây, trước kia, từng",
+   "example": "The building was formerly a hospital but now houses a museum.",
+   "exampleVi": "Tòa nhà này trước đây là bệnh viện nhưng hiện được dùng làm bảo tàng."
+  },
+  {
+   "word": "formulation",
+   "topic": "Society",
+   "def": "The process of carefully developing a plan, policy, or theory.",
+   "vi": "sự xây dựng, việc hoạch định, sự hình thành",
+   "example": "Public opinion plays an important role in the formulation of education policy.",
+   "exampleVi": "Ý kiến của người dân đóng vai trò quan trọng trong việc hoạch định chính sách giáo dục."
+  },
+  {
+   "word": "forthcoming",
+   "topic": "General",
+   "def": "Expected or planned to happen or appear soon.",
+   "vi": "sắp tới, sắp diễn ra, sắp ra mắt",
+   "example": "The author discusses climate change in her forthcoming book.",
+   "exampleVi": "Nữ tác giả bàn về biến đổi khí hậu trong cuốn sách sắp ra mắt của mình."
+  },
+  {
+   "word": "foster",
+   "topic": "Society",
+   "def": "To encourage something to develop or grow.",
+   "vi": "thúc đẩy, nuôi dưỡng, vun đắp",
+   "example": "Group activities can foster cooperation and trust among students.",
+   "exampleVi": "Các hoạt động nhóm có thể thúc đẩy sự hợp tác và vun đắp lòng tin giữa các học sinh."
+  },
+  {
+   "word": "found",
+   "topic": "Business",
+   "def": "To establish an organisation, institution, or settlement.",
+   "vi": "thành lập, sáng lập",
+   "example": "Two local teachers founded a charity to support disadvantaged children.",
+   "exampleVi": "Hai giáo viên địa phương đã thành lập một tổ chức từ thiện để hỗ trợ trẻ em có hoàn cảnh khó khăn."
+  },
+  {
+   "word": "fragile",
+   "topic": "General",
+   "def": "Easily broken or damaged.",
+   "vi": "dễ vỡ, mỏng manh, dễ hư hỏng",
+   "example": "Please wrap these fragile glasses carefully before putting them in the box.",
+   "exampleVi": "Vui lòng bọc kỹ những chiếc ly dễ vỡ này trước khi cho vào hộp."
+  },
+  {
+   "word": "fragment",
+   "topic": "General",
+   "def": "A small piece that has broken off or separated from something larger.",
+   "vi": "mảnh, mảnh vỡ, mẩu",
+   "example": "Archaeologists discovered several fragments of an ancient bowl near the river.",
+   "exampleVi": "Các nhà khảo cổ đã tìm thấy vài mảnh vỡ của một chiếc bát cổ gần bờ sông."
+  },
+  {
+   "word": "frame",
+   "topic": "General",
+   "def": "A structure that surrounds or supports something.",
+   "vi": "khung, bộ khung",
+   "example": "We painted the wooden window frame white to match the walls.",
+   "exampleVi": "Chúng tôi sơn khung cửa sổ bằng gỗ màu trắng cho cùng màu với tường."
+  },
+  {
+   "word": "framework",
+   "topic": "General",
+   "def": "A basic structure of ideas or rules that guides how something is organised.",
+   "vi": "khuôn khổ, khung, hệ thống nguyên tắc",
+   "example": "The new law provides a framework for protecting personal data.",
+   "exampleVi": "Luật mới tạo ra khuôn khổ pháp lý cho việc bảo vệ dữ liệu cá nhân."
+  },
+  {
+   "word": "freedom",
+   "topic": "Society",
+   "def": "The right or ability to act and make choices without unnecessary restrictions.",
+   "vi": "sự tự do, quyền tự do",
+   "example": "Everyone should have the freedom to express their opinions openly.",
+   "exampleVi": "Mọi người đều nên có quyền tự do công khai bày tỏ ý kiến của mình."
+  },
+  {
+   "word": "freelance",
+   "topic": "Work",
+   "def": "Working independently for different clients instead of having one permanent employer.",
+   "vi": "làm việc tự do, hành nghề tự do",
+   "example": "She works as a freelance designer for several international companies.",
+   "exampleVi": "Cô ấy làm thiết kế tự do cho một số công ty quốc tế."
+  },
+  {
+   "word": "freight",
+   "topic": "Business",
+   "def": "Goods transported in large quantities by ship, train, truck, or aircraft.",
+   "vi": "hàng hóa vận chuyển, hàng hóa chuyên chở",
+   "example": "The railway carries both passengers and freight between the two cities.",
+   "exampleVi": "Tuyến đường sắt này vận chuyển cả hành khách lẫn hàng hóa giữa hai thành phố."
+  },
+  {
+   "word": "frequent",
+   "topic": "General",
+   "def": "Happening often or with little time between occurrences.",
+   "vi": "thường xuyên, liên tục",
+   "example": "Frequent power cuts make it difficult for students to study at night.",
+   "exampleVi": "Tình trạng mất điện thường xuyên khiến học sinh khó học bài vào buổi tối."
+  },
+  {
+   "word": "friction",
+   "topic": "Science",
+   "def": "The resistance that occurs when two surfaces move against each other.",
+   "vi": "lực ma sát, sự ma sát",
+   "example": "Oil reduces friction between the moving parts of an engine.",
+   "exampleVi": "Dầu làm giảm ma sát giữa các bộ phận chuyển động của động cơ."
+  },
+  {
+   "word": "frustration",
+   "topic": "Emotions",
+   "def": "The feeling of annoyance when something prevents you from achieving what you want.",
+   "vi": "sự bực bội, cảm giác ức chế, sự thất vọng",
+   "example": "She sighed in frustration when her computer crashed again.",
+   "exampleVi": "Cô ấy bực bội thở dài khi máy tính lại bị treo."
+  },
+  {
+   "word": "fulfil",
+   "topic": "General",
+   "def": "To do what a promise, duty, or agreement requires.",
+   "vi": "thực hiện, hoàn thành, làm tròn",
+   "example": "The government must fulfil its promise to improve public transport.",
+   "exampleVi": "Chính phủ phải thực hiện lời hứa cải thiện hệ thống giao thông công cộng."
+  },
+  {
+   "word": "fulfillment",
+   "topic": "Emotions",
+   "def": "A feeling of deep satisfaction from doing something meaningful.",
+   "vi": "sự mãn nguyện, cảm giác thỏa nguyện",
+   "example": "Many volunteers find personal fulfillment in helping people in need.",
+   "exampleVi": "Nhiều tình nguyện viên cảm thấy mãn nguyện khi giúp đỡ những người gặp khó khăn."
+  },
+  {
+   "word": "function",
+   "topic": "General",
+   "def": "The purpose of something or the job it is designed to do.",
+   "vi": "chức năng, công dụng, vai trò",
+   "example": "The main function of the heart is to pump blood around the body.",
+   "exampleVi": "Chức năng chính của tim là bơm máu đi khắp cơ thể."
+  }
+ ]
+}

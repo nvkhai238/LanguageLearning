@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "n": 11,
+   "explanation": "Khi đứng ở cửa ra vào và nhìn về phía quầy lễ tân, bạn sẽ thấy cửa đầu tiên bên trái ngay trước khi đi ngang quầy. Priya xác nhận đây là phòng gửi đồ qua câu \"just before you draw level with the desk, is the cloakroom\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 12,
+   "explanation": "Priya nói \"Directly opposite the cloakroom, so on your right, is the gift shop\". Vậy cửa hàng quà tặng nằm bên phải, đối diện phòng gửi đồ ở vị trí 11. Bạn chỉ cần điền \"gift shop\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 13,
+   "explanation": "Đi qua quầy lễ tân rồi nhìn thẳng sang phía bên kia sân, bạn sẽ thấy phòng in, đúng như Priya nói \"straight ahead as you come out, is the print room\". Tên \"boiler house\" chỉ công dụng của căn phòng trước khi cải tạo, dù một cuốn sách hướng dẫn cũ vẫn dùng tên này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 14,
+   "explanation": "Từ phòng in, rẽ phải và đi theo lối có mái che để đến căn phòng ở góc xa. Priya ban đầu nói nhầm rồi đính chính \"the toy gallery is upstairs\". Căn phòng ở góc tầng trệt là \"clock gallery\", nơi có tiếng đồng hồ tích tắc rất to.",
+   "keyProblem": ""
+  },
+  {
+   "n": 15,
+   "explanation": "Đi dọc phía bên phải, qua cầu thang bộ rồi thang máy, bạn sẽ đến góc gần cửa ra vào nhất. Priya nói \"in the corner nearest the door you came in by, is the lecture theatre\". Cầu thang bộ và thang máy đều đã được ghi trên sơ đồ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 16,
+   "explanation": "Priya nói \"it starts at 10.30\", nên giờ bắt đầu cần điền là 10.30. Mốc \"usually about one\" là giờ kết thúc dự kiến, tùy vào số trẻ tham gia.",
+   "keyProblem": ""
+  },
+  {
+   "n": 17,
+   "explanation": "Nhiều người tưởng buổi thực hành in cũng diễn ra vào thứ Bảy, nhưng Priya bác bỏ điều này bằng câu \"and it isn't\". Cô xác nhận \"The print workshop is Sundays\", nên đáp án là \"Sunday\" hoặc \"Sundays\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 18,
+   "explanation": "Mức phí 4 bảng là của năm ngoái và chỉ vừa đủ trả tiền mực. Priya nói \"from this month it's six pounds\", nghĩa là từ tháng này phí tham gia là 6 bảng. Đề đã có sẵn \"pounds\" nên bạn chỉ cần điền \"6\" hoặc \"six\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 19,
+   "explanation": "Priya nói rõ \"We meet by the sundial in the courtyard, not at reception\". Đoàn sẽ tập trung cạnh đồng hồ mặt trời trong sân. Quầy lễ tân là nơi nhiều người thường đến chờ nhầm.",
+   "keyProblem": ""
+  },
+  {
+   "n": 20,
+   "explanation": "Tấm áp phích ghi thứ Sáu cuối tháng, nhưng Priya khẳng định thông tin đó sai. Cô nói \"It's the last Thursday of the month, until nine\", nên bạn cần điền \"Thursday\" ở dạng số ít.",
+   "keyProblem": "The key incorrectly accepts \"Thursdays\" because the phrase \"last Thursday of the month\" requires the singular form."
+  }
+ ]
+}

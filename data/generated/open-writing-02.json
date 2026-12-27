@@ -1,0 +1,178 @@
+{
+ "items": [
+  {
+   "id": "wp_core_ac1_table_city_tourism",
+   "title": "International Visitors and Spending in Four Cities",
+   "topic": "Travel",
+   "outline": [
+    "Dùng thì quá khứ đơn để mô tả số liệu của cả hai năm 2019 và 2024.",
+    "Ở phần tổng quan, nêu rằng ba thành phố đều tăng cả lượng khách lẫn mức chi tiêu bình quân, riêng Ostheim giảm ở cả hai chỉ số. Thành phố đông khách nhất không phải nơi khách chi tiêu nhiều nhất.",
+    "Nhóm số liệu về lượng khách vào một đoạn. Lakeview tăng nhanh nhất, từ 1,3 lên 3,4 triệu, Marisport tăng từ 4,2 lên 5,8 triệu, còn Old Kandara chỉ tăng nhẹ từ 2,6 lên 2,9 triệu. Ostheim vẫn dẫn đầu dù giảm từ 6,9 xuống 6,1 triệu.",
+    "Ở đoạn tiếp theo, so sánh mức chi tiêu bình quân. Old Kandara đứng đầu với 660 rồi 720 USD, còn Lakeview thấp nhất với 410 rồi 480 USD. Marisport tăng từ 520 lên 610 USD, trong khi Ostheim là nơi duy nhất giảm, từ 575 xuống 540 USD.",
+    "Phân biệt đơn vị triệu lượt khách với USD mỗi khách. Tránh lần lượt mô tả cả hai chỉ số của từng thành phố."
+   ],
+   "phrases": [
+    {
+     "en": "attract more visitors than Lakeview",
+     "vi": "thu hút nhiều khách hơn Lakeview"
+    },
+    {
+     "en": "an average of 540 dollars per visitor",
+     "vi": "trung bình 540 USD mỗi khách"
+    },
+    {
+     "en": "lose ground on both measures",
+     "vi": "sụt giảm ở cả hai chỉ số"
+    },
+    {
+     "en": "be the exception to the pattern",
+     "vi": "là trường hợp ngoại lệ so với xu hướng chung"
+    },
+    {
+     "en": "more than double",
+     "vi": "tăng lên hơn gấp đôi"
+    },
+    {
+     "en": "by contrast with Ostheim",
+     "vi": "trái với Ostheim"
+    },
+    {
+     "en": "spending per head",
+     "vi": "mức chi tiêu bình quân đầu người"
+    },
+    {
+     "en": "record a modest increase in visitor numbers",
+     "vi": "ghi nhận lượng khách tăng nhẹ"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "the city with the largest crowds was among the least profitable per head",
+     "right": "the city with the most visitors ranked second in average spending per visitor in 2019 and third in 2024",
+     "reason": "The table reports spending rather than profit, and Ostheim ranked second in spending in 2019 and third in 2024."
+    },
+    {
+     "wrong": "Growth in visitor numbers was uneven in scale but not in direction.",
+     "right": "Visitor numbers rose at different rates in three cities but fell in Ostheim.",
+     "reason": "Ostheim lost visitors while the other three cities gained them, so the direction of change was not uniform."
+    }
+   ]
+  },
+  {
+   "id": "wp_core_ac1_process_desalination",
+   "title": "Producing Drinking Water from Seawater",
+   "topic": "Technology",
+   "outline": [
+    "Dùng thì hiện tại đơn, ưu tiên câu bị động để mô tả cách nước được xử lý ở từng công đoạn.",
+    "Ở phần tổng quan, giới thiệu quy trình nhân tạo diễn ra liên tục với ba giai đoạn chính gồm lọc tạp chất, tách muối, sau đó xử lý và phân phối nước. Nêu hai dòng nước đầu ra.",
+    "Trong đoạn đầu, mô tả cách nước biển được hút qua đường ống ngoài khơi. Lưới lọc thô giữ lại rong biển, cát và các mảnh vụn, sau đó bộ lọc cát loại bỏ những hạt nhỏ còn sót lại.",
+    "Trong đoạn tiếp theo, giải thích cách máy bơm cao áp đẩy nước qua màng thẩm thấu ngược. Từ đây, nước muối đậm đặc được pha loãng rồi đưa trở lại biển.",
+    "Theo dòng nước ngọt đến cuối quy trình. Nước được bổ sung khoáng chất và một lượng nhỏ clo, chứa trong hồ có mái che rồi bơm qua đường ống chính đến các hộ gia đình và cơ sở kinh doanh.",
+    "Không cần đếm số ô trong sơ đồ, suy diễn nguyên nhân hay nhận định công đoạn nào quan trọng nhất."
+   ],
+   "phrases": [
+    {
+     "en": "be drawn in through an offshore intake pipe",
+     "vi": "được hút vào qua đường ống lấy nước ngoài khơi"
+    },
+    {
+     "en": "hold back debris",
+     "vi": "giữ lại các mảnh vụn"
+    },
+    {
+     "en": "remove fine particles",
+     "vi": "loại bỏ các hạt nhỏ li ti"
+    },
+    {
+     "en": "be forced through membranes at high pressure",
+     "vi": "được đẩy qua màng lọc dưới áp suất cao"
+    },
+    {
+     "en": "undergo reverse osmosis",
+     "vi": "trải qua quá trình thẩm thấu ngược"
+    },
+    {
+     "en": "give rise to two outputs",
+     "vi": "tạo ra hai dòng nước đầu ra"
+    },
+    {
+     "en": "be diluted and returned to the sea",
+     "vi": "được pha loãng rồi đưa trở lại biển"
+    },
+    {
+     "en": "prior to storage",
+     "vi": "trước khi được đưa vào hồ chứa"
+    },
+    {
+     "en": "be piped to homes and businesses",
+     "vi": "được dẫn qua đường ống đến các hộ gia đình và cơ sở kinh doanh"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "The process is continuous and mechanical throughout",
+     "right": "The process is continuous and includes both physical and chemical treatment",
+     "reason": "The addition of minerals and chlorine means that treatment is not purely mechanical throughout."
+    }
+   ]
+  },
+  {
+   "id": "wp_core_ac1_map_sandmouth",
+   "title": "Changes in the Coastal Village of Sandmouth",
+   "topic": "Society",
+   "outline": [
+    "Dùng thì quá khứ đơn để so sánh hai mốc 1985 và 2025. Dùng dạng bị động khi mô tả các công trình được xây mới, thay thế hoặc mở rộng.",
+    "Ở phần tổng quan, nêu rằng làng có thêm nhiều nhà ở và công trình thương mại, trong khi khu nhà cũ, nhà thờ và dòng chảy của sông Sand vẫn giữ nguyên.",
+    "Lấy sông Sand làm mốc để chia bố cục. Ở phía bắc sông, đất nông nghiệp ở góc tây bắc được thay bằng khu dân cư gồm 120 căn nhà. Diện tích rừng ở phía đông bắc thu hẹp và một siêu thị kèm bãi đỗ xe xuất hiện.",
+    "Nêu thêm cây cầu đi bộ mới bắc qua sông, nối hai phần của làng.",
+    "Ở phía nam sông, đối chiếu bến tàu đánh cá cũ với bến du thuyền mới. Đường ven biển được mở rộng thành bốn làn, còn 12 căn nhà nhỏ và nhà thờ vẫn giữ nguyên.",
+    "Gắn từng thay đổi với vị trí cụ thể trên bản đồ và tránh suy đoán lý do xây dựng."
+   ],
+   "phrases": [
+    {
+     "en": "be situated in the north-west of the village",
+     "vi": "nằm ở phía tây bắc của làng"
+    },
+    {
+     "en": "give way to a marina",
+     "vi": "được thay thế bằng một bến du thuyền"
+    },
+    {
+     "en": "be converted into a housing estate",
+     "vi": "được chuyển thành khu dân cư"
+    },
+    {
+     "en": "make way for a supermarket and car park",
+     "vi": "nhường chỗ cho siêu thị và bãi đỗ xe"
+    },
+    {
+     "en": "run along the coast",
+     "vi": "chạy dọc bờ biển"
+    },
+    {
+     "en": "remain untouched",
+     "vi": "vẫn giữ nguyên hiện trạng"
+    },
+    {
+     "en": "be widened to four lanes",
+     "vi": "được mở rộng thành bốn làn xe"
+    },
+    {
+     "en": "on the opposite bank of the river",
+     "vi": "ở bờ bên kia sông"
+    },
+    {
+     "en": "a footbridge across the river",
+     "vi": "một cây cầu đi bộ bắc qua sông"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "The only real change was on the water",
+     "right": "Another change took place on the waterfront",
+     "reason": "The widening of the coast road was also a substantial change south of the river."
+    }
+   ]
+  }
+ ]
+}

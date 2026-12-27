@@ -1,0 +1,170 @@
+{
+ "items": [
+  {
+   "id": "wp_a2_12_mixed_university_places",
+   "title": "University Admissions and Student Origins in Verdon",
+   "topic": "Education",
+   "outline": [
+    "Dùng thì quá khứ đơn để mô tả số liệu tuyển sinh năm 2024.",
+    "Trong phần tổng quan, nêu số lượng giảm mạnh từ khoảng mười hai nghìn hồ sơ xuống dưới năm nghìn thư mời và chỉ còn hơn hai nghìn sinh viên nhập học. Phần lớn sinh viên đến từ trong nước. Viết các con số bằng chữ ở phần này.",
+    "Ở đoạn thân bài đầu, nêu khoa Kinh doanh dẫn đầu cả ba cột. Khoa Khoa học sức khỏe đứng thứ hai về số hồ sơ, còn khoa Kỹ thuật đứng thứ hai về số thư mời và số sinh viên nhập học.",
+    "So sánh tỷ lệ gửi thư mời của khoa Luật (520 trên 1.800 hồ sơ) và khoa Khoa học sức khỏe (800 trên 2.700) với khoa Nghệ thuật và Nhân văn (900 trên 1.500). Nêu cả hai số liệu làm căn cứ cho mỗi tỷ lệ.",
+    "Ở đoạn thân bài sau, chuyển từ số sinh viên đã nhập học sang quê quán của họ. Gộp Verdon và các thị trấn lân cận (46%) với phần còn lại của cả nước (27%), rồi so sánh với châu Âu (13%), châu Á (9%) và các khu vực khác (5%)."
+   ],
+   "phrases": [
+    {
+     "en": "apply for a place at a university",
+     "vi": "nộp hồ sơ xin vào một trường đại học"
+    },
+    {
+     "en": "make an offer to an applicant",
+     "vi": "gửi thư mời nhập học cho một thí sinh"
+    },
+    {
+     "en": "take up a place",
+     "vi": "nhận lời và nhập học"
+    },
+    {
+     "en": "fall away at each stage",
+     "vi": "giảm dần qua từng giai đoạn"
+    },
+    {
+     "en": "be drawn from nearby towns",
+     "vi": "đến từ các thị trấn lân cận"
+    },
+    {
+     "en": "the bulk of the intake",
+     "vi": "phần lớn sinh viên mới nhập học"
+    },
+    {
+     "en": "be admitted to a university",
+     "vi": "được nhận vào một trường đại học"
+    },
+    {
+     "en": "lead in every column",
+     "vi": "dẫn đầu ở cả ba cột số liệu"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "and Engineering followed on 2,400, 1,100 and 480",
+     "right": "while Engineering ranked third in applications with 2,400 and second in offers and enrolments with 1,100 and 480 respectively",
+     "reason": "Health sciences received 2,700 applications, placing Engineering third rather than second in that column."
+    }
+   ]
+  },
+  {
+   "id": "wp_a2_13_mixed_visitor_numbers",
+   "title": "Visitor Trends on the Carrow Coast",
+   "topic": "Travel",
+   "outline": [
+    "Dùng thì quá khứ đơn cho cả giai đoạn 2013–2023 và kết quả khảo sát năm 2023.",
+    "Trong phần tổng quan, nêu tổng lượng khách tăng nhưng cơ cấu khách thay đổi. Số khách đi về trong ngày tăng liên tục, còn số khách lưu trú qua đêm giảm liên tục. Hai nhóm có số lượng bằng nhau vào năm 2017.",
+    "Ở đoạn thân bài đầu, so sánh mức tăng từ 210.000 lên 530.000 khách đi về trong ngày với mức giảm từ 380.000 xuống 240.000 khách lưu trú. Nhớ quy đổi đơn vị nghìn người.",
+    "Nhấn mạnh hai nhóm cùng đạt 330.000 khách vào năm 2017, sau đó khoảng cách ngày càng lớn, với khách đi về trong ngày chiếm ưu thế.",
+    "Ở đoạn thân bài sau, trình bày lý do đến Carrow năm 2023 theo thứ tự tỷ lệ giảm dần, từ đi biển và đi bộ ven biển (34%) đến các lý do khác (7%). Có thể gộp ba nhóm hoạt động gồm đi biển và đi bộ ven biển, thể thao dưới nước và ăn uống thành 63%.",
+    "Khảo sát năm 2023 bao gồm cả hai nhóm khách. Không suy đoán khách có ở lại qua đêm hay không dựa vào mục đích chuyến đi."
+   ],
+   "phrases": [
+    {
+     "en": "attract visitors",
+     "vi": "thu hút du khách"
+    },
+    {
+     "en": "change places with overnight visitors",
+     "vi": "đổi vị trí với nhóm khách lưu trú qua đêm trên biểu đồ"
+    },
+    {
+     "en": "give water sports as a reason for visiting",
+     "vi": "cho biết lý do đến đây là để chơi thể thao dưới nước"
+    },
+    {
+     "en": "make up almost two thirds of the total",
+     "vi": "chiếm gần hai phần ba tổng số"
+    },
+    {
+     "en": "trail behind the other categories",
+     "vi": "có tỷ lệ thấp hơn các nhóm còn lại"
+    },
+    {
+     "en": "over the same period",
+     "vi": "trong cùng giai đoạn"
+    },
+    {
+     "en": "the main draw for visitors",
+     "vi": "điểm thu hút du khách nhất"
+    },
+    {
+     "en": "at the midpoint of the period",
+     "vi": "vào giữa giai đoạn"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "The reasons given in 2023 belong to that day-trip crowd.",
+     "right": "The reasons given in 2023 covered both day visitors and staying visitors.",
+     "reason": "The survey reports reasons for visiting among all 2023 visitors, not just those who made day trips."
+    }
+   ]
+  },
+  {
+   "id": "wp_a2_14_mixed_commuting_verdon",
+   "title": "Commuting Choices and Journey Times in Verdon",
+   "topic": "Society",
+   "outline": [
+    "Dùng thì quá khứ đơn để mô tả cách đi làm năm 2024 và so sánh thời gian di chuyển giữa năm 2014 và năm 2024.",
+    "Trong phần tổng quan, nhấn mạnh tự lái ô tô một mình là cách đi làm phổ biến nhất và cũng là cách duy nhất có thời gian di chuyển tăng trong năm phương thức được đo. Các phương thức còn lại đều nhanh hơn hoặc giữ nguyên thời gian.",
+    "Ở đoạn thân bài đầu, cộng tỷ lệ tự lái ô tô một mình (38%) và đi chung ô tô (5%) để thấy ô tô chiếm 43% tổng số chuyến đi làm. Sau đó so sánh với xe buýt (21%), xe đạp (14%), đi bộ (12%) và tàu hỏa (10%).",
+    "Ở đoạn thân bài sau, nhóm các phương thức có thời gian giảm gồm xe buýt từ 42 xuống 34 phút, tàu hỏa từ 35 xuống 31 phút và xe đạp từ 26 xuống 24 phút. Thời gian đi bộ giữ nguyên ở mức 22 phút.",
+    "Làm nổi bật trường hợp tự lái ô tô một mình, với thời gian tăng từ 28 lên 37 phút, dài nhất trong năm phương thức vào năm 2024.",
+    "Phân biệt tỷ lệ chuyến đi tính bằng phần trăm với thời gian trung bình tính bằng phút. Không suy đoán thời gian đi chung ô tô vì biểu đồ không cung cấp số liệu này."
+   ],
+   "phrases": [
+    {
+     "en": "travel to work by bus",
+     "vi": "đi làm bằng xe buýt"
+    },
+    {
+     "en": "shed eight minutes",
+     "vi": "rút ngắn được tám phút"
+    },
+    {
+     "en": "stay unchanged at 22 minutes",
+     "vi": "giữ nguyên ở mức 22 phút"
+    },
+    {
+     "en": "account for the largest share of trips",
+     "vi": "chiếm tỷ lệ lớn nhất trong tổng số chuyến đi"
+    },
+    {
+     "en": "add nine minutes to the journey",
+     "vi": "khiến chuyến đi kéo dài thêm chín phút"
+    },
+    {
+     "en": "the most popular mode by some margin",
+     "vi": "phương thức phổ biến nhất, bỏ xa các phương thức còn lại"
+    },
+    {
+     "en": "commute on foot",
+     "vi": "đi bộ đến nơi làm việc"
+    },
+    {
+     "en": "in both years",
+     "vi": "trong cả hai năm"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "the mode most people chose",
+     "right": "the most popular mode of travel",
+     "reason": "Driving alone accounted for 38% of trips, the largest individual share but less than a majority."
+    },
+    {
+     "wrong": "the choice most commuters had made",
+     "right": "the most common commuting choice",
+     "reason": "The chart shows that driving alone accounted for 38% of commuting trips, so it does not support a majority claim."
+    }
+   ]
+  }
+ ]
+}

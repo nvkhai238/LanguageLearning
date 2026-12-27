@@ -1,0 +1,969 @@
+{
+ "items": [
+  {
+   "word": "percentage",
+   "image": true,
+   "collocations": [
+    "a high percentage of",
+    "a small percentage of",
+    "percentage point",
+    "percentage increase"
+   ],
+   "family": [
+    "percent (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "adoption",
+   "image": false,
+   "collocations": [
+    "child adoption",
+    "adoption agency"
+   ],
+   "family": [
+    "adopt (v.)",
+    "adoptive (adj.)",
+    "adopted (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "shield",
+   "image": false,
+   "collocations": [],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "rural",
+   "image": true,
+   "collocations": [
+    "rural areas",
+    "rural communities",
+    "rural development",
+    "rural population"
+   ],
+   "family": [
+    "rurally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "precisely",
+   "image": true,
+   "collocations": [
+    "precisely measure",
+    "precisely define"
+   ],
+   "family": [
+    "precise (adj.)",
+    "precision (n.)",
+    "imprecise (adj.)",
+    "imprecisely (adv.)"
+   ],
+   "synonyms": [
+    "exactly"
+   ]
+  },
+  {
+   "word": "rainbow",
+   "image": true,
+   "collocations": [
+    "a rainbow appears",
+    "a double rainbow"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "ceiling",
+   "image": true,
+   "collocations": [
+    "high ceiling",
+    "ceiling fan"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "fabulous",
+   "image": true,
+   "collocations": [
+    "a fabulous time",
+    "look fabulous"
+   ],
+   "family": [
+    "fabulously (adv.)"
+   ],
+   "synonyms": [
+    "wonderful",
+    "fantastic"
+   ]
+  },
+  {
+   "word": "merchandise",
+   "image": true,
+   "collocations": [
+    "sell merchandise",
+    "branded merchandise",
+    "display merchandise"
+   ],
+   "family": [
+    "merchandising (n.)",
+    "merchandiser (n.)"
+   ],
+   "synonyms": [
+    "goods",
+    "products"
+   ]
+  },
+  {
+   "word": "parade",
+   "image": true,
+   "collocations": [
+    "a street parade",
+    "a carnival parade"
+   ],
+   "family": [],
+   "synonyms": [
+    "procession"
+   ]
+  },
+  {
+   "word": "formation",
+   "image": true,
+   "collocations": [
+    "cloud formation",
+    "the formation of a government"
+   ],
+   "family": [
+    "form (v.)",
+    "formative (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "icon",
+   "image": true,
+   "collocations": [
+    "click an icon",
+    "desktop icon"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "fluid",
+   "image": false,
+   "collocations": [
+    "a fluid situation"
+   ],
+   "family": [
+    "fluidity (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "strictly",
+   "image": true,
+   "collocations": [
+    "strictly prohibited",
+    "strictly limited to"
+   ],
+   "family": [
+    "strict (adj.)",
+    "strictness (n.)"
+   ],
+   "synonyms": [
+    "rigorously"
+   ]
+  },
+  {
+   "word": "naughty",
+   "image": true,
+   "collocations": [
+    "naughty child",
+    "naughty behaviour",
+    "be naughty"
+   ],
+   "family": [
+    "naughtiness (n.)",
+    "naughtily (adv.)"
+   ],
+   "synonyms": [
+    "mischievous",
+    "disobedient"
+   ]
+  },
+  {
+   "word": "exhibit",
+   "image": true,
+   "collocations": [
+    "exhibit artwork"
+   ],
+   "family": [
+    "exhibition (n.)",
+    "exhibitor (n.)"
+   ],
+   "synonyms": [
+    "display",
+    "show"
+   ]
+  },
+  {
+   "word": "invisible",
+   "image": true,
+   "collocations": [
+    "invisible to the naked eye",
+    "almost invisible",
+    "remain invisible"
+   ],
+   "family": [
+    "visibility (n.)",
+    "invisibility (n.)",
+    "visible (adj.)",
+    "invisibly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "deer",
+   "image": true,
+   "collocations": [
+    "a herd of deer",
+    "deer antlers",
+    "wild deer"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "recommendation",
+   "image": true,
+   "collocations": [
+    "make a recommendation",
+    "follow a recommendation",
+    "on someone's recommendation"
+   ],
+   "family": [
+    "recommend (v.)",
+    "recommended (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "transition",
+   "image": true,
+   "collocations": [
+    "a smooth transition",
+    "transition from A to B",
+    "a transition period"
+   ],
+   "family": [
+    "transitional (adj.)"
+   ],
+   "synonyms": [
+    "change",
+    "shift"
+   ]
+  },
+  {
+   "word": "venture",
+   "image": true,
+   "collocations": [
+    "joint venture",
+    "venture capital"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "stake",
+   "image": true,
+   "collocations": [
+    "a stake in"
+   ],
+   "family": [
+    "stakeholder (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "disorder",
+   "image": true,
+   "collocations": [
+    "sleep disorder",
+    "eating disorder"
+   ],
+   "family": [
+    "disordered (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "pine",
+   "image": true,
+   "collocations": [
+    "pine forest",
+    "pine cone"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "extensive",
+   "image": true,
+   "collocations": [
+    "extensive research",
+    "extensive damage",
+    "extensive experience",
+    "extensive network"
+   ],
+   "family": [
+    "extensively (adv.)",
+    "extent (n.)",
+    "extend (v.)",
+    "extension (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "consultant",
+   "image": true,
+   "collocations": [
+    "a management consultant",
+    "an environmental consultant",
+    "hire a consultant"
+   ],
+   "family": [
+    "consult (v.)",
+    "consultation (n.)",
+    "consultancy (n.)",
+    "consultative (adj.)"
+   ],
+   "synonyms": [
+    "adviser"
+   ]
+  },
+  {
+   "word": "ultimately",
+   "image": true,
+   "collocations": [
+    "ultimately depend on",
+    "ultimately lead to"
+   ],
+   "family": [
+    "ultimate (adj.)"
+   ],
+   "synonyms": [
+    "eventually",
+    "in the end"
+   ]
+  },
+  {
+   "word": "servant",
+   "image": true,
+   "collocations": [
+    "domestic servant"
+   ],
+   "family": [
+    "serve (v.)",
+    "service (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "helicopter",
+   "image": true,
+   "collocations": [
+    "rescue helicopter",
+    "helicopter pilot",
+    "by helicopter"
+   ],
+   "family": [],
+   "synonyms": [
+    "chopper"
+   ]
+  },
+  {
+   "word": "contemporary",
+   "image": true,
+   "collocations": [
+    "contemporary art",
+    "contemporary society"
+   ],
+   "family": [],
+   "synonyms": [
+    "modern",
+    "present-day"
+   ]
+  },
+  {
+   "word": "practically",
+   "image": true,
+   "collocations": [
+    "practically impossible",
+    "practically everyone"
+   ],
+   "family": [],
+   "synonyms": [
+    "almost",
+    "nearly"
+   ]
+  },
+  {
+   "word": "outcome",
+   "image": true,
+   "collocations": [
+    "positive outcome",
+    "learning outcomes",
+    "health outcomes",
+    "likely outcome"
+   ],
+   "family": [],
+   "synonyms": [
+    "result"
+   ]
+  },
+  {
+   "word": "tender",
+   "image": true,
+   "collocations": [
+    "tender meat"
+   ],
+   "family": [
+    "tenderness (n.)",
+    "tenderise (v.)"
+   ],
+   "synonyms": [
+    "soft"
+   ]
+  },
+  {
+   "word": "dimension",
+   "image": true,
+   "collocations": [
+    "a social dimension",
+    "add a new dimension"
+   ],
+   "family": [
+    "multidimensional (adj.)"
+   ],
+   "synonyms": [
+    "aspect",
+    "facet"
+   ]
+  },
+  {
+   "word": "courtesy",
+   "image": true,
+   "collocations": [
+    "common courtesy",
+    "as a courtesy"
+   ],
+   "family": [
+    "courteous (adj.)",
+    "courteously (adv.)"
+   ],
+   "synonyms": [
+    "politeness",
+    "civility"
+   ]
+  },
+  {
+   "word": "surrender",
+   "image": true,
+   "collocations": [
+    "surrender to"
+   ],
+   "family": [],
+   "synonyms": [
+    "yield",
+    "give up"
+   ]
+  },
+  {
+   "word": "ambassador",
+   "image": true,
+   "collocations": [
+    "ambassador to",
+    "appoint an ambassador"
+   ],
+   "family": [
+    "ambassadorship (n.)"
+   ],
+   "synonyms": [
+    "envoy"
+   ]
+  },
+  {
+   "word": "fundamental",
+   "image": true,
+   "collocations": [
+    "fundamental to",
+    "a fundamental principle"
+   ],
+   "family": [
+    "fundamentally (adv.)"
+   ],
+   "synonyms": [
+    "essential"
+   ]
+  },
+  {
+   "word": "donate",
+   "image": true,
+   "collocations": [
+    "donate money to charity",
+    "donate blood",
+    "donate organs"
+   ],
+   "family": [
+    "donation (n.)",
+    "donor (n.)"
+   ],
+   "synonyms": [
+    "contribute"
+   ]
+  },
+  {
+   "word": "supervisor",
+   "image": true,
+   "collocations": [
+    "immediate supervisor",
+    "research supervisor",
+    "shift supervisor"
+   ],
+   "family": [
+    "supervise (v.)",
+    "supervision (n.)",
+    "supervisory (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "postal",
+   "image": true,
+   "collocations": [
+    "postal services",
+    "a postal worker",
+    "a postal address",
+    "a postal code"
+   ],
+   "family": [
+    "post (n.)",
+    "post (v.)",
+    "postage (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "obligation",
+   "image": true,
+   "collocations": [
+    "legal obligation",
+    "moral obligation",
+    "fulfil an obligation",
+    "under no obligation"
+   ],
+   "family": [
+    "oblige (v.)",
+    "obligatory (adj.)",
+    "obliged (adj.)"
+   ],
+   "synonyms": [
+    "duty",
+    "responsibility"
+   ]
+  },
+  {
+   "word": "grip",
+   "image": false,
+   "collocations": [
+    "a firm grip",
+    "lose your grip"
+   ],
+   "family": [],
+   "synonyms": [
+    "grasp"
+   ]
+  },
+  {
+   "word": "badge",
+   "image": true,
+   "collocations": [
+    "wear a badge",
+    "identity badge"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "embassy",
+   "image": true,
+   "collocations": [
+    "contact the embassy",
+    "embassy staff",
+    "foreign embassy"
+   ],
+   "family": [
+    "ambassador (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "elegant",
+   "image": true,
+   "collocations": [
+    "elegant design",
+    "elegant dress"
+   ],
+   "family": [
+    "elegance (n.)",
+    "elegantly (adv.)"
+   ],
+   "synonyms": [
+    "graceful",
+    "stylish"
+   ]
+  },
+  {
+   "word": "compatible",
+   "image": true,
+   "collocations": [
+    "compatible with",
+    "fully compatible",
+    "compatible software"
+   ],
+   "family": [
+    "compatibility (n.)",
+    "incompatible (adj.)",
+    "incompatibility (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "cottage",
+   "image": true,
+   "collocations": [
+    "a country cottage",
+    "a thatched cottage",
+    "a holiday cottage"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "liberal",
+   "image": true,
+   "collocations": [
+    "liberal attitudes"
+   ],
+   "family": [
+    "liberalism (n.)",
+    "liberalise (v.)",
+    "liberalisation (n.)"
+   ],
+   "synonyms": [
+    "open-minded",
+    "tolerant"
+   ]
+  },
+  {
+   "word": "barn",
+   "image": true,
+   "collocations": [
+    "store hay in a barn",
+    "barn conversion",
+    "wooden barn"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "outfit",
+   "image": true,
+   "collocations": [
+    "casual outfit",
+    "matching outfit"
+   ],
+   "family": [
+    "outfitter (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "crucial",
+   "image": true,
+   "collocations": [
+    "a crucial role",
+    "a crucial factor",
+    "crucial to success",
+    "a crucial decision"
+   ],
+   "family": [
+    "crucially (adv.)"
+   ],
+   "synonyms": [
+    "vital",
+    "essential",
+    "critical"
+   ]
+  },
+  {
+   "word": "intent",
+   "image": false,
+   "collocations": [
+    "intent on doing something"
+   ],
+   "family": [
+    "intend (v.)",
+    "intention (n.)",
+    "intentional (adj.)",
+    "intently (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "expansion",
+   "image": true,
+   "collocations": [
+    "urban expansion",
+    "economic expansion",
+    "rapid expansion"
+   ],
+   "family": [
+    "expand (v.)",
+    "expandable (adj.)"
+   ],
+   "synonyms": [
+    "growth",
+    "enlargement"
+   ]
+  },
+  {
+   "word": "retreat",
+   "image": false,
+   "collocations": [
+    "beat a retreat"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "goat",
+   "image": true,
+   "collocations": [
+    "goat's milk",
+    "goat's cheese",
+    "a herd of goats"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "comprehensive",
+   "image": true,
+   "collocations": [
+    "comprehensive guide",
+    "comprehensive review",
+    "comprehensive assessment"
+   ],
+   "family": [
+    "comprehensively (adv.)",
+    "comprehensiveness (n.)"
+   ],
+   "synonyms": [
+    "thorough",
+    "wide-ranging"
+   ]
+  },
+  {
+   "word": "unlimited",
+   "image": true,
+   "collocations": [
+    "unlimited access",
+    "unlimited potential",
+    "unlimited resources"
+   ],
+   "family": [
+    "limit (n.)",
+    "limit (v.)",
+    "limited (adj.)",
+    "limitation (n.)"
+   ],
+   "synonyms": [
+    "unrestricted"
+   ]
+  },
+  {
+   "word": "madness",
+   "image": true,
+   "collocations": [
+    "absolute madness",
+    "sheer madness",
+    "a moment of madness"
+   ],
+   "family": [
+    "mad (adj.)",
+    "madly (adv.)",
+    "madden (v.)"
+   ],
+   "synonyms": [
+    "insanity",
+    "folly"
+   ]
+  },
+  {
+   "word": "colleague",
+   "image": true,
+   "collocations": [
+    "work colleague",
+    "former colleague",
+    "a close colleague"
+   ],
+   "family": [],
+   "synonyms": [
+    "coworker"
+   ]
+  },
+  {
+   "word": "effectively",
+   "image": true,
+   "collocations": [
+    "communicate effectively",
+    "work effectively"
+   ],
+   "family": [
+    "effective (adj.)",
+    "effectiveness (n.)",
+    "ineffective (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "mint",
+   "image": true,
+   "collocations": [
+    "fresh mint",
+    "mint tea"
+   ],
+   "family": [
+    "minty (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "disposal",
+   "image": true,
+   "collocations": [
+    "waste disposal",
+    "safe disposal"
+   ],
+   "family": [
+    "dispose (v.)",
+    "disposable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "decade",
+   "image": true,
+   "collocations": [
+    "over the past decade",
+    "for decades",
+    "the next decade"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "seminar",
+   "image": true,
+   "collocations": [
+    "attend a seminar",
+    "lead a seminar",
+    "a seminar on education"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "convert",
+   "image": true,
+   "collocations": [
+    "convert into",
+    "convert to",
+    "convert energy",
+    "convert a building"
+   ],
+   "family": [
+    "conversion (n.)",
+    "converter (n.)",
+    "convertible (adj.)"
+   ],
+   "synonyms": [
+    "transform"
+   ]
+  },
+  {
+   "word": "sophisticated",
+   "image": true,
+   "collocations": [
+    "sophisticated technology",
+    "sophisticated equipment",
+    "sophisticated analysis"
+   ],
+   "family": [
+    "sophistication (n.)",
+    "unsophisticated (adj.)"
+   ],
+   "synonyms": [
+    "advanced"
+   ]
+  },
+  {
+   "word": "participation",
+   "image": true,
+   "collocations": [
+    "participation in",
+    "active participation",
+    "public participation",
+    "encourage participation"
+   ],
+   "family": [
+    "participate (v.)",
+    "participant (n.)",
+    "participatory (adj.)"
+   ],
+   "synonyms": [
+    "involvement",
+    "engagement"
+   ]
+  },
+  {
+   "word": "grain",
+   "image": true,
+   "collocations": [
+    "whole grain"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "consciousness",
+   "image": true,
+   "collocations": [
+    "lose consciousness",
+    "regain consciousness"
+   ],
+   "family": [
+    "conscious (adj.)",
+    "unconscious (adj.)",
+    "consciously (adv.)"
+   ],
+   "synonyms": []
+  }
+ ]
+}

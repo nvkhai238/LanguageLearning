@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "preclude",
+   "topic": "General",
+   "def": "to prevent something from happening or make it impossible",
+   "vi": "ngăn cản, loại trừ khả năng",
+   "example": "His serious knee injury may preclude him from competing in next year's Olympics.",
+   "exampleVi": "Chấn thương đầu gối nghiêm trọng có thể khiến anh ấy không thể thi đấu tại Thế vận hội năm sau."
+  },
+  {
+   "word": "predator",
+   "topic": "Animals",
+   "def": "an animal that hunts, kills and eats other animals",
+   "vi": "động vật ăn thịt, thú săn mồi",
+   "example": "The lion is a powerful predator that hunts zebras and antelopes.",
+   "exampleVi": "Sư tử là loài thú săn mồi mạnh mẽ chuyên săn ngựa vằn và linh dương."
+  },
+  {
+   "word": "predict",
+   "topic": "Science",
+   "def": "to say what will happen in the future, often using evidence",
+   "vi": "dự đoán, dự báo",
+   "example": "Scientists predict that sea levels will rise sharply by the end of the century.",
+   "exampleVi": "Các nhà khoa học dự đoán mực nước biển sẽ dâng mạnh vào cuối thế kỷ này."
+  },
+  {
+   "word": "predictable",
+   "topic": "General",
+   "def": "happening or behaving in a way that you can easily expect",
+   "vi": "có thể đoán trước, dễ đoán",
+   "example": "The film was so predictable that I guessed the ending after ten minutes.",
+   "exampleVi": "Bộ phim dễ đoán đến mức tôi đã đoán ra cái kết chỉ sau mười phút."
+  },
+  {
+   "word": "prediction",
+   "topic": "Science",
+   "def": "a statement about what someone thinks will happen in the future",
+   "vi": "lời dự đoán, dự báo",
+   "example": "Her prediction that house prices would fall turned out to be wrong.",
+   "exampleVi": "Dự đoán của cô ấy rằng giá nhà sẽ giảm hóa ra lại sai."
+  },
+  {
+   "word": "predisposition",
+   "topic": "Health",
+   "def": "a natural tendency to develop a particular illness or condition",
+   "vi": "khuynh hướng dễ mắc bệnh, cơ địa dễ mắc bệnh",
+   "example": "People with a genetic predisposition to diabetes should watch their diet carefully.",
+   "exampleVi": "Những người có cơ địa di truyền dễ mắc bệnh tiểu đường nên chú ý kỹ chế độ ăn uống."
+  },
+  {
+   "word": "predominance",
+   "topic": "Society",
+   "def": "the state of being greater in number, power or influence than others",
+   "vi": "sự chiếm ưu thế, sự vượt trội",
+   "example": "The predominance of men in engineering is slowly decreasing as more women join the field.",
+   "exampleVi": "Sự chiếm ưu thế của nam giới trong ngành kỹ thuật đang giảm dần khi có thêm nhiều phụ nữ tham gia."
+  },
+  {
+   "word": "preferable",
+   "topic": "General",
+   "def": "better or more suitable than another choice",
+   "vi": "tốt hơn, thích hợp hơn",
+   "example": "For short city trips, cycling is preferable to driving because it causes no pollution.",
+   "exampleVi": "Với những quãng đường ngắn trong thành phố, đạp xe tốt hơn lái ô tô vì không gây ô nhiễm."
+  },
+  {
+   "word": "preference",
+   "topic": "General",
+   "def": "a feeling of liking one thing more than another",
+   "vi": "sự ưa thích hơn, sở thích",
+   "example": "Many young people have a clear preference for online shopping over visiting stores.",
+   "exampleVi": "Nhiều người trẻ rõ ràng thích mua sắm trực tuyến hơn là đến cửa hàng."
+  },
+  {
+   "word": "prejudice",
+   "topic": "Society",
+   "def": "an unfair opinion about people or things, formed without enough knowledge or experience",
+   "vi": "định kiến, thành kiến",
+   "example": "Older workers often face prejudice from employers who assume they cannot use new technology.",
+   "exampleVi": "Người lao động lớn tuổi thường gặp phải định kiến từ những nhà tuyển dụng cho rằng họ không biết dùng công nghệ mới."
+  },
+  {
+   "word": "premature",
+   "topic": "General",
+   "def": "happening before the expected, normal or right time",
+   "vi": "sớm, quá sớm, non",
+   "example": "Smoking is one of the leading causes of premature death around the world.",
+   "exampleVi": "Hút thuốc là một trong những nguyên nhân hàng đầu gây tử vong sớm trên toàn thế giới."
+  },
+  {
+   "word": "preoccupy",
+   "topic": "Psychology",
+   "def": "to fill someone's mind so that they think of little else",
+   "vi": "làm bận tâm, choán hết tâm trí",
+   "example": "Money worries preoccupy him so much that he can hardly concentrate at work.",
+   "exampleVi": "Nỗi lo tiền bạc khiến anh ấy bận tâm đến mức hầu như không thể tập trung làm việc."
+  },
+  {
+   "word": "prescribe",
+   "topic": "Health",
+   "def": "to officially say what medicine or treatment a patient should have",
+   "vi": "kê đơn, chỉ định (điều trị)",
+   "example": "Doctors should not prescribe antibiotics for a common cold.",
+   "exampleVi": "Bác sĩ không nên kê đơn thuốc kháng sinh cho bệnh cảm lạnh thông thường."
+  },
+  {
+   "word": "preservation",
+   "topic": "Culture",
+   "def": "the act of keeping something safe from damage or loss",
+   "vi": "sự bảo tồn, sự gìn giữ",
+   "example": "The city spends millions on the preservation of its ancient temples.",
+   "exampleVi": "Thành phố chi hàng triệu đô la cho việc bảo tồn các ngôi đền cổ."
+  },
+  {
+   "word": "preserve",
+   "topic": "Culture",
+   "def": "to keep something safe, unchanged or in good condition",
+   "vi": "bảo tồn, gìn giữ",
+   "example": "The villagers work hard to preserve their traditional songs and dances for future generations.",
+   "exampleVi": "Dân làng nỗ lực gìn giữ các bài hát và điệu múa truyền thống cho thế hệ mai sau."
+  },
+  {
+   "word": "pressure",
+   "topic": "Psychology",
+   "def": "worry or demands that make someone feel they must do something",
+   "vi": "áp lực, sức ép",
+   "example": "Many students feel under pressure to get high marks in their final exams.",
+   "exampleVi": "Nhiều học sinh cảm thấy chịu áp lực phải đạt điểm cao trong kỳ thi cuối kỳ."
+  },
+  {
+   "word": "prestige",
+   "topic": "Society",
+   "def": "respect and admiration that comes from success, quality or high status",
+   "vi": "uy tín, thanh thế",
+   "example": "The university's international prestige attracts talented students from all over the world.",
+   "exampleVi": "Uy tín quốc tế của trường đại học thu hút sinh viên tài năng từ khắp nơi trên thế giới."
+  },
+  {
+   "word": "presumably",
+   "topic": "General",
+   "def": "used to say that something is probably true, based on what you know",
+   "vi": "có lẽ, chắc là",
+   "example": "The lights are off, so presumably everyone has already gone home.",
+   "exampleVi": "Đèn đã tắt, nên có lẽ mọi người đều đã về nhà rồi."
+  },
+  {
+   "word": "prevail",
+   "topic": "Society",
+   "def": "to be common or widespread in a particular place or time",
+   "vi": "phổ biến, thịnh hành",
+   "example": "Traditional attitudes to marriage still prevail in many rural communities.",
+   "exampleVi": "Những quan niệm truyền thống về hôn nhân vẫn còn phổ biến ở nhiều cộng đồng nông thôn."
+  },
+  {
+   "word": "prevailing",
+   "topic": "Society",
+   "def": "most common or influential at a particular time or place",
+   "vi": "phổ biến, thịnh hành, chiếm ưu thế",
+   "example": "The prevailing view among experts is that children need less screen time.",
+   "exampleVi": "Quan điểm phổ biến trong giới chuyên gia là trẻ em cần giảm thời gian dùng thiết bị điện tử."
+  },
+  {
+   "word": "prevent",
+   "topic": "Health",
+   "def": "to stop something from happening or someone from doing something",
+   "vi": "ngăn chặn, ngăn ngừa, phòng tránh",
+   "example": "Washing your hands regularly helps prevent the spread of disease.",
+   "exampleVi": "Rửa tay thường xuyên giúp ngăn ngừa sự lây lan của bệnh tật."
+  },
+  {
+   "word": "prey",
+   "topic": "Animals",
+   "def": "an animal that is hunted and eaten by another animal",
+   "vi": "con mồi",
+   "example": "Owls use their excellent hearing to find their prey in the dark.",
+   "exampleVi": "Cú mèo dùng thính giác tuyệt vời của mình để tìm con mồi trong bóng tối."
+  },
+  {
+   "word": "primarily",
+   "topic": "General",
+   "def": "mainly, or more than anything else",
+   "vi": "chủ yếu, phần lớn",
+   "example": "The course is designed primarily for adults who have never studied English before.",
+   "exampleVi": "Khóa học được thiết kế chủ yếu cho người lớn chưa từng học tiếng Anh."
+  },
+  {
+   "word": "primate",
+   "topic": "Animals",
+   "def": "a mammal in the group that includes humans, monkeys and apes",
+   "vi": "động vật linh trưởng",
+   "example": "The chimpanzee is a highly intelligent primate that can use simple tools.",
+   "exampleVi": "Tinh tinh là loài động vật linh trưởng rất thông minh, có thể sử dụng các công cụ đơn giản."
+  },
+  {
+   "word": "primitive",
+   "topic": "History",
+   "def": "very simple and basic, without modern features or comforts",
+   "vi": "thô sơ, nguyên thủy",
+   "example": "Conditions at the camp were primitive, with no electricity or running water.",
+   "exampleVi": "Điều kiện ở khu trại rất thô sơ, không có điện lẫn nước máy."
+  },
+  {
+   "word": "principal",
+   "topic": "General",
+   "def": "most important among several things",
+   "vi": "chính, chủ yếu",
+   "example": "Coffee is the region's principal export, earning far more than any other crop.",
+   "exampleVi": "Cà phê là mặt hàng xuất khẩu chính của vùng, mang lại thu nhập cao hơn hẳn mọi loại cây trồng khác."
+  },
+  {
+   "word": "probability",
+   "topic": "Science",
+   "def": "how likely something is to happen",
+   "vi": "xác suất, khả năng xảy ra",
+   "example": "Wearing a seat belt greatly reduces the probability of serious injury in a crash.",
+   "exampleVi": "Thắt dây an toàn làm giảm đáng kể khả năng bị thương nặng khi xảy ra tai nạn."
+  },
+  {
+   "word": "probable",
+   "topic": "General",
+   "def": "likely to happen or be true",
+   "vi": "có khả năng xảy ra, rất có thể đúng",
+   "example": "Investigators say that an electrical fault was the probable cause of the fire.",
+   "exampleVi": "Các điều tra viên cho biết sự cố điện rất có thể là nguyên nhân gây ra vụ cháy."
+  },
+  {
+   "word": "processing",
+   "topic": "Business",
+   "def": "the preparing or changing of materials through a series of steps",
+   "vi": "sự chế biến, sự xử lý",
+   "example": "After harvest, the fish are sent to a factory for processing and packaging.",
+   "exampleVi": "Sau khi thu hoạch, cá được chuyển đến nhà máy để chế biến và đóng gói."
+  },
+  {
+   "word": "procure",
+   "topic": "Business",
+   "def": "to obtain something, especially with effort or careful planning",
+   "vi": "kiếm được, mua sắm, thu mua",
+   "example": "The hospital struggled to procure enough medical equipment during the health crisis.",
+   "exampleVi": "Bệnh viện đã chật vật để mua đủ thiết bị y tế trong cuộc khủng hoảng y tế."
+  },
+  {
+   "word": "produce",
+   "topic": "Business",
+   "def": "to make, grow or create something",
+   "vi": "sản xuất, tạo ra",
+   "example": "The factory can produce more than five hundred electric cars every day.",
+   "exampleVi": "Nhà máy có thể sản xuất hơn năm trăm chiếc ô tô điện mỗi ngày."
+  },
+  {
+   "word": "production",
+   "topic": "Business",
+   "def": "the process of making or growing things for people to use",
+   "vi": "sự sản xuất, quá trình sản xuất",
+   "example": "Rice production fell last year because of the long drought.",
+   "exampleVi": "Sản xuất lúa gạo đã giảm vào năm ngoái do đợt hạn hán kéo dài."
+  },
+  {
+   "word": "productive",
+   "topic": "Work",
+   "def": "achieving a lot or giving useful results",
+   "vi": "năng suất, hiệu quả",
+   "example": "I am most productive in the morning, when the office is still quiet.",
+   "exampleVi": "Tôi làm việc năng suất nhất vào buổi sáng, khi văn phòng còn yên tĩnh."
+  },
+  {
+   "word": "profession",
+   "topic": "Work",
+   "def": "a job that needs special knowledge and usually a lot of training",
+   "vi": "nghề nghiệp, nghề chuyên môn",
+   "example": "She chose teaching as her profession because she loves working with children.",
+   "exampleVi": "Cô ấy chọn dạy học làm nghề nghiệp vì yêu thích làm việc với trẻ em."
+  },
+  {
+   "word": "professional",
+   "topic": "Work",
+   "def": "connected with skilled work, or doing an activity as a paid job",
+   "vi": "chuyên nghiệp, thuộc về nghề nghiệp",
+   "example": "He dreams of becoming a professional footballer and earning a living from the sport.",
+   "exampleVi": "Cậu ấy mơ ước trở thành cầu thủ bóng đá chuyên nghiệp và kiếm sống bằng môn thể thao này."
+  },
+  {
+   "word": "proficiency",
+   "topic": "Education",
+   "def": "a high level of skill or ability in something",
+   "vi": "sự thành thạo, trình độ thông thạo",
+   "example": "Applicants must take a test to prove their proficiency in English.",
+   "exampleVi": "Ứng viên phải làm bài kiểm tra để chứng minh trình độ thông thạo tiếng Anh của mình."
+  },
+  {
+   "word": "proficient",
+   "topic": "Education",
+   "def": "able to do something well because of training and practice",
+   "vi": "thành thạo, thông thạo",
+   "example": "After two years of daily practice, she became proficient in Japanese.",
+   "exampleVi": "Sau hai năm luyện tập hằng ngày, cô ấy đã thông thạo tiếng Nhật."
+  },
+  {
+   "word": "progressive",
+   "topic": "Society",
+   "def": "supporting new ideas and changes that aim to improve society",
+   "vi": "tiến bộ, cấp tiến",
+   "example": "The country's progressive policies give fathers and mothers equal parental leave.",
+   "exampleVi": "Các chính sách tiến bộ của quốc gia này cho cha và mẹ được nghỉ chăm con như nhau."
+  },
+  {
+   "word": "prohibit",
+   "topic": "Society",
+   "def": "to officially forbid something by a rule or law",
+   "vi": "cấm, nghiêm cấm",
+   "example": "Many countries prohibit smoking in restaurants, offices and other public places.",
+   "exampleVi": "Nhiều quốc gia cấm hút thuốc trong nhà hàng, văn phòng và những nơi công cộng khác."
+  },
+  {
+   "word": "prohibited",
+   "topic": "Society",
+   "def": "not allowed by a law or rule",
+   "vi": "bị cấm",
+   "example": "Security staff found several prohibited items, including a knife, in his hand luggage.",
+   "exampleVi": "Nhân viên an ninh phát hiện một số vật dụng bị cấm, trong đó có một con dao, trong hành lý xách tay của anh ta."
+  },
+  {
+   "word": "prominence",
+   "topic": "Society",
+   "def": "the state of being important, noticeable or widely known",
+   "vi": "sự nổi bật, sự nổi tiếng",
+   "example": "The young singer rose to prominence after her video went viral online.",
+   "exampleVi": "Nữ ca sĩ trẻ trở nên nổi tiếng sau khi video của cô lan truyền mạnh trên mạng."
+  },
+  {
+   "word": "prominent",
+   "topic": "Society",
+   "def": "important, well known or influential",
+   "vi": "nổi bật, có tiếng, lỗi lạc",
+   "example": "A prominent scientist was invited to advise the government on climate policy.",
+   "exampleVi": "Một nhà khoa học lỗi lạc đã được mời tư vấn cho chính phủ về chính sách khí hậu."
+  },
+  {
+   "word": "promising",
+   "topic": "General",
+   "def": "showing signs of being successful or getting better in the future",
+   "vi": "đầy hứa hẹn, có triển vọng",
+   "example": "Early tests of the new cancer drug have shown promising results.",
+   "exampleVi": "Các thử nghiệm ban đầu của loại thuốc ung thư mới đã cho kết quả đầy hứa hẹn."
+  },
+  {
+   "word": "propagate",
+   "topic": "Communication",
+   "def": "to spread ideas, beliefs or information among many people",
+   "vi": "truyền bá, lan truyền",
+   "example": "Some groups use social media to propagate false information about vaccines.",
+   "exampleVi": "Một số nhóm dùng mạng xã hội để lan truyền thông tin sai lệch về vắc-xin."
+  },
+  {
+   "word": "proportion",
+   "topic": "General",
+   "def": "a part or share of a whole",
+   "vi": "tỷ lệ, phần",
+   "example": "A large proportion of the population now lives in cities rather than villages.",
+   "exampleVi": "Một tỷ lệ lớn dân số hiện sống ở thành phố thay vì ở làng quê."
+  },
+  {
+   "word": "propose",
+   "topic": "Communication",
+   "def": "to suggest an idea or plan for others to think about",
+   "vi": "đề xuất, đề nghị",
+   "example": "Local leaders propose building a new bridge to reduce traffic in the centre.",
+   "exampleVi": "Lãnh đạo địa phương đề xuất xây một cây cầu mới để giảm ùn tắc ở khu trung tâm."
+  },
+  {
+   "word": "propulsion",
+   "topic": "Technology",
+   "def": "the force or process that moves something forward",
+   "vi": "sự đẩy, lực đẩy",
+   "example": "Engineers are testing electric propulsion to move ships without burning fuel.",
+   "exampleVi": "Các kỹ sư đang thử nghiệm lực đẩy điện để vận hành tàu mà không cần đốt nhiên liệu."
+  },
+  {
+   "word": "prosecution",
+   "topic": "Society",
+   "def": "the legal process of charging someone with a crime and trying them in court",
+   "vi": "sự truy tố, việc khởi tố",
+   "example": "Companies that dump toxic waste into rivers could face prosecution and heavy fines.",
+   "exampleVi": "Các công ty đổ chất thải độc hại xuống sông có thể bị truy tố và phạt nặng."
+  },
+  {
+   "word": "prospect",
+   "topic": "General",
+   "def": "the possibility or expectation that something will happen",
+   "vi": "viễn cảnh, triển vọng, khả năng",
+   "example": "With no rain expected, farmers face the prospect of losing their entire crop.",
+   "exampleVi": "Vì dự báo không có mưa, nông dân đối mặt với viễn cảnh mất trắng mùa màng."
+  },
+  {
+   "word": "prosperity",
+   "topic": "Business",
+   "def": "the state of having economic success and enough money to live well",
+   "vi": "sự thịnh vượng, sự phồn vinh",
+   "example": "Tourism brought jobs and prosperity to what was once a poor fishing village.",
+   "exampleVi": "Du lịch đã mang lại việc làm và sự thịnh vượng cho nơi từng là một làng chài nghèo."
+  },
+  {
+   "word": "prosperous",
+   "topic": "Business",
+   "def": "rich and successful, or enjoying strong economic growth",
+   "vi": "thịnh vượng, phồn vinh, giàu có",
+   "example": "The port grew into a prosperous city thanks to trade with its neighbours.",
+   "exampleVi": "Bến cảng đã phát triển thành một thành phố thịnh vượng nhờ giao thương với các nước láng giềng."
+  },
+  {
+   "word": "protectionism",
+   "topic": "Business",
+   "def": "government policies that limit imports to help local businesses compete with foreign ones",
+   "vi": "chủ nghĩa bảo hộ, chính sách bảo hộ mậu dịch",
+   "example": "Economists warn that protectionism, such as high import taxes, can raise prices for consumers.",
+   "exampleVi": "Các nhà kinh tế cảnh báo rằng chủ nghĩa bảo hộ, chẳng hạn như thuế nhập khẩu cao, có thể làm tăng giá cho người tiêu dùng."
+  },
+  {
+   "word": "protein",
+   "topic": "Health",
+   "def": "a substance in food that the body needs to grow and repair itself",
+   "vi": "chất đạm, protein",
+   "example": "Eggs, fish and beans are rich in protein, which helps build muscle.",
+   "exampleVi": "Trứng, cá và các loại đậu giàu chất đạm, giúp xây dựng cơ bắp."
+  },
+  {
+   "word": "protest",
+   "topic": "Society",
+   "def": "an action or statement that shows strong disagreement with something",
+   "vi": "sự phản đối, cuộc biểu tình",
+   "example": "Thousands of students joined a protest against the sudden rise in tuition fees.",
+   "exampleVi": "Hàng nghìn sinh viên đã tham gia cuộc biểu tình phản đối việc học phí tăng đột ngột."
+  },
+  {
+   "word": "prototype",
+   "topic": "Technology",
+   "def": "an early model of a product, used for testing and improving it",
+   "vi": "nguyên mẫu, mẫu thử nghiệm",
+   "example": "The team built a prototype of the robot to test before starting mass production.",
+   "exampleVi": "Nhóm đã chế tạo một nguyên mẫu của robot để thử nghiệm trước khi bắt đầu sản xuất hàng loạt."
+  },
+  {
+   "word": "protracted",
+   "topic": "General",
+   "def": "lasting longer than expected or wanted",
+   "vi": "kéo dài, dai dẳng",
+   "example": "After protracted negotiations lasting eighteen months, the two companies finally signed a deal.",
+   "exampleVi": "Sau các cuộc đàm phán kéo dài suốt mười tám tháng, hai công ty cuối cùng đã ký thỏa thuận."
+  },
+  {
+   "word": "proximity",
+   "topic": "General",
+   "def": "the state of being near something in distance or time",
+   "vi": "sự gần gũi, sự ở gần, sự lân cận",
+   "example": "They chose the apartment because of its proximity to schools and public transport.",
+   "exampleVi": "Họ chọn căn hộ này vì nó ở gần trường học và phương tiện giao thông công cộng."
+  },
+  {
+   "word": "prudent",
+   "topic": "General",
+   "def": "careful and sensible, especially when thinking about risks and the future",
+   "vi": "thận trọng, khôn ngoan, cẩn trọng",
+   "example": "It is prudent to save some money each month in case of an emergency.",
+   "exampleVi": "Tiết kiệm một ít tiền mỗi tháng để phòng trường hợp khẩn cấp là việc làm khôn ngoan."
+  },
+  {
+   "word": "psychologist",
+   "topic": "Psychology",
+   "def": "an expert who studies the mind or helps people with mental and emotional problems",
+   "vi": "nhà tâm lý học, chuyên gia tâm lý",
+   "example": "The school hired a psychologist to help students cope with stress and anxiety.",
+   "exampleVi": "Trường đã thuê một chuyên gia tâm lý để giúp học sinh đối phó với căng thẳng và lo âu."
+  },
+  {
+   "word": "publish",
+   "topic": "Communication",
+   "def": "to produce a book, article or other writing for the public to read",
+   "vi": "xuất bản, công bố, đăng",
+   "example": "She hopes to publish her first novel before she turns thirty.",
+   "exampleVi": "Cô ấy hy vọng sẽ xuất bản cuốn tiểu thuyết đầu tay trước khi bước sang tuổi ba mươi."
+  },
+  {
+   "word": "purely",
+   "topic": "General",
+   "def": "only for the stated reason or in the stated way",
+   "vi": "hoàn toàn, chỉ, thuần túy",
+   "example": "He took the job purely for the money, not because he enjoyed it.",
+   "exampleVi": "Anh ấy nhận công việc đó chỉ vì tiền, chứ không phải vì yêu thích."
+  },
+  {
+   "word": "purpose",
+   "topic": "General",
+   "def": "the reason for doing something, or what something is meant to do",
+   "vi": "mục đích, mục tiêu",
+   "example": "The main purpose of this meeting is to discuss next year's budget.",
+   "exampleVi": "Mục đích chính của cuộc họp này là thảo luận về ngân sách năm tới."
+  }
+ ]
+}

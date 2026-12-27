@@ -1,0 +1,1020 @@
+{
+ "items": [
+  {
+   "word": "register",
+   "image": false,
+   "collocations": [
+    "an attendance register"
+   ],
+   "family": [
+    "registration (n.)",
+    "registered (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "skin",
+   "image": true,
+   "collocations": [
+    "dry skin",
+    "sensitive skin",
+    "skin care"
+   ],
+   "family": [
+    "skincare (n.)",
+    "skinless (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "operation",
+   "image": true,
+   "collocations": [
+    "have an operation",
+    "perform an operation"
+   ],
+   "family": [
+    "operate (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "amazing",
+   "image": true,
+   "collocations": [
+    "absolutely amazing",
+    "amazing results",
+    "an amazing experience"
+   ],
+   "family": [
+    "amaze (v.)",
+    "amazed (adj.)",
+    "amazement (n.)",
+    "amazingly (adv.)"
+   ],
+   "synonyms": [
+    "astonishing",
+    "incredible"
+   ]
+  },
+  {
+   "word": "district",
+   "image": true,
+   "collocations": [
+    "electoral district",
+    "school district"
+   ],
+   "family": [],
+   "synonyms": [
+    "area",
+    "zone"
+   ]
+  },
+  {
+   "word": "marriage",
+   "image": true,
+   "collocations": [
+    "a happy marriage",
+    "marriage certificate",
+    "marriage ceremony",
+    "marriage to someone"
+   ],
+   "family": [
+    "marry (v.)",
+    "married (adj.)",
+    "unmarried (adj.)"
+   ],
+   "synonyms": [
+    "matrimony"
+   ]
+  },
+  {
+   "word": "artist",
+   "image": true,
+   "collocations": [
+    "professional artist",
+    "local artist",
+    "talented artist"
+   ],
+   "family": [
+    "art (n.)",
+    "artistic (adj.)",
+    "artistically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "soul",
+   "image": true,
+   "collocations": [],
+   "family": [
+    "soulful (adj.)",
+    "soulless (adj.)"
+   ],
+   "synonyms": [
+    "spirit"
+   ]
+  },
+  {
+   "word": "digital",
+   "image": true,
+   "collocations": [
+    "digital technology",
+    "digital skills",
+    "digital divide",
+    "digital camera"
+   ],
+   "family": [
+    "digit (n.)",
+    "digitally (adv.)",
+    "digitise (v.)",
+    "digitisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "foot",
+   "image": true,
+   "collocations": [
+    "on foot"
+   ],
+   "family": [
+    "footwear (n.)",
+    "footprint (n.)",
+    "footstep (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "distance",
+   "image": true,
+   "collocations": [
+    "walking distance"
+   ],
+   "family": [
+    "distant (adj.)",
+    "distantly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "immediately",
+   "image": true,
+   "collocations": [
+    "respond immediately",
+    "immediately available"
+   ],
+   "family": [
+    "immediate (adj.)",
+    "immediacy (n.)"
+   ],
+   "synonyms": [
+    "instantly",
+    "promptly"
+   ]
+  },
+  {
+   "word": "application",
+   "image": true,
+   "collocations": [
+    "submit an application",
+    "application form"
+   ],
+   "family": [
+    "apply (v.)",
+    "applicant (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "totally",
+   "image": true,
+   "collocations": [
+    "totally different",
+    "totally agree",
+    "totally unacceptable"
+   ],
+   "family": [
+    "total (adj.)"
+   ],
+   "synonyms": [
+    "completely",
+    "entirely",
+    "wholly"
+   ]
+  },
+  {
+   "word": "union",
+   "image": true,
+   "collocations": [
+    "join a union",
+    "trade union",
+    "union representative"
+   ],
+   "family": [
+    "unionise (v.)",
+    "unionisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "waste",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "wastage (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "copyright",
+   "image": true,
+   "collocations": [
+    "copyright protection",
+    "copyright holder",
+    "copyright infringement",
+    "under copyright"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "absolutely",
+   "image": true,
+   "collocations": [
+    "absolutely essential",
+    "absolutely certain",
+    "absolutely right",
+    "absolutely not"
+   ],
+   "family": [
+    "absolute (adj.)"
+   ],
+   "synonyms": [
+    "completely",
+    "entirely"
+   ]
+  },
+  {
+   "word": "responsibility",
+   "image": true,
+   "collocations": [
+    "take responsibility for",
+    "accept responsibility",
+    "share responsibility"
+   ],
+   "family": [
+    "responsible (adj.)",
+    "responsibly (adv.)",
+    "irresponsible (adj.)",
+    "irresponsibility (n.)"
+   ],
+   "synonyms": [
+    "duty",
+    "obligation"
+   ]
+  },
+  {
+   "word": "analysis",
+   "image": true,
+   "collocations": [
+    "data analysis",
+    "detailed analysis",
+    "carry out an analysis",
+    "critical analysis"
+   ],
+   "family": [
+    "analyse (v.)",
+    "analyst (n.)",
+    "analytical (adj.)",
+    "analytically (adv.)"
+   ],
+   "synonyms": [
+    "examination"
+   ]
+  },
+  {
+   "word": "warning",
+   "image": true,
+   "collocations": [
+    "issue a warning",
+    "early warning system",
+    "without warning",
+    "heed a warning"
+   ],
+   "family": [
+    "warn (v.)"
+   ],
+   "synonyms": [
+    "alert"
+   ]
+  },
+  {
+   "word": "score",
+   "image": true,
+   "collocations": [
+    "a high score",
+    "test scores"
+   ],
+   "family": [
+    "scorer (n.)",
+    "scoring (n.)",
+    "scoreless (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "spirit",
+   "image": true,
+   "collocations": [
+    "team spirit",
+    "fighting spirit",
+    "a spirit of cooperation"
+   ],
+   "family": [
+    "spirited (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "construction",
+   "image": true,
+   "collocations": [
+    "under construction",
+    "construction site",
+    "construction industry"
+   ],
+   "family": [
+    "construct (v.)",
+    "reconstruct (v.)",
+    "reconstruction (n.)"
+   ],
+   "synonyms": [
+    "building"
+   ]
+  },
+  {
+   "word": "individual",
+   "image": true,
+   "collocations": [
+    "individual needs",
+    "individual responsibility",
+    "individual differences"
+   ],
+   "family": [
+    "individually (adv.)",
+    "individuality (n.)",
+    "individualism (n.)",
+    "individualistic (adj.)"
+   ],
+   "synonyms": [
+    "personal"
+   ]
+  },
+  {
+   "word": "disease",
+   "image": true,
+   "collocations": [
+    "heart disease",
+    "infectious diseases",
+    "prevent disease",
+    "the spread of disease"
+   ],
+   "family": [
+    "diseased (adj.)"
+   ],
+   "synonyms": [
+    "illness"
+   ]
+  },
+  {
+   "word": "object",
+   "image": true,
+   "collocations": [
+    "a physical object"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "package",
+   "image": true,
+   "collocations": [
+    "deliver a package"
+   ],
+   "family": [
+    "pack (v.)",
+    "packaging (n.)",
+    "unpack (v.)"
+   ],
+   "synonyms": [
+    "parcel"
+   ]
+  },
+  {
+   "word": "positive",
+   "image": true,
+   "collocations": [
+    "positive attitude",
+    "positive impact",
+    "positive result"
+   ],
+   "family": [
+    "positively (adv.)",
+    "positivity (n.)"
+   ],
+   "synonyms": [
+    "optimistic"
+   ]
+  },
+  {
+   "word": "duty",
+   "image": true,
+   "collocations": [
+    "a sense of duty"
+   ],
+   "family": [
+    "dutiful (adj.)",
+    "dutifully (adv.)"
+   ],
+   "synonyms": [
+    "responsibility",
+    "obligation"
+   ]
+  },
+  {
+   "word": "theory",
+   "image": true,
+   "collocations": [
+    "support a theory",
+    "test a theory"
+   ],
+   "family": [
+    "theoretical (adj.)",
+    "theoretically (adv.)",
+    "theorist (n.)",
+    "theorise (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "battle",
+   "image": true,
+   "collocations": [
+    "win a battle"
+   ],
+   "family": [
+    "battleground (n.)",
+    "battlefield (n.)"
+   ],
+   "synonyms": [
+    "fight"
+   ]
+  },
+  {
+   "word": "stick",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "sticky (adj.)",
+    "sticker (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "supply",
+   "image": false,
+   "collocations": [
+    "water supply",
+    "supply and demand",
+    "medical supplies"
+   ],
+   "family": [
+    "supplier (n.)",
+    "resupply (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "password",
+   "image": true,
+   "collocations": [
+    "a strong password",
+    "reset a password",
+    "enter a password",
+    "password protection"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "limited",
+   "image": true,
+   "collocations": [
+    "limited resources",
+    "limited access",
+    "a limited range"
+   ],
+   "family": [
+    "limit (n.)",
+    "limit (v.)",
+    "limitation (n.)",
+    "unlimited (adj.)"
+   ],
+   "synonyms": [
+    "restricted"
+   ]
+  },
+  {
+   "word": "commercial",
+   "image": true,
+   "collocations": [
+    "commercial development",
+    "commercial success",
+    "commercial purposes"
+   ],
+   "family": [
+    "commerce (n.)",
+    "commercially (adv.)",
+    "commercialise (v.)",
+    "commercialisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "directly",
+   "image": true,
+   "collocations": [
+    "directly affect",
+    "directly responsible"
+   ],
+   "family": [
+    "direct (adj.)",
+    "indirect (adj.)",
+    "indirectly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "global",
+   "image": true,
+   "collocations": [
+    "global warming",
+    "global economy",
+    "global cooperation",
+    "global perspective"
+   ],
+   "family": [
+    "globe (n.)",
+    "globally (adv.)",
+    "globalisation (n.)",
+    "globalise (v.)"
+   ],
+   "synonyms": [
+    "worldwide"
+   ]
+  },
+  {
+   "word": "approach",
+   "image": true,
+   "collocations": [
+    "an approach to learning",
+    "adopt an approach"
+   ],
+   "family": [],
+   "synonyms": [
+    "method"
+   ]
+  },
+  {
+   "word": "region",
+   "image": true,
+   "collocations": [
+    "coastal region",
+    "rural region"
+   ],
+   "family": [
+    "regional (adj.)",
+    "regionally (adv.)"
+   ],
+   "synonyms": [
+    "area"
+   ]
+  },
+  {
+   "word": "port",
+   "image": true,
+   "collocations": [
+    "a busy port",
+    "a port city"
+   ],
+   "family": [],
+   "synonyms": [
+    "harbour"
+   ]
+  },
+  {
+   "word": "channel",
+   "image": false,
+   "collocations": [
+    "communication channels"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "holy",
+   "image": true,
+   "collocations": [
+    "holy place",
+    "holy book",
+    "holy day"
+   ],
+   "family": [
+    "holiness (n.)",
+    "unholy (adj.)"
+   ],
+   "synonyms": [
+    "sacred"
+   ]
+  },
+  {
+   "word": "definitely",
+   "image": true,
+   "collocations": [
+    "definitely worth",
+    "definitely agree",
+    "definitely not"
+   ],
+   "family": [
+    "definite (adj.)"
+   ],
+   "synonyms": [
+    "certainly",
+    "undoubtedly"
+   ]
+  },
+  {
+   "word": "secure",
+   "image": true,
+   "collocations": [
+    "feel secure"
+   ],
+   "family": [
+    "security (n.)",
+    "securely (adv.)",
+    "insecure (adj.)"
+   ],
+   "synonyms": [
+    "safe"
+   ]
+  },
+  {
+   "word": "vehicle",
+   "image": true,
+   "collocations": [
+    "electric vehicle",
+    "commercial vehicle"
+   ],
+   "family": [
+    "vehicular (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "surgery",
+   "image": true,
+   "collocations": [
+    "undergo surgery",
+    "emergency surgery",
+    "minor surgery"
+   ],
+   "family": [
+    "surgeon (n.)",
+    "surgical (adj.)",
+    "surgically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "select",
+   "image": false,
+   "collocations": [
+    "a select group"
+   ],
+   "family": [
+    "selection (n.)",
+    "selective (adj.)",
+    "selectively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "grant",
+   "image": true,
+   "collocations": [
+    "apply for a grant",
+    "research grant"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "unique",
+   "image": true,
+   "collocations": [
+    "unique opportunity",
+    "unique features",
+    "unique to the region"
+   ],
+   "family": [
+    "uniquely (adv.)",
+    "uniqueness (n.)"
+   ],
+   "synonyms": [
+    "distinctive"
+   ]
+  },
+  {
+   "word": "active",
+   "image": true,
+   "collocations": [
+    "stay active",
+    "an active lifestyle"
+   ],
+   "family": [
+    "activity (n.)",
+    "actively (adv.)",
+    "inactive (adj.)"
+   ],
+   "synonyms": [
+    "energetic"
+   ]
+  },
+  {
+   "word": "currently",
+   "image": true,
+   "collocations": [
+    "currently available",
+    "currently working",
+    "currently under construction"
+   ],
+   "family": [
+    "current (adj.)"
+   ],
+   "synonyms": [
+    "now",
+    "at present"
+   ]
+  },
+  {
+   "word": "studio",
+   "image": true,
+   "collocations": [
+    "recording studio",
+    "film studio"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "hang",
+   "image": true,
+   "collocations": [
+    "hang a picture",
+    "hang on a wall",
+    "hang out the washing"
+   ],
+   "family": [
+    "hanger (n.)",
+    "hanging (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "various",
+   "image": true,
+   "collocations": [
+    "various reasons",
+    "various types of",
+    "various aspects"
+   ],
+   "family": [
+    "vary (v.)",
+    "variety (n.)",
+    "variation (n.)",
+    "varied (adj.)"
+   ],
+   "synonyms": [
+    "different"
+   ]
+  },
+  {
+   "word": "criminal",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "crime (n.)",
+    "criminally (adv.)",
+    "criminality (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "document",
+   "image": true,
+   "collocations": [
+    "official document",
+    "travel documents",
+    "save a document"
+   ],
+   "family": [
+    "documentation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "remove",
+   "image": true,
+   "collocations": [
+    "remove stains",
+    "remove barriers",
+    "remove waste"
+   ],
+   "family": [
+    "removal (n.)",
+    "removable (adj.)"
+   ],
+   "synonyms": [
+    "take away"
+   ]
+  },
+  {
+   "word": "authority",
+   "image": true,
+   "collocations": [
+    "have authority to do something",
+    "abuse of authority"
+   ],
+   "family": [
+    "authorise (v.)",
+    "authorisation (n.)",
+    "authoritative (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "switch",
+   "image": true,
+   "collocations": [
+    "light switch"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "transfer",
+   "image": true,
+   "collocations": [
+    "transfer money",
+    "transfer data"
+   ],
+   "family": [
+    "transferable (adj.)",
+    "transference (n.)"
+   ],
+   "synonyms": [
+    "move"
+   ]
+  },
+  {
+   "word": "prepared",
+   "image": true,
+   "collocations": [
+    "prepared for emergencies",
+    "fully prepared",
+    "prepared to compromise"
+   ],
+   "family": [
+    "prepare (v.)",
+    "preparation (n.)",
+    "preparedness (n.)",
+    "unprepared (adj.)"
+   ],
+   "synonyms": [
+    "ready"
+   ]
+  },
+  {
+   "word": "journal",
+   "image": true,
+   "collocations": [
+    "an academic journal",
+    "a medical journal",
+    "a journal article"
+   ],
+   "family": [],
+   "synonyms": [
+    "periodical"
+   ]
+  },
+  {
+   "word": "option",
+   "image": true,
+   "collocations": [
+    "the best option",
+    "have no option but to",
+    "keep your options open"
+   ],
+   "family": [
+    "optional (adj.)",
+    "optionally (adv.)"
+   ],
+   "synonyms": [
+    "choice",
+    "alternative"
+   ]
+  },
+  {
+   "word": "surface",
+   "image": true,
+   "collocations": [
+    "a smooth surface",
+    "the Earth's surface",
+    "beneath the surface",
+    "surface tension"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "proud",
+   "image": true,
+   "collocations": [
+    "proud of",
+    "proud to be",
+    "make someone proud"
+   ],
+   "family": [
+    "pride (n.)",
+    "proudly (adv.)"
+   ],
+   "synonyms": [
+    "pleased"
+   ]
+  },
+  {
+   "word": "category",
+   "image": true,
+   "collocations": [
+    "fall into a category",
+    "broad category",
+    "age category",
+    "divide into categories"
+   ],
+   "family": [
+    "categorise (v.)",
+    "categorisation (n.)"
+   ],
+   "synonyms": [
+    "class",
+    "group"
+   ]
+  },
+  {
+   "word": "prison",
+   "image": true,
+   "collocations": [
+    "in prison",
+    "go to prison",
+    "prison sentence",
+    "prison reform"
+   ],
+   "family": [
+    "prisoner (n.)",
+    "imprison (v.)",
+    "imprisonment (n.)"
+   ],
+   "synonyms": [
+    "jail"
+   ]
+  },
+  {
+   "word": "teaching",
+   "image": true,
+   "collocations": [
+    "teaching methods",
+    "teaching materials",
+    "teaching experience",
+    "a career in teaching"
+   ],
+   "family": [
+    "teach (v.)",
+    "teacher (n.)"
+   ],
+   "synonyms": [
+    "instruction"
+   ]
+  }
+ ]
+}

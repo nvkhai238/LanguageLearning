@@ -1,0 +1,282 @@
+{
+ "items": [
+  {
+   "id": "set_volunteering_707",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "give someone a hand",
+     "vi": "giúp ai đó một tay"
+    },
+    {
+     "en": "muck in",
+     "vi": "xắn tay vào làm cùng mọi người"
+    },
+    {
+     "en": "drop out",
+     "vi": "rút lui, bỏ giữa chừng"
+    },
+    {
+     "en": "a turnout",
+     "vi": "số người đến tham gia"
+    },
+    {
+     "en": "pitch in",
+     "vi": "chung tay góp sức"
+    },
+    {
+     "en": "the backbone of something",
+     "vi": "lực lượng nòng cốt, trụ cột của điều gì"
+    },
+    {
+     "en": "be roped into something",
+     "vi": "bị lôi kéo vào làm việc gì (dù không muốn)"
+    },
+    {
+     "en": "a good cause",
+     "vi": "việc làm ý nghĩa, đáng ủng hộ"
+    },
+    {
+     "en": "make yourself useful",
+     "vi": "làm việc gì đó có ích thay vì đứng không"
+    },
+    {
+     "en": "look out for each other",
+     "vi": "quan tâm, chăm lo cho nhau"
+    }
+   ]
+  },
+  {
+   "id": "set_money_spending_708",
+   "topic": "Business",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "splash out on something",
+     "vi": "vung tiền, chi mạnh tay cho thứ gì"
+    },
+    {
+     "en": "the going rate",
+     "vi": "mức giá chung hiện nay"
+    },
+    {
+     "en": "beyond most people's means",
+     "vi": "vượt quá khả năng chi trả của hầu hết mọi người"
+    },
+    {
+     "en": "keep up with the neighbours",
+     "vi": "đua đòi mua sắm cho bằng hàng xóm"
+    },
+    {
+     "en": "value for money",
+     "vi": "đáng đồng tiền"
+    },
+    {
+     "en": "save up for something",
+     "vi": "để dành tiền mua thứ gì"
+    },
+    {
+     "en": "the cost of living",
+     "vi": "chi phí sinh hoạt"
+    },
+    {
+     "en": "cut back on something",
+     "vi": "cắt giảm chi tiêu cho thứ gì"
+    },
+    {
+     "en": "a status symbol",
+     "vi": "biểu tượng thể hiện địa vị"
+    },
+    {
+     "en": "well off",
+     "vi": "khá giả, dư dả"
+    }
+   ]
+  },
+  {
+   "id": "set_everyday_apps_401",
+   "topic": "Technology",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "come across something",
+     "vi": "tình cờ bắt gặp thứ gì"
+    },
+    {
+     "en": "stick with something",
+     "vi": "tiếp tục dùng thứ gì, không đổi sang thứ khác"
+    },
+    {
+     "en": "at a glance",
+     "vi": "chỉ cần liếc qua"
+    },
+    {
+     "en": "clunky",
+     "vi": "cồng kềnh, chậm chạp và khó dùng"
+    },
+    {
+     "en": "second nature",
+     "vi": "thói quen ăn sâu, làm mà không cần nghĩ"
+    },
+    {
+     "en": "be spoilt for choice",
+     "vi": "có quá nhiều lựa chọn nên khó quyết định"
+    },
+    {
+     "en": "take something for granted",
+     "vi": "coi điều gì là hiển nhiên"
+    },
+    {
+     "en": "a household name",
+     "vi": "cái tên nhà nhà đều biết"
+    },
+    {
+     "en": "fall out of use",
+     "vi": "dần không còn được sử dụng"
+    }
+   ]
+  },
+  {
+   "id": "set_films_that_change_you_402",
+   "topic": "Culture",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "be set in",
+     "vi": "lấy bối cảnh ở (nơi nào, thời kỳ nào)"
+    },
+    {
+     "en": "deal with a subject",
+     "vi": "đề cập đến một chủ đề (khó hoặc nghiêm túc)"
+    },
+    {
+     "en": "stay with you",
+     "vi": "đọng lại mãi trong tâm trí bạn"
+    },
+    {
+     "en": "an eye-opener",
+     "vi": "điều giúp mở mang tầm mắt"
+    },
+    {
+     "en": "hard-hitting",
+     "vi": "thẳng thắn, gai góc"
+    },
+    {
+     "en": "gloss over something",
+     "vi": "nói lướt qua, né tránh phần khó nói"
+    },
+    {
+     "en": "make you think twice",
+     "vi": "khiến bạn phải suy nghĩ lại"
+    },
+    {
+     "en": "a slow burn",
+     "vi": "tác phẩm có sức hút tăng dần, ngấm từ từ"
+    },
+    {
+     "en": "gripping",
+     "vi": "hấp dẫn đến mức không thể rời mắt"
+    },
+    {
+     "en": "shape people's views",
+     "vi": "định hình quan điểm của mọi người"
+    }
+   ]
+  },
+  {
+   "id": "set_following_online_403",
+   "topic": "Technology",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "scroll through something",
+     "vi": "lướt xem thứ gì trên màn hình"
+    },
+    {
+     "en": "pop up in your feed",
+     "vi": "tự hiện lên trên bảng tin của bạn"
+    },
+    {
+     "en": "go down a rabbit hole",
+     "vi": "bị cuốn vào xem hết thứ này đến thứ khác hàng giờ liền"
+    },
+    {
+     "en": "keep tabs on something",
+     "vi": "theo dõi sát sao điều gì"
+    },
+    {
+     "en": "an echo chamber",
+     "vi": "buồng vang thông tin, nơi chỉ nghe thấy ý kiến giống mình"
+    },
+    {
+     "en": "low-key",
+     "vi": "kín đáo, không phô trương"
+    },
+    {
+     "en": "clutter something up",
+     "vi": "làm thứ gì bừa bộn, đầy những thứ không cần thiết"
+    },
+    {
+     "en": "a steady stream of",
+     "vi": "một dòng đều đặn, liên tục (những thứ gì)"
+    },
+    {
+     "en": "switch off from something",
+     "vi": "tạm ngắt khỏi điều gì để nghỉ ngơi"
+    },
+    {
+     "en": "build a following",
+     "vi": "xây dựng lượng người theo dõi"
+    }
+   ]
+  },
+  {
+   "id": "set_true_or_false_online_404",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "take something at face value",
+     "vi": "tin ngay điều gì mà không kiểm chứng"
+    },
+    {
+     "en": "do the rounds",
+     "vi": "được lan truyền khắp nơi"
+    },
+    {
+     "en": "forward a message",
+     "vi": "chuyển tiếp tin nhắn"
+    },
+    {
+     "en": "back something up",
+     "vi": "đưa ra bằng chứng để chứng minh điều gì"
+    },
+    {
+     "en": "a grain of truth",
+     "vi": "một phần nhỏ sự thật"
+    },
+    {
+     "en": "misleading",
+     "vi": "gây hiểu lầm"
+    },
+    {
+     "en": "call something out",
+     "vi": "công khai chỉ ra điều sai trái"
+    },
+    {
+     "en": "word of mouth",
+     "vi": "truyền miệng"
+    },
+    {
+     "en": "the original source",
+     "vi": "nguồn gốc ban đầu của thông tin"
+    },
+    {
+     "en": "jump to conclusions",
+     "vi": "vội vàng kết luận"
+    }
+   ]
+  }
+ ]
+}

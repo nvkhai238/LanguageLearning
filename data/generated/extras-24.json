@@ -1,0 +1,995 @@
+{
+ "items": [
+  {
+   "word": "auction",
+   "image": true,
+   "collocations": [
+    "at auction",
+    "hold an auction",
+    "online auction"
+   ],
+   "family": [
+    "auctioneer (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "audience",
+   "image": true,
+   "collocations": [
+    "a large audience",
+    "a target audience",
+    "reach a wider audience",
+    "audience participation"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "augment",
+   "image": true,
+   "collocations": [
+    "augment income",
+    "augment existing resources",
+    "augment capacity"
+   ],
+   "family": [
+    "augmentation (n.)",
+    "augmented (adj.)"
+   ],
+   "synonyms": [
+    "increase",
+    "supplement"
+   ]
+  },
+  {
+   "word": "authentic",
+   "image": true,
+   "collocations": [
+    "authentic cuisine",
+    "authentic experience"
+   ],
+   "family": [
+    "authenticity (n.)",
+    "authenticate (v.)",
+    "authentically (adv.)"
+   ],
+   "synonyms": [
+    "genuine",
+    "real"
+   ]
+  },
+  {
+   "word": "authoritative",
+   "image": true,
+   "collocations": [
+    "an authoritative source",
+    "authoritative advice",
+    "an authoritative account"
+   ],
+   "family": [
+    "authority (n.)",
+    "authoritatively (adv.)",
+    "authoritativeness (n.)"
+   ],
+   "synonyms": [
+    "reliable"
+   ]
+  },
+  {
+   "word": "authorize",
+   "image": true,
+   "collocations": [
+    "authorize a payment",
+    "authorize someone to act",
+    "authorize access"
+   ],
+   "family": [
+    "authorization (n.)",
+    "authorized (adj.)",
+    "unauthorized (adj.)"
+   ],
+   "synonyms": [
+    "permit"
+   ]
+  },
+  {
+   "word": "automatic",
+   "image": true,
+   "collocations": [
+    "automatic doors"
+   ],
+   "family": [
+    "automatically (adv.)",
+    "automate (v.)",
+    "automation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "autonomy",
+   "image": true,
+   "collocations": [
+    "greater autonomy",
+    "regional autonomy",
+    "individual autonomy",
+    "grant autonomy"
+   ],
+   "family": [
+    "autonomous (adj.)",
+    "autonomously (adv.)"
+   ],
+   "synonyms": [
+    "independence"
+   ]
+  },
+  {
+   "word": "auxiliary",
+   "image": true,
+   "collocations": [
+    "auxiliary power",
+    "auxiliary engine"
+   ],
+   "family": [],
+   "synonyms": [
+    "supplementary",
+    "additional"
+   ]
+  },
+  {
+   "word": "average",
+   "image": true,
+   "collocations": [
+    "average income",
+    "average temperature"
+   ],
+   "family": [
+    "averaging (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "aviation",
+   "image": true,
+   "collocations": [
+    "civil aviation",
+    "aviation industry",
+    "aviation safety"
+   ],
+   "family": [
+    "aviator (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "background",
+   "image": true,
+   "collocations": [
+    "a professional background",
+    "a disadvantaged background"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "bacterium",
+   "image": true,
+   "collocations": [
+    "a harmful bacterium",
+    "disease-causing bacteria",
+    "beneficial bacteria"
+   ],
+   "family": [
+    "bacteria (n.)",
+    "bacterial (adj.)",
+    "antibacterial (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ban",
+   "image": true,
+   "collocations": [
+    "ban smoking"
+   ],
+   "family": [],
+   "synonyms": [
+    "prohibit",
+    "forbid"
+   ]
+  },
+  {
+   "word": "bankrupt",
+   "image": true,
+   "collocations": [
+    "go bankrupt",
+    "declare someone bankrupt",
+    "bankrupt company"
+   ],
+   "family": [
+    "bankruptcy (n.)"
+   ],
+   "synonyms": [
+    "insolvent"
+   ]
+  },
+  {
+   "word": "barren",
+   "image": true,
+   "collocations": [
+    "barren land",
+    "barren landscape"
+   ],
+   "family": [
+    "barrenness (n.)"
+   ],
+   "synonyms": [
+    "unproductive",
+    "infertile"
+   ]
+  },
+  {
+   "word": "base",
+   "image": true,
+   "collocations": [
+    "the base of",
+    "a solid base"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "battery",
+   "image": true,
+   "collocations": [
+    "a rechargeable battery",
+    "battery life",
+    "charge a battery"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "bear",
+   "image": true,
+   "collocations": [
+    "can't bear"
+   ],
+   "family": [
+    "bearable (adj.)",
+    "unbearable (adj.)",
+    "unbearably (adv.)"
+   ],
+   "synonyms": [
+    "endure",
+    "tolerate"
+   ]
+  },
+  {
+   "word": "beneficial",
+   "image": true,
+   "collocations": [
+    "beneficial effect",
+    "beneficial to health",
+    "mutually beneficial"
+   ],
+   "family": [
+    "benefit (n.)",
+    "benefit (v.)",
+    "beneficially (adv.)"
+   ],
+   "synonyms": [
+    "helpful",
+    "advantageous"
+   ]
+  },
+  {
+   "word": "bias",
+   "image": true,
+   "collocations": [
+    "bias against",
+    "gender bias",
+    "unconscious bias"
+   ],
+   "family": [
+    "biased (adj.)",
+    "unbiased (adj.)"
+   ],
+   "synonyms": [
+    "prejudice",
+    "partiality"
+   ]
+  },
+  {
+   "word": "bibliography",
+   "image": true,
+   "collocations": [
+    "compile a bibliography",
+    "annotated bibliography",
+    "extensive bibliography"
+   ],
+   "family": [
+    "bibliographic (adj.)",
+    "bibliographical (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "bilingual",
+   "image": true,
+   "collocations": [
+    "bilingual speaker"
+   ],
+   "family": [
+    "bilingualism (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "blame",
+   "image": true,
+   "collocations": [
+    "blame someone for something",
+    "blame something on someone"
+   ],
+   "family": [
+    "blameless (adj.)",
+    "blameworthy (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "bleak",
+   "image": true,
+   "collocations": [
+    "bleak future",
+    "bleak outlook"
+   ],
+   "family": [
+    "bleakness (n.)",
+    "bleakly (adv.)"
+   ],
+   "synonyms": [
+    "gloomy",
+    "unpromising"
+   ]
+  },
+  {
+   "word": "boundary",
+   "image": true,
+   "collocations": [
+    "a national boundary",
+    "cross a boundary"
+   ],
+   "family": [],
+   "synonyms": [
+    "border"
+   ]
+  },
+  {
+   "word": "brand",
+   "image": true,
+   "collocations": [
+    "brand loyalty",
+    "brand image",
+    "a leading brand"
+   ],
+   "family": [
+    "branded (adj.)",
+    "branding (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "breadth",
+   "image": true,
+   "collocations": [
+    "breadth of knowledge",
+    "breadth of experience",
+    "breadth and depth"
+   ],
+   "family": [
+    "broad (adj.)",
+    "broaden (v.)",
+    "broadly (adv.)"
+   ],
+   "synonyms": [
+    "range"
+   ]
+  },
+  {
+   "word": "breakthrough",
+   "image": true,
+   "collocations": [
+    "make a breakthrough",
+    "scientific breakthrough",
+    "breakthrough in treatment"
+   ],
+   "family": [
+    "break through (v.)"
+   ],
+   "synonyms": [
+    "advance"
+   ]
+  },
+  {
+   "word": "breed",
+   "image": true,
+   "collocations": [],
+   "family": [
+    "breeder (n.)",
+    "breeding (n.)",
+    "crossbreed (v.)"
+   ],
+   "synonyms": [
+    "reproduce"
+   ]
+  },
+  {
+   "word": "breeding",
+   "image": true,
+   "collocations": [
+    "breeding season",
+    "selective breeding",
+    "captive breeding",
+    "breeding programme"
+   ],
+   "family": [
+    "breed (v.)",
+    "breeder (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "broaden",
+   "image": true,
+   "collocations": [
+    "broaden your horizons",
+    "broaden your knowledge",
+    "broaden the scope"
+   ],
+   "family": [
+    "broad (adj.)",
+    "broadly (adv.)",
+    "breadth (n.)"
+   ],
+   "synonyms": [
+    "widen",
+    "expand"
+   ]
+  },
+  {
+   "word": "brochure",
+   "image": true,
+   "collocations": [
+    "travel brochure",
+    "university brochure",
+    "promotional brochure"
+   ],
+   "family": [],
+   "synonyms": [
+    "booklet",
+    "pamphlet"
+   ]
+  },
+  {
+   "word": "budget",
+   "image": true,
+   "collocations": [
+    "on a tight budget",
+    "within budget"
+   ],
+   "family": [
+    "budgeting (n.)",
+    "budgetary (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "bullying",
+   "image": true,
+   "collocations": [
+    "school bullying",
+    "online bullying",
+    "prevent bullying"
+   ],
+   "family": [
+    "bully (v.)",
+    "bully (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "bureaucracy",
+   "image": true,
+   "collocations": [
+    "government bureaucracy",
+    "reduce bureaucracy",
+    "excessive bureaucracy"
+   ],
+   "family": [
+    "bureaucrat (n.)",
+    "bureaucratic (adj.)",
+    "bureaucratically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "burgeon",
+   "image": true,
+   "collocations": [
+    "burgeoning demand",
+    "a burgeoning industry",
+    "a burgeoning population"
+   ],
+   "family": [
+    "burgeoning (adj.)"
+   ],
+   "synonyms": [
+    "grow",
+    "expand"
+   ]
+  },
+  {
+   "word": "bury",
+   "image": true,
+   "collocations": [
+    "bury treasure",
+    "bury waste"
+   ],
+   "family": [
+    "burial (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "calcium",
+   "image": true,
+   "collocations": [
+    "calcium intake",
+    "calcium deficiency",
+    "calcium supplements",
+    "a source of calcium"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "calculation",
+   "image": true,
+   "collocations": [
+    "perform a calculation",
+    "accurate calculation",
+    "calculation error",
+    "by my calculations"
+   ],
+   "family": [
+    "calculate (v.)",
+    "calculator (n.)",
+    "calculated (adj.)",
+    "incalculable (adj.)"
+   ],
+   "synonyms": [
+    "computation"
+   ]
+  },
+  {
+   "word": "campus",
+   "image": true,
+   "collocations": [
+    "on campus",
+    "off campus",
+    "university campus",
+    "campus facilities"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "canal",
+   "image": true,
+   "collocations": [
+    "irrigation canal",
+    "canal boat"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "capitalism",
+   "image": true,
+   "collocations": [
+    "free-market capitalism",
+    "global capitalism",
+    "the rise of capitalism"
+   ],
+   "family": [
+    "capital (n.)",
+    "capitalist (n.)",
+    "capitalist (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "captive",
+   "image": true,
+   "collocations": [
+    "hold someone captive",
+    "captive animals",
+    "captive breeding"
+   ],
+   "family": [
+    "captivity (n.)",
+    "capture (v.)"
+   ],
+   "synonyms": [
+    "confined"
+   ]
+  },
+  {
+   "word": "carbohydrate",
+   "image": true,
+   "collocations": [
+    "complex carbohydrates",
+    "carbohydrate intake",
+    "low-carbohydrate diet"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "carbohydrates",
+   "image": true,
+   "collocations": [
+    "complex carbohydrates",
+    "refined carbohydrates",
+    "rich in carbohydrates"
+   ],
+   "family": [
+    "carbohydrate (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "cardboard",
+   "image": true,
+   "collocations": [
+    "cardboard box",
+    "recycled cardboard",
+    "a sheet of cardboard"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "cargo",
+   "image": true,
+   "collocations": [
+    "cargo ship",
+    "air cargo",
+    "load cargo",
+    "cargo hold"
+   ],
+   "family": [],
+   "synonyms": [
+    "freight"
+   ]
+  },
+  {
+   "word": "carve",
+   "image": true,
+   "collocations": [
+    "carve wood",
+    "carve a statue"
+   ],
+   "family": [
+    "carver (n.)",
+    "carving (n.)"
+   ],
+   "synonyms": [
+    "sculpt"
+   ]
+  },
+  {
+   "word": "catalog",
+   "image": true,
+   "collocations": [
+    "online catalog",
+    "product catalog",
+    "library catalog"
+   ],
+   "family": [
+    "cataloger (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "catalogue",
+   "image": true,
+   "collocations": [
+    "library catalogue",
+    "product catalogue"
+   ],
+   "family": [
+    "cataloguing (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "catalyst",
+   "image": true,
+   "collocations": [
+    "a catalyst for change",
+    "act as a catalyst"
+   ],
+   "family": [
+    "catalytic (adj.)",
+    "catalyse (v.)",
+    "catalysis (n.)"
+   ],
+   "synonyms": [
+    "trigger"
+   ]
+  },
+  {
+   "word": "catastrophe",
+   "image": true,
+   "collocations": [
+    "environmental catastrophe",
+    "humanitarian catastrophe",
+    "avert a catastrophe"
+   ],
+   "family": [
+    "catastrophic (adj.)",
+    "catastrophically (adv.)"
+   ],
+   "synonyms": [
+    "disaster",
+    "calamity"
+   ]
+  },
+  {
+   "word": "cater",
+   "image": true,
+   "collocations": [
+    "cater for different needs",
+    "cater to individual tastes"
+   ],
+   "family": [
+    "catering (n.)",
+    "caterer (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "cattle",
+   "image": true,
+   "collocations": [
+    "raise cattle",
+    "a herd of cattle",
+    "dairy cattle",
+    "beef cattle"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "caution",
+   "image": true,
+   "collocations": [
+    "with caution",
+    "exercise caution"
+   ],
+   "family": [
+    "cautious (adj.)",
+    "cautiously (adv.)",
+    "cautionary (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "cautious",
+   "image": true,
+   "collocations": [
+    "cautious approach",
+    "cautious about",
+    "cautious optimism"
+   ],
+   "family": [
+    "caution (n., v.)",
+    "cautiously (adv.)",
+    "cautiousness (n.)"
+   ],
+   "synonyms": [
+    "careful",
+    "wary",
+    "prudent"
+   ]
+  },
+  {
+   "word": "cellular",
+   "image": true,
+   "collocations": [
+    "cellular structure",
+    "cellular respiration",
+    "cellular damage"
+   ],
+   "family": [
+    "cell (n.)",
+    "unicellular (adj.)",
+    "multicellular (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "census",
+   "image": true,
+   "collocations": [
+    "conduct a census",
+    "census data",
+    "a national census",
+    "a census form"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "certainty",
+   "image": true,
+   "collocations": [
+    "with certainty",
+    "absolute certainty",
+    "a degree of certainty"
+   ],
+   "family": [
+    "certain (adj.)",
+    "certainly (adv.)",
+    "uncertain (adj.)",
+    "uncertainty (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "certification",
+   "image": true,
+   "collocations": [
+    "professional certification",
+    "obtain certification",
+    "certification body",
+    "certification process"
+   ],
+   "family": [
+    "certify (v.)",
+    "certificate (n.)",
+    "certified (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "certify",
+   "image": true,
+   "collocations": [
+    "certify that",
+    "certify as safe",
+    "certified organic"
+   ],
+   "family": [
+    "certificate (n.)",
+    "certification (n.)",
+    "certified (adj.)"
+   ],
+   "synonyms": [
+    "verify",
+    "confirm"
+   ]
+  },
+  {
+   "word": "challenge",
+   "image": true,
+   "collocations": [
+    "face a challenge",
+    "meet a challenge"
+   ],
+   "family": [
+    "challenging (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "challenging",
+   "image": true,
+   "collocations": [
+    "challenging task",
+    "challenging environment",
+    "intellectually challenging"
+   ],
+   "family": [
+    "challenge (n.)",
+    "challenge (v.)"
+   ],
+   "synonyms": [
+    "demanding",
+    "difficult"
+   ]
+  },
+  {
+   "word": "chapter",
+   "image": true,
+   "collocations": [
+    "the opening chapter"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "character",
+   "image": true,
+   "collocations": [
+    "strength of character",
+    "distinctive character"
+   ],
+   "family": [
+    "characteristic (adj.)",
+    "characteristically (adv.)",
+    "characterise (v.)",
+    "characterisation (n.)"
+   ],
+   "synonyms": [
+    "personality"
+   ]
+  },
+  {
+   "word": "characteristic",
+   "image": true,
+   "collocations": [
+    "distinctive characteristic",
+    "physical characteristics",
+    "characteristic of"
+   ],
+   "family": [
+    "characteristically (adv.)",
+    "characterise (v.)",
+    "characterisation (n.)"
+   ],
+   "synonyms": [
+    "feature",
+    "trait"
+   ]
+  },
+  {
+   "word": "characterize",
+   "image": true,
+   "collocations": [
+    "be characterized by"
+   ],
+   "family": [
+    "character (n.)",
+    "characteristic (adj.)",
+    "characterization (n.)"
+   ],
+   "synonyms": [
+    "distinguish"
+   ]
+  },
+  {
+   "word": "charcoal",
+   "image": true,
+   "collocations": [
+    "charcoal grill",
+    "charcoal production"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "chart",
+   "image": true,
+   "collocations": [
+    "bar chart",
+    "pie chart"
+   ],
+   "family": [],
+   "synonyms": []
+  }
+ ]
+}

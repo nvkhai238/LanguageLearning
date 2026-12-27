@@ -126,3 +126,99 @@ ${VARIETY}
 - "title": a short English title.`,
   }
 }
+
+export function explainJob(exam, section) {
+  const { questions, text } = section
+  return {
+    effort: 'medium',
+    schema: obj({ items: list(obj({ n: { type: 'integer' }, explanation: str, keyProblem: str })) }),
+    prompt: `${COMMON}
+
+Below is one part of an IELTS ${exam.skill} test with its answer key and English notes. Write one Vietnamese explanation per question, same numbers, same order.
+- "explanation": 1-3 short sentences, at most 70 words, for a learner who has just answered wrongly: what the text says that proves the answer, and why the most tempting wrong answer fails when the notes give a reason. For NOT GIVEN say what the text does mention and what it leaves out.
+- Keep English quotes in English inside straight double quotes, copied character for character from the text or the question. Keep paragraph letters, option letters, TRUE/FALSE/YES/NO/NOT GIVEN as they are.
+- The notes are teaching notes from another product: use their facts, not their wording, slogans or jargon ("signpost", "decoy", "slot", "gear"). Speak to the learner plainly ("bài đọc", "người nói", "đáp án").
+- "keyProblem": check the key yourself against the text. Empty string when the key is right, otherwise one English sentence saying what is wrong. Doubts belong only here, never in the explanation.
+
+<source title=${JSON.stringify(section.title)}>
+${text}
+</source>
+<source name="questions">
+${JSON.stringify(questions)}
+</source>`,
+  }
+}
+
+export function openWritingJob(prompts) {
+  return {
+    effort: 'medium',
+    schema: obj({ items: list(obj({ id: str, title: str, topic: { type: 'string', enum: TOPICS }, outline: list(str), phrases: list(obj({ en: str, vi: str })), fixes: list(obj({ wrong: str, right: str, reason: str })) })) }),
+    prompt: `${COMMON}
+
+Below are ${prompts.length} IELTS Writing tasks with a sample answer. For EACH, in the same order and with the same "id":
+- "title": a short specific English title (3-8 words) naming the subject, not the essay type.
+- "topic": the closest topic.
+- "outline": 4-6 Vietnamese points that guide planning of this very task (what to compare or argue, how to group, which tense, what to leave out). Use the planning notes when given, in plain words.
+- "phrases": 8-10 useful English collocations for this task, taken from the given list where it fits, with a natural Vietnamese meaning. No blanks or slots in them.
+- "fixes": read the sample against the chart data, the task and each required bullet. List only real errors: a figure or trend that the data contradicts, a grammar or spelling mistake. "unlistedFigures" are numbers in the sample that the chart does not print: check whether each is a correct sum, difference, ratio or rounding. "wrong" is copied character for character and occurs once in the sample, "right" replaces it, "reason" is one English sentence. Empty list when the sample is right.
+
+<source>
+${JSON.stringify(prompts)}
+</source>`,
+  }
+}
+
+export function openSpeakingJob(sets) {
+  return {
+    effort: 'low',
+    schema: obj({ items: list(obj({ id: str, topic: { type: 'string', enum: TOPICS }, easier: { type: 'boolean' }, phrases: list(obj({ en: str, vi: str })) })) }),
+    prompt: `${COMMON}
+
+Below are ${sets.length} IELTS Speaking sets. For EACH, in the same order and with the same "id":
+- "topic": the closest topic.
+- "easier": true when its questions are among the more concrete, everyday ones for its difficulty; aim for about half of the sets.
+- "phrases": the 8-10 most useful items of its vocabulary list, "en" copied exactly, "vi" the natural Vietnamese meaning in the sense given.
+
+<source>
+${JSON.stringify(sets.map(({ id, title, difficulty, cue_card, part3, vocabulary }) => ({ id, title, difficulty, cue: cue_card.topic, part3, vocabulary })))}
+</source>`,
+  }
+}
+
+export function trendingJob(topics) {
+  const job = speakingJob(topics.map((t) => ({ level: t.level, topic: t.topic, kind: `this theme: ${t.name}` })))
+  return { ...job, prompt: `${job.prompt}
+- The themes are only short topic names that test takers currently report. Write every cue line, point and question in your own fresh wording with your own angle; do not recall or imitate the wording of real exam questions or of question banks. Ground the samples in everyday Vietnamese life where that is natural, with concrete details instead of stock phrases.` }
+}
+
+export function pickJob(words) {
+  return {
+    effort: 'low',
+    schema: obj({ items: list(obj({ word: str, score: { type: 'integer' } })) }),
+    prompt: `${COMMON}
+
+Score each word from 0 to 9 for how useful it is to a Vietnamese learner at B1-C2 preparing for IELTS Academic, who already knows about 2,500 common words. Return every word, same spelling, same order.
+9: general academic or formal words needed in many essays, lectures and passages (such as "mitigate", "coherent"). 6-8: topic words that IELTS passages and essays use often. 3-5: understandable but narrow. 0-2: trivial, childish, slang, brand or proper names, abbreviations, rare or dated words, offensive words, and words whose meaning is obvious from a very common base word.
+
+<source>
+${JSON.stringify(words.map((w) => [w.w, w.cefr, `${w.senses[0].pos} ${w.senses[0].en}`]))}
+</source>`,
+  }
+}
+
+export function extrasJob(words) {
+  return {
+    effort: 'low',
+    schema: obj({ items: list(obj({ word: str, image: { type: 'boolean' }, collocations: list(str), family: list(str), synonyms: list(str) })) }),
+    prompt: `${COMMON}
+
+Each word below has the card our learners see ("def", "vi", "example") and extras from another dictionary, which may belong to a different sense or part of speech. Return every word, same spelling, same order, keeping only what fits OUR card.
+- "image": the other dictionary has a picture that illustrates its first sense ("firstSense"). true only when that first sense is the same meaning as our card.
+- "collocations": up to 5 useful ones that use the word in our sense, copied exactly. "family": real members of the word family, copied exactly. "synonyms": up to 4 that could replace the word in our example without changing its meaning much, copied exactly.
+- Drop anything wrong, odd or from another sense. Empty lists are fine.
+
+<source>
+${JSON.stringify(words)}
+</source>`,
+  }
+}

@@ -1,0 +1,1069 @@
+{
+ "items": [
+  {
+   "word": "digestion",
+   "image": true,
+   "collocations": [
+    "aid digestion",
+    "healthy digestion",
+    "poor digestion"
+   ],
+   "family": [
+    "digest (v.)",
+    "digestive (adj.)",
+    "digestible (adj.)",
+    "indigestion (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "dilute",
+   "image": true,
+   "collocations": [
+    "dilute with water"
+   ],
+   "family": [
+    "dilution (n.)",
+    "undiluted (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "dimensional",
+   "image": true,
+   "collocations": [
+    "dimensional accuracy",
+    "dimensional stability",
+    "three-dimensional model"
+   ],
+   "family": [
+    "dimension (n.)",
+    "dimensionally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "diplomacy",
+   "image": true,
+   "collocations": [
+    "international diplomacy",
+    "quiet diplomacy"
+   ],
+   "family": [
+    "diplomat (n.)",
+    "diplomatic (adj.)",
+    "diplomatically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "diplomatic",
+   "image": true,
+   "collocations": [
+    "diplomatic relations",
+    "diplomatic efforts",
+    "a diplomatic solution"
+   ],
+   "family": [
+    "diplomacy (n.)",
+    "diplomat (n.)",
+    "diplomatically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "direct",
+   "image": true,
+   "collocations": [
+    "direct contact",
+    "a direct flight"
+   ],
+   "family": [
+    "directly (adv.)",
+    "indirect (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "disabled",
+   "image": true,
+   "collocations": [
+    "disabled people",
+    "disabled access",
+    "disabled parking space"
+   ],
+   "family": [
+    "disability (n.)",
+    "disable (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "disadvantage",
+   "image": true,
+   "collocations": [
+    "at a disadvantage",
+    "a major disadvantage",
+    "advantages and disadvantages"
+   ],
+   "family": [
+    "disadvantaged (adj.)",
+    "advantage (n.)"
+   ],
+   "synonyms": [
+    "drawback",
+    "downside"
+   ]
+  },
+  {
+   "word": "discern",
+   "image": true,
+   "collocations": [
+    "discern a pattern",
+    "discern a difference",
+    "barely discern"
+   ],
+   "family": [
+    "discernible (adj.)",
+    "discernment (n.)",
+    "discerning (adj.)"
+   ],
+   "synonyms": [
+    "detect",
+    "perceive",
+    "distinguish"
+   ]
+  },
+  {
+   "word": "disclose",
+   "image": true,
+   "collocations": [
+    "disclose information",
+    "disclose details",
+    "disclose something to someone"
+   ],
+   "family": [
+    "disclosure (n.)",
+    "undisclosed (adj.)"
+   ],
+   "synonyms": [
+    "reveal",
+    "divulge"
+   ]
+  },
+  {
+   "word": "discourage",
+   "image": true,
+   "collocations": [
+    "discourage someone from doing something",
+    "discourage car use",
+    "feel discouraged"
+   ],
+   "family": [
+    "discouragement (n.)",
+    "discouraging (adj.)",
+    "discouraged (adj.)",
+    "encourage (v.)"
+   ],
+   "synonyms": [
+    "deter",
+    "dissuade"
+   ]
+  },
+  {
+   "word": "discrepancy",
+   "image": true,
+   "collocations": [
+    "a discrepancy between",
+    "a significant discrepancy",
+    "explain a discrepancy"
+   ],
+   "family": [],
+   "synonyms": [
+    "inconsistency",
+    "mismatch"
+   ]
+  },
+  {
+   "word": "discrete",
+   "image": true,
+   "collocations": [
+    "discrete categories",
+    "discrete units",
+    "discrete data"
+   ],
+   "family": [
+    "discretely (adv.)",
+    "discreteness (n.)"
+   ],
+   "synonyms": [
+    "separate",
+    "distinct"
+   ]
+  },
+  {
+   "word": "discriminate",
+   "image": true,
+   "collocations": [
+    "discriminate against",
+    "discriminate on the basis of age"
+   ],
+   "family": [
+    "discrimination (n.)",
+    "discriminatory (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "discrimination",
+   "image": true,
+   "collocations": [
+    "racial discrimination",
+    "age discrimination",
+    "discrimination against"
+   ],
+   "family": [
+    "discriminate (v.)",
+    "discriminatory (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "dismiss",
+   "image": true,
+   "collocations": [
+    "dismiss concerns",
+    "dismiss an idea",
+    "dismiss something as irrelevant"
+   ],
+   "family": [
+    "dismissal (n.)",
+    "dismissive (adj.)",
+    "dismissively (adv.)"
+   ],
+   "synonyms": [
+    "reject"
+   ]
+  },
+  {
+   "word": "displace",
+   "image": true,
+   "collocations": [
+    "displaced people"
+   ],
+   "family": [
+    "displacement (n.)",
+    "displaced (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "displacement",
+   "image": true,
+   "collocations": [
+    "population displacement",
+    "forced displacement"
+   ],
+   "family": [
+    "displace (v.)",
+    "displaced (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "display",
+   "image": true,
+   "collocations": [
+    "display information"
+   ],
+   "family": [],
+   "synonyms": [
+    "show",
+    "exhibit"
+   ]
+  },
+  {
+   "word": "disposable",
+   "image": true,
+   "collocations": [
+    "disposable gloves",
+    "disposable packaging",
+    "disposable cups"
+   ],
+   "family": [
+    "dispose (v.)",
+    "disposal (n.)"
+   ],
+   "synonyms": [
+    "single-use",
+    "throwaway"
+   ]
+  },
+  {
+   "word": "dispose",
+   "image": true,
+   "collocations": [
+    "dispose of waste",
+    "dispose of unwanted items"
+   ],
+   "family": [
+    "disposal (n.)",
+    "disposable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "disprove",
+   "image": true,
+   "collocations": [
+    "disprove a theory",
+    "disprove a claim",
+    "disprove a hypothesis"
+   ],
+   "family": [
+    "prove (v.)",
+    "proof (n.)",
+    "disproof (n.)"
+   ],
+   "synonyms": [
+    "refute"
+   ]
+  },
+  {
+   "word": "disregard",
+   "image": true,
+   "collocations": [
+    "disregard advice",
+    "disregard the rules"
+   ],
+   "family": [],
+   "synonyms": [
+    "ignore"
+   ]
+  },
+  {
+   "word": "disrupt",
+   "image": true,
+   "collocations": [
+    "disrupt traffic",
+    "disrupt services",
+    "disrupt sleep",
+    "disrupt learning"
+   ],
+   "family": [
+    "disruption (n.)",
+    "disruptive (adj.)"
+   ],
+   "synonyms": [
+    "interrupt"
+   ]
+  },
+  {
+   "word": "dissatisfaction",
+   "image": true,
+   "collocations": [
+    "dissatisfaction with",
+    "express dissatisfaction",
+    "widespread dissatisfaction",
+    "job dissatisfaction"
+   ],
+   "family": [
+    "dissatisfied (adj.)",
+    "satisfaction (n.)",
+    "satisfy (v.)"
+   ],
+   "synonyms": [
+    "discontent",
+    "displeasure"
+   ]
+  },
+  {
+   "word": "dissertation",
+   "image": true,
+   "collocations": [
+    "write a dissertation",
+    "submit a dissertation",
+    "a doctoral dissertation",
+    "a dissertation on education"
+   ],
+   "family": [],
+   "synonyms": [
+    "thesis"
+   ]
+  },
+  {
+   "word": "dissipate",
+   "image": true,
+   "collocations": [
+    "dissipate heat",
+    "tension dissipates",
+    "dissipate energy"
+   ],
+   "family": [
+    "dissipation (n.)"
+   ],
+   "synonyms": [
+    "disperse"
+   ]
+  },
+  {
+   "word": "distinct",
+   "image": true,
+   "collocations": [
+    "distinct from",
+    "two distinct groups"
+   ],
+   "family": [
+    "distinction (n.)",
+    "distinctly (adv.)",
+    "distinctive (adj.)",
+    "distinctness (n.)"
+   ],
+   "synonyms": [
+    "different"
+   ]
+  },
+  {
+   "word": "distinction",
+   "image": true,
+   "collocations": [
+    "draw a distinction between",
+    "a clear distinction"
+   ],
+   "family": [
+    "distinct (adj.)",
+    "distinctive (adj.)",
+    "distinctly (adv.)",
+    "distinguish (v.)"
+   ],
+   "synonyms": [
+    "difference"
+   ]
+  },
+  {
+   "word": "distinguish",
+   "image": true,
+   "collocations": [
+    "distinguish between",
+    "distinguish A from B"
+   ],
+   "family": [
+    "distinction (n.)",
+    "distinctive (adj.)",
+    "distinguishable (adj.)"
+   ],
+   "synonyms": [
+    "differentiate"
+   ]
+  },
+  {
+   "word": "distort",
+   "image": true,
+   "collocations": [
+    "distort the truth",
+    "distort public perception"
+   ],
+   "family": [
+    "distortion (n.)",
+    "distorted (adj.)"
+   ],
+   "synonyms": [
+    "misrepresent",
+    "twist"
+   ]
+  },
+  {
+   "word": "distortion",
+   "image": true,
+   "collocations": [
+    "a distortion of the facts"
+   ],
+   "family": [
+    "distort (v.)",
+    "distorted (adj.)"
+   ],
+   "synonyms": [
+    "misrepresentation"
+   ]
+  },
+  {
+   "word": "distract",
+   "image": true,
+   "collocations": [
+    "distract someone from",
+    "distract attention from",
+    "easily distracted"
+   ],
+   "family": [
+    "distraction (n.)",
+    "distracted (adj.)",
+    "distracting (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "distraction",
+   "image": true,
+   "collocations": [
+    "avoid distractions",
+    "a welcome distraction",
+    "a major distraction"
+   ],
+   "family": [
+    "distract (v.)",
+    "distracted (adj.)",
+    "distracting (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "distress",
+   "image": true,
+   "collocations": [
+    "emotional distress",
+    "in distress",
+    "cause distress"
+   ],
+   "family": [
+    "distressed (adj.)",
+    "distressing (adj.)"
+   ],
+   "synonyms": [
+    "anguish",
+    "suffering"
+   ]
+  },
+  {
+   "word": "distribute",
+   "image": true,
+   "collocations": [
+    "distribute food",
+    "distribute resources",
+    "evenly distributed",
+    "widely distributed"
+   ],
+   "family": [
+    "distribution (n.)",
+    "distributor (n.)"
+   ],
+   "synonyms": [
+    "hand out"
+   ]
+  },
+  {
+   "word": "disturbance",
+   "image": true,
+   "collocations": [
+    "cause a disturbance",
+    "noise disturbance",
+    "sleep disturbance"
+   ],
+   "family": [
+    "disturb (v.)",
+    "disturbed (adj.)",
+    "disturbing (adj.)",
+    "undisturbed (adj.)"
+   ],
+   "synonyms": [
+    "disruption"
+   ]
+  },
+  {
+   "word": "divergence",
+   "image": true,
+   "collocations": [
+    "divergence of opinion",
+    "divergence between",
+    "growing divergence"
+   ],
+   "family": [
+    "diverge (v.)",
+    "divergent (adj.)"
+   ],
+   "synonyms": [
+    "difference"
+   ]
+  },
+  {
+   "word": "diverse",
+   "image": true,
+   "collocations": [
+    "diverse backgrounds",
+    "diverse range",
+    "culturally diverse",
+    "diverse needs"
+   ],
+   "family": [
+    "diversity (n.)",
+    "diversify (v.)",
+    "diversification (n.)"
+   ],
+   "synonyms": [
+    "varied",
+    "wide-ranging"
+   ]
+  },
+  {
+   "word": "divide",
+   "image": true,
+   "collocations": [
+    "divide into groups",
+    "divide equally"
+   ],
+   "family": [
+    "division (n.)",
+    "divided (adj.)",
+    "divisible (adj.)"
+   ],
+   "synonyms": [
+    "separate",
+    "split"
+   ]
+  },
+  {
+   "word": "doctrine",
+   "image": true,
+   "collocations": [
+    "religious doctrine",
+    "economic doctrine",
+    "political doctrine"
+   ],
+   "family": [
+    "doctrinal (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "domain",
+   "image": true,
+   "collocations": [
+    "the domain of science",
+    "exclusive domain"
+   ],
+   "family": [],
+   "synonyms": [
+    "field",
+    "sphere",
+    "territory"
+   ]
+  },
+  {
+   "word": "dormant",
+   "image": true,
+   "collocations": [
+    "dormant volcano",
+    "lie dormant",
+    "dormant seeds",
+    "dormant account"
+   ],
+   "family": [
+    "dormancy (n.)"
+   ],
+   "synonyms": [
+    "inactive"
+   ]
+  },
+  {
+   "word": "doubt",
+   "image": true,
+   "collocations": [
+    "have doubts about",
+    "no doubt",
+    "cast doubt on",
+    "beyond doubt"
+   ],
+   "family": [
+    "doubtful (adj.)",
+    "doubtless (adv.)",
+    "undoubtedly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "downside",
+   "image": true,
+   "collocations": [
+    "the downside of",
+    "a potential downside",
+    "on the downside"
+   ],
+   "family": [],
+   "synonyms": [
+    "disadvantage",
+    "drawback"
+   ]
+  },
+  {
+   "word": "downward",
+   "image": true,
+   "collocations": [
+    "a downward trend",
+    "downward pressure",
+    "a downward spiral"
+   ],
+   "family": [
+    "downwards (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "draft",
+   "image": true,
+   "collocations": [
+    "first draft",
+    "final draft"
+   ],
+   "family": [
+    "redraft (v.)",
+    "drafter (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "drastic",
+   "image": true,
+   "collocations": [
+    "drastic measures",
+    "drastic action",
+    "drastic cuts",
+    "drastic changes"
+   ],
+   "family": [
+    "drastically (adv.)"
+   ],
+   "synonyms": [
+    "extreme",
+    "radical"
+   ]
+  },
+  {
+   "word": "drift",
+   "image": true,
+   "collocations": [
+    "drift away"
+   ],
+   "family": [
+    "drifting (adj.)"
+   ],
+   "synonyms": [
+    "float"
+   ]
+  },
+  {
+   "word": "drought",
+   "image": true,
+   "collocations": [
+    "severe drought",
+    "prolonged drought",
+    "drought conditions",
+    "drought relief"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "drug",
+   "image": true,
+   "collocations": [
+    "prescription drug",
+    "drug development",
+    "drug resistance"
+   ],
+   "family": [],
+   "synonyms": [
+    "medicine",
+    "medication"
+   ]
+  },
+  {
+   "word": "dual",
+   "image": true,
+   "collocations": [
+    "dual purpose",
+    "dual role",
+    "dual citizenship",
+    "dual function"
+   ],
+   "family": [
+    "duality (n.)"
+   ],
+   "synonyms": [
+    "twofold"
+   ]
+  },
+  {
+   "word": "dubious",
+   "image": true,
+   "collocations": [
+    "dubious about"
+   ],
+   "family": [
+    "dubiously (adv.)",
+    "dubiousness (n.)"
+   ],
+   "synonyms": [
+    "doubtful",
+    "sceptical"
+   ]
+  },
+  {
+   "word": "due",
+   "image": true,
+   "collocations": [
+    "payment due"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "dwarf",
+   "image": true,
+   "collocations": [
+    "be dwarfed by"
+   ],
+   "family": [],
+   "synonyms": [
+    "overshadow"
+   ]
+  },
+  {
+   "word": "dwelling",
+   "image": true,
+   "collocations": [
+    "private dwelling",
+    "permanent dwelling",
+    "dwelling place"
+   ],
+   "family": [
+    "dwell (v.)",
+    "dweller (n.)"
+   ],
+   "synonyms": [
+    "residence",
+    "home"
+   ]
+  },
+  {
+   "word": "dwindle",
+   "image": true,
+   "collocations": [
+    "dwindling resources",
+    "dwindling numbers",
+    "dwindle to nothing"
+   ],
+   "family": [],
+   "synonyms": [
+    "decrease",
+    "diminish",
+    "shrink"
+   ]
+  },
+  {
+   "word": "earthquake",
+   "image": true,
+   "collocations": [
+    "a powerful earthquake",
+    "an earthquake strikes",
+    "earthquake damage",
+    "earthquake zone"
+   ],
+   "family": [],
+   "synonyms": [
+    "quake"
+   ]
+  },
+  {
+   "word": "ecology",
+   "image": true,
+   "collocations": [
+    "marine ecology",
+    "forest ecology",
+    "study ecology"
+   ],
+   "family": [
+    "ecological (adj.)",
+    "ecologist (n.)",
+    "ecologically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "economically",
+   "image": true,
+   "collocations": [
+    "economically viable",
+    "economically disadvantaged",
+    "economically dependent"
+   ],
+   "family": [
+    "economy (n.)",
+    "economic (adj.)",
+    "economics (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "economics",
+   "image": true,
+   "collocations": [
+    "study economics",
+    "behavioural economics"
+   ],
+   "family": [
+    "economy (n.)",
+    "economist (n.)",
+    "economic (adj.)",
+    "economically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ecosystem",
+   "image": true,
+   "collocations": [
+    "marine ecosystem",
+    "fragile ecosystem",
+    "protect ecosystems",
+    "disrupt an ecosystem"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "educate",
+   "image": true,
+   "collocations": [
+    "educate children",
+    "educate people about",
+    "educate the public"
+   ],
+   "family": [
+    "education (n.)",
+    "educational (adj.)",
+    "educated (adj.)",
+    "educator (n.)"
+   ],
+   "synonyms": [
+    "teach"
+   ]
+  },
+  {
+   "word": "effect",
+   "image": true,
+   "collocations": [
+    "have an effect on",
+    "side effect"
+   ],
+   "family": [
+    "effective (adj.)",
+    "effectively (adv.)",
+    "effectiveness (n.)",
+    "ineffective (adj.)"
+   ],
+   "synonyms": [
+    "impact"
+   ]
+  },
+  {
+   "word": "effectiveness",
+   "image": true,
+   "collocations": [
+    "evaluate effectiveness",
+    "improve effectiveness",
+    "demonstrate effectiveness"
+   ],
+   "family": [
+    "effective (adj.)",
+    "effectively (adv.)",
+    "ineffective (adj.)",
+    "effect (n.)"
+   ],
+   "synonyms": [
+    "efficacy"
+   ]
+  },
+  {
+   "word": "efficiency",
+   "image": true,
+   "collocations": [
+    "energy efficiency",
+    "improve efficiency",
+    "operational efficiency",
+    "fuel efficiency"
+   ],
+   "family": [
+    "efficient (adj.)",
+    "efficiently (adv.)",
+    "inefficiency (n.)",
+    "inefficient (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "effort",
+   "image": true,
+   "collocations": [
+    "make an effort",
+    "put effort into",
+    "considerable effort"
+   ],
+   "family": [
+    "effortless (adj.)",
+    "effortlessly (adv.)"
+   ],
+   "synonyms": [
+    "exertion"
+   ]
+  },
+  {
+   "word": "elaboration",
+   "image": true,
+   "collocations": [
+    "further elaboration",
+    "elaboration on a point",
+    "without elaboration"
+   ],
+   "family": [
+    "elaborate (v.)",
+    "elaborate (adj.)"
+   ],
+   "synonyms": [
+    "expansion",
+    "explanation"
+   ]
+  },
+  {
+   "word": "elderly",
+   "image": true,
+   "collocations": [
+    "elderly people",
+    "elderly residents",
+    "elderly care"
+   ],
+   "family": [
+    "elder (n.)"
+   ],
+   "synonyms": [
+    "older",
+    "aged"
+   ]
+  },
+  {
+   "word": "elect",
+   "image": true,
+   "collocations": [
+    "elect a president",
+    "elect someone to office"
+   ],
+   "family": [
+    "election (n.)",
+    "electoral (adj.)",
+    "electorate (n.)"
+   ],
+   "synonyms": [
+    "choose",
+    "select"
+   ]
+  }
+ ]
+}

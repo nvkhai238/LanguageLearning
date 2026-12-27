@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Rachel hỏi họ của Daniel, và anh đánh vần rõ từng chữ cái: \"O. K. A. F. O. R. Okafor.\" Vì vậy, điền \"Okafor\" vào mục họ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Daniel đọc tên đường rồi đánh vần \"B. E. L. L. F. I. E. L. D.\" Đề đã cho sẵn số 27 và từ \"Road\", nên bạn chỉ cần điền \"Bellfield\", chú ý có hai chữ L liền nhau.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Khi Rachel hỏi Daniel có đang đi làm không, anh trả lời \"I'm an electrician\", nghĩa là anh làm thợ điện. Mục nghề nghiệp chỉ cần điền danh từ \"electrician\", bỏ mạo từ \"an\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Ban đầu Daniel nhắc đến trang web nhưng ngay sau đó tự đính chính: \"No — actually, that's not right.\" Anh nhớ ra mình đã lấy tờ giới thiệu của trường ở thư viện, nên đáp án là \"library\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Daniel ban đầu muốn học nhiếp ảnh nhưng lớp này đã hết chỗ. Khi Rachel giới thiệu lớp đóng sách, anh đồng ý và nói \"Put me down for that one, please.\" Vì vậy, khóa anh đăng ký là \"Introduction to Bookbinding\", nên điền \"Bookbinding\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Daniel định chọn thứ Ba nhưng chợt nhớ ra mình có lịch đá bóng vào hôm đó. Anh chuyển sang chọn thứ Năm khi nói \"Thursday, please.\", nên điền \"Thursday\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Rachel nói \"We used to begin at half past six\", cho biết 6 giờ 30 là giờ bắt đầu trước đây. Lớp đã được dời sang giờ muộn hơn, và cô xác nhận \"classes now start at 6.45\", nên điền \"6.45\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Học phí thông thường là 96 bảng mỗi kỳ, nhưng Daniel được giảm giá vì sống trong khu vực được hưởng ưu đãi. Rachel xác nhận \"you'll pay 86 pounds a term\", nên điền 86 sau ký hiệu £ có sẵn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Rachel dặn Daniel \"bring an apron\" vì keo có thể bắn lên quần áo, nên chọn A. Một số học viên tự mang kéo và dụng cụ gấp giấy, nhưng Rachel nói \"we supply all of that\", nghĩa là trường đã cung cấp cả hai món ở B và C.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Rachel nói \"from six in the evening it's free for anyone on a course\", nghĩa là học viên được đỗ xe miễn phí từ 6 giờ tối, nên chọn B. A sai vì ban ngày bãi xe chỉ dành cho nhân viên, còn C sai vì cuối tuần bãi xe đóng cửa để họp chợ.",
+   "keyProblem": ""
+  }
+ ]
+}

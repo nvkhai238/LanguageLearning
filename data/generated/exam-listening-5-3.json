@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "n": 21,
+   "explanation": "Chọn B vì thủy triều thay đổi trong lúc đo, khiến tuyến khảo sát đi từ ướt sang khô rồi lại ướt, như thầy mô tả: \"yours goes wet to dry and then back to wet\". A sai vì cả sáu ô đều đã được đo trước khi nước dâng. C sai vì thầy cho rằng sáu ô vẫn có thể chấp nhận được.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Chọn A vì thầy khẳng định \"transect two has no location\", nghĩa là không xác định được vị trí của tuyến khảo sát thứ hai. Nhóm vẫn có danh sách thực vật, nên không có căn cứ để nói danh sách thiếu loài như B.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Chọn B vì Nell đếm chồi, còn Bethan đếm cây hoặc bụi cây. Một cây có thể mọc tới 40 chồi, nên hai kết quả có thể khác nhau. Thầy nói \"Neither of you is wrong\", loại A, còn Bethan chỉ phân vân về đơn vị đếm chứ không phải về loài cây như C.",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Chọn B vì thầy bảo bỏ tuyến thứ ba và giải thích trong phần hạn chế của báo cáo vì sao nhóm dự định khảo sát ba tuyến nhưng chỉ thực hiện hai. Thầy không yêu cầu làm thêm tuyến thứ ba khi quay lại và cũng bác đề xuất mượn số liệu của nhóm Ross.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Chọn A vì thầy khen \"Your species identification is the best I've had from a second year\". Bethan thậm chí còn xác định được hai loài cói mà chính thầy cũng phải tra cứu. Thầy khuyên nhóm tập trung viết về khả năng nhận diện loài và nói rõ \"not the transects\", nên B sai.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Đáp án là \"Wednesday\" vì nhân viên quản lý chỉ mở cổng cho xe vào thứ Tư. Nell đề xuất đi vào cuối tuần nhưng thầy bác ngay vì nhóm cần chở dụng cụ khảo sát.",
+   "keyProblem": ""
+  },
+  {
+   "n": 27,
+   "explanation": "Đáp án là \"scale bar\" (thước tỷ lệ). Thầy yêu cầu chụp từng ô khảo sát từ trên xuống, đặt thước dọc theo cạnh khung như trong câu \"with a scale bar lying along the edge of the frame\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 28,
+   "explanation": "Đáp án là \"genus\" (chi) vì thầy nói \"genus is fine for the grasses\". Sổ tay yêu cầu xác định đến cấp loài nhưng dành cho dự án kéo dài cả mùa hè. Với dự án này, chỉ nhóm cói mới cần được xác định đến cấp loài.",
+   "keyProblem": ""
+  },
+  {
+   "n": 29,
+   "explanation": "Đáp án là 4. Thầy nói ba người vẫn có thể làm được nếu tổ chức tốt, nhưng bốn người sẽ an toàn hơn khi thủy triều lên xuống. Thầy chốt lại bằng lời dặn \"Take four.\"",
+   "keyProblem": ""
+  },
+  {
+   "n": 30,
+   "explanation": "Đáp án là \"car park\" (bãi đỗ xe). Bethan định về nhà mới nhập dữ liệu, nhưng thầy yêu cầu nhập ngay tại bãi đỗ xe trước khi rời đi, lúc cả hai vẫn còn đọc được chữ mình viết và nhớ ý nghĩa các từ viết tắt.",
+   "keyProblem": ""
+  }
+ ]
+}

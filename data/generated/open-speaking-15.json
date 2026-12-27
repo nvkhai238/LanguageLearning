@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_weather_climate_701",
+   "topic": "Environment",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "call something off",
+     "vi": "hủy bỏ việc gì đã lên kế hoạch"
+    },
+    {
+     "en": "a downpour",
+     "vi": "trận mưa như trút nước"
+    },
+    {
+     "en": "set in",
+     "vi": "bắt đầu và kéo dài (thời tiết xấu)"
+    },
+    {
+     "en": "at short notice",
+     "vi": "gấp, báo trước quá ít thời gian"
+    },
+    {
+     "en": "make the best of it",
+     "vi": "cố gắng tận dụng tình huống không như ý"
+    },
+    {
+     "en": "be at the mercy of something",
+     "vi": "hoàn toàn phụ thuộc vào điều gì, không kiểm soát được"
+    },
+    {
+     "en": "bear the brunt of something",
+     "vi": "hứng chịu phần nặng nề nhất của điều gì"
+    },
+    {
+     "en": "unseasonably warm",
+     "vi": "ấm bất thường so với thời điểm trong năm"
+    },
+    {
+     "en": "a knock-on effect",
+     "vi": "hiệu ứng dây chuyền"
+    },
+    {
+     "en": "get soaked",
+     "vi": "bị ướt sũng"
+    }
+   ]
+  },
+  {
+   "id": "set_repair_recycling_702",
+   "topic": "Environment",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "wear and tear",
+     "vi": "sự hao mòn do sử dụng hằng ngày"
+    },
+    {
+     "en": "beyond repair",
+     "vi": "hỏng đến mức không thể sửa được"
+    },
+    {
+     "en": "throwaway culture",
+     "vi": "văn hóa dùng xong là vứt"
+    },
+    {
+     "en": "patch something up",
+     "vi": "sửa tạm, vá víu thứ gì để dùng thêm"
+    },
+    {
+     "en": "get your money's worth",
+     "vi": "dùng cho đáng đồng tiền"
+    },
+    {
+     "en": "chuck something out",
+     "vi": "vứt bỏ thứ gì"
+    },
+    {
+     "en": "built to last",
+     "vi": "được làm chắc chắn để dùng bền lâu"
+    },
+    {
+     "en": "sort your rubbish",
+     "vi": "phân loại rác"
+    },
+    {
+     "en": "cut down on something",
+     "vi": "cắt giảm việc gì hoặc thứ gì"
+    },
+    {
+     "en": "second-hand",
+     "vi": "đồ cũ, đã qua sử dụng"
+    }
+   ]
+  },
+  {
+   "id": "set_local_problem_703",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "put up with something",
+     "vi": "chịu đựng điều gì khó chịu"
+    },
+    {
+     "en": "a stone's throw from",
+     "vi": "rất gần, chỉ cách vài bước chân"
+    },
+    {
+     "en": "raise an issue",
+     "vi": "nêu vấn đề lên (với người có trách nhiệm)"
+    },
+    {
+     "en": "drag on",
+     "vi": "kéo dài lê thê"
+    },
+    {
+     "en": "foot the bill",
+     "vi": "đứng ra chi trả (thường là miễn cưỡng)"
+    },
+    {
+     "en": "a stopgap",
+     "vi": "giải pháp tạm thời"
+    },
+    {
+     "en": "make a fuss",
+     "vi": "làm ầm lên để được chú ý"
+    },
+    {
+     "en": "get round to something",
+     "vi": "cuối cùng cũng làm việc đã trì hoãn"
+    },
+    {
+     "en": "step in",
+     "vi": "can thiệp, vào cuộc"
+    },
+    {
+     "en": "long overdue",
+     "vi": "đáng lẽ phải được thực hiện từ lâu"
+    }
+   ]
+  },
+  {
+   "id": "set_public_space_704",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "on the outskirts of",
+     "vi": "ở vùng ven, ngoại ô của"
+    },
+    {
+     "en": "tucked away behind",
+     "vi": "nằm khuất phía sau"
+    },
+    {
+     "en": "a hub",
+     "vi": "trung tâm, nơi tập trung nhiều hoạt động"
+    },
+    {
+     "en": "spring up",
+     "vi": "mọc lên nhanh chóng, hàng loạt"
+    },
+    {
+     "en": "hang around",
+     "vi": "la cà, quanh quẩn ở đâu đó"
+    },
+    {
+     "en": "get together",
+     "vi": "tụ tập, gặp gỡ nhau"
+    },
+    {
+     "en": "public space",
+     "vi": "không gian công cộng"
+    },
+    {
+     "en": "on your doorstep",
+     "vi": "ngay sát nơi mình ở"
+    },
+    {
+     "en": "price people out",
+     "vi": "đẩy giá lên cao khiến người dân không đủ tiền sống ở đó nữa"
+    },
+    {
+     "en": "make small talk",
+     "vi": "nói chuyện xã giao"
+    }
+   ]
+  },
+  {
+   "id": "set_public_services_705",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "register with a doctor",
+     "vi": "đăng ký khám chữa bệnh tại một phòng khám"
+    },
+    {
+     "en": "be put through to someone",
+     "vi": "được nối máy tới ai"
+    },
+    {
+     "en": "an appointment slot",
+     "vi": "khung giờ hẹn"
+    },
+    {
+     "en": "go out of your way",
+     "vi": "cất công làm điều mình không bắt buộc phải làm"
+    },
+    {
+     "en": "red tape",
+     "vi": "thủ tục hành chính rườm rà"
+    },
+    {
+     "en": "be stretched",
+     "vi": "bị quá tải vì thiếu nhân lực hoặc kinh phí"
+    },
+    {
+     "en": "get by",
+     "vi": "xoay xở đủ sống, cầm cự qua ngày"
+    },
+    {
+     "en": "chase something up",
+     "vi": "liên hệ hối thúc để việc gì được giải quyết"
+    },
+    {
+     "en": "take something for granted",
+     "vi": "coi điều gì là hiển nhiên"
+    },
+    {
+     "en": "run off your feet",
+     "vi": "bận tối mắt tối mũi"
+    }
+   ]
+  },
+  {
+   "id": "set_rules_laws_706",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "turn a blind eye",
+     "vi": "nhắm mắt làm ngơ"
+    },
+    {
+     "en": "get away with something",
+     "vi": "làm sai mà không bị phạt"
+    },
+    {
+     "en": "an unwritten rule",
+     "vi": "quy tắc bất thành văn"
+    },
+    {
+     "en": "crack down on something",
+     "vi": "mạnh tay xử lý, siết chặt việc gì"
+    },
+    {
+     "en": "keep somebody in line",
+     "vi": "giữ ai đó vào khuôn phép"
+    },
+    {
+     "en": "put up a sign",
+     "vi": "dựng hoặc treo biển thông báo"
+    },
+    {
+     "en": "for the sake of",
+     "vi": "vì, vì lợi ích của"
+    },
+    {
+     "en": "a fine",
+     "vi": "tiền phạt"
+    },
+    {
+     "en": "stick to the rules",
+     "vi": "tuân thủ đúng quy định"
+    },
+    {
+     "en": "peer pressure",
+     "vi": "áp lực từ những người xung quanh, bạn bè đồng trang lứa"
+    }
+   ]
+  }
+ ]
+}

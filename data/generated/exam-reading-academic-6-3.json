@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "n": 27,
+   "explanation": "Đoạn B nói khi thiết bị lưu trữ hỏng, \"the bits are simply gone\", tức là dữ liệu đã mất hoàn toàn. Vì vậy, chọn A (\"destroyed\"). G chỉ quá trình khôi phục, còn H chỉ thiết bị bị hỏng, đều không diễn tả tình trạng của dữ liệu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 28,
+   "explanation": "Đoạn B cho biết dữ liệu vẫn nguyên vẹn nhưng \"the program that wrote them was withdrawn\", nên chọn B (\"withdrawn\"). A sai vì dữ liệu không bị phá hủy, còn H chỉ phần cứng trong khi vấn đề nằm ở phần mềm.",
+   "keyProblem": ""
+  },
+  {
+   "n": 29,
+   "explanation": "Đoạn B nói tệp vẫn còn nhưng thiếu \"the account of what the data is\", tức là phần mô tả nội dung và nguồn gốc dữ liệu. Chọn D (\"narrative\"). G chỉ quá trình khôi phục, còn H chỉ thiết bị, nên cả hai đều không phù hợp.",
+   "keyProblem": ""
+  },
+  {
+   "n": 30,
+   "explanation": "Đoạn C cho biết mỗi lần chuyển đổi định dạng đều làm mất một phần thông tin, còn phương pháp giả lập giữ nguyên tệp gốc và tái tạo môi trường đọc tệp. Vì vậy, giả lập giữ được nội dung gốc trung thực hơn, nên chọn E (\"faithful\"). C sai vì cả hai phương pháp đều phải thực hiện nhiều lần.",
+   "keyProblem": ""
+  },
+  {
+   "n": 31,
+   "explanation": "Đoạn C viết \"whichever is chosen has to be chosen repeatedly\", nghĩa là dù dùng phương pháp nào thì cũng phải định kỳ đưa ra lựa chọn đó. Chọn C (\"repeated\"). F mô tả tình trạng thiếu ổn định của kho lưu trữ, không phù hợp với yêu cầu về việc lựa chọn phương pháp.",
+   "keyProblem": ""
+  },
+  {
+   "n": 32,
+   "explanation": "Chọn NO vì sau khi mô tả các bước kiểm tra ở đoạn D, tác giả khẳng định \"None of this is difficult.\" Dù đoạn văn có nhiều thuật ngữ kỹ thuật, điều tác giả nhấn mạnh là phải duy trì công việc liên tục.",
+   "keyProblem": ""
+  },
+  {
+   "n": 33,
+   "explanation": "Đoạn E cho biết các quỹ này dựa trên những dự báo khó bảo đảm về lợi nhuận và chi phí lưu trữ trong nhiều thập kỷ tới. Tác giả không nói trên thực tế các quỹ có thường xuyên thiếu tiền trang trải chi phí hay không, nên chọn NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 34,
+   "explanation": "Chọn NO vì đoạn F khẳng định việc không thể lưu lại đầy đủ nội dung trang web là \"a genuine limitation and not a fault of the crawlers\". Tác giả còn cho biết nhiều người thường nhầm hạn chế này với lỗi của phần mềm thu thập dữ liệu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 35,
+   "explanation": "Đoạn G cho biết Sandmouth đề xuất luật bắt buộc nộp bản đặc tả định dạng khi bán phần mềm. Cụm \"should simply be deposited by law\" diễn tả đề xuất của ông, còn bài đọc không cho biết quốc gia nào đã áp dụng hay chưa, nên chọn NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 36,
+   "explanation": "Chọn YES vì ở đoạn H, tác giả nhận xét \"Ashfield seems to me plainly right\". Theo tác giả, ý kiến phản đối của Brackenfield chỉ làm rõ chi phí để thực hiện quan điểm của Ashfield chứ không làm suy yếu lập luận của bà.",
+   "keyProblem": ""
+  },
+  {
+   "n": 37,
+   "explanation": "Chọn B vì đoạn A cho rằng cụm từ này gợi ra một thảm họa duy nhất trong tương lai, trong khi sự mất mát đang diễn ra từ từ. A sai vì tác giả không nói mức độ mất mát bị phóng đại. D đề cập đến việc nhầm lẫn các dạng sự cố ở đoạn B, không phải lý do tác giả phản đối cụm từ này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 38,
+   "explanation": "Chọn A vì đoạn B nói khi thiếu thông tin về nguồn gốc và ý nghĩa của tệp, \"no amount of engineering can repair\" tình trạng đó. B sai vì tác giả chỉ nói đây là sự cố khó xử lý nhất, không nói nó xảy ra thường xuyên nhất. C mô tả dạng sự cố thứ hai.",
+   "keyProblem": ""
+  },
+  {
+   "n": 39,
+   "explanation": "Chọn B vì đoạn C nêu điểm thống nhất là \"whichever is chosen has to be chosen repeatedly\". A sai vì các chuyên gia vẫn tranh luận về việc nên ưu tiên phương pháp nào. D cũng sai vì 20 năm là ví dụ về một kho lưu trữ bị bỏ mặc, không phải khoảng thời gian an toàn giữa hai lần chuyển đổi.",
+   "keyProblem": ""
+  },
+  {
+   "n": 40,
+   "explanation": "Chọn A vì theo Brackenfield ở đoạn G, khoản chi phí thực sự hạn chế khả năng duy trì kho lưu trữ là tiền lương của người kiểm tra dữ liệu, và cả hai đề xuất đều không giúp giảm khoản này. C sai vì chỉ Sandmouth đề xuất giải pháp lập pháp, và bà không bàn đến khả năng luật được thông qua.",
+   "keyProblem": ""
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+.setup { display: grid; gap: 0.5rem; margin-top: 1.25rem; padding: 0.875rem 1rem; background: var(--red-soft); border-left: 3px solid var(--red); }
+.setup code { overflow-wrap: anywhere; font-size: 0.9375em; }

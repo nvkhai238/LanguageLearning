@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Đoạn C cho biết việc nhận dạng phấn hoa dưới kính hiển vi mất nhiều thời gian và cần chuyên gia. Nhờ phương pháp giải trình tự, một máy có thể xử lý hàng trăm mẫu mỗi ngày. Đoạn G chỉ đề cập đến việc thay đổi cách chiếu sáng và cắt cỏ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Đoạn F giải thích rằng bướm đêm trưởng thành cần mật hoa, còn sâu bướm chỉ ăn được một vài loài cây, thậm chí chỉ một loài. Vì vậy, vườn hoa nhiều mật vẫn có thể không giúp ích gì cho thế hệ sau. Đoạn B chỉ mô tả cách bướm trưởng thành kiếm ăn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Đoạn B mô tả những đặc điểm thu hút bướm đêm gồm cánh hoa màu nhạt hoặc trắng dễ thấy trong bóng tối, hương thơm ngọt đậm sau hoàng hôn và ống mật hẹp mà chỉ vòi dài mới chạm tới được. Đoạn E nói về số lượt côn trùng ghé hoa dưới ánh đèn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Cuối đoạn G, tác giả thừa nhận rằng chúng ta biết khá rõ cần ngừng làm gì, nhưng chưa rõ các biện pháp đó sẽ mang lại lợi ích đến mức nào. Đoạn D lại nhấn mạnh sự nhất quán của các kết quả nghiên cứu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Đoạn E so sánh hai loại đèn đường và cho biết đèn trắng có nhiều ánh sáng xanh lam thu hút nhiều côn trùng hơn hẳn đèn màu cam trước đây. Đoạn G chỉ đề xuất chuyển sang ánh sáng có tông màu ấm hơn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Đoạn A cho biết hầu hết mọi người đều nghĩ đến ong khi được hỏi về loài thụ phấn và giải thích vì sao ong dễ nghiên cứu. Bài đọc không so sánh số lượng cây mà ong và các nhóm côn trùng khác thụ phấn, nên đáp án là NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Đoạn B cho biết phấn hoa bám vào đầu, chân và mặt dưới cơ thể bướm đêm, những chỗ người quan sát thông thường có thể không nghĩ đến việc kiểm tra. Cụm \"would not think to look\" diễn đạt cùng ý với \"might not think to check\", nên đáp án là TRUE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Đoạn D khẳng định rõ \"The night shift is not, on this evidence, a substitute for the day shift.\" Bướm đêm đảm nhiệm vai trò khác với côn trùng ban ngày và cây được cả hai nhóm thụ phấn phát triển tốt hơn, nên đáp án là FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Đoạn E cho biết một số thí nghiệm ghi nhận cả số lượt côn trùng ghé hoa lẫn lượng hạt cây tạo ra dưới đèn đường đều giảm. Cụm \"in several trials\" phù hợp với \"Some experiments\" trong câu hỏi, nên đáp án là TRUE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Đoạn E nói ánh sáng được chú ý nhiều nhất, nhưng đầu đoạn F khẳng định chính các nhà nghiên cứu ánh sáng cũng cho rằng đây không phải là mối đe dọa lớn nhất. Nguồn thức ăn của sâu bướm mới là yếu tố giới hạn quy mô quần thể, nên đáp án là FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 11,
+   "explanation": "Đoạn B viết \"It finds them mainly by smell\", nên đáp án là \"smell\" (khứu giác). Cụm \"a plume of scent\" chỉ luồng hương mà bướm đêm lần theo, còn câu hỏi hỏi bướm chủ yếu dùng giác quan nào để tìm hoa.",
+   "keyProblem": ""
+  },
+  {
+   "n": 12,
+   "explanation": "Đoạn C cho biết chỉ cần \"a short section of plant DNA\" là có thể xác định loài cây tạo ra hạt phấn. Đáp án là \"plant DNA\" vì câu hỏi hỏi loại vật chất được giải trình tự. Phấn hoa là mẫu đem phân tích, còn \"a short section\" chỉ cho biết lượng cần dùng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 13,
+   "explanation": "Đoạn G nêu điều kiện \"None of it will matter unless the caterpillar food comes back\", nên đáp án là \"caterpillar food\". Các biện pháp khác chỉ có tác dụng khi nguồn thức ăn của sâu bướm được khôi phục. Hoa nhiều mật chỉ giúp nuôi bướm trưởng thành.",
+   "keyProblem": ""
+  }
+ ]
+}

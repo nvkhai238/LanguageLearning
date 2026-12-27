@@ -1,0 +1,166 @@
+{
+ "items": [
+  {
+   "id": "wp_t2pa01_problem_solution_household_food_waste",
+   "title": "Household Food Waste in Wealthy Countries",
+   "topic": "Environment",
+   "outline": [
+    "Mở bài nêu hai yếu tố khiến các gia đình bỏ phí thức ăn còn dùng được là cách siêu thị khuyến mãi và cách ghi hạn trên bao bì.",
+    "Ở đoạn thân bài thứ nhất, giải thích vì sao các ưu đãi khi mua nhiều khiến khách mua quá nhu cầu, dẫn đến thức ăn bị hỏng trước khi dùng hết.",
+    "Phân tích nguyên nhân thứ hai là người mua nhầm ngày thực phẩm còn giữ được chất lượng tốt nhất với hạn dùng an toàn nên vứt bỏ cả những gói chưa mở.",
+    "Ở đoạn thân bài thứ hai, đề xuất áp dụng cùng một đơn giá dù khách mua lẻ hay mua theo lốc để họ không phải mua thêm mới được giá tốt.",
+    "Đề xuất chỉ ghi hạn dùng vì lý do an toàn khi thực sự có rủi ro, đồng thời bổ sung hướng dẫn ngắn về cách kiểm tra thực phẩm.",
+    "Dùng thì hiện tại đơn để mô tả thói quen và dùng should hoặc could để đề xuất giải pháp. Tránh thêm ý về trường học hay ứng dụng nếu chưa giải thích được ý đó giải quyết nguyên nhân nào."
+   ],
+   "phrases": [
+    {
+     "en": "go to waste",
+     "vi": "bị bỏ phí"
+    },
+    {
+     "en": "at the point of sale",
+     "vi": "ngay tại nơi bán hàng"
+    },
+    {
+     "en": "an incentive to buy more",
+     "vi": "động lực khiến khách mua nhiều hơn"
+    },
+    {
+     "en": "tackle a problem at source",
+     "vi": "giải quyết vấn đề từ gốc"
+    },
+    {
+     "en": "be safe to eat",
+     "vi": "vẫn có thể ăn được mà không gây hại"
+    },
+    {
+     "en": "a shift in behaviour",
+     "vi": "sự thay đổi trong cách hành xử"
+    },
+    {
+     "en": "account for the bulk of household food waste",
+     "vi": "chiếm phần lớn lượng thực phẩm bị bỏ phí trong gia đình"
+    },
+    {
+     "en": "pay the same price per unit",
+     "vi": "trả cùng một mức giá cho mỗi đơn vị sản phẩm"
+    },
+    {
+     "en": "confuse best-before dates with use-by dates",
+     "vi": "nhầm mốc thời gian thực phẩm giữ được chất lượng tốt nhất với hạn dùng an toàn"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "a sentence which explain",
+     "right": "a sentence which explains",
+     "reason": "The relative pronoun “which” refers to the singular noun “sentence”, so the verb must be “explains”."
+    }
+   ]
+  },
+  {
+   "id": "wp_t2pa02_problem_solution_delivery_vans",
+   "title": "Delivery Vans on Residential Streets",
+   "topic": "Society",
+   "outline": [
+    "Mở bài nêu rõ xe giao hàng chiếm chỗ dọc lề đường, gây khó khăn cho những người khác cùng sử dụng đường phố.",
+    "Ở đoạn thân bài thứ nhất, phân tích tình huống tài xế không có chỗ dừng hợp lệ nên phải đỗ song song với xe đã đỗ sát lề, khiến người đi xe đạp phải lách ra giữa dòng xe đang chạy.",
+    "Nêu vấn đề thứ hai là khi người nhận vắng nhà, tài xế phải quay lại nhiều lần để giao cùng một bưu kiện, làm tăng số chuyến xe trong khu dân cư.",
+    "Ở đoạn thân bài thứ hai, đề xuất chuyển một số chỗ đỗ xe thành khu vực giao nhận hàng có giới hạn thời gian và kiểm tra việc chấp hành.",
+    "Đề xuất chọn sẵn tủ nhận hàng gần nhà khi khách đặt mua món hàng nhỏ. Kết bài có thể đánh giá cao giải pháp này hơn vì nó giúp giảm số chuyến giao hàng.",
+    "Dùng thì hiện tại đơn để mô tả hệ quả thường gặp. Tránh sa vào lý do mua sắm trực tuyến trở nên phổ biến hoặc đề xuất phạt mà không nói rõ hành vi cần xử lý."
+   ],
+   "phrases": [
+    {
+     "en": "double-park outside houses",
+     "vi": "đỗ xe thành hàng thứ hai trước nhà dân"
+    },
+    {
+     "en": "at the expense of cyclists’ safety",
+     "vi": "gây tổn hại đến sự an toàn của người đi xe đạp"
+    },
+    {
+     "en": "put a strain on local roads",
+     "vi": "gây áp lực lên mạng lưới đường sá trong khu vực"
+    },
+    {
+     "en": "shift the cost onto residents",
+     "vi": "đẩy gánh nặng sang người dân địa phương"
+    },
+    {
+     "en": "free up space for delivery vans",
+     "vi": "dành thêm chỗ cho xe giao hàng"
+    },
+    {
+     "en": "at the point of ordering",
+     "vi": "ngay khi đặt hàng"
+    },
+    {
+     "en": "enforce time limits on loading bays",
+     "vi": "buộc tài xế tuân thủ giới hạn thời gian tại khu vực bốc dỡ hàng"
+    },
+    {
+     "en": "have a knock-on effect on bus services",
+     "vi": "kéo theo ảnh hưởng đến hoạt động của xe buýt"
+    },
+    {
+     "en": "make parcel lockers the default option",
+     "vi": "đặt tủ nhận hàng làm lựa chọn mặc định"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_t2pa03_problem_solution_first_homes",
+   "title": "Why Young Workers Cannot Afford Rent",
+   "topic": "Society",
+   "outline": [
+    "Mở bài chỉ rõ thành phố thiếu căn hộ nhỏ cho thuê với giá vừa túi tiền. Người trẻ còn phải cạnh tranh với nhà đầu tư mua nhà để sinh lời nên khó ra ở riêng.",
+    "Ở đoạn thân bài thứ nhất, giải thích cách định giá đất dựa trên phương án xây dựng có lợi nhuận cao nhất. Khi đã mua đất theo mức giá đó, chủ đầu tư khó có lãi nếu xây căn hộ cho thuê giá rẻ.",
+    "Phân tích lợi thế của người mua nhà để đầu tư khi trả giá và giải thích vì sao người có nhu cầu ở thực ngày càng khó tìm được chỗ ở phù hợp với thu nhập.",
+    "Ở đoạn thân bài thứ hai, đề xuất ấn định tỷ lệ căn hộ nhỏ phải duy trì mức giá phải chăng trước khi đất được bán. Khi đó, bên mua có thể tính chi phí thực hiện nghĩa vụ này vào giá mua đất.",
+    "Đề xuất đánh thuế cao khi mua căn nhà thứ hai hoặc thứ ba và hoàn một phần thuế cho người mua nhà lần đầu. Kết bài ưu tiên điều kiện cấp phép vì biện pháp này tác động trực tiếp đến loại nhà được xây.",
+    "Dùng thì hiện tại đơn để giải thích cơ chế định giá và câu điều kiện để phân tích tác động của chính sách. Tránh chỉ quy nguyên nhân cho lương thấp hoặc kêu gọi xây thêm nhà chung chung."
+   ],
+   "phrases": [
+    {
+     "en": "be priced out of the rental market",
+     "vi": "không còn đủ khả năng thuê nhà vì giá quá cao"
+    },
+    {
+     "en": "the share of income spent on rent",
+     "vi": "tỷ lệ thu nhập dành để trả tiền thuê nhà"
+    },
+    {
+     "en": "planning permission for a housing development",
+     "vi": "giấy phép quy hoạch cho một dự án nhà ở"
+    },
+    {
+     "en": "come onto the market",
+     "vi": "được đưa ra thị trường"
+    },
+    {
+     "en": "outbid first-time buyers for a flat",
+     "vi": "trả giá cao hơn người mua nhà lần đầu để giành mua một căn hộ"
+    },
+    {
+     "en": "absorb the cost of providing affordable housing",
+     "vi": "tự gánh chi phí cung cấp nhà ở giá phải chăng"
+    },
+    {
+     "en": "at the expense of first-time buyers",
+     "vi": "gây bất lợi cho người mua nhà lần đầu"
+    },
+    {
+     "en": "keep pace with rising rents",
+     "vi": "theo kịp đà tăng của giá thuê nhà"
+    },
+    {
+     "en": "be priced into the value of the land",
+     "vi": "được tính vào giá trị của khu đất"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

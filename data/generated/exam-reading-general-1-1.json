@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Đoạn C ghi rõ \"with no concessionary rate\", nghĩa là không ai được giảm học phí 120 bảng. A và F đều có mức học phí thấp hơn dành cho một số đối tượng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Đoạn C yêu cầu học viên tự mang một chiếc ghế nhỏ của mình đến buổi đầu tiên để tập bọc ghế. Ở D, máy ảnh là dụng cụ học tập, còn ở A, hộp đựng chỉ dùng để mang bánh về.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Đoạn E ghi \"paid at the door, with no need to book\", nghĩa là bạn có thể đến và trả tiền từng buổi mà không cần đặt chỗ trước. A khuyên đăng ký sớm, còn buổi đánh giá ở B chỉ giúp xác định trình độ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Đoạn F cho biết những người đã có tên trong danh sách chờ được cấp đất làm vườn của thị trấn sẽ được ưu tiên khi xét chỗ học. B chỉ nêu điều kiện để được tham gia khóa học, không nói ai được ưu tiên.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Đoạn B có buổi đánh giá miễn phí vào ngày 22 tháng 9 để người học kiểm tra xem trình độ của mình có phù hợp với lớp hay không. A không yêu cầu kinh nghiệm và E không yêu cầu hát thử, nên cả hai đều không có bước đánh giá trình độ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Đoạn G yêu cầu mang giấy tờ chứng minh địa chỉ, tức \"proof of address\", đến quầy thông tin. Cụm \"dated within the last three months\" chỉ nêu yêu cầu về ngày ghi trên giấy tờ, và thêm vào sẽ vượt giới hạn ba từ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Đoạn H cho phép người lớn mượn tổng cộng 12 món cùng lúc, nhưng quy định \"no more than four may be DVDs\". Câu hỏi chỉ hỏi số DVD nên đáp án là \"four\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Đoạn I ghi \"up to two hours a day\", nghĩa là mỗi thành viên được sử dụng phòng học tối đa hai giờ mỗi ngày. Đáp án là \"two hours\", còn \"two weeks\" là khoảng thời gian có thể đặt phòng trước.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Đoạn I cấm mang đồ uống nóng vào phòng học nhưng cho phép mang \"covered water bottles\". Nếu chỉ viết \"water bottles\", bạn sẽ bỏ sót điều kiện là chai nước phải có nắp đậy.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Đoạn J cho biết từ ngày 6 tháng 1, rác tái chế sẽ được thu gom hai tuần một lần thay vì hằng tuần. Bài đọc không nêu lý do thay đổi nên không thể xác nhận hay bác bỏ mục đích giảm chi phí. Đáp án là NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 11,
+   "explanation": "Đoạn J cho biết các hộ chuyển sang lịch thu gom vào thứ Năm sẽ nhận được thư riêng trong tháng 12, nên đáp án là TRUE. Thông tin lịch thu gom không đổi chỉ áp dụng cho đa số hộ dân.",
+   "keyProblem": ""
+  },
+  {
+   "n": 12,
+   "explanation": "Đoạn K cho phép bỏ chung cả năm loại vật liệu vào thùng màu xanh dương và ghi rõ \"they no longer need to be sorted\". Điều này trái với nhận định rằng phải để riêng từng loại, nên đáp án là FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 13,
+   "explanation": "Đoạn K cho biết rác thực phẩm vẫn được bỏ vào thùng nhỏ màu nâu và được thu gom \"weekly throughout the year\", nên đáp án là TRUE. Lịch thu gom hai tuần một lần áp dụng cho rác tái chế.",
+   "keyProblem": ""
+  },
+  {
+   "n": 14,
+   "explanation": "Đoạn L ghi rõ \"The council does not collect soil, rubble or tree stumps\". Người dân phải mang gạch đá vụn đến trung tâm xử lý rác trên đường Marlow, nên nhận định có thể để bên cạnh thùng rác làm vườn để chờ thu gom là FALSE.",
+   "keyProblem": ""
+  }
+ ]
+}

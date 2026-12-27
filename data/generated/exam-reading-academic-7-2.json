@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 14,
+   "explanation": "Đoạn C giải thích rằng các bộ phận của nhà chợ đều được đặt mua theo kích thước tiêu chuẩn trong danh mục của các xưởng đúc. Vì vậy, nhiều thị trấn có thể dùng cùng một kiểu mái. Đoạn A chỉ nói nhà chợ rất phổ biến, không giải thích vì sao chúng trông giống nhau.",
+   "keyProblem": ""
+  },
+  {
+   "n": 15,
+   "explanation": "Đoạn E cho biết khi nhà chợ mới mở, một số người bán hàng bằng giỏ hoặc xe đẩy không kiếm đủ tiền trả tiền thuê sạp hằng tuần. Đoạn G cũng nói đến người không đủ sức trả tiền thuê, nhưng đó là sau khi nhà chợ được trùng tu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 16,
+   "explanation": "Đoạn F cho biết từ khi có tủ lạnh ở nhà, người dân không còn phải mua thực phẩm dễ hỏng ba lần mỗi tuần. Đoạn E chỉ nói về thay đổi nơi bán hàng của những người bán nghèo nhất, không đề cập đến tần suất đi chợ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 17,
+   "explanation": "Đoạn G cho biết trong mọi buổi tham vấn, các hiệp hội tiểu thương đều lên tiếng rằng nhà chợ được bảo tồn nhưng hoạt động buôn bán truyền thống thì không. Đoạn E mô tả khó khăn của người bán hàng nhưng không ghi nhận ý kiến phản đối của họ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 18,
+   "explanation": "Đoạn F nêu rõ nhiều nhà chợ bị phá bỏ trong giai đoạn \"between 1960 and 1980\" để xây khu mua sắm và bãi đỗ xe. Năm 1968 ở đoạn G chỉ là mốc giả định về một nhà chợ đến nay vẫn còn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 19,
+   "explanation": "Trong đoạn A, \"they were struck at dusk\" có nghĩa là các sạp được tháo dỡ lúc chạng vạng. Đề đã có sẵn \"at\" nên chỉ cần điền \"dusk\". Từ \"night\" không xuất hiện trong bài đọc.",
+   "keyProblem": ""
+  },
+  {
+   "n": 20,
+   "explanation": "Đoạn B nêu hai nguồn tiền trả nợ là tiền thuê sạp và phí thu trên hàng hóa đưa vào chợ. Tiền thuê sạp đã có trong câu hỏi nên cần điền \"tolls\". Dạng số ít \"toll\" không phù hợp vì trước chỗ trống không có mạo từ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 21,
+   "explanation": "Đoạn D viết \"lean heavily on cleanliness and on the quality of what was sold\", nghĩa là các bản giới thiệu nhấn mạnh vấn đề vệ sinh và chất lượng hàng hóa. Vì vậy, đáp án là \"cleanliness\". Từ \"supervision\" chỉ việc quản lý hoạt động buôn bán mà nhà chợ giúp chính quyền thực hiện.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Đoạn E cho biết các thị trấn cấp giấy phép bán hàng trên phố nhưng số giấy phép ít hơn số người bán. Bài đọc dùng dạng số nhiều \"licences\" hai lần, phù hợp với \"them\" trong câu hỏi. Còn \"stalls\" là các sạp cho thuê bên trong nhà chợ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Đoạn D cho biết hiếm khi có thể dựa vào biên bản họp để biết hội đồng coi trọng sức khỏe cộng đồng hay nguồn thu hơn, nên chọn B. D dễ gây nhầm vì các bản giới thiệu nhấn mạnh vấn đề vệ sinh, nhưng điều đó không cho biết động cơ nào thực sự quan trọng hơn với hội đồng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Đoạn F viết \"The decisive change was the car\" và giải thích rằng nhà chợ không có chỗ đỗ xe, nên chọn C. Các chuỗi cửa hàng tạp hóa ở A giành mất khách mua hàng đóng gói đầu tiên, nhưng tác giả không coi đó là yếu tố quyết định.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Đoạn G viết \"The building is preserved and the trade is not\", nên chọn B. Sau khi trùng tu, giá thuê sạp cao đến mức những người bán cá và rau quả trước đây không trả nổi. A sai vì tác giả không hề đánh giá chất lượng trùng tu là kém.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Đoạn H kết luận rằng các nhà chợ đã khiến người ta mặc nhiên coi việc buôn bán trong đô thị phải có địa điểm cố định, giấy phép và địa chỉ, nên chọn B. D sai vì mọi trung tâm mua sắm về sau đều được xây dựng dựa trên quan niệm này.",
+   "keyProblem": ""
+  }
+ ]
+}

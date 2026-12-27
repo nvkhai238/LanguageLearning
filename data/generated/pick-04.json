@@ -1,0 +1,804 @@
+{
+ "items": [
+  {
+   "word": "headline",
+   "score": 6
+  },
+  {
+   "word": "consider",
+   "score": 9
+  },
+  {
+   "word": "credit",
+   "score": 7
+  },
+  {
+   "word": "royal",
+   "score": 4
+  },
+  {
+   "word": "uncomfortable",
+   "score": 2
+  },
+  {
+   "word": "explore",
+   "score": 7
+  },
+  {
+   "word": "peel",
+   "score": 3
+  },
+  {
+   "word": "fiction",
+   "score": 6
+  },
+  {
+   "word": "fully",
+   "score": 2
+  },
+  {
+   "word": "spot",
+   "score": 4
+  },
+  {
+   "word": "ought",
+   "score": 6
+  },
+  {
+   "word": "napkin",
+   "score": 2
+  },
+  {
+   "word": "brave",
+   "score": 3
+  },
+  {
+   "word": "porridge",
+   "score": 2
+  },
+  {
+   "word": "surf",
+   "score": 3
+  },
+  {
+   "word": "roughly",
+   "score": 9
+  },
+  {
+   "word": "disk",
+   "score": 4
+  },
+  {
+   "word": "mosquito",
+   "score": 6
+  },
+  {
+   "word": "secondly",
+   "score": 5
+  },
+  {
+   "word": "rail",
+   "score": 7
+  },
+  {
+   "word": "idiot",
+   "score": 0
+  },
+  {
+   "word": "canoeing",
+   "score": 3
+  },
+  {
+   "word": "handle",
+   "score": 7
+  },
+  {
+   "word": "exchange",
+   "score": 8
+  },
+  {
+   "word": "stormy",
+   "score": 2
+  },
+  {
+   "word": "handout",
+   "score": 6
+  },
+  {
+   "word": "sociable",
+   "score": 5
+  },
+  {
+   "word": "favor",
+   "score": 4
+  },
+  {
+   "word": "waterskiing",
+   "score": 1
+  },
+  {
+   "word": "audience",
+   "score": 7
+  },
+  {
+   "word": "emergency",
+   "score": 7
+  },
+  {
+   "word": "sportswear",
+   "score": 2
+  },
+  {
+   "word": "revise",
+   "score": 6
+  },
+  {
+   "word": "lid",
+   "score": 3
+  },
+  {
+   "word": "graduation",
+   "score": 6
+  },
+  {
+   "word": "cashier",
+   "score": 3
+  },
+  {
+   "word": "bargain",
+   "score": 4
+  },
+  {
+   "word": "educate",
+   "score": 7
+  },
+  {
+   "word": "excitement",
+   "score": 2
+  },
+  {
+   "word": "listener",
+   "score": 2
+  },
+  {
+   "word": "attack",
+   "score": 5
+  },
+  {
+   "word": "blow",
+   "score": 3
+  },
+  {
+   "word": "storeroom",
+   "score": 2
+  },
+  {
+   "word": "rid",
+   "score": 5
+  },
+  {
+   "word": "indeed",
+   "score": 8
+  },
+  {
+   "word": "tutor",
+   "score": 7
+  },
+  {
+   "word": "allergy",
+   "score": 6
+  },
+  {
+   "word": "ferry",
+   "score": 5
+  },
+  {
+   "word": "state",
+   "score": 9
+  },
+  {
+   "word": "column",
+   "score": 7
+  },
+  {
+   "word": "remind",
+   "score": 4
+  },
+  {
+   "word": "orchestra",
+   "score": 4
+  },
+  {
+   "word": "physical",
+   "score": 8
+  },
+  {
+   "word": "medical",
+   "score": 8
+  },
+  {
+   "word": "stripes",
+   "score": 3
+  },
+  {
+   "word": "editor",
+   "score": 6
+  },
+  {
+   "word": "delay",
+   "score": 8
+  },
+  {
+   "word": "shave",
+   "score": 2
+  },
+  {
+   "word": "bend",
+   "score": 5
+  },
+  {
+   "word": "lamb",
+   "score": 3
+  },
+  {
+   "word": "pride",
+   "score": 5
+  },
+  {
+   "word": "cap",
+   "score": 2
+  },
+  {
+   "word": "peach",
+   "score": 2
+  },
+  {
+   "word": "burglar",
+   "score": 4
+  },
+  {
+   "word": "sender",
+   "score": 2
+  },
+  {
+   "word": "crop",
+   "score": 8
+  },
+  {
+   "word": "impress",
+   "score": 5
+  },
+  {
+   "word": "fetch",
+   "score": 3
+  },
+  {
+   "word": "freeze",
+   "score": 6
+  },
+  {
+   "word": "customs",
+   "score": 6
+  },
+  {
+   "word": "headmaster",
+   "score": 3
+  },
+  {
+   "word": "multiplication",
+   "score": 4
+  },
+  {
+   "word": "dislike",
+   "score": 1
+  },
+  {
+   "word": "filling",
+   "score": 3
+  },
+  {
+   "word": "admire",
+   "score": 5
+  },
+  {
+   "word": "condition",
+   "score": 9
+  },
+  {
+   "word": "separate",
+   "score": 8
+  },
+  {
+   "word": "yawn",
+   "score": 2
+  },
+  {
+   "word": "chilli",
+   "score": 2
+  },
+  {
+   "word": "ripe",
+   "score": 5
+  },
+  {
+   "word": "stinky",
+   "score": 0
+  },
+  {
+   "word": "talented",
+   "score": 4
+  },
+  {
+   "word": "jealous",
+   "score": 3
+  },
+  {
+   "word": "peanut",
+   "score": 3
+  },
+  {
+   "word": "kit",
+   "score": 5
+  },
+  {
+   "word": "farther",
+   "score": 3
+  },
+  {
+   "word": "landlady",
+   "score": 3
+  },
+  {
+   "word": "enormous",
+   "score": 7
+  },
+  {
+   "word": "arrangement",
+   "score": 6
+  },
+  {
+   "word": "lay",
+   "score": 5
+  },
+  {
+   "word": "compliment",
+   "score": 4
+  },
+  {
+   "word": "refund",
+   "score": 6
+  },
+  {
+   "word": "gymnastics",
+   "score": 3
+  },
+  {
+   "word": "power",
+   "score": 8
+  },
+  {
+   "word": "podcast",
+   "score": 5
+  },
+  {
+   "word": "heavily",
+   "score": 7
+  },
+  {
+   "word": "misunderstand",
+   "score": 2
+  },
+  {
+   "word": "elementary",
+   "score": 6
+  },
+  {
+   "word": "zone",
+   "score": 7
+  },
+  {
+   "word": "mixed",
+   "score": 4
+  },
+  {
+   "word": "pint",
+   "score": 2
+  },
+  {
+   "word": "apart",
+   "score": 5
+  },
+  {
+   "word": "expert",
+   "score": 8
+  },
+  {
+   "word": "alike",
+   "score": 6
+  },
+  {
+   "word": "celebration",
+   "score": 4
+  },
+  {
+   "word": "vinegar",
+   "score": 3
+  },
+  {
+   "word": "chart",
+   "score": 9
+  },
+  {
+   "word": "talent",
+   "score": 6
+  },
+  {
+   "word": "bounce",
+   "score": 4
+  },
+  {
+   "word": "relaxation",
+   "score": 5
+  },
+  {
+   "word": "tuna",
+   "score": 3
+  },
+  {
+   "word": "landing",
+   "score": 4
+  },
+  {
+   "word": "stylish",
+   "score": 3
+  },
+  {
+   "word": "national",
+   "score": 8
+  },
+  {
+   "word": "flute",
+   "score": 2
+  },
+  {
+   "word": "peaceful",
+   "score": 4
+  },
+  {
+   "word": "imagination",
+   "score": 6
+  },
+  {
+   "word": "unfriendly",
+   "score": 1
+  },
+  {
+   "word": "challenge",
+   "score": 9
+  },
+  {
+   "word": "teacup",
+   "score": 1
+  },
+  {
+   "word": "upload",
+   "score": 5
+  },
+  {
+   "word": "statement",
+   "score": 9
+  },
+  {
+   "word": "bride",
+   "score": 3
+  },
+  {
+   "word": "confused",
+   "score": 4
+  },
+  {
+   "word": "rarely",
+   "score": 7
+  },
+  {
+   "word": "canal",
+   "score": 7
+  },
+  {
+   "word": "wildlife",
+   "score": 8
+  },
+  {
+   "word": "chest",
+   "score": 4
+  },
+  {
+   "word": "hardly",
+   "score": 6
+  },
+  {
+   "word": "fond",
+   "score": 4
+  },
+  {
+   "word": "exhibition",
+   "score": 7
+  },
+  {
+   "word": "difficulty",
+   "score": 6
+  },
+  {
+   "word": "horror",
+   "score": 3
+  },
+  {
+   "word": "biography",
+   "score": 5
+  },
+  {
+   "word": "bet",
+   "score": 3
+  },
+  {
+   "word": "site",
+   "score": 9
+  },
+  {
+   "word": "daylight",
+   "score": 5
+  },
+  {
+   "word": "notepaper",
+   "score": 1
+  },
+  {
+   "word": "backwards",
+   "score": 3
+  },
+  {
+   "word": "pale",
+   "score": 4
+  },
+  {
+   "word": "nap",
+   "score": 3
+  },
+  {
+   "word": "licence",
+   "score": 7
+  },
+  {
+   "word": "diploma",
+   "score": 6
+  },
+  {
+   "word": "entertainment",
+   "score": 7
+  },
+  {
+   "word": "wonder",
+   "score": 4
+  },
+  {
+   "word": "addition",
+   "score": 8
+  },
+  {
+   "word": "dusty",
+   "score": 2
+  },
+  {
+   "word": "rafting",
+   "score": 3
+  },
+  {
+   "word": "merry",
+   "score": 1
+  },
+  {
+   "word": "eyebrow",
+   "score": 2
+  },
+  {
+   "word": "ghost",
+   "score": 2
+  },
+  {
+   "word": "unemployed",
+   "score": 8
+  },
+  {
+   "word": "drummer",
+   "score": 1
+  },
+  {
+   "word": "divide",
+   "score": 8
+  },
+  {
+   "word": "recognise",
+   "score": 8
+  },
+  {
+   "word": "fare",
+   "score": 6
+  },
+  {
+   "word": "collar",
+   "score": 3
+  },
+  {
+   "word": "fold",
+   "score": 4
+  },
+  {
+   "word": "melt",
+   "score": 7
+  },
+  {
+   "word": "widely",
+   "score": 8
+  },
+  {
+   "word": "stapler",
+   "score": 2
+  },
+  {
+   "word": "joy",
+   "score": 3
+  },
+  {
+   "word": "guard",
+   "score": 4
+  },
+  {
+   "word": "underline",
+   "score": 4
+  },
+  {
+   "word": "disappointment",
+   "score": 3
+  },
+  {
+   "word": "workout",
+   "score": 4
+  },
+  {
+   "word": "angel",
+   "score": 2
+  },
+  {
+   "word": "farming",
+   "score": 8
+  },
+  {
+   "word": "achievement",
+   "score": 8
+  },
+  {
+   "word": "spill",
+   "score": 5
+  },
+  {
+   "word": "guesthouse",
+   "score": 4
+  },
+  {
+   "word": "account",
+   "score": 6
+  },
+  {
+   "word": "unkind",
+   "score": 1
+  },
+  {
+   "word": "silence",
+   "score": 4
+  },
+  {
+   "word": "acceptable",
+   "score": 8
+  },
+  {
+   "word": "embarrassing",
+   "score": 4
+  },
+  {
+   "word": "booklet",
+   "score": 5
+  },
+  {
+   "word": "novel",
+   "score": 6
+  },
+  {
+   "word": "wise",
+   "score": 4
+  },
+  {
+   "word": "negative",
+   "score": 9
+  },
+  {
+   "word": "mat",
+   "score": 2
+  },
+  {
+   "word": "persuade",
+   "score": 8
+  },
+  {
+   "word": "racing",
+   "score": 3
+  },
+  {
+   "word": "vet",
+   "score": 4
+  },
+  {
+   "word": "generation",
+   "score": 9
+  },
+  {
+   "word": "postpone",
+   "score": 7
+  },
+  {
+   "word": "crown",
+   "score": 3
+  },
+  {
+   "word": "crime",
+   "score": 8
+  },
+  {
+   "word": "escape",
+   "score": 5
+  },
+  {
+   "word": "intermediate",
+   "score": 7
+  },
+  {
+   "word": "raw",
+   "score": 5
+  },
+  {
+   "word": "fur",
+   "score": 4
+  },
+  {
+   "word": "subtract",
+   "score": 5
+  },
+  {
+   "word": "suitable",
+   "score": 8
+  },
+  {
+   "word": "hop",
+   "score": 2
+  },
+  {
+   "word": "ambulance",
+   "score": 4
+  },
+  {
+   "word": "volcano",
+   "score": 6
+  },
+  {
+   "word": "pin",
+   "score": 3
+  },
+  {
+   "word": "shared",
+   "score": 5
+  },
+  {
+   "word": "judge",
+   "score": 7
+  }
+ ]
+}

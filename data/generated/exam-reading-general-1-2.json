@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 15,
+   "explanation": "Đoạn B quy định số ngày phép chuyển sang năm sau phải được dùng chậm nhất vào \"30 June\", nếu không sẽ mất. \"31 March\" là ngày kết thúc năm nghỉ phép, còn \"four weeks\" là thời gian phải báo trước khi xin nghỉ từ năm ngày liên tiếp trở lên.",
+   "keyProblem": ""
+  },
+  {
+   "n": 16,
+   "explanation": "Theo đoạn C, nếu nghỉ ốm tối đa bảy ngày, nhân viên chỉ cần tự xác nhận tình trạng bệnh, tức là \"self-certification\". Chỉ từ ngày thứ tám mới cần giấy xác nhận của bác sĩ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 17,
+   "explanation": "Đoạn C yêu cầu nhân viên điền \"return-to-work form\" vào ngày đầu tiên đi làm lại rồi nộp cho quản lý. \"certificate\" là giấy do bác sĩ cấp từ ngày nghỉ ốm thứ tám. Hãy giữ nguyên các dấu gạch nối trong đáp án.",
+   "keyProblem": ""
+  },
+  {
+   "n": 18,
+   "explanation": "Đoạn C nêu rõ việc nhờ đồng nghiệp chuyển lời không được tính là thông báo nghỉ ốm, nên điền \"notification\". \"unauthorised absence\" là cách công ty có thể xử lý trường hợp nhân viên nhiều lần không thông báo.",
+   "keyProblem": ""
+  },
+  {
+   "n": 19,
+   "explanation": "Theo đoạn A, nhân viên toàn thời gian được nghỉ phép 25 ngày mỗi năm, chưa tính các ngày lễ. Chỉ điền \"25\" vì sau chỗ trống đã có từ \"days\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 20,
+   "explanation": "Đoạn B cho phép chuyển hơn năm ngày phép sang năm sau chỉ khi quản lý đã từ chối cho nghỉ vì lý do vận hành, tức là \"operational reasons\", và ghi nhận việc từ chối ngay lúc đó. \"five days\" là giới hạn thông thường, còn câu hỏi yêu cầu lý do từ chối.",
+   "keyProblem": ""
+  },
+  {
+   "n": 21,
+   "explanation": "Theo đoạn D, khi người thân qua đời hoặc mắc bệnh nặng, nhân viên được nghỉ tối đa ba ngày và hưởng nguyên lương, tức là \"full pay\". \"unpaid\" áp dụng cho trường hợp nghỉ để giải quyết việc đột xuất liên quan đến người phụ thuộc.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Đoạn D cho biết đơn xin nghỉ không lương trên một tháng chỉ được xem xét sau khi nhân viên đã làm việc liên tục \"two years\". \"one month\" là mốc thời gian nghỉ, còn chỗ trống hỏi thời gian làm việc.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Đoạn E cho biết người có giấy phép đỗ xe sẽ mất quyền sử dụng chỗ đỗ nếu không dùng trong ba tháng liên tiếp, nên chọn A. Tủ đồ ở D được dọn vào tháng Tám hằng năm dù có được sử dụng hay không, còn thẻ ở E phải trả khi lý do cấp thẻ không còn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Đoạn F cho biết nếu nhân viên nghỉ việc trước khi trả hết tiền mua xe đạp, khoản còn nợ sẽ bị trừ vào lương kỳ cuối, nên chọn B. A không đề cập đến khoản nợ nào, còn ở C, khách thanh toán bằng thẻ ngay khi mua đồ ăn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Đoạn G nói rõ căng tin đóng cửa vào cuối tuần, nên chọn C. E cũng nêu giờ mở cửa các ngày trong tuần nhưng cho biết nhân viên vẫn có thể dùng thẻ để vào tòa nhà ngoài giờ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Theo đoạn I, bộ phận quản lý cơ sở vật chất chỉ cấp thẻ ra vào ngoài giờ khi có văn bản chấp thuận của trưởng bộ phận, nên chọn E. Giấy phép đỗ xe ở A được phân bổ theo điểm, còn thẻ khách ở F được phát khi khách đến quầy lễ tân.",
+   "keyProblem": ""
+  },
+  {
+   "n": 27,
+   "explanation": "Đoạn J cho biết khách nhận thẻ tại quầy lễ tân và phải trả lại khi ra về, nên chọn F. Thẻ ra vào ngoài giờ ở E chỉ phải trả khi lý do cấp thẻ không còn, chứ không phải mỗi lần rời tòa nhà.",
+   "keyProblem": ""
+  }
+ ]
+}

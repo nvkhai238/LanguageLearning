@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "encounter",
+   "topic": "General",
+   "def": "To meet someone or experience a situation unexpectedly.",
+   "vi": "gặp, gặp phải",
+   "example": "We encountered several unexpected problems during our trip to the mountains.",
+   "exampleVi": "Chúng tôi gặp phải một số vấn đề ngoài dự kiến trong chuyến đi lên núi."
+  },
+  {
+   "word": "encourage",
+   "topic": "Communication",
+   "def": "To give someone the confidence or support they need to do something.",
+   "vi": "khuyến khích, động viên",
+   "example": "My teacher encouraged me to enter the school writing competition.",
+   "exampleVi": "Giáo viên của tôi đã động viên tôi tham gia cuộc thi viết của trường."
+  },
+  {
+   "word": "encroach",
+   "topic": "General",
+   "def": "To gradually take over space, time, or rights that belong to someone else.",
+   "vi": "lấn chiếm, xâm phạm",
+   "example": "New housing developments are beginning to encroach on nearby farmland.",
+   "exampleVi": "Các khu dân cư mới đang bắt đầu lấn chiếm đất nông nghiệp gần đó."
+  },
+  {
+   "word": "endeavor",
+   "topic": "General",
+   "def": "To make a serious effort to achieve something.",
+   "vi": "nỗ lực, cố gắng",
+   "example": "We will endeavor to respond to all complaints within two working days.",
+   "exampleVi": "Chúng tôi sẽ cố gắng phản hồi mọi khiếu nại trong vòng hai ngày làm việc."
+  },
+  {
+   "word": "endeavour",
+   "topic": "General",
+   "def": "A determined effort to achieve a particular goal.",
+   "vi": "sự nỗ lực, sự cố gắng",
+   "example": "Restoring the old theatre was a collective endeavour involving hundreds of volunteers.",
+   "exampleVi": "Việc khôi phục nhà hát cũ là một nỗ lực chung của hàng trăm tình nguyện viên."
+  },
+  {
+   "word": "endurance",
+   "topic": "Health",
+   "def": "The ability to keep going despite tiredness, pain, or difficult conditions.",
+   "vi": "sức bền, khả năng chịu đựng",
+   "example": "Regular swimming can improve your endurance and strengthen your muscles.",
+   "exampleVi": "Bơi lội thường xuyên có thể cải thiện sức bền và giúp cơ bắp khỏe hơn."
+  },
+  {
+   "word": "endure",
+   "topic": "General",
+   "def": "To experience something painful or difficult without giving up.",
+   "vi": "chịu đựng, chịu",
+   "example": "The climbers had to endure freezing temperatures for several nights.",
+   "exampleVi": "Những người leo núi phải chịu đựng cái lạnh buốt giá suốt nhiều đêm."
+  },
+  {
+   "word": "enforce",
+   "topic": "Society",
+   "def": "To make sure that people obey a law or rule.",
+   "vi": "thực thi, buộc tuân thủ",
+   "example": "Police are using cameras to enforce speed limits on busy roads.",
+   "exampleVi": "Cảnh sát đang sử dụng camera để buộc người lái xe tuân thủ giới hạn tốc độ trên các tuyến đường đông đúc."
+  },
+  {
+   "word": "engage",
+   "topic": "Education",
+   "def": "To attract someone's attention and keep them interested in something.",
+   "vi": "thu hút, lôi cuốn",
+   "example": "The teacher used short videos to engage students in the lesson.",
+   "exampleVi": "Giáo viên sử dụng những đoạn video ngắn để thu hút học sinh vào bài học."
+  },
+  {
+   "word": "enormous",
+   "topic": "General",
+   "def": "Extremely large in size, amount, or degree.",
+   "vi": "khổng lồ, vô cùng lớn",
+   "example": "The new factory consumes an enormous amount of water every day.",
+   "exampleVi": "Nhà máy mới tiêu thụ một lượng nước khổng lồ mỗi ngày."
+  },
+  {
+   "word": "enquire",
+   "topic": "Communication",
+   "def": "To ask someone for information about something.",
+   "vi": "hỏi, hỏi thông tin",
+   "example": "I called the hotel to enquire about room prices for July.",
+   "exampleVi": "Tôi gọi điện cho khách sạn để hỏi giá phòng trong tháng Bảy."
+  },
+  {
+   "word": "enrich",
+   "topic": "Education",
+   "def": "To improve something by adding interest, value, or new experiences.",
+   "vi": "làm phong phú, làm giàu",
+   "example": "Reading books from different cultures can enrich your understanding of the world.",
+   "exampleVi": "Đọc sách từ nhiều nền văn hóa khác nhau có thể làm phong phú thêm hiểu biết của bạn về thế giới."
+  },
+  {
+   "word": "enrol",
+   "topic": "Education",
+   "def": "To officially join a course, school, or organisation.",
+   "vi": "đăng ký học, ghi danh",
+   "example": "I plan to enrol in an evening English course next month.",
+   "exampleVi": "Tôi dự định đăng ký học một khóa tiếng Anh buổi tối vào tháng tới."
+  },
+  {
+   "word": "ensue",
+   "topic": "General",
+   "def": "To happen after an event, often as a result of it.",
+   "vi": "xảy ra sau đó, tiếp diễn sau đó",
+   "example": "A heated debate ensued after the government announced its new policy.",
+   "exampleVi": "Một cuộc tranh luận gay gắt đã nổ ra sau khi chính phủ công bố chính sách mới."
+  },
+  {
+   "word": "entail",
+   "topic": "General",
+   "def": "To involve something as a necessary part or consequence.",
+   "vi": "đòi hỏi, kéo theo",
+   "example": "The new position will entail frequent travel to our overseas offices.",
+   "exampleVi": "Vị trí mới sẽ đòi hỏi bạn thường xuyên đi công tác tại các văn phòng ở nước ngoài của chúng tôi."
+  },
+  {
+   "word": "entertainment",
+   "topic": "Culture",
+   "def": "Activities or performances that people watch or take part in for enjoyment.",
+   "vi": "sự giải trí, hoạt động giải trí",
+   "example": "The festival offers free entertainment for children, including music and puppet shows.",
+   "exampleVi": "Lễ hội có các hoạt động giải trí miễn phí cho trẻ em, bao gồm biểu diễn âm nhạc và múa rối."
+  },
+  {
+   "word": "enthusiasm",
+   "topic": "Emotions",
+   "def": "A strong feeling of interest and excitement about something.",
+   "vi": "sự nhiệt tình, sự hào hứng",
+   "example": "The students showed great enthusiasm for the new science project.",
+   "exampleVi": "Các học sinh tỏ ra rất hào hứng với dự án khoa học mới."
+  },
+  {
+   "word": "entitle",
+   "topic": "Society",
+   "def": "To give someone the right to have or do something.",
+   "vi": "cho phép, trao quyền, cho hưởng",
+   "example": "Your student card entitles you to a discount on train tickets.",
+   "exampleVi": "Thẻ sinh viên cho phép bạn được giảm giá khi mua vé tàu."
+  },
+  {
+   "word": "entity",
+   "topic": "Business",
+   "def": "Something that exists independently, especially an organisation or business.",
+   "vi": "thực thể, đơn vị độc lập",
+   "example": "Although the company owns both hospitals, each operates as a separate entity.",
+   "exampleVi": "Mặc dù công ty sở hữu cả hai bệnh viện, mỗi bệnh viện vẫn hoạt động như một đơn vị độc lập."
+  },
+  {
+   "word": "entrepreneur",
+   "topic": "Business",
+   "def": "A person who starts a business and risks losing money to make a profit.",
+   "vi": "doanh nhân, người khởi nghiệp",
+   "example": "The young entrepreneur invested her savings in an online clothing business.",
+   "exampleVi": "Nữ doanh nhân trẻ đã đầu tư tiền tiết kiệm của mình vào việc kinh doanh quần áo trực tuyến."
+  },
+  {
+   "word": "envisage",
+   "topic": "General",
+   "def": "To imagine something that might happen in the future.",
+   "vi": "hình dung, dự tính",
+   "example": "I can envisage a future where most people work from home.",
+   "exampleVi": "Tôi có thể hình dung một tương lai mà phần lớn mọi người làm việc tại nhà."
+  },
+  {
+   "word": "envision",
+   "topic": "General",
+   "def": "To form a mental picture of a possible future situation.",
+   "vi": "hình dung, mường tượng",
+   "example": "Urban planners envision a city with more parks and fewer cars.",
+   "exampleVi": "Các nhà quy hoạch đô thị hình dung một thành phố có nhiều công viên hơn và ít ô tô hơn."
+  },
+  {
+   "word": "equator",
+   "topic": "Science",
+   "def": "An imaginary line around the middle of Earth, equally distant from both poles.",
+   "vi": "đường xích đạo",
+   "example": "Countries near the equator generally have warm weather throughout the year.",
+   "exampleVi": "Các quốc gia gần đường xích đạo thường có khí hậu ấm nóng quanh năm."
+  },
+  {
+   "word": "equip",
+   "topic": "General",
+   "def": "To provide someone or something with the tools or supplies needed for a task.",
+   "vi": "trang bị, cung cấp",
+   "example": "The school plans to equip every classroom with a projector.",
+   "exampleVi": "Nhà trường dự định trang bị máy chiếu cho mọi phòng học."
+  },
+  {
+   "word": "equitable",
+   "topic": "Society",
+   "def": "Fair to everyone involved, considering their different needs and circumstances.",
+   "vi": "công bằng, hợp tình hợp lý",
+   "example": "The government aims to ensure equitable access to healthcare in rural areas.",
+   "exampleVi": "Chính phủ đặt mục tiêu bảo đảm người dân ở nông thôn được tiếp cận dịch vụ y tế một cách công bằng."
+  },
+  {
+   "word": "equivalence",
+   "topic": "General",
+   "def": "The state of being equal in value, meaning, or function.",
+   "vi": "sự tương đương",
+   "example": "The university assesses the equivalence of foreign degrees and local qualifications.",
+   "exampleVi": "Trường đại học đánh giá mức độ tương đương giữa bằng cấp nước ngoài và bằng cấp trong nước."
+  },
+  {
+   "word": "equivalent",
+   "topic": "General",
+   "def": "Having the same value, amount, meaning, or function as something else.",
+   "vi": "tương đương, ngang bằng",
+   "example": "One hour of parking here costs the equivalent amount in local currency.",
+   "exampleVi": "Một giờ đỗ xe ở đây có giá tương đương khi quy đổi sang nội tệ."
+  },
+  {
+   "word": "era",
+   "topic": "History",
+   "def": "A period of history known for particular events, developments, or ways of life.",
+   "vi": "thời đại, kỷ nguyên, thời kỳ",
+   "example": "The invention of the internet marked the beginning of a new era in communication.",
+   "exampleVi": "Sự ra đời của Internet đánh dấu sự khởi đầu của một kỷ nguyên mới trong lĩnh vực truyền thông."
+  },
+  {
+   "word": "eradicate",
+   "topic": "Health",
+   "def": "To remove or destroy something harmful completely.",
+   "vi": "xóa bỏ, diệt trừ, loại bỏ hoàn toàn",
+   "example": "Health organisations are working together to eradicate polio worldwide.",
+   "exampleVi": "Các tổ chức y tế đang phối hợp để xóa sổ bệnh bại liệt trên toàn thế giới."
+  },
+  {
+   "word": "eradication",
+   "topic": "Health",
+   "def": "The complete removal or destruction of something harmful.",
+   "vi": "sự xóa bỏ, việc diệt trừ",
+   "example": "The eradication of smallpox was a major achievement in public health.",
+   "exampleVi": "Việc xóa sổ bệnh đậu mùa là một thành tựu lớn của ngành y tế công cộng."
+  },
+  {
+   "word": "erect",
+   "topic": "General",
+   "def": "To build a structure or put something in an upright position.",
+   "vi": "dựng, xây dựng",
+   "example": "Workers erected a temporary fence around the construction site.",
+   "exampleVi": "Công nhân đã dựng một hàng rào tạm thời quanh công trường."
+  },
+  {
+   "word": "erode",
+   "topic": "Environment",
+   "def": "To gradually wear away soil or rock through the action of water, wind, or ice.",
+   "vi": "làm xói mòn, bào mòn",
+   "example": "Powerful waves gradually erode the cliffs along this stretch of coast.",
+   "exampleVi": "Những con sóng mạnh dần bào mòn các vách đá dọc theo đoạn bờ biển này."
+  },
+  {
+   "word": "erosion",
+   "topic": "Environment",
+   "def": "The gradual loss of soil or rock caused by water, wind, or ice.",
+   "vi": "sự xói mòn, sự bào mòn",
+   "example": "Planting trees can help prevent soil erosion on steep hillsides.",
+   "exampleVi": "Trồng cây có thể giúp ngăn chặn tình trạng xói mòn đất trên các sườn đồi dốc."
+  },
+  {
+   "word": "error",
+   "topic": "General",
+   "def": "A mistake in something someone does, writes, calculates, or decides.",
+   "vi": "lỗi, sai sót, sai lầm",
+   "example": "A small error in the calculation changed the final result.",
+   "exampleVi": "Một sai sót nhỏ trong phép tính đã làm thay đổi kết quả cuối cùng."
+  },
+  {
+   "word": "eruption",
+   "topic": "Environment",
+   "def": "A sudden release of hot liquid rock, ash, and gases from a volcano.",
+   "vi": "sự phun trào, đợt phun trào",
+   "example": "The volcanic eruption covered nearby villages in a thick layer of ash.",
+   "exampleVi": "Đợt phun trào núi lửa đã phủ một lớp tro dày lên các ngôi làng gần đó."
+  },
+  {
+   "word": "essence",
+   "topic": "General",
+   "def": "The most important quality that makes something what it is.",
+   "vi": "bản chất, cốt lõi, tinh túy",
+   "example": "The essence of good teamwork is trust between team members.",
+   "exampleVi": "Cốt lõi của việc làm việc nhóm hiệu quả là sự tin tưởng giữa các thành viên."
+  },
+  {
+   "word": "establish",
+   "topic": "General",
+   "def": "To start an organisation, system, or arrangement intended to continue for a long time.",
+   "vi": "thành lập, thiết lập",
+   "example": "Local residents established a charity to support families in need.",
+   "exampleVi": "Người dân địa phương đã thành lập một tổ chức từ thiện để hỗ trợ các gia đình có hoàn cảnh khó khăn."
+  },
+  {
+   "word": "establishment",
+   "topic": "Society",
+   "def": "The act of starting an organisation, institution, or system.",
+   "vi": "sự thành lập, việc thiết lập",
+   "example": "The establishment of a local library gave children better access to books.",
+   "exampleVi": "Việc thành lập thư viện địa phương giúp trẻ em có thêm cơ hội tiếp cận sách."
+  },
+  {
+   "word": "esteem",
+   "topic": "Emotions",
+   "def": "A feeling of respect and admiration for someone.",
+   "vi": "sự kính trọng, sự quý trọng",
+   "example": "Her colleagues hold her in high esteem for her honesty and dedication.",
+   "exampleVi": "Đồng nghiệp rất kính trọng cô vì sự trung thực và tận tâm của cô."
+  },
+  {
+   "word": "estimate",
+   "topic": "General",
+   "def": "To make an approximate judgement about an amount, size, cost, or value.",
+   "vi": "ước tính, ước lượng",
+   "example": "Experts estimate that the repairs will cost around ten thousand dollars.",
+   "exampleVi": "Các chuyên gia ước tính chi phí sửa chữa sẽ vào khoảng mười nghìn đô la."
+  },
+  {
+   "word": "estuary",
+   "topic": "Environment",
+   "def": "The wide part of a river where fresh water mixes with seawater as tides change.",
+   "vi": "vùng cửa sông",
+   "example": "Many species of birds feed in the estuary at low tide.",
+   "exampleVi": "Nhiều loài chim kiếm ăn ở vùng cửa sông khi thủy triều xuống."
+  },
+  {
+   "word": "eucalyptus",
+   "topic": "Environment",
+   "def": "A tree originally found mainly in Australia, with leaves that have a strong smell.",
+   "vi": "cây bạch đàn, cây khuynh diệp",
+   "example": "The distinctive smell of eucalyptus filled the air after the rain.",
+   "exampleVi": "Mùi bạch đàn đặc trưng lan tỏa trong không khí sau cơn mưa."
+  },
+  {
+   "word": "evaporate",
+   "topic": "Science",
+   "def": "To change from a liquid into a gas.",
+   "vi": "bay hơi, bốc hơi",
+   "example": "Water evaporates more quickly on hot days than on cold days.",
+   "exampleVi": "Nước bay hơi nhanh hơn vào những ngày nóng so với những ngày lạnh."
+  },
+  {
+   "word": "evenly",
+   "topic": "General",
+   "def": "In equal amounts or with equal distances between things.",
+   "vi": "đều, đồng đều",
+   "example": "Divide the mixture evenly between the two cake tins.",
+   "exampleVi": "Chia đều hỗn hợp vào hai khuôn bánh."
+  },
+  {
+   "word": "evidence",
+   "topic": "Science",
+   "def": "Facts or signs that help show whether something is true.",
+   "vi": "bằng chứng, chứng cứ",
+   "example": "Researchers found strong evidence that regular exercise improves sleep quality.",
+   "exampleVi": "Các nhà nghiên cứu tìm thấy bằng chứng thuyết phục cho thấy tập thể dục thường xuyên giúp cải thiện chất lượng giấc ngủ."
+  },
+  {
+   "word": "evident",
+   "topic": "General",
+   "def": "Easy to see, understand, or recognise.",
+   "vi": "rõ ràng, dễ nhận thấy",
+   "example": "Her disappointment was evident from the expression on her face.",
+   "exampleVi": "Nỗi thất vọng hiện rõ trên gương mặt cô ấy."
+  },
+  {
+   "word": "exaggerated",
+   "topic": "Communication",
+   "def": "Described as bigger, worse, or more important than something really is.",
+   "vi": "bị phóng đại, quá mức",
+   "example": "The advertisement made exaggerated claims about the benefits of the product.",
+   "exampleVi": "Quảng cáo đã đưa ra những lời khẳng định phóng đại về lợi ích của sản phẩm."
+  },
+  {
+   "word": "excavate",
+   "topic": "History",
+   "def": "To dig into the ground and remove soil, often to uncover buried objects.",
+   "vi": "khai quật, đào đất",
+   "example": "Archaeologists excavated the site and discovered the remains of an ancient temple.",
+   "exampleVi": "Các nhà khảo cổ đã khai quật địa điểm này và phát hiện tàn tích của một ngôi đền cổ."
+  },
+  {
+   "word": "exceed",
+   "topic": "General",
+   "def": "To be greater than a particular amount, limit, or expectation.",
+   "vi": "vượt quá, vượt",
+   "example": "Passengers must pay extra if their bags exceed the weight limit.",
+   "exampleVi": "Hành khách phải trả thêm phí nếu hành lý vượt quá giới hạn cân nặng cho phép."
+  },
+  {
+   "word": "excess",
+   "topic": "General",
+   "def": "An amount that is greater than what is needed or allowed.",
+   "vi": "lượng dư thừa, phần vượt mức",
+   "example": "An excess of sugar in your diet can damage your teeth.",
+   "exampleVi": "Lượng đường dư thừa trong chế độ ăn có thể gây hại cho răng."
+  },
+  {
+   "word": "exchange",
+   "topic": "General",
+   "def": "To give something to someone and receive something else in return.",
+   "vi": "trao đổi, đổi",
+   "example": "We exchanged phone numbers so we could keep in touch.",
+   "exampleVi": "Chúng tôi trao đổi số điện thoại để có thể giữ liên lạc."
+  },
+  {
+   "word": "exemplify",
+   "topic": "General",
+   "def": "To be a clear or typical example of something.",
+   "vi": "là ví dụ điển hình cho, minh họa cho",
+   "example": "These buildings exemplify the traditional architecture of northern Vietnam.",
+   "exampleVi": "Những công trình này là ví dụ điển hình cho kiến trúc truyền thống của miền Bắc Việt Nam."
+  },
+  {
+   "word": "exempt",
+   "topic": "Society",
+   "def": "Free from a rule, duty, or payment that normally applies to other people.",
+   "vi": "được miễn, không phải chịu",
+   "example": "Children under five are exempt from the museum entrance fee.",
+   "exampleVi": "Trẻ em dưới năm tuổi được miễn phí vào cửa bảo tàng."
+  },
+  {
+   "word": "exertion",
+   "topic": "Health",
+   "def": "Physical or mental effort, especially when it makes you tired.",
+   "vi": "sự gắng sức, sự vận động gắng sức",
+   "example": "The steep climb left him breathless from the physical exertion.",
+   "exampleVi": "Anh ấy thở không ra hơi vì phải gắng sức leo con dốc đứng."
+  },
+  {
+   "word": "exhaustion",
+   "topic": "Health",
+   "def": "A state of being extremely tired physically or mentally.",
+   "vi": "sự kiệt sức, tình trạng kiệt sức",
+   "example": "After working three night shifts, she was close to exhaustion.",
+   "exampleVi": "Sau ba ca làm việc ban đêm, cô ấy gần như kiệt sức."
+  },
+  {
+   "word": "exhibition",
+   "topic": "Culture",
+   "def": "A public event where people can see art, objects, or products.",
+   "vi": "triển lãm, cuộc trưng bày",
+   "example": "We visited an exhibition of photographs showing life in rural Vietnam.",
+   "exampleVi": "Chúng tôi đã đến xem một triển lãm ảnh về cuộc sống ở nông thôn Việt Nam."
+  },
+  {
+   "word": "exist",
+   "topic": "General",
+   "def": "To be real or present in the world.",
+   "vi": "tồn tại, có thật",
+   "example": "Some animal species exist only on a few remote islands.",
+   "exampleVi": "Một số loài động vật chỉ tồn tại trên vài hòn đảo xa xôi."
+  },
+  {
+   "word": "expectation",
+   "topic": "Psychology",
+   "def": "A belief that something will happen in the future.",
+   "vi": "sự kỳ vọng, sự mong đợi",
+   "example": "She accepted the job with the expectation that she would receive further training.",
+   "exampleVi": "Cô ấy nhận công việc này với kỳ vọng sẽ được đào tạo thêm."
+  },
+  {
+   "word": "expenditure",
+   "topic": "Business",
+   "def": "The amount of money spent on something, especially over a particular period.",
+   "vi": "khoản chi tiêu, tổng chi phí",
+   "example": "Government expenditure on education increased steadily over the past decade.",
+   "exampleVi": "Chi tiêu của chính phủ cho giáo dục đã tăng đều đặn trong thập kỷ qua."
+  },
+  {
+   "word": "expense",
+   "topic": "Business",
+   "def": "Money that you spend or need to spend on something.",
+   "vi": "chi phí, khoản chi",
+   "example": "Rent is the biggest monthly expense for many university students.",
+   "exampleVi": "Tiền thuê nhà là khoản chi hằng tháng lớn nhất của nhiều sinh viên đại học."
+  },
+  {
+   "word": "experimental",
+   "topic": "Science",
+   "def": "Relating to scientific tests or based on the results of such tests.",
+   "vi": "thuộc thực nghiệm, dựa trên thực nghiệm",
+   "example": "The experimental results supported the researchers' original theory about plant growth.",
+   "exampleVi": "Kết quả thực nghiệm củng cố giả thuyết ban đầu của các nhà nghiên cứu về sự sinh trưởng của thực vật."
+  },
+  {
+   "word": "expert",
+   "topic": "Work",
+   "def": "A person with a great deal of knowledge or skill in a particular subject.",
+   "vi": "chuyên gia, người am hiểu",
+   "example": "We asked a nutrition expert to explain the benefits of a balanced diet.",
+   "exampleVi": "Chúng tôi đã nhờ một chuyên gia dinh dưỡng giải thích lợi ích của chế độ ăn uống cân bằng."
+  }
+ ]
+}

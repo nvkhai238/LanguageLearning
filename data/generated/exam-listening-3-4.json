@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "n": 31,
+   "explanation": "Giảng viên định nghĩa thực phẩm được chọn để bổ sung dưỡng chất bằng câu \"we call that food the vehicle\". Vì đề đã có \"the\", bạn chỉ cần điền \"vehicle\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 32,
+   "explanation": "Giảng viên đính chính rằng 60% là ngưỡng cũ và nói \"The threshold most agencies use now is ninety\". Câu hỏi có từ \"now\" nên đáp án là \"90\" hoặc \"ninety\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 33,
+   "explanation": "Giảng viên khẳng định \"The first vehicle anybody used, and still the most successful one, was salt\". Muối là thực phẩm đầu tiên được dùng để bổ sung dưỡng chất và đến nay vẫn mang lại hiệu quả cao nhất, nên điền \"salt\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 34,
+   "explanation": "Giảng viên nói \"The gland is the thyroid\" và giải thích rằng tuyến này sẽ phình to khi thiếu iốt. Đề đã có \"gland\" nên chỉ cần điền \"thyroid\", chú ý chữ y đứng thứ ba.",
+   "keyProblem": ""
+  },
+  {
+   "n": 35,
+   "explanation": "Khi chuyển sang chương trình bổ sung axit folic, giảng viên nói \"the vehicle is not salt, it's flour\". Muối được nhắc đến để loại trừ, còn bột mì mới là thực phẩm được bổ sung axit folic tại nhà máy xay xát.",
+   "keyProblem": ""
+  },
+  {
+   "n": 36,
+   "explanation": "Giảng viên cho biết các vấn đề về hóa học đã được giải quyết từ nhiều thập kỷ trước rồi nhấn mạnh \"What's hard is the monitoring\". Khó nhất là theo dõi hàm lượng dưỡng chất thực tế ở cuối chuỗi cung ứng, nên điền \"monitoring\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 37,
+   "explanation": "Giảng viên nói rõ \"the problem in the iodine row is sunlight\". Ánh nắng khiến muối mất đi một phần iốt, còn bao bì không xuyên sáng là cách khắc phục, nên đáp án là \"sunlight\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 38,
+   "explanation": "Giảng viên nhấn mạnh \"The aim in the flour row is early pregnancy\". Cân nặng khi sinh là kết quả nghiên cứu của một chương trình khác, còn ở đây mục tiêu là bảo vệ thai nhi trong giai đoạn đầu thai kỳ. Đề đã có \"early\" nên điền \"pregnancy\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 39,
+   "explanation": "Giảng viên nói \"milk is the standard and milk is what your table wants\", nên đáp án là \"milk\". Ngũ cốc ăn sáng cũng được bổ sung vitamin D nhưng chỉ ở một số nước.",
+   "keyProblem": ""
+  },
+  {
+   "n": 40,
+   "explanation": "Dù luật có quy định liều lượng vitamin D, việc thực thi còn lỏng lẻo. Giảng viên cho biết \"the amount varies by brand\", nghĩa là hàm lượng thực tế khác nhau tùy nhãn hiệu, nên điền \"brand\".",
+   "keyProblem": ""
+  }
+ ]
+}

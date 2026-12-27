@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_town_change_207",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "put something to use",
+     "vi": "đưa cái gì vào sử dụng, tận dụng cái gì"
+    },
+    {
+     "en": "boarded up",
+     "vi": "bị đóng cửa, bịt kín cửa bằng ván gỗ"
+    },
+    {
+     "en": "the high street",
+     "vi": "phố mua sắm chính của thị trấn"
+    },
+    {
+     "en": "knock something down",
+     "vi": "phá dỡ, đập bỏ (công trình)"
+    },
+    {
+     "en": "bring something back",
+     "vi": "khôi phục, đưa cái gì trở lại"
+    },
+    {
+     "en": "a knock-on effect",
+     "vi": "hiệu ứng dây chuyền, tác động kéo theo"
+    },
+    {
+     "en": "in the long run",
+     "vi": "về lâu dài"
+    },
+    {
+     "en": "get something off the ground",
+     "vi": "khởi động thành công (một dự án)"
+    },
+    {
+     "en": "derelict",
+     "vi": "bỏ hoang, đổ nát"
+    },
+    {
+     "en": "make a case for something",
+     "vi": "đưa ra lý lẽ ủng hộ điều gì"
+    }
+   ]
+  },
+  {
+   "id": "set_needs_replacing_208",
+   "topic": "Environment",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "on its last legs",
+     "vi": "sắp hỏng hẳn, sắp hết dùng được"
+    },
+    {
+     "en": "second-hand",
+     "vi": "đồ cũ, đã qua sử dụng"
+    },
+    {
+     "en": "wear out",
+     "vi": "mòn, hỏng do dùng lâu ngày"
+    },
+    {
+     "en": "get your money's worth",
+     "vi": "dùng cho đáng đồng tiền bỏ ra"
+    },
+    {
+     "en": "keep going",
+     "vi": "vẫn tiếp tục chạy, vẫn hoạt động được"
+    },
+    {
+     "en": "throw something out",
+     "vi": "vứt bỏ thứ gì"
+    },
+    {
+     "en": "wear and tear",
+     "vi": "sự hao mòn do sử dụng hằng ngày"
+    },
+    {
+     "en": "hold out for something",
+     "vi": "cố chờ thứ tốt hơn rồi mới quyết định"
+    },
+    {
+     "en": "do the job",
+     "vi": "đáp ứng được yêu cầu, dùng tạm ổn"
+    },
+    {
+     "en": "beyond repair",
+     "vi": "hỏng đến mức không sửa được nữa"
+    }
+   ]
+  },
+  {
+   "id": "set_home_neighbourhood_001",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "go downhill",
+     "vi": "xuống cấp dần, ngày càng tệ đi"
+    },
+    {
+     "en": "do a place up",
+     "vi": "sửa sang, tân trang nhà cửa"
+    },
+    {
+     "en": "be priced out",
+     "vi": "phải rời đi vì không còn đủ tiền chi trả"
+    },
+    {
+     "en": "a stone's throw from",
+     "vi": "rất gần, chỉ cách vài bước chân"
+    },
+    {
+     "en": "in its heyday",
+     "vi": "vào thời hoàng kim"
+    },
+    {
+     "en": "run-down",
+     "vi": "xuống cấp, tồi tàn"
+    },
+    {
+     "en": "make way for something",
+     "vi": "bị dỡ bỏ để nhường chỗ cho cái gì"
+    },
+    {
+     "en": "a mixed blessing",
+     "vi": "điều vừa có lợi vừa có hại"
+    },
+    {
+     "en": "put down roots",
+     "vi": "an cư, bén rễ ở một nơi"
+    },
+    {
+     "en": "packed",
+     "vi": "đông nghịt, chật kín người"
+    }
+   ]
+  },
+  {
+   "id": "set_work_study_001",
+   "topic": "Business",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "end up doing something",
+     "vi": "rốt cuộc lại làm việc gì (ngoài dự định)"
+    },
+    {
+     "en": "get your foot in the door",
+     "vi": "có được bước khởi đầu để vào nghề hoặc vào công ty"
+    },
+    {
+     "en": "a stepping stone",
+     "vi": "bước đệm để có công việc tốt hơn"
+    },
+    {
+     "en": "be cut out for something",
+     "vi": "có tố chất phù hợp với công việc gì"
+    },
+    {
+     "en": "job prospects",
+     "vi": "triển vọng việc làm"
+    },
+    {
+     "en": "retrain",
+     "vi": "học nghề mới, đào tạo lại để chuyển nghề"
+    },
+    {
+     "en": "hands-on",
+     "vi": "mang tính thực hành, trực tiếp bắt tay vào làm"
+    },
+    {
+     "en": "take somebody on",
+     "vi": "tuyển dụng, nhận ai vào làm"
+    },
+    {
+     "en": "work your way up",
+     "vi": "đi lên từ vị trí thấp, thăng tiến dần"
+    },
+    {
+     "en": "put in the hours",
+     "vi": "bỏ nhiều thời gian và công sức làm việc"
+    }
+   ]
+  },
+  {
+   "id": "set_technology_001",
+   "topic": "Technology",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "block something out",
+     "vi": "cố không nghe hoặc không để ý đến điều gì"
+    },
+    {
+     "en": "come in handy",
+     "vi": "trở nên hữu ích, có lúc cần đến"
+    },
+    {
+     "en": "battery life",
+     "vi": "thời lượng pin"
+    },
+    {
+     "en": "get by without something",
+     "vi": "xoay xở được dù thiếu thứ gì"
+    },
+    {
+     "en": "hard-wearing",
+     "vi": "bền, chịu được sử dụng nhiều"
+    },
+    {
+     "en": "tune out",
+     "vi": "không còn chú ý đến xung quanh"
+    },
+    {
+     "en": "be glued to something",
+     "vi": "dán mắt vào thứ gì"
+    },
+    {
+     "en": "worth every penny",
+     "vi": "đáng từng đồng bỏ ra"
+    },
+    {
+     "en": "keep up with something",
+     "vi": "theo kịp, bắt kịp điều gì"
+    },
+    {
+     "en": "second nature",
+     "vi": "thói quen ăn sâu, làm mà không cần nghĩ"
+    }
+   ]
+  },
+  {
+   "id": "set_learning_skills_001",
+   "topic": "Education",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "pick something up",
+     "vi": "tự nhiên học được, học lỏm được điều gì"
+    },
+    {
+     "en": "get the hang of something",
+     "vi": "quen tay, nắm được cách làm việc gì"
+    },
+    {
+     "en": "trial and error",
+     "vi": "quá trình thử và sai, vừa làm vừa rút kinh nghiệm"
+    },
+    {
+     "en": "have a knack for something",
+     "vi": "có khiếu làm việc gì"
+    },
+    {
+     "en": "muscle memory",
+     "vi": "trí nhớ cơ bắp, phản xạ quen tay"
+    },
+    {
+     "en": "from scratch",
+     "vi": "từ con số không, từ đầu"
+    },
+    {
+     "en": "be self-taught",
+     "vi": "tự học, không qua trường lớp"
+    },
+    {
+     "en": "take to something",
+     "vi": "nhanh chóng làm quen và yêu thích việc gì"
+    },
+    {
+     "en": "a steep learning curve",
+     "vi": "giai đoạn phải học rất nhiều trong thời gian ngắn"
+    },
+    {
+     "en": "come naturally",
+     "vi": "đến một cách tự nhiên, làm dễ dàng như bản năng"
+    }
+   ]
+  }
+ ]
+}

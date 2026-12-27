@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "context",
+   "topic": "General",
+   "def": "The circumstances surrounding an event that help you understand it.",
+   "vi": "bối cảnh, hoàn cảnh",
+   "example": "Understanding the historical context helps explain why so many people left the country.",
+   "exampleVi": "Hiểu được bối cảnh lịch sử giúp lý giải vì sao nhiều người rời bỏ đất nước như vậy."
+  },
+  {
+   "word": "continent",
+   "topic": "Environment",
+   "def": "One of the large land areas into which the Earth is divided.",
+   "vi": "châu lục, lục địa",
+   "example": "Asia is the largest continent in terms of both area and population.",
+   "exampleVi": "Châu Á là châu lục lớn nhất cả về diện tích lẫn dân số."
+  },
+  {
+   "word": "continuous",
+   "topic": "General",
+   "def": "Happening or continuing without any breaks.",
+   "vi": "liên tục, không ngừng",
+   "example": "Three days of continuous rain caused flooding in several nearby villages.",
+   "exampleVi": "Ba ngày mưa liên tục khiến một số ngôi làng gần đó bị ngập."
+  },
+  {
+   "word": "contradict",
+   "topic": "Communication",
+   "def": "To be so different from another statement or fact that both cannot be true.",
+   "vi": "mâu thuẫn với, trái với",
+   "example": "The witness's account contradicts the evidence collected at the scene.",
+   "exampleVi": "Lời kể của nhân chứng mâu thuẫn với bằng chứng thu thập được tại hiện trường."
+  },
+  {
+   "word": "contradiction",
+   "topic": "Communication",
+   "def": "A difference between two statements or facts that cannot both be true.",
+   "vi": "sự mâu thuẫn, điểm mâu thuẫn",
+   "example": "The lawyer noticed a contradiction between the witness's two statements.",
+   "exampleVi": "Luật sư nhận thấy một điểm mâu thuẫn giữa hai lời khai của nhân chứng."
+  },
+  {
+   "word": "contrary",
+   "topic": "General",
+   "def": "Opposite to or different from what someone believes, expects, or states.",
+   "vi": "trái với, ngược với",
+   "example": "Contrary to our expectations, the cheaper model lasted much longer.",
+   "exampleVi": "Trái với dự đoán của chúng tôi, mẫu rẻ hơn lại dùng được lâu hơn nhiều."
+  },
+  {
+   "word": "contribute",
+   "topic": "Society",
+   "def": "To give money, time, or effort to help achieve a shared goal.",
+   "vi": "đóng góp, góp",
+   "example": "Each family contributed a small amount of money to repair the village bridge.",
+   "exampleVi": "Mỗi gia đình đóng góp một khoản tiền nhỏ để sửa cây cầu của làng."
+  },
+  {
+   "word": "contribution",
+   "topic": "Society",
+   "def": "Something you give or do to help achieve a shared goal.",
+   "vi": "sự đóng góp, phần đóng góp",
+   "example": "Her research made an important contribution to the development of the new vaccine.",
+   "exampleVi": "Nghiên cứu của cô ấy đã góp phần quan trọng vào việc phát triển loại vắc-xin mới."
+  },
+  {
+   "word": "controversial",
+   "topic": "Society",
+   "def": "Causing strong disagreement among people.",
+   "vi": "gây tranh cãi",
+   "example": "The proposal to ban cars from the city centre remains controversial.",
+   "exampleVi": "Đề xuất cấm ô tô vào trung tâm thành phố vẫn gây tranh cãi."
+  },
+  {
+   "word": "controversy",
+   "topic": "Society",
+   "def": "Strong public disagreement about a particular issue.",
+   "vi": "sự tranh cãi, cuộc tranh cãi",
+   "example": "The decision to close the local hospital sparked considerable controversy.",
+   "exampleVi": "Quyết định đóng cửa bệnh viện địa phương đã gây ra nhiều tranh cãi."
+  },
+  {
+   "word": "convenience",
+   "topic": "General",
+   "def": "The quality of making something easy to do or saving time and effort.",
+   "vi": "sự tiện lợi, sự thuận tiện",
+   "example": "Many shoppers appreciate the convenience of having groceries delivered to their homes.",
+   "exampleVi": "Nhiều người mua sắm đánh giá cao sự tiện lợi của dịch vụ giao thực phẩm tận nhà."
+  },
+  {
+   "word": "conversely",
+   "topic": "Communication",
+   "def": "Used to introduce a situation or relationship that is the opposite of the previous one.",
+   "vi": "ngược lại, trái lại",
+   "example": "High demand can push prices up. Conversely, low demand can bring them down.",
+   "exampleVi": "Nhu cầu cao có thể đẩy giá lên. Ngược lại, nhu cầu thấp có thể khiến giá giảm."
+  },
+  {
+   "word": "convince",
+   "topic": "Communication",
+   "def": "To make someone believe that something is true.",
+   "vi": "thuyết phục, làm cho tin",
+   "example": "The photographs convinced me that the painting was a copy.",
+   "exampleVi": "Những bức ảnh khiến tôi tin rằng bức tranh đó là bản sao."
+  },
+  {
+   "word": "coordination",
+   "topic": "Work",
+   "def": "The organisation of people or activities so that they work well together.",
+   "vi": "sự phối hợp, sự điều phối",
+   "example": "Effective coordination between rescue teams helped save dozens of lives.",
+   "exampleVi": "Sự phối hợp hiệu quả giữa các đội cứu hộ đã giúp cứu sống hàng chục người."
+  },
+  {
+   "word": "correspond",
+   "topic": "General",
+   "def": "To match or agree with something else.",
+   "vi": "tương ứng với, khớp với",
+   "example": "The numbers on the map correspond to the locations listed below.",
+   "exampleVi": "Các con số trên bản đồ tương ứng với những địa điểm được liệt kê bên dưới."
+  },
+  {
+   "word": "correspondence",
+   "topic": "Communication",
+   "def": "Written communication between people, especially through letters or emails.",
+   "vi": "thư từ, việc trao đổi thư từ",
+   "example": "Please keep copies of all correspondence with the insurance company.",
+   "exampleVi": "Vui lòng giữ lại bản sao của tất cả thư từ trao đổi với công ty bảo hiểm."
+  },
+  {
+   "word": "corresponding",
+   "topic": "General",
+   "def": "Matching or directly related to something else.",
+   "vi": "tương ứng",
+   "example": "Match each country on the list with its corresponding flag.",
+   "exampleVi": "Hãy ghép mỗi quốc gia trong danh sách với lá cờ tương ứng."
+  },
+  {
+   "word": "cosmopolitan",
+   "topic": "Culture",
+   "def": "Including people and cultural influences from many different countries.",
+   "vi": "đa văn hóa, mang tính quốc tế",
+   "example": "London is a cosmopolitan city where hundreds of languages are spoken.",
+   "exampleVi": "Luân Đôn là một thành phố đa văn hóa, nơi người dân sử dụng hàng trăm ngôn ngữ."
+  },
+  {
+   "word": "costly",
+   "topic": "Business",
+   "def": "Requiring a large amount of money.",
+   "vi": "tốn kém, đắt đỏ",
+   "example": "Replacing the entire heating system would be extremely costly.",
+   "exampleVi": "Việc thay toàn bộ hệ thống sưởi sẽ vô cùng tốn kém."
+  },
+  {
+   "word": "counsellor",
+   "topic": "Psychology",
+   "def": "A trained person who helps others understand and manage personal problems.",
+   "vi": "chuyên viên tư vấn tâm lý, chuyên viên tham vấn",
+   "example": "The school counsellor helped me manage my anxiety about exams.",
+   "exampleVi": "Chuyên viên tư vấn tâm lý của trường đã giúp tôi kiểm soát nỗi lo về thi cử."
+  },
+  {
+   "word": "counterpart",
+   "topic": "Work",
+   "def": "A person or thing with a similar role in another organisation, place, or system.",
+   "vi": "người đồng cấp, đối tác tương ứng",
+   "example": "The French education minister met her Japanese counterpart to discuss student exchanges.",
+   "exampleVi": "Bộ trưởng Giáo dục Pháp đã gặp người đồng cấp Nhật Bản để thảo luận về các chương trình trao đổi sinh viên."
+  },
+  {
+   "word": "coursework",
+   "topic": "Education",
+   "def": "Work students complete during a course, often as part of their final grade.",
+   "vi": "bài tập trong khóa học, bài tập quá trình",
+   "example": "Coursework accounts for half of the final grade in this subject.",
+   "exampleVi": "Bài tập quá trình chiếm một nửa số điểm tổng kết của môn học này."
+  },
+  {
+   "word": "court",
+   "topic": "Society",
+   "def": "A place where a judge hears legal cases and makes decisions.",
+   "vi": "tòa án, tòa",
+   "example": "The two neighbours went to court over a dispute about land.",
+   "exampleVi": "Hai người hàng xóm đã đưa nhau ra tòa vì tranh chấp đất đai."
+  },
+  {
+   "word": "craftsmanship",
+   "topic": "Culture",
+   "def": "The skill involved in making things carefully and well, especially by hand.",
+   "vi": "tay nghề, kỹ thuật chế tác thủ công",
+   "example": "The delicate patterns on this wooden box show remarkable craftsmanship.",
+   "exampleVi": "Những hoa văn tinh tế trên chiếc hộp gỗ này cho thấy tay nghề đáng nể của người thợ."
+  },
+  {
+   "word": "creative",
+   "topic": "Culture",
+   "def": "Able to produce new and original ideas using imagination.",
+   "vi": "sáng tạo, giàu sức sáng tạo",
+   "example": "Our teacher encourages us to find creative solutions to everyday problems.",
+   "exampleVi": "Giáo viên khuyến khích chúng tôi tìm ra những giải pháp sáng tạo cho các vấn đề thường ngày."
+  },
+  {
+   "word": "credit",
+   "topic": "Business",
+   "def": "An arrangement that allows you to borrow money or buy things and pay later.",
+   "vi": "tín dụng, hình thức mua chịu",
+   "example": "We bought the washing machine on credit and paid for it over six months.",
+   "exampleVi": "Chúng tôi mua trả góp chiếc máy giặt và thanh toán trong sáu tháng."
+  },
+  {
+   "word": "crime",
+   "topic": "Society",
+   "def": "Illegal activities considered as a whole.",
+   "vi": "tội phạm, tình hình phạm tội",
+   "example": "Better street lighting may help reduce crime in urban areas.",
+   "exampleVi": "Cải thiện hệ thống chiếu sáng đường phố có thể giúp giảm tội phạm ở các khu vực đô thị."
+  },
+  {
+   "word": "criterion",
+   "topic": "General",
+   "def": "A standard used to judge something or make a decision.",
+   "vi": "tiêu chí, tiêu chuẩn",
+   "example": "Safety is our main criterion when choosing a car for the family.",
+   "exampleVi": "An toàn là tiêu chí hàng đầu của chúng tôi khi chọn mua ô tô cho gia đình."
+  },
+  {
+   "word": "criticize",
+   "topic": "Communication",
+   "def": "To express disapproval of someone or something by pointing out faults.",
+   "vi": "chỉ trích, phê bình",
+   "example": "Residents criticized the council for failing to collect rubbish regularly.",
+   "exampleVi": "Người dân chỉ trích chính quyền địa phương vì không thu gom rác thường xuyên."
+  },
+  {
+   "word": "crop",
+   "topic": "Environment",
+   "def": "A plant grown in large quantities for food or other uses.",
+   "vi": "cây trồng",
+   "example": "Rice is the main crop grown in this part of the country.",
+   "exampleVi": "Lúa là cây trồng chính ở vùng này của đất nước."
+  },
+  {
+   "word": "crystal",
+   "topic": "Science",
+   "def": "A solid whose tiny particles are arranged in a regular, repeating pattern.",
+   "vi": "tinh thể",
+   "example": "Small salt crystals formed as the water slowly evaporated.",
+   "exampleVi": "Các tinh thể muối nhỏ hình thành khi nước từ từ bay hơi."
+  },
+  {
+   "word": "cubic",
+   "topic": "Science",
+   "def": "Used to measure volume in units shaped like cubes.",
+   "vi": "khối, thuộc về thể tích",
+   "example": "The tank can hold up to ten cubic metres of water.",
+   "exampleVi": "Bể có thể chứa tới mười mét khối nước."
+  },
+  {
+   "word": "culminate",
+   "topic": "General",
+   "def": "To reach a final or most important stage after a period of development.",
+   "vi": "lên đến đỉnh điểm, kết thúc bằng",
+   "example": "Months of negotiations culminated in a peace agreement between the two countries.",
+   "exampleVi": "Sau nhiều tháng đàm phán, hai nước cuối cùng đã đạt được thỏa thuận hòa bình."
+  },
+  {
+   "word": "cultivate",
+   "topic": "Environment",
+   "def": "To grow plants, especially for food or commercial use.",
+   "vi": "trồng, canh tác",
+   "example": "Farmers cultivate rice on narrow terraces along the mountainside.",
+   "exampleVi": "Nông dân trồng lúa trên những thửa ruộng bậc thang hẹp dọc sườn núi."
+  },
+  {
+   "word": "culture",
+   "topic": "Culture",
+   "def": "The beliefs, customs, and ways of life shared by a group of people.",
+   "vi": "văn hóa",
+   "example": "Sharing meals with guests is an important part of Vietnamese culture.",
+   "exampleVi": "Mời khách dùng bữa cùng gia đình là một nét quan trọng trong văn hóa Việt Nam."
+  },
+  {
+   "word": "curb",
+   "topic": "Society",
+   "def": "To limit or control something harmful or unwanted.",
+   "vi": "kiềm chế, hạn chế, kiểm soát",
+   "example": "The city introduced stricter parking rules to curb traffic congestion.",
+   "exampleVi": "Thành phố áp dụng quy định đỗ xe nghiêm ngặt hơn để hạn chế ùn tắc giao thông."
+  },
+  {
+   "word": "curiosity",
+   "topic": "Psychology",
+   "def": "A strong desire to know or learn about something.",
+   "vi": "sự tò mò, tính ham hiểu biết",
+   "example": "The strange sound outside the window aroused my curiosity.",
+   "exampleVi": "Âm thanh lạ bên ngoài cửa sổ khơi dậy sự tò mò của tôi."
+  },
+  {
+   "word": "curriculum",
+   "topic": "Education",
+   "def": "The subjects and topics taught at a school or during a course.",
+   "vi": "chương trình học, chương trình giảng dạy",
+   "example": "The school has added basic computer programming to its curriculum.",
+   "exampleVi": "Nhà trường đã bổ sung kiến thức lập trình máy tính cơ bản vào chương trình học."
+  },
+  {
+   "word": "curve",
+   "topic": "General",
+   "def": "A line or shape that bends smoothly without forming sharp angles.",
+   "vi": "đường cong, khúc cua",
+   "example": "The road follows a gentle curve along the river.",
+   "exampleVi": "Con đường uốn cong nhẹ dọc theo bờ sông."
+  },
+  {
+   "word": "custom",
+   "topic": "Culture",
+   "def": "A traditional way of behaving in a particular society or group.",
+   "vi": "phong tục, tập quán",
+   "example": "It is a local custom to offer visitors a cup of tea.",
+   "exampleVi": "Mời khách một tách trà là phong tục của người dân địa phương."
+  },
+  {
+   "word": "dam",
+   "topic": "Environment",
+   "def": "A barrier built across a river to hold back water.",
+   "vi": "đập nước, đập",
+   "example": "The dam stores water for farmers to use during the dry season.",
+   "exampleVi": "Con đập tích nước để nông dân sử dụng vào mùa khô."
+  },
+  {
+   "word": "deadline",
+   "topic": "Work",
+   "def": "The latest time or date by which something must be finished.",
+   "vi": "hạn chót, thời hạn",
+   "example": "The deadline for submitting your application is next Friday.",
+   "exampleVi": "Hạn chót nộp hồ sơ là thứ Sáu tuần tới."
+  },
+  {
+   "word": "debate",
+   "topic": "Communication",
+   "def": "A discussion in which people express different opinions about an issue.",
+   "vi": "cuộc tranh luận, cuộc tranh biện",
+   "example": "Our class held a debate about whether school uniforms should be compulsory.",
+   "exampleVi": "Lớp chúng tôi đã tổ chức một cuộc tranh luận về việc có nên bắt buộc học sinh mặc đồng phục hay không."
+  },
+  {
+   "word": "decay",
+   "topic": "Science",
+   "def": "To break down gradually through natural processes.",
+   "vi": "phân hủy, mục nát, thối rữa",
+   "example": "Fallen leaves decay more quickly in warm, damp conditions.",
+   "exampleVi": "Lá rụng phân hủy nhanh hơn trong điều kiện nóng ẩm."
+  },
+  {
+   "word": "deception",
+   "topic": "Communication",
+   "def": "The act of deliberately making someone believe something false.",
+   "vi": "sự lừa dối, hành vi lừa gạt",
+   "example": "He obtained the job through deception by using a fake degree.",
+   "exampleVi": "Anh ta đã lừa dối nhà tuyển dụng bằng cách dùng bằng giả để xin được việc."
+  },
+  {
+   "word": "decipher",
+   "topic": "Communication",
+   "def": "To work out the meaning of writing that is difficult to read or understand.",
+   "vi": "đọc ra, giải mã",
+   "example": "I could barely decipher the handwriting on the old postcard.",
+   "exampleVi": "Tôi phải căng mắt mới đọc được chữ viết tay trên tấm bưu thiếp cũ."
+  },
+  {
+   "word": "declare",
+   "topic": "Communication",
+   "def": "To announce something publicly or officially.",
+   "vi": "tuyên bố, công bố",
+   "example": "The mayor declared the new public library officially open.",
+   "exampleVi": "Thị trưởng tuyên bố chính thức khai trương thư viện công cộng mới."
+  },
+  {
+   "word": "decline",
+   "topic": "General",
+   "def": "To become smaller in amount, weaker, or less successful over time.",
+   "vi": "suy giảm, giảm sút",
+   "example": "Sales of printed newspapers have declined steadily over the past decade.",
+   "exampleVi": "Doanh số bán báo in đã giảm đều trong thập kỷ qua."
+  },
+  {
+   "word": "decompose",
+   "topic": "Science",
+   "def": "To break down naturally into simpler substances.",
+   "vi": "phân hủy",
+   "example": "Food scraps decompose into simpler substances with the help of bacteria.",
+   "exampleVi": "Nhờ vi khuẩn, thức ăn thừa phân hủy thành các chất đơn giản hơn."
+  },
+  {
+   "word": "decrease",
+   "topic": "General",
+   "def": "To become smaller in number, amount, or size, or make something smaller.",
+   "vi": "giảm, làm giảm",
+   "example": "Our electricity use decreased after we replaced the old lights.",
+   "exampleVi": "Lượng điện tiêu thụ của gia đình chúng tôi giảm sau khi thay các bóng đèn cũ."
+  },
+  {
+   "word": "deduction",
+   "topic": "Psychology",
+   "def": "A conclusion reached by thinking carefully about the available facts.",
+   "vi": "kết luận suy ra, sự suy luận",
+   "example": "From the muddy footprints, she made the logical deduction that someone had entered the house.",
+   "exampleVi": "Từ những dấu chân dính bùn, cô ấy suy luận một cách hợp lý rằng có người đã vào nhà."
+  },
+  {
+   "word": "deem",
+   "topic": "General",
+   "def": "To judge or consider someone or something to have a particular quality.",
+   "vi": "cho là, coi là, đánh giá là",
+   "example": "Engineers deemed the bridge unsafe after inspecting the damaged supports.",
+   "exampleVi": "Các kỹ sư đánh giá cây cầu không an toàn sau khi kiểm tra những trụ cầu bị hư hại."
+  },
+  {
+   "word": "defect",
+   "topic": "Technology",
+   "def": "A fault that prevents something from being perfect or working properly.",
+   "vi": "lỗi, khiếm khuyết",
+   "example": "A manufacturing defect caused the phone battery to overheat.",
+   "exampleVi": "Một lỗi sản xuất khiến pin điện thoại nóng quá mức."
+  },
+  {
+   "word": "defective",
+   "topic": "Technology",
+   "def": "Having a fault that stops something from working properly.",
+   "vi": "bị lỗi, bị hỏng",
+   "example": "The company replaced the defective chargers free of charge.",
+   "exampleVi": "Công ty đã thay miễn phí những bộ sạc bị lỗi."
+  },
+  {
+   "word": "defence",
+   "topic": "Society",
+   "def": "Action taken to protect someone or something from attack or harm.",
+   "vi": "sự phòng vệ, sự bảo vệ, sự phòng thủ",
+   "example": "The villagers built a stone wall as a defence against attacks.",
+   "exampleVi": "Dân làng xây một bức tường đá để phòng vệ trước các cuộc tấn công."
+  },
+  {
+   "word": "deficiency",
+   "topic": "Health",
+   "def": "A lack of enough of something necessary for health or proper functioning.",
+   "vi": "sự thiếu hụt, tình trạng thiếu",
+   "example": "Iron deficiency can leave people feeling tired and weak.",
+   "exampleVi": "Tình trạng thiếu sắt có thể khiến cơ thể mệt mỏi và suy nhược."
+  },
+  {
+   "word": "deficit",
+   "topic": "Business",
+   "def": "The amount by which spending is greater than income.",
+   "vi": "mức thâm hụt, khoản thâm hụt",
+   "example": "The government raised taxes to reduce its budget deficit.",
+   "exampleVi": "Chính phủ tăng thuế để giảm mức thâm hụt ngân sách."
+  },
+  {
+   "word": "definite",
+   "topic": "General",
+   "def": "Clearly decided or known, with no uncertainty.",
+   "vi": "chắc chắn, xác định, rõ ràng",
+   "example": "We still haven't agreed on a definite date for the wedding.",
+   "exampleVi": "Chúng tôi vẫn chưa thống nhất được ngày cưới cụ thể."
+  },
+  {
+   "word": "deforestation",
+   "topic": "Environment",
+   "def": "The removal of forests by cutting down large numbers of trees.",
+   "vi": "nạn phá rừng, sự phá rừng",
+   "example": "Deforestation destroys the natural habitats of many rare animals.",
+   "exampleVi": "Nạn phá rừng hủy hoại môi trường sống tự nhiên của nhiều loài động vật quý hiếm."
+  },
+  {
+   "word": "delay",
+   "topic": "General",
+   "def": "To make something happen later than planned or expected.",
+   "vi": "trì hoãn, làm chậm, làm trễ",
+   "example": "Heavy snow delayed our flight by more than three hours.",
+   "exampleVi": "Tuyết rơi dày khiến chuyến bay của chúng tôi bị chậm hơn ba tiếng."
+  },
+  {
+   "word": "deliberate",
+   "topic": "General",
+   "def": "Done on purpose and with a clear intention.",
+   "vi": "cố ý, có chủ đích, có chủ ý",
+   "example": "Leaving his name off the list was a deliberate decision.",
+   "exampleVi": "Việc không đưa tên anh ấy vào danh sách là một quyết định có chủ ý."
+  },
+  {
+   "word": "deliberation",
+   "topic": "General",
+   "def": "Careful thought or discussion before making a decision.",
+   "vi": "sự cân nhắc kỹ lưỡng, sự bàn bạc kỹ lưỡng",
+   "example": "After much deliberation, the committee decided to approve the proposal.",
+   "exampleVi": "Sau khi cân nhắc kỹ lưỡng, ủy ban quyết định thông qua đề xuất."
+  }
+ ]
+}

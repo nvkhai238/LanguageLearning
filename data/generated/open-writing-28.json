@@ -1,0 +1,159 @@
+{
+ "items": [
+  {
+   "id": "wp_t2od_16_discussion_school_cooking_lessons",
+   "title": "Compulsory Cooking Lessons in Schools",
+   "topic": "Education",
+   "outline": [
+    "Mở bài giới thiệu hai quan điểm và nêu ý kiến rằng trường học nên dạy nấu ăn để bổ sung những kỹ năng mà trẻ chưa học được ở nhà.",
+    "Thân bài 1 trình bày lợi thế của việc học ở nhà. Trẻ được nấu những món gia đình thường ăn và thực hành hằng ngày.",
+    "Giải thích thêm rằng chương trình học vốn đã nặng, nên việc thêm một môn bắt buộc sẽ làm giảm thời gian dành cho các môn khác.",
+    "Thân bài 2 chỉ ra rằng nếu cha mẹ chưa từng được học nấu ăn, họ khó truyền lại kỹ năng này cho con. Nhà trường có thể giúp khắc phục tình trạng đó.",
+    "Phân tích lợi ích của việc tự nấu ăn đối với sức khỏe và chi tiêu, nhất là với những gia đình có ngân sách eo hẹp.",
+    "Dùng thì hiện tại đơn để trình bày lập luận. Tránh tự đặt số liệu về chế độ ăn hoặc quy kết cha mẹ lười biếng hay thiếu hiểu biết."
+   ],
+   "phrases": [
+    {
+     "en": "pass a skill on to children",
+     "vi": "truyền lại một kỹ năng cho trẻ"
+    },
+    {
+     "en": "cook from scratch",
+     "vi": "tự nấu ăn từ nguyên liệu ban đầu"
+    },
+    {
+     "en": "a ready meal",
+     "vi": "một suất ăn chế biến sẵn"
+    },
+    {
+     "en": "pick up cooking skills at home",
+     "vi": "học được kỹ năng nấu ăn ở nhà qua thực hành"
+    },
+    {
+     "en": "break the chain",
+     "vi": "làm gián đoạn quá trình truyền nghề qua các thế hệ"
+    },
+    {
+     "en": "make a meal stretch",
+     "vi": "khéo thu xếp để một bữa ăn đủ cho nhiều người hơn"
+    },
+    {
+     "en": "on a tight budget",
+     "vi": "với ngân sách eo hẹp"
+    },
+    {
+     "en": "teach cooking as a compulsory subject",
+     "vi": "dạy nấu ăn như một môn học bắt buộc"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "It is not a question of the laziness, it is only that nobody showed them.",
+     "right": "It is not a question of laziness. It is simply that nobody showed them how to cook.",
+     "reason": "The general concept of laziness takes no definite article, and two independent clauses cannot be joined by a comma alone."
+    },
+    {
+     "wrong": "cooking is not only for the health, it is also for the money, because",
+     "right": "cooking is good for both health and household finances because",
+     "reason": "The original joins independent clauses with a comma and incorrectly uses the definite article before health in a general sense."
+    }
+   ]
+  },
+  {
+   "id": "wp_t2od_17_discussion_rural_town_services",
+   "title": "Public Spending on Rural and Urban Services",
+   "topic": "Society",
+   "outline": [
+    "Mở bài nêu quan điểm rằng chính phủ nên mở rộng dịch vụ ở các thành phố đang phát triển và duy trì mức dịch vụ thiết yếu tối thiểu ở các thị trấn nông thôn.",
+    "Thân bài 1 giải thích vì sao đầu tư vào thành phố có thể hiệu quả hơn. Ở nơi dân cư thưa thớt, chi phí phục vụ tính trên mỗi người thường cao hơn.",
+    "Phân tích giới hạn của trợ cấp. Việc duy trì một phòng khám khó có thể tạo lại những cơ hội việc làm mà thị trấn đã mất.",
+    "Thân bài 2 phân biệt việc mất đi một lựa chọn với việc mất hẳn khả năng tiếp cận dịch vụ. Chẳng hạn, khi tuyến xe buýt cuối cùng ngừng hoạt động, người không lái xe có thể không đến được phòng khám.",
+    "Giải thích vì sao lời khuyên chuyển đến thành phố khó áp dụng với những người còn ở lại, nhất là khi họ thiếu tiền hoặc phương tiện đi lại.",
+    "Kết bài nhắc lại hai ưu tiên chi tiêu. Dùng thì hiện tại đơn, tránh tự đặt số liệu dân số hoặc chi phí và tránh lý tưởng hóa cuộc sống nông thôn."
+   ],
+   "phrases": [
+    {
+     "en": "cost per head",
+     "vi": "chi phí tính trên mỗi người"
+    },
+    {
+     "en": "keep a service running",
+     "vi": "duy trì hoạt động của một dịch vụ"
+    },
+    {
+     "en": "the last one to go",
+     "vi": "dịch vụ cuối cùng phải ngừng hoạt động"
+    },
+    {
+     "en": "reach a tipping point",
+     "vi": "chạm đến ngưỡng khiến tình hình thay đổi hẳn"
+    },
+    {
+     "en": "be left behind",
+     "vi": "bị bỏ lại phía sau"
+    },
+    {
+     "en": "follow the work",
+     "vi": "chuyển đến nơi có việc làm"
+    },
+    {
+     "en": "a minimum floor of essential services",
+     "vi": "mức dịch vụ thiết yếu tối thiểu cần bảo đảm"
+    },
+    {
+     "en": "prop up local services",
+     "vi": "hỗ trợ tài chính để duy trì các dịch vụ địa phương"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_t2od_18_discussion_very_high_salaries",
+   "title": "High Salaries and the Income Gap",
+   "topic": "Business",
+   "outline": [
+    "Mở bài nêu hai quan điểm về mức lương rất cao và cho rằng khả năng thương lượng có ảnh hưởng lớn đến mức lương. Đề xuất dùng thuế và công khai tỷ lệ chênh lệch lương thay vì áp trần lương.",
+    "Thân bài 1 trình bày lý do ủng hộ mức lương cao. Người có kỹ năng khan hiếm rất khó thay thế, nên doanh nghiệp có thể mất nhân tài nếu trả thấp hơn mức thị trường.",
+    "Giải thích vì sao triển vọng thu nhập cao có thể bù đắp cho thời gian đào tạo dài, thu nhập thấp lúc mới vào nghề và rủi ro nghề nghiệp.",
+    "Thân bài 2 so sánh hai người làm công việc tương tự nhưng có vị thế thương lượng khác nhau để chỉ ra rằng mức lương chưa chắc phản ánh đúng mức đóng góp.",
+    "Phân tích hạn chế của trần lương. Doanh nghiệp có thể chuyển một phần tiền lương thành cổ phiếu, các khoản phí hoặc phúc lợi. Kết bài nhấn mạnh việc thu hẹp chênh lệch thu nhập thực nhận.",
+    "Dùng thì hiện tại đơn để lập luận. Tránh tự đặt tỷ lệ chênh lệch lương, nêu tên doanh nghiệp hoặc chuyển sang phán xét người giàu."
+   ],
+   "phrases": [
+    {
+     "en": "command a high salary",
+     "vi": "có thể đòi hỏi mức lương cao nhờ năng lực hoặc vị thế"
+    },
+    {
+     "en": "bargaining position",
+     "vi": "vị thế thương lượng"
+    },
+    {
+     "en": "hard to replace",
+     "vi": "khó thay thế"
+    },
+    {
+     "en": "cap executive pay",
+     "vi": "áp trần lương cho lãnh đạo doanh nghiệp"
+    },
+    {
+     "en": "be paid in kind",
+     "vi": "được trả công bằng hiện vật hoặc quyền lợi ngoài tiền mặt"
+    },
+    {
+     "en": "take home after-tax pay",
+     "vi": "nhận lương sau khi trừ thuế"
+    },
+    {
+     "en": "erode trust",
+     "vi": "làm suy giảm lòng tin"
+    },
+    {
+     "en": "at the top of the scale",
+     "vi": "ở bậc cao nhất trong thang lương"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

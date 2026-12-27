@@ -1,0 +1,977 @@
+{
+ "items": [
+  {
+   "word": "boost",
+   "image": false,
+   "collocations": [
+    "give something a boost"
+   ],
+   "family": [
+    "booster (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "sail",
+   "image": true,
+   "collocations": [
+    "set sail",
+    "sail across the ocean"
+   ],
+   "family": [
+    "sailing (n.)",
+    "sailor (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "stack",
+   "image": true,
+   "collocations": [
+    "a stack of books"
+   ],
+   "family": [
+    "stackable (adj.)"
+   ],
+   "synonyms": [
+    "pile",
+    "heap"
+   ]
+  },
+  {
+   "word": "suspicious",
+   "image": true,
+   "collocations": [
+    "suspicious behaviour",
+    "suspicious circumstances",
+    "highly suspicious"
+   ],
+   "family": [
+    "suspicion (n.)",
+    "suspect (v.)",
+    "suspiciously (adv.)"
+   ],
+   "synonyms": [
+    "suspect"
+   ]
+  },
+  {
+   "word": "flexible",
+   "image": true,
+   "collocations": [
+    "flexible working hours",
+    "a flexible approach"
+   ],
+   "family": [
+    "flexibility (n.)",
+    "flexibly (adv.)",
+    "inflexible (adj.)"
+   ],
+   "synonyms": [
+    "adaptable"
+   ]
+  },
+  {
+   "word": "yield",
+   "image": true,
+   "collocations": [
+    "yield results"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "grief",
+   "image": true,
+   "collocations": [
+    "deep grief",
+    "overcome with grief",
+    "cope with grief"
+   ],
+   "family": [
+    "grieve (v.)",
+    "grieving (adj.)"
+   ],
+   "synonyms": [
+    "sorrow",
+    "heartache"
+   ]
+  },
+  {
+   "word": "olive",
+   "image": true,
+   "collocations": [
+    "olive oil",
+    "olive grove"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "rally",
+   "image": true,
+   "collocations": [
+    "hold a rally"
+   ],
+   "family": [],
+   "synonyms": [
+    "gathering"
+   ]
+  },
+  {
+   "word": "conscience",
+   "image": true,
+   "collocations": [
+    "a clear conscience",
+    "a guilty conscience",
+    "a matter of conscience"
+   ],
+   "family": [
+    "conscientious (adj.)",
+    "conscientiously (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "supplier",
+   "image": true,
+   "collocations": [
+    "local supplier",
+    "reliable supplier",
+    "energy supplier",
+    "major supplier"
+   ],
+   "family": [
+    "supply (v.)",
+    "supply (n.)"
+   ],
+   "synonyms": [
+    "provider"
+   ]
+  },
+  {
+   "word": "console",
+   "image": true,
+   "collocations": [
+    "console someone",
+    "console yourself with"
+   ],
+   "family": [
+    "consolation (n.)",
+    "consoling (adj.)",
+    "inconsolable (adj.)"
+   ],
+   "synonyms": [
+    "comfort",
+    "soothe"
+   ]
+  },
+  {
+   "word": "gently",
+   "image": true,
+   "collocations": [
+    "gently stir"
+   ],
+   "family": [
+    "gentle (adj.)",
+    "gentleness (n.)"
+   ],
+   "synonyms": [
+    "softly",
+    "tenderly"
+   ]
+  },
+  {
+   "word": "identical",
+   "image": true,
+   "collocations": [
+    "identical twins",
+    "identical to",
+    "virtually identical"
+   ],
+   "family": [
+    "identically (adv.)"
+   ],
+   "synonyms": [
+    "indistinguishable"
+   ]
+  },
+  {
+   "word": "packet",
+   "image": true,
+   "collocations": [
+    "a packet of biscuits",
+    "seed packet"
+   ],
+   "family": [
+    "pack (v.)",
+    "packaging (n.)"
+   ],
+   "synonyms": [
+    "pack"
+   ]
+  },
+  {
+   "word": "underneath",
+   "image": true,
+   "collocations": [
+    "hidden underneath"
+   ],
+   "family": [],
+   "synonyms": [
+    "beneath",
+    "below"
+   ]
+  },
+  {
+   "word": "essentially",
+   "image": true,
+   "collocations": [
+    "essentially the same",
+    "essentially different",
+    "essentially a matter of"
+   ],
+   "family": [
+    "essential (adj.)",
+    "essence (n.)"
+   ],
+   "synonyms": [
+    "basically",
+    "fundamentally"
+   ]
+  },
+  {
+   "word": "recreation",
+   "image": true,
+   "collocations": [
+    "outdoor recreation",
+    "recreation centre",
+    "for recreation",
+    "recreation facilities"
+   ],
+   "family": [
+    "recreational (adj.)",
+    "recreationally (adv.)"
+   ],
+   "synonyms": [
+    "leisure"
+   ]
+  },
+  {
+   "word": "leak",
+   "image": true,
+   "collocations": [
+    "a gas leak",
+    "repair a leak"
+   ],
+   "family": [
+    "leakage (n.)",
+    "leaky (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "utility",
+   "image": false,
+   "collocations": [
+    "public utilities",
+    "utility bills",
+    "utility company"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "lobby",
+   "image": true,
+   "collocations": [
+    "hotel lobby"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "injection",
+   "image": true,
+   "collocations": [
+    "give an injection",
+    "receive an injection"
+   ],
+   "family": [
+    "inject (v.)",
+    "injectable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "exotic",
+   "image": true,
+   "collocations": [
+    "exotic fruit",
+    "exotic destination",
+    "exotic species"
+   ],
+   "family": [
+    "exotically (adv.)",
+    "exoticism (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "wipe",
+   "image": true,
+   "collocations": [
+    "wipe a surface",
+    "wipe away tears"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "optional",
+   "image": true,
+   "collocations": [
+    "optional course",
+    "optional extra",
+    "entirely optional"
+   ],
+   "family": [
+    "option (n.)",
+    "optionally (adv.)"
+   ],
+   "synonyms": [
+    "non-compulsory"
+   ]
+  },
+  {
+   "word": "fatal",
+   "image": true,
+   "collocations": [
+    "fatal accident",
+    "fatal injury",
+    "prove fatal"
+   ],
+   "family": [
+    "fatally (adv.)",
+    "fatality (n.)"
+   ],
+   "synonyms": [
+    "deadly",
+    "lethal"
+   ]
+  },
+  {
+   "word": "export",
+   "image": false,
+   "collocations": [
+    "export markets",
+    "export earnings",
+    "export data"
+   ],
+   "family": [
+    "exporter (n.)",
+    "exportation (n.)",
+    "exportable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "explorer",
+   "image": true,
+   "collocations": [
+    "polar explorer",
+    "intrepid explorer",
+    "early explorers"
+   ],
+   "family": [
+    "explore (v.)",
+    "exploration (n.)",
+    "exploratory (adj.)"
+   ],
+   "synonyms": [
+    "adventurer"
+   ]
+  },
+  {
+   "word": "keen",
+   "image": true,
+   "collocations": [
+    "keen to learn",
+    "keen on sport"
+   ],
+   "family": [
+    "keenly (adv.)",
+    "keenness (n.)"
+   ],
+   "synonyms": [
+    "eager",
+    "enthusiastic"
+   ]
+  },
+  {
+   "word": "wage",
+   "image": true,
+   "collocations": [
+    "minimum wage",
+    "earn a wage",
+    "wage increase"
+   ],
+   "family": [
+    "wage-earner (n.)"
+   ],
+   "synonyms": [
+    "pay"
+   ]
+  },
+  {
+   "word": "widow",
+   "image": true,
+   "collocations": [
+    "an elderly widow",
+    "a war widow",
+    "a young widow"
+   ],
+   "family": [
+    "widower (n.)",
+    "widowed (adj.)",
+    "widowhood (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "foul",
+   "image": true,
+   "collocations": [
+    "foul smell",
+    "foul weather"
+   ],
+   "family": [
+    "foulness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "caring",
+   "image": true,
+   "collocations": [
+    "a caring attitude",
+    "a caring profession",
+    "a caring environment"
+   ],
+   "family": [
+    "care (v.)",
+    "care (n.)",
+    "careful (adj.)",
+    "careless (adj.)"
+   ],
+   "synonyms": [
+    "kind",
+    "compassionate",
+    "considerate"
+   ]
+  },
+  {
+   "word": "donation",
+   "image": true,
+   "collocations": [
+    "make a donation",
+    "generous donation"
+   ],
+   "family": [
+    "donate (v.)",
+    "donor (n.)"
+   ],
+   "synonyms": [
+    "contribution"
+   ]
+  },
+  {
+   "word": "outlet",
+   "image": true,
+   "collocations": [
+    "retail outlet"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "virtually",
+   "image": true,
+   "collocations": [
+    "virtually impossible",
+    "virtually identical",
+    "virtually all"
+   ],
+   "family": [
+    "virtual (adj.)"
+   ],
+   "synonyms": [
+    "almost",
+    "nearly"
+   ]
+  },
+  {
+   "word": "enhance",
+   "image": true,
+   "collocations": [
+    "enhance performance",
+    "enhance the quality of",
+    "enhance someone's reputation"
+   ],
+   "family": [
+    "enhancement (n.)",
+    "enhancer (n.)"
+   ],
+   "synonyms": [
+    "improve",
+    "boost"
+   ]
+  },
+  {
+   "word": "infant",
+   "image": true,
+   "collocations": [
+    "infant care",
+    "infant mortality",
+    "infant formula"
+   ],
+   "family": [
+    "infancy (n.)"
+   ],
+   "synonyms": [
+    "baby"
+   ]
+  },
+  {
+   "word": "radical",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "radically (adv.)",
+    "radicalism (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "anchor",
+   "image": true,
+   "collocations": [
+    "drop anchor",
+    "weigh anchor"
+   ],
+   "family": [
+    "anchorage (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "privilege",
+   "image": true,
+   "collocations": [
+    "enjoy a privilege",
+    "a rare privilege",
+    "class privilege"
+   ],
+   "family": [
+    "privileged (adj.)",
+    "underprivileged (adj.)"
+   ],
+   "synonyms": [
+    "advantage"
+   ]
+  },
+  {
+   "word": "hail",
+   "image": false,
+   "collocations": [
+    "hail a taxi"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "hospitality",
+   "image": true,
+   "collocations": [
+    "warm hospitality",
+    "extend hospitality to"
+   ],
+   "family": [
+    "hospitable (adj.)",
+    "hospitably (adv.)",
+    "inhospitable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "wheat",
+   "image": true,
+   "collocations": [
+    "grow wheat",
+    "wheat flour",
+    "wheat harvest",
+    "whole wheat"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "treaty",
+   "image": true,
+   "collocations": [
+    "sign a treaty",
+    "peace treaty",
+    "ratify a treaty",
+    "treaty obligations"
+   ],
+   "family": [],
+   "synonyms": [
+    "agreement",
+    "pact",
+    "accord"
+   ]
+  },
+  {
+   "word": "probe",
+   "image": false,
+   "collocations": [
+    "probe into",
+    "launch a probe"
+   ],
+   "family": [
+    "probing (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "publicity",
+   "image": true,
+   "collocations": [
+    "positive publicity",
+    "adverse publicity",
+    "generate publicity",
+    "publicity campaign"
+   ],
+   "family": [
+    "publicise (v.)",
+    "publicist (n.)",
+    "public (adj.)",
+    "publicly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "coincidence",
+   "image": true,
+   "collocations": [
+    "by coincidence",
+    "pure coincidence",
+    "a remarkable coincidence",
+    "a strange coincidence"
+   ],
+   "family": [
+    "coincide (v.)",
+    "coincidental (adj.)",
+    "coincidentally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "regime",
+   "image": true,
+   "collocations": [
+    "authoritarian regime"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "worm",
+   "image": true,
+   "collocations": [],
+   "family": [
+    "wormlike (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "legitimate",
+   "image": true,
+   "collocations": [
+    "legitimate business",
+    "legitimate authority"
+   ],
+   "family": [
+    "legitimacy (n.)",
+    "legitimately (adv.)",
+    "legitimize (v.)",
+    "illegitimate (adj.)"
+   ],
+   "synonyms": [
+    "lawful"
+   ]
+  },
+  {
+   "word": "hint",
+   "image": true,
+   "collocations": [
+    "give someone a hint",
+    "take the hint"
+   ],
+   "family": [],
+   "synonyms": [
+    "clue"
+   ]
+  },
+  {
+   "word": "embrace",
+   "image": false,
+   "collocations": [
+    "a warm embrace"
+   ],
+   "family": [],
+   "synonyms": [
+    "hug"
+   ]
+  },
+  {
+   "word": "bankruptcy",
+   "image": true,
+   "collocations": [
+    "file for bankruptcy",
+    "declare bankruptcy",
+    "face bankruptcy",
+    "bankruptcy protection"
+   ],
+   "family": [
+    "bankrupt (adj.)",
+    "bankrupt (v.)"
+   ],
+   "synonyms": [
+    "insolvency"
+   ]
+  },
+  {
+   "word": "tray",
+   "image": true,
+   "collocations": [
+    "a serving tray",
+    "a baking tray",
+    "a tray of drinks"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "ballet",
+   "image": true,
+   "collocations": [
+    "ballet dancer",
+    "ballet company",
+    "ballet lessons",
+    "classical ballet"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "extract",
+   "image": false,
+   "collocations": [
+    "an extract from a novel"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "trainer",
+   "image": true,
+   "collocations": [
+    "personal trainer",
+    "fitness trainer"
+   ],
+   "family": [
+    "train (v.)",
+    "training (n.)",
+    "trainee (n.)"
+   ],
+   "synonyms": [
+    "coach",
+    "instructor"
+   ]
+  },
+  {
+   "word": "neat",
+   "image": true,
+   "collocations": [
+    "neat and tidy",
+    "neat handwriting"
+   ],
+   "family": [
+    "neatly (adv.)",
+    "neatness (n.)"
+   ],
+   "synonyms": [
+    "tidy",
+    "orderly"
+   ]
+  },
+  {
+   "word": "stability",
+   "image": true,
+   "collocations": [
+    "economic stability",
+    "political stability",
+    "financial stability",
+    "maintain stability"
+   ],
+   "family": [
+    "stable (adj.)",
+    "stabilise (v.)",
+    "stabilisation (n.)",
+    "instability (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "exceptional",
+   "image": true,
+   "collocations": [
+    "exceptional ability",
+    "exceptional performance"
+   ],
+   "family": [
+    "exception (n.)",
+    "exceptionally (adv.)"
+   ],
+   "synonyms": [
+    "outstanding",
+    "extraordinary"
+   ]
+  },
+  {
+   "word": "nursery",
+   "image": true,
+   "collocations": [
+    "nursery school",
+    "nursery staff"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "dignity",
+   "image": true,
+   "collocations": [
+    "human dignity",
+    "preserve someone's dignity",
+    "treat someone with dignity"
+   ],
+   "family": [
+    "dignified (adj.)",
+    "dignify (v.)",
+    "undignified (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "confess",
+   "image": true,
+   "collocations": [
+    "confess to doing something",
+    "confess a crime",
+    "confess that"
+   ],
+   "family": [
+    "confession (n.)"
+   ],
+   "synonyms": [
+    "admit"
+   ]
+  },
+  {
+   "word": "dispute",
+   "image": true,
+   "collocations": [
+    "settle a dispute",
+    "a dispute over pay",
+    "in dispute"
+   ],
+   "family": [
+    "disputed (adj.)",
+    "disputable (adj.)",
+    "indisputable (adj.)"
+   ],
+   "synonyms": [
+    "disagreement"
+   ]
+  },
+  {
+   "word": "confession",
+   "image": true,
+   "collocations": [
+    "make a confession",
+    "extract a confession",
+    "a false confession"
+   ],
+   "family": [
+    "confess (v.)",
+    "confessional (adj.)"
+   ],
+   "synonyms": [
+    "admission"
+   ]
+  },
+  {
+   "word": "obey",
+   "image": true,
+   "collocations": [
+    "obey orders",
+    "obey the law",
+    "obey instructions"
+   ],
+   "family": [
+    "obedience (n.)",
+    "obedient (adj.)",
+    "obediently (adv.)",
+    "disobey (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "interfere",
+   "image": true,
+   "collocations": [
+    "interfere in someone's affairs"
+   ],
+   "family": [
+    "interference (n.)",
+    "interfering (adj.)"
+   ],
+   "synonyms": [
+    "meddle",
+    "intrude"
+   ]
+  },
+  {
+   "word": "implement",
+   "image": false,
+   "collocations": [
+    "agricultural implements"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "whip",
+   "image": false,
+   "collocations": [
+    "whip cream"
+   ],
+   "family": [
+    "whipped (adj.)"
+   ],
+   "synonyms": []
+  }
+ ]
+}

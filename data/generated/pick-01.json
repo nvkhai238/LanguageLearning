@@ -1,0 +1,804 @@
+{
+ "items": [
+  {
+   "word": "hut",
+   "score": 3
+  },
+  {
+   "word": "sour",
+   "score": 3
+  },
+  {
+   "word": "qualification",
+   "score": 8
+  },
+  {
+   "word": "issue",
+   "score": 9
+  },
+  {
+   "word": "indoors",
+   "score": 3
+  },
+  {
+   "word": "amaze",
+   "score": 3
+  },
+  {
+   "word": "maker",
+   "score": 2
+  },
+  {
+   "word": "solution",
+   "score": 9
+  },
+  {
+   "word": "therefore",
+   "score": 9
+  },
+  {
+   "word": "claim",
+   "score": 9
+  },
+  {
+   "word": "block",
+   "score": 4
+  },
+  {
+   "word": "mild",
+   "score": 7
+  },
+  {
+   "word": "hostel",
+   "score": 5
+  },
+  {
+   "word": "inch",
+   "score": 3
+  },
+  {
+   "word": "rope",
+   "score": 4
+  },
+  {
+   "word": "pour",
+   "score": 5
+  },
+  {
+   "word": "comic",
+   "score": 3
+  },
+  {
+   "word": "freezing",
+   "score": 4
+  },
+  {
+   "word": "summary",
+   "score": 8
+  },
+  {
+   "word": "statue",
+   "score": 4
+  },
+  {
+   "word": "political",
+   "score": 8
+  },
+  {
+   "word": "cabbage",
+   "score": 2
+  },
+  {
+   "word": "inexpensive",
+   "score": 2
+  },
+  {
+   "word": "rug",
+   "score": 2
+  },
+  {
+   "word": "agent",
+   "score": 6
+  },
+  {
+   "word": "workplace",
+   "score": 8
+  },
+  {
+   "word": "intelligent",
+   "score": 6
+  },
+  {
+   "word": "equator",
+   "score": 6
+  },
+  {
+   "word": "suncream",
+   "score": 2
+  },
+  {
+   "word": "signed",
+   "score": 1
+  },
+  {
+   "word": "waterproof",
+   "score": 4
+  },
+  {
+   "word": "disabled",
+   "score": 7
+  },
+  {
+   "word": "multiply",
+   "score": 6
+  },
+  {
+   "word": "request",
+   "score": 6
+  },
+  {
+   "word": "recycle",
+   "score": 8
+  },
+  {
+   "word": "roast",
+   "score": 3
+  },
+  {
+   "word": "hero",
+   "score": 3
+  },
+  {
+   "word": "sadness",
+   "score": 1
+  },
+  {
+   "word": "cab",
+   "score": 2
+  },
+  {
+   "word": "chapter",
+   "score": 6
+  },
+  {
+   "word": "concentrate",
+   "score": 8
+  },
+  {
+   "word": "gorgeous",
+   "score": 2
+  },
+  {
+   "word": "glance",
+   "score": 4
+  },
+  {
+   "word": "embarrass",
+   "score": 4
+  },
+  {
+   "word": "tube",
+   "score": 6
+  },
+  {
+   "word": "starfish",
+   "score": 3
+  },
+  {
+   "word": "ladder",
+   "score": 3
+  },
+  {
+   "word": "electrician",
+   "score": 4
+  },
+  {
+   "word": "shiny",
+   "score": 2
+  },
+  {
+   "word": "unit",
+   "score": 8
+  },
+  {
+   "word": "scream",
+   "score": 3
+  },
+  {
+   "word": "powerful",
+   "score": 6
+  },
+  {
+   "word": "foolish",
+   "score": 2
+  },
+  {
+   "word": "hanger",
+   "score": 2
+  },
+  {
+   "word": "jewel",
+   "score": 3
+  },
+  {
+   "word": "image",
+   "score": 7
+  },
+  {
+   "word": "target",
+   "score": 9
+  },
+  {
+   "word": "fluent",
+   "score": 6
+  },
+  {
+   "word": "rub",
+   "score": 4
+  },
+  {
+   "word": "lighthouse",
+   "score": 3
+  },
+  {
+   "word": "response",
+   "score": 9
+  },
+  {
+   "word": "argument",
+   "score": 4
+  },
+  {
+   "word": "ashamed",
+   "score": 3
+  },
+  {
+   "word": "outdoors",
+   "score": 3
+  },
+  {
+   "word": "favour",
+   "score": 4
+  },
+  {
+   "word": "queue",
+   "score": 5
+  },
+  {
+   "word": "lighter",
+   "score": 2
+  },
+  {
+   "word": "branch",
+   "score": 4
+  },
+  {
+   "word": "nest",
+   "score": 6
+  },
+  {
+   "word": "decrease",
+   "score": 9
+  },
+  {
+   "word": "handsome",
+   "score": 2
+  },
+  {
+   "word": "schedule",
+   "score": 7
+  },
+  {
+   "word": "error",
+   "score": 8
+  },
+  {
+   "word": "tyre",
+   "score": 4
+  },
+  {
+   "word": "skyscraper",
+   "score": 5
+  },
+  {
+   "word": "tiredness",
+   "score": 1
+  },
+  {
+   "word": "terribly",
+   "score": 2
+  },
+  {
+   "word": "follower",
+   "score": 4
+  },
+  {
+   "word": "mend",
+   "score": 3
+  },
+  {
+   "word": "attraction",
+   "score": 7
+  },
+  {
+   "word": "bury",
+   "score": 6
+  },
+  {
+   "word": "attach",
+   "score": 7
+  },
+  {
+   "word": "base",
+   "score": 7
+  },
+  {
+   "word": "depart",
+   "score": 5
+  },
+  {
+   "word": "subtraction",
+   "score": 4
+  },
+  {
+   "word": "receipt",
+   "score": 5
+  },
+  {
+   "word": "pavement",
+   "score": 5
+  },
+  {
+   "word": "marvelous",
+   "score": 2
+  },
+  {
+   "word": "requirement",
+   "score": 9
+  },
+  {
+   "word": "continent",
+   "score": 7
+  },
+  {
+   "word": "dizzy",
+   "score": 3
+  },
+  {
+   "word": "cheating",
+   "score": 5
+  },
+  {
+   "word": "absent",
+   "score": 6
+  },
+  {
+   "word": "poet",
+   "score": 4
+  },
+  {
+   "word": "whale",
+   "score": 6
+  },
+  {
+   "word": "economics",
+   "score": 8
+  },
+  {
+   "word": "pond",
+   "score": 5
+  },
+  {
+   "word": "delighted",
+   "score": 3
+  },
+  {
+   "word": "drum",
+   "score": 3
+  },
+  {
+   "word": "magician",
+   "score": 2
+  },
+  {
+   "word": "professional",
+   "score": 8
+  },
+  {
+   "word": "stir",
+   "score": 4
+  },
+  {
+   "word": "major",
+   "score": 9
+  },
+  {
+   "word": "arithmetic",
+   "score": 5
+  },
+  {
+   "word": "shoot",
+   "score": 4
+  },
+  {
+   "word": "opportunity",
+   "score": 9
+  },
+  {
+   "word": "cutlery",
+   "score": 3
+  },
+  {
+   "word": "contact",
+   "score": 7
+  },
+  {
+   "word": "woollen",
+   "score": 2
+  },
+  {
+   "word": "prevent",
+   "score": 9
+  },
+  {
+   "word": "mad",
+   "score": 1
+  },
+  {
+   "word": "jail",
+   "score": 5
+  },
+  {
+   "word": "disadvantage",
+   "score": 8
+  },
+  {
+   "word": "familiar",
+   "score": 7
+  },
+  {
+   "word": "marvellous",
+   "score": 2
+  },
+  {
+   "word": "cough",
+   "score": 4
+  },
+  {
+   "word": "racket",
+   "score": 2
+  },
+  {
+   "word": "similarly",
+   "score": 9
+  },
+  {
+   "word": "jug",
+   "score": 2
+  },
+  {
+   "word": "fashionable",
+   "score": 4
+  },
+  {
+   "word": "cracker",
+   "score": 2
+  },
+  {
+   "word": "trick",
+   "score": 3
+  },
+  {
+   "word": "advise",
+   "score": 6
+  },
+  {
+   "word": "lecturer",
+   "score": 7
+  },
+  {
+   "word": "rate",
+   "score": 9
+  },
+  {
+   "word": "overcoat",
+   "score": 2
+  },
+  {
+   "word": "lifestyle",
+   "score": 8
+  },
+  {
+   "word": "weigh",
+   "score": 6
+  },
+  {
+   "word": "footbridge",
+   "score": 4
+  },
+  {
+   "word": "temple",
+   "score": 5
+  },
+  {
+   "word": "sunlight",
+   "score": 5
+  },
+  {
+   "word": "screwdriver",
+   "score": 3
+  },
+  {
+   "word": "drown",
+   "score": 4
+  },
+  {
+   "word": "section",
+   "score": 8
+  },
+  {
+   "word": "collection",
+   "score": 6
+  },
+  {
+   "word": "booking",
+   "score": 5
+  },
+  {
+   "word": "fisherman",
+   "score": 3
+  },
+  {
+   "word": "unforgettable",
+   "score": 2
+  },
+  {
+   "word": "bandage",
+   "score": 3
+  },
+  {
+   "word": "coconut",
+   "score": 3
+  },
+  {
+   "word": "fence",
+   "score": 4
+  },
+  {
+   "word": "court",
+   "score": 7
+  },
+  {
+   "word": "chew",
+   "score": 4
+  },
+  {
+   "word": "purpose",
+   "score": 9
+  },
+  {
+   "word": "pollution",
+   "score": 8
+  },
+  {
+   "word": "wheelchair",
+   "score": 5
+  },
+  {
+   "word": "junction",
+   "score": 6
+  },
+  {
+   "word": "bitter",
+   "score": 3
+  },
+  {
+   "word": "background",
+   "score": 8
+  },
+  {
+   "word": "direct",
+   "score": 8
+  },
+  {
+   "word": "shore",
+   "score": 6
+  },
+  {
+   "word": "smooth",
+   "score": 5
+  },
+  {
+   "word": "container",
+   "score": 6
+  },
+  {
+   "word": "ban",
+   "score": 8
+  },
+  {
+   "word": "portrait",
+   "score": 5
+  },
+  {
+   "word": "tap",
+   "score": 4
+  },
+  {
+   "word": "pony",
+   "score": 1
+  },
+  {
+   "word": "infinitive",
+   "score": 3
+  },
+  {
+   "word": "suburb",
+   "score": 7
+  },
+  {
+   "word": "ribbon",
+   "score": 2
+  },
+  {
+   "word": "pity",
+   "score": 3
+  },
+  {
+   "word": "scooter",
+   "score": 3
+  },
+  {
+   "word": "confuse",
+   "score": 6
+  },
+  {
+   "word": "furry",
+   "score": 1
+  },
+  {
+   "word": "athlete",
+   "score": 6
+  },
+  {
+   "word": "minibus",
+   "score": 2
+  },
+  {
+   "word": "sweetheart",
+   "score": 1
+  },
+  {
+   "word": "cosy",
+   "score": 3
+  },
+  {
+   "word": "scare",
+   "score": 3
+  },
+  {
+   "word": "disappoint",
+   "score": 4
+  },
+  {
+   "word": "annoyed",
+   "score": 3
+  },
+  {
+   "word": "graduate",
+   "score": 8
+  },
+  {
+   "word": "advertising",
+   "score": 8
+  },
+  {
+   "word": "research",
+   "score": 9
+  },
+  {
+   "word": "turning",
+   "score": 4
+  },
+  {
+   "word": "dormitory",
+   "score": 5
+  },
+  {
+   "word": "chain",
+   "score": 3
+  },
+  {
+   "word": "tiring",
+   "score": 1
+  },
+  {
+   "word": "structure",
+   "score": 9
+  },
+  {
+   "word": "desert",
+   "score": 6
+  },
+  {
+   "word": "dryer",
+   "score": 2
+  },
+  {
+   "word": "depressed",
+   "score": 6
+  },
+  {
+   "word": "brilliant",
+   "score": 3
+  },
+  {
+   "word": "instrument",
+   "score": 5
+  },
+  {
+   "word": "fiance",
+   "score": 2
+  },
+  {
+   "word": "jet",
+   "score": 5
+  },
+  {
+   "word": "fancy",
+   "score": 2
+  },
+  {
+   "word": "protest",
+   "score": 7
+  },
+  {
+   "word": "due",
+   "score": 7
+  },
+  {
+   "word": "astronaut",
+   "score": 5
+  },
+  {
+   "word": "surround",
+   "score": 7
+  },
+  {
+   "word": "rely",
+   "score": 9
+  },
+  {
+   "word": "salty",
+   "score": 1
+  },
+  {
+   "word": "apologize",
+   "score": 4
+  },
+  {
+   "word": "foreigner",
+   "score": 4
+  },
+  {
+   "word": "fool",
+   "score": 1
+  },
+  {
+   "word": "suit",
+   "score": 5
+  },
+  {
+   "word": "romantic",
+   "score": 3
+  },
+  {
+   "word": "dot",
+   "score": 3
+  },
+  {
+   "word": "stain",
+   "score": 4
+  }
+ ]
+}

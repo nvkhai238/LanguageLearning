@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "novelty",
+   "topic": "General",
+   "def": "the quality of being new, different and interesting",
+   "vi": "sự mới lạ, tính mới mẻ",
+   "example": "The novelty of working from home wore off after a few lonely weeks.",
+   "exampleVi": "Sự mới lạ của việc làm việc tại nhà phai dần sau vài tuần cô đơn."
+  },
+  {
+   "word": "novice",
+   "topic": "Education",
+   "def": "a person who has just started learning a skill or activity",
+   "vi": "người mới bắt đầu, người mới học",
+   "example": "This gentle ski slope is perfect for a novice who has never skied before.",
+   "exampleVi": "Dốc trượt tuyết thoai thoải này rất hợp với người mới bắt đầu chưa từng trượt tuyết."
+  },
+  {
+   "word": "noxious",
+   "topic": "Environment",
+   "def": "poisonous or very harmful to living things",
+   "vi": "độc hại, độc",
+   "example": "Residents fell ill after breathing noxious fumes from the burning chemical factory.",
+   "exampleVi": "Người dân đổ bệnh sau khi hít phải khói độc từ nhà máy hóa chất đang cháy."
+  },
+  {
+   "word": "nuance",
+   "topic": "Communication",
+   "def": "a very small difference in meaning, feeling, sound or appearance",
+   "vi": "sắc thái, sự khác biệt tinh tế",
+   "example": "Translation apps often miss a nuance that any native speaker would notice immediately.",
+   "exampleVi": "Các ứng dụng dịch thường bỏ sót một sắc thái mà bất kỳ người bản ngữ nào cũng nhận ra ngay."
+  },
+  {
+   "word": "nucleus",
+   "topic": "Science",
+   "def": "the central part of a cell that contains most of its genetic material",
+   "vi": "nhân tế bào, nhân",
+   "example": "Most of a human cell's DNA is stored inside the nucleus.",
+   "exampleVi": "Phần lớn DNA của tế bào người được lưu trữ bên trong nhân."
+  },
+  {
+   "word": "numerical",
+   "topic": "Science",
+   "def": "relating to numbers or shown in numbers",
+   "vi": "thuộc về số, bằng số",
+   "example": "The researchers converted the survey answers into numerical data to compare them easily.",
+   "exampleVi": "Các nhà nghiên cứu chuyển câu trả lời khảo sát thành dữ liệu số để dễ so sánh."
+  },
+  {
+   "word": "numerous",
+   "topic": "General",
+   "def": "many; existing in large numbers",
+   "vi": "nhiều, đông đảo",
+   "example": "The city has numerous parks, so residents always have somewhere green to relax.",
+   "exampleVi": "Thành phố có nhiều công viên nên người dân luôn có chỗ xanh mát để thư giãn."
+  },
+  {
+   "word": "nutrition",
+   "topic": "Health",
+   "def": "the process of getting and using the food your body needs to stay healthy",
+   "vi": "dinh dưỡng, sự dinh dưỡng",
+   "example": "Good nutrition helps children grow properly and concentrate better at school.",
+   "exampleVi": "Dinh dưỡng tốt giúp trẻ phát triển khỏe mạnh và tập trung hơn ở trường."
+  },
+  {
+   "word": "obese",
+   "topic": "Health",
+   "def": "having so much body fat that it may damage your health",
+   "vi": "béo phì",
+   "example": "Doctors warn that obese patients face a higher risk of heart disease.",
+   "exampleVi": "Các bác sĩ cảnh báo rằng bệnh nhân béo phì có nguy cơ mắc bệnh tim cao hơn."
+  },
+  {
+   "word": "obesity",
+   "topic": "Health",
+   "def": "the condition of having too much body fat, which can harm your health",
+   "vi": "bệnh béo phì, chứng béo phì",
+   "example": "Childhood obesity is rising because many children eat fast food and rarely exercise.",
+   "exampleVi": "Tình trạng béo phì ở trẻ em đang gia tăng vì nhiều em ăn đồ ăn nhanh và ít vận động."
+  },
+  {
+   "word": "objection",
+   "topic": "Communication",
+   "def": "a statement or reason showing that you disagree with or oppose something",
+   "vi": "sự phản đối, lý do phản đối",
+   "example": "Her main objection to the new airport was the noise it would cause.",
+   "exampleVi": "Lý do chính khiến cô ấy phản đối sân bay mới là tiếng ồn mà nó sẽ gây ra."
+  },
+  {
+   "word": "obligate",
+   "topic": "Society",
+   "def": "to make someone do something because of a law, promise or duty",
+   "vi": "bắt buộc, buộc, ràng buộc",
+   "example": "The contract obligates the company to repair any faults within thirty days.",
+   "exampleVi": "Hợp đồng buộc công ty phải sửa chữa mọi lỗi trong vòng ba mươi ngày."
+  },
+  {
+   "word": "observation",
+   "topic": "Science",
+   "def": "the act of watching something carefully in order to learn about it",
+   "vi": "sự quan sát, sự theo dõi",
+   "example": "Careful observation of the birds showed that they return to the same nest yearly.",
+   "exampleVi": "Việc quan sát kỹ những con chim cho thấy chúng quay về cùng một chiếc tổ hằng năm."
+  },
+  {
+   "word": "observe",
+   "topic": "Science",
+   "def": "to watch someone or something carefully, especially to learn more",
+   "vi": "quan sát, theo dõi",
+   "example": "Scientists observed the monkeys for months to understand how they share food.",
+   "exampleVi": "Các nhà khoa học đã quan sát bầy khỉ nhiều tháng để hiểu cách chúng chia sẻ thức ăn."
+  },
+  {
+   "word": "occasional",
+   "topic": "General",
+   "def": "happening sometimes, but not often or regularly",
+   "vi": "thỉnh thoảng, không thường xuyên",
+   "example": "He eats healthily during the week but enjoys an occasional pizza with friends.",
+   "exampleVi": "Anh ấy ăn uống lành mạnh trong tuần nhưng thỉnh thoảng vẫn thưởng thức pizza với bạn bè."
+  },
+  {
+   "word": "occupation",
+   "topic": "Work",
+   "def": "a person's job or profession",
+   "vi": "nghề nghiệp, công việc",
+   "example": "Please write your name, age and occupation, such as teacher or nurse, on the form.",
+   "exampleVi": "Vui lòng ghi tên, tuổi và nghề nghiệp, chẳng hạn giáo viên hoặc y tá, vào mẫu đơn."
+  },
+  {
+   "word": "occupy",
+   "topic": "General",
+   "def": "to fill or use a space, place or period of time",
+   "vi": "chiếm, chiếm giữ",
+   "example": "The old wooden desk occupies almost half of my small bedroom.",
+   "exampleVi": "Chiếc bàn gỗ cũ chiếm gần nửa căn phòng ngủ nhỏ của tôi."
+  },
+  {
+   "word": "occurrence",
+   "topic": "General",
+   "def": "something that happens",
+   "vi": "sự việc, sự kiện, hiện tượng",
+   "example": "Flooding used to be rare here, but now it is a common occurrence.",
+   "exampleVi": "Trước đây lũ lụt hiếm khi xảy ra ở đây, nhưng giờ đó là hiện tượng phổ biến."
+  },
+  {
+   "word": "offence",
+   "topic": "Society",
+   "def": "an illegal act or an act that breaks a rule",
+   "vi": "hành vi phạm tội, hành vi vi phạm",
+   "example": "Using a phone while driving is an offence and can lead to a large fine.",
+   "exampleVi": "Dùng điện thoại khi lái xe là hành vi vi phạm và có thể bị phạt nặng."
+  },
+  {
+   "word": "offensive",
+   "topic": "Communication",
+   "def": "rude in a way that makes people feel insulted or upset",
+   "vi": "xúc phạm, gây khó chịu",
+   "example": "The website removed several offensive comments that insulted people because of their religion.",
+   "exampleVi": "Trang web đã xóa một số bình luận xúc phạm người khác vì tôn giáo của họ."
+  },
+  {
+   "word": "official",
+   "topic": "Society",
+   "def": "approved or given by a government or someone in authority",
+   "vi": "chính thức",
+   "example": "You need an official document from the government to prove your date of birth.",
+   "exampleVi": "Bạn cần một giấy tờ chính thức của chính phủ để chứng minh ngày sinh."
+  },
+  {
+   "word": "offset",
+   "topic": "Environment",
+   "def": "to balance the effect of something with an opposite effect",
+   "vi": "bù đắp, bù lại",
+   "example": "The airline plants trees to offset the carbon emissions from its flights.",
+   "exampleVi": "Hãng hàng không trồng cây để bù đắp lượng khí thải carbon từ các chuyến bay."
+  },
+  {
+   "word": "omit",
+   "topic": "Communication",
+   "def": "to leave something out, either on purpose or by accident",
+   "vi": "bỏ sót, lược bỏ, bỏ qua",
+   "example": "Do not omit your phone number, or we will be unable to contact you.",
+   "exampleVi": "Đừng bỏ sót số điện thoại, nếu không chúng tôi sẽ không thể liên lạc với bạn."
+  },
+  {
+   "word": "ongoing",
+   "topic": "General",
+   "def": "still happening or developing; not yet finished",
+   "vi": "đang diễn ra, đang tiếp diễn",
+   "example": "The police cannot share any details because the investigation is still ongoing.",
+   "exampleVi": "Cảnh sát không thể tiết lộ chi tiết vì cuộc điều tra vẫn đang diễn ra."
+  },
+  {
+   "word": "onset",
+   "topic": "Health",
+   "def": "the beginning of something, especially something unpleasant such as an illness",
+   "vi": "sự khởi phát, sự bắt đầu",
+   "example": "Taking medicine at the onset of a headache can stop it getting worse.",
+   "exampleVi": "Uống thuốc khi cơn đau đầu mới khởi phát có thể ngăn nó nặng thêm."
+  },
+  {
+   "word": "operate",
+   "topic": "Technology",
+   "def": "to use and control a machine, or to work as a machine does",
+   "vi": "vận hành, hoạt động",
+   "example": "Workers must complete safety training before they operate this heavy machine.",
+   "exampleVi": "Công nhân phải hoàn thành khóa huấn luyện an toàn trước khi vận hành cỗ máy hạng nặng này."
+  },
+  {
+   "word": "operational",
+   "topic": "Technology",
+   "def": "working or ready to be used",
+   "vi": "đang hoạt động, sẵn sàng hoạt động",
+   "example": "The new metro line will be fully operational by June, carrying thousands of passengers daily.",
+   "exampleVi": "Tuyến metro mới sẽ hoạt động hoàn toàn trước tháng Sáu, chở hàng nghìn hành khách mỗi ngày."
+  },
+  {
+   "word": "opportunity",
+   "topic": "General",
+   "def": "a situation or time in which you can do something you want to do",
+   "vi": "cơ hội, dịp",
+   "example": "Studying abroad gave her the opportunity to meet people from many countries.",
+   "exampleVi": "Du học đã cho cô ấy cơ hội gặp gỡ mọi người từ nhiều quốc gia."
+  },
+  {
+   "word": "oppose",
+   "topic": "Society",
+   "def": "to disagree with something and try to stop or change it",
+   "vi": "phản đối, chống lại",
+   "example": "Many local people oppose the plan to build a factory beside the river.",
+   "exampleVi": "Nhiều người dân địa phương phản đối kế hoạch xây nhà máy bên cạnh dòng sông."
+  },
+  {
+   "word": "oppression",
+   "topic": "Society",
+   "def": "cruel and unfair treatment that takes away people's freedom and rights",
+   "vi": "sự áp bức, sự đàn áp",
+   "example": "Thousands fled the country to escape oppression by its brutal military government.",
+   "exampleVi": "Hàng nghìn người đã rời bỏ đất nước để thoát khỏi sự áp bức của chính quyền quân sự tàn bạo."
+  },
+  {
+   "word": "optimal",
+   "topic": "Science",
+   "def": "the best possible or most effective for a purpose",
+   "vi": "tối ưu",
+   "example": "For optimal results, water the plants early in the morning when it is cool.",
+   "exampleVi": "Để đạt kết quả tối ưu, hãy tưới cây vào sáng sớm khi trời mát."
+  },
+  {
+   "word": "optimism",
+   "topic": "Emotions",
+   "def": "the feeling that good things will happen in the future",
+   "vi": "sự lạc quan, tinh thần lạc quan",
+   "example": "Despite losing his job, he spoke about the future with hope and optimism.",
+   "exampleVi": "Dù mất việc, anh ấy vẫn nói về tương lai với niềm hy vọng và sự lạc quan."
+  },
+  {
+   "word": "optimistic",
+   "topic": "Emotions",
+   "def": "expecting good things to happen or a situation to get better",
+   "vi": "lạc quan",
+   "example": "She is optimistic about passing the exam because she has prepared very well.",
+   "exampleVi": "Cô ấy lạc quan về việc thi đỗ vì đã chuẩn bị rất kỹ."
+  },
+  {
+   "word": "optimum",
+   "topic": "Science",
+   "def": "most suitable for getting the best result",
+   "vi": "tối ưu, tốt nhất, thích hợp nhất",
+   "example": "The optimum temperature for growing these tomatoes is around 24 degrees Celsius.",
+   "exampleVi": "Nhiệt độ tối ưu để trồng loại cà chua này là khoảng 24 độ C."
+  },
+  {
+   "word": "orbit",
+   "topic": "Science",
+   "def": "the curved path of an object travelling around a planet, star or moon",
+   "vi": "quỹ đạo",
+   "example": "The satellite was launched into orbit around the Earth to monitor the weather.",
+   "exampleVi": "Vệ tinh được phóng lên quỹ đạo quanh Trái Đất để theo dõi thời tiết."
+  },
+  {
+   "word": "organ",
+   "topic": "Health",
+   "def": "a part of the body, such as the heart, that does a particular job",
+   "vi": "cơ quan, nội tạng",
+   "example": "The heart is the organ that pumps blood around your body.",
+   "exampleVi": "Tim là cơ quan bơm máu đi khắp cơ thể bạn."
+  },
+  {
+   "word": "organization",
+   "topic": "Society",
+   "def": "a group of people who work together for a shared purpose",
+   "vi": "tổ chức",
+   "example": "She volunteers for an organization that provides free meals to homeless people.",
+   "exampleVi": "Cô ấy làm tình nguyện cho một tổ chức cung cấp bữa ăn miễn phí cho người vô gia cư."
+  },
+  {
+   "word": "orientation",
+   "topic": "Education",
+   "def": "training or information given to people before they start a new job or course",
+   "vi": "buổi định hướng, buổi giới thiệu",
+   "example": "During orientation, new students toured the campus and learned how to use the library.",
+   "exampleVi": "Trong buổi định hướng, sinh viên mới tham quan trường và học cách sử dụng thư viện."
+  },
+  {
+   "word": "original",
+   "topic": "History",
+   "def": "existing at the beginning, before anything was changed",
+   "vi": "ban đầu, nguyên bản, gốc",
+   "example": "The house has been modernised, but the original wooden doors are still there.",
+   "exampleVi": "Ngôi nhà đã được hiện đại hóa, nhưng những cánh cửa gỗ ban đầu vẫn còn đó."
+  },
+  {
+   "word": "originate",
+   "topic": "History",
+   "def": "to begin in a particular place, time or situation",
+   "vi": "bắt nguồn, khởi nguồn, xuất phát",
+   "example": "Many historians believe that paper originated in China about two thousand years ago.",
+   "exampleVi": "Nhiều nhà sử học tin rằng giấy bắt nguồn từ Trung Quốc khoảng hai nghìn năm trước."
+  },
+  {
+   "word": "oscillate",
+   "topic": "Science",
+   "def": "to keep moving from one side to the other and back again",
+   "vi": "dao động, đu đưa",
+   "example": "The pendulum oscillates from side to side, helping the old clock keep time.",
+   "exampleVi": "Quả lắc dao động từ bên này sang bên kia, giúp chiếc đồng hồ cổ chạy đúng giờ."
+  },
+  {
+   "word": "outbreak",
+   "topic": "Health",
+   "def": "the sudden start of a disease, war or other harmful event",
+   "vi": "sự bùng phát, sự bùng nổ",
+   "example": "Schools were closed after an outbreak of flu spread quickly through the town.",
+   "exampleVi": "Các trường học đóng cửa sau khi một đợt bùng phát cúm lan nhanh khắp thị trấn."
+  },
+  {
+   "word": "outdated",
+   "topic": "Technology",
+   "def": "old and no longer useful or suitable for modern needs",
+   "vi": "lỗi thời, lạc hậu",
+   "example": "The hospital replaced its outdated computers because they could not run modern software.",
+   "exampleVi": "Bệnh viện đã thay những máy tính lỗi thời vì chúng không chạy được phần mềm hiện đại."
+  },
+  {
+   "word": "outlaw",
+   "topic": "Society",
+   "def": "to officially make something illegal",
+   "vi": "cấm, đặt ngoài vòng pháp luật",
+   "example": "Several countries have outlawed smoking in restaurants to protect public health.",
+   "exampleVi": "Một số quốc gia đã cấm hút thuốc trong nhà hàng để bảo vệ sức khỏe cộng đồng."
+  },
+  {
+   "word": "outline",
+   "topic": "Education",
+   "def": "a short description or plan that gives only the main points",
+   "vi": "dàn ý, đề cương, bản tóm lược",
+   "example": "Write a brief outline of your main ideas before you start the essay.",
+   "exampleVi": "Hãy viết dàn ý ngắn gọn về các ý chính trước khi bắt đầu bài luận."
+  },
+  {
+   "word": "outskirts",
+   "topic": "Travel",
+   "def": "the parts of a town or city that are furthest from the centre",
+   "vi": "vùng ngoại ô, vùng ven",
+   "example": "They live on the outskirts of Hanoi, where houses are cheaper than downtown.",
+   "exampleVi": "Họ sống ở vùng ngoại ô Hà Nội, nơi giá nhà rẻ hơn trong trung tâm."
+  },
+  {
+   "word": "overlap",
+   "topic": "General",
+   "def": "to cover part of the same area, time or subject as something else",
+   "vi": "chồng lên nhau, trùng nhau một phần",
+   "example": "The two classes overlap by thirty minutes, so I cannot attend both.",
+   "exampleVi": "Hai lớp học trùng nhau ba mươi phút nên tôi không thể tham dự cả hai."
+  },
+  {
+   "word": "overlapping",
+   "topic": "General",
+   "def": "sharing part of the same area, period or subject",
+   "vi": "chồng chéo, trùng nhau một phần",
+   "example": "The nurses work overlapping shifts so that patients are never left alone.",
+   "exampleVi": "Các y tá làm những ca trùng nhau một phần để bệnh nhân không bao giờ bị bỏ một mình."
+  },
+  {
+   "word": "overload",
+   "topic": "Work",
+   "def": "to give someone or something too much weight or work to manage",
+   "vi": "làm quá tải, chất quá nặng",
+   "example": "Do not overload the washing machine, or your clothes will not get clean.",
+   "exampleVi": "Đừng cho quá nhiều đồ vào máy giặt, nếu không quần áo của bạn sẽ không sạch."
+  },
+  {
+   "word": "overlook",
+   "topic": "General",
+   "def": "to fail to notice something or realise that it is important",
+   "vi": "bỏ sót, bỏ qua, không để ý",
+   "example": "It is easy to overlook small spelling mistakes when you are tired.",
+   "exampleVi": "Khi mệt, bạn rất dễ bỏ sót những lỗi chính tả nhỏ."
+  },
+  {
+   "word": "overseas",
+   "topic": "Travel",
+   "def": "in or to a foreign country, especially one across the sea",
+   "vi": "ở nước ngoài, ra nước ngoài",
+   "example": "After graduating, Minh moved overseas to work for a company in Australia.",
+   "exampleVi": "Sau khi tốt nghiệp, Minh ra nước ngoài làm việc cho một công ty ở Úc."
+  },
+  {
+   "word": "oversight",
+   "topic": "Work",
+   "def": "a mistake made because someone did not notice or think of something",
+   "vi": "sự sơ suất, sự bỏ sót",
+   "example": "Through a simple oversight, nobody sent her an invitation to the meeting.",
+   "exampleVi": "Do một sơ suất đơn giản, không ai gửi cho cô ấy lời mời họp."
+  },
+  {
+   "word": "overtake",
+   "topic": "Travel",
+   "def": "to catch up with and pass someone or something moving in the same direction",
+   "vi": "vượt, vượt qua",
+   "example": "It is dangerous to overtake another car on a narrow, winding road.",
+   "exampleVi": "Vượt xe khác trên con đường hẹp và quanh co là rất nguy hiểm."
+  },
+  {
+   "word": "overtime",
+   "topic": "Work",
+   "def": "extra hours worked after your normal hours, or the money paid for them",
+   "vi": "giờ làm thêm, việc tăng ca, tiền làm thêm giờ",
+   "example": "She did ten hours of overtime last week to finish the project.",
+   "exampleVi": "Tuần trước cô ấy đã làm thêm mười giờ để hoàn thành dự án."
+  },
+  {
+   "word": "overview",
+   "topic": "Communication",
+   "def": "a short general description of a subject without many details",
+   "vi": "cái nhìn tổng quan, phần tổng quan",
+   "example": "The first chapter gives a brief overview of the country's history.",
+   "exampleVi": "Chương đầu tiên đưa ra cái nhìn tổng quan ngắn gọn về lịch sử đất nước."
+  },
+  {
+   "word": "overwhelm",
+   "topic": "Emotions",
+   "def": "to affect someone so strongly that they cannot deal with the situation",
+   "vi": "làm choáng ngợp, làm quá sức chịu đựng",
+   "example": "Too much homework can overwhelm students and make them want to give up.",
+   "exampleVi": "Quá nhiều bài tập có thể khiến học sinh choáng ngợp và muốn bỏ cuộc."
+  },
+  {
+   "word": "overwhelming",
+   "topic": "General",
+   "def": "very great or strong, and so difficult to resist or oppose",
+   "vi": "áp đảo, quá lớn, quá mạnh",
+   "example": "An overwhelming majority of voters, almost ninety percent, supported the new law.",
+   "exampleVi": "Đa số áp đảo cử tri, gần chín mươi phần trăm, đã ủng hộ luật mới."
+  },
+  {
+   "word": "ownership",
+   "topic": "Business",
+   "def": "the legal right to have something as your property",
+   "vi": "quyền sở hữu",
+   "example": "Home ownership is becoming impossible for young people because prices are so high.",
+   "exampleVi": "Việc sở hữu nhà đang trở nên bất khả thi với người trẻ vì giá quá cao."
+  },
+  {
+   "word": "ozone",
+   "topic": "Environment",
+   "def": "a form of oxygen gas with three atoms in each molecule",
+   "vi": "ôzôn, khí ôzôn",
+   "example": "High in the atmosphere, ozone protects us from the sun's harmful rays.",
+   "exampleVi": "Ở trên cao trong khí quyển, ôzôn bảo vệ chúng ta khỏi các tia có hại của mặt trời."
+  },
+  {
+   "word": "pace",
+   "topic": "General",
+   "def": "the speed at which someone moves or something happens",
+   "vi": "tốc độ, nhịp độ",
+   "example": "Technology is changing at such a rapid pace that many people cannot keep up.",
+   "exampleVi": "Công nghệ đang thay đổi với tốc độ nhanh đến mức nhiều người không theo kịp."
+  },
+  {
+   "word": "packaging",
+   "topic": "Environment",
+   "def": "the materials used to wrap and protect products that are sold",
+   "vi": "bao bì, vật liệu đóng gói",
+   "example": "The supermarket replaced its plastic packaging with paper boxes to reduce waste.",
+   "exampleVi": "Siêu thị đã thay bao bì nhựa bằng hộp giấy để giảm rác thải."
+  },
+  {
+   "word": "panacea",
+   "topic": "Society",
+   "def": "something that people think will solve every problem or cure every illness",
+   "vi": "thuốc chữa bách bệnh, giải pháp vạn năng",
+   "example": "Technology is useful in schools, but it is not a panacea for every educational problem.",
+   "exampleVi": "Công nghệ hữu ích trong trường học, nhưng không phải giải pháp vạn năng cho mọi vấn đề giáo dục."
+  }
+ ]
+}

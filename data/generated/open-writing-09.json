@@ -1,0 +1,177 @@
+{
+ "items": [
+  {
+   "id": "wp_a1_09_grouped_bar_physical_activity",
+   "title": "Physical Activity Participation in Sandmouth",
+   "topic": "Health",
+   "outline": [
+    "Dùng thì quá khứ đơn vì cả năm 2010 và 2024 đều đã kết thúc.",
+    "Trong phần tổng quan, nêu xu hướng tăng ở các hoạt động có thể tự tập và xu hướng giảm ở các hoạt động thường cần tổ chức hoặc có địa điểm tập riêng. Nhấn mạnh ngoại lệ là tập gym và các lớp thể dục.",
+    "Nhóm bốn hoạt động có tỷ lệ tham gia tăng, gồm đi bộ từ 41% lên 58%, tập gym và các lớp thể dục từ 28% lên 42%, chạy bộ từ 19% lên 33% và đạp xe từ 21% lên 30%.",
+    "Nhóm ba hoạt động có tỷ lệ tham gia giảm, gồm bơi lội từ 34% xuống 25%, thể thao đồng đội từ 26% xuống 17% và các môn dùng vợt từ 15% xuống 11%.",
+    "Nhấn mạnh đi bộ đứng đầu trong cả hai năm và tăng mạnh nhất, với mức tăng 17 điểm phần trăm. Tránh suy đoán nguyên nhân thay đổi."
+   ],
+   "phrases": [
+    {
+     "en": "take part in an activity",
+     "vi": "tham gia một hoạt động"
+    },
+    {
+     "en": "participation rate",
+     "vi": "tỷ lệ tham gia"
+    },
+    {
+     "en": "gain seventeen percentage points",
+     "vi": "tăng 17 điểm phần trăm"
+    },
+    {
+     "en": "lose ground to other activities",
+     "vi": "dần kém phổ biến hơn so với các hoạt động khác"
+    },
+    {
+     "en": "be the one exception",
+     "vi": "là ngoại lệ duy nhất"
+    },
+    {
+     "en": "at least once a week",
+     "vi": "ít nhất một lần mỗi tuần"
+    },
+    {
+     "en": "run counter to the general trend",
+     "vi": "đi ngược lại xu hướng chung"
+    },
+    {
+     "en": "shed a third of its participants",
+     "vi": "mất đi một phần ba số người tham gia"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "so both were roughly half as common again by the later year",
+     "right": "so participation in running increased by roughly three quarters and participation in cycling by just over two fifths",
+     "reason": "Running increased by about 74% relative to its initial rate, while cycling increased by about 43%."
+    }
+   ]
+  },
+  {
+   "id": "wp_a1_10_grouped_bar_unpaid_household_work",
+   "title": "Unpaid Household Work by Age",
+   "topic": "Society",
+   "outline": [
+    "Dùng thì quá khứ đơn vì số liệu thuộc năm 2023. So sánh các nhóm tuổi trong cùng một năm, tránh diễn đạt như thể số giờ thay đổi theo thời gian.",
+    "Trong phần tổng quan, nêu rằng nhóm tuổi càng cao thì càng dành nhiều thời gian cho bốn trong năm loại việc nhà. Chăm sóc trẻ em là ngoại lệ và chiếm nhiều thời gian nhất ở nhóm trẻ nhất.",
+    "Gộp bốn loại việc có số giờ tăng theo độ tuổi. So sánh nhóm trẻ nhất với nhóm lớn tuổi nhất về nấu ăn (6,2 và 7,2 giờ), dọn dẹp và giặt giũ (4,8 và 6,1 giờ), mua sắm và việc vặt (2,8 và 4 giờ).",
+    "Nhấn mạnh sửa chữa và làm vườn có mức chênh lệch lớn nhất trong bốn loại việc trên, từ 1,6 đến 5,5 giờ mỗi tuần.",
+    "Dành một đoạn riêng cho việc chăm sóc trẻ em, với số giờ lần lượt là 11,2, 3,1 và 1,4. Nêu rõ 11,2 giờ là con số cao nhất trên biểu đồ.",
+    "Bổ sung một ý ngắn rằng nhóm 25–39 tuổi có tổng thời gian làm việc nhà không lương cao nhất, đạt 26,6 giờ mỗi tuần."
+   ],
+   "phrases": [
+    {
+     "en": "spend hours on household work",
+     "vi": "dành nhiều giờ làm việc nhà"
+    },
+    {
+     "en": "rise steadily with age",
+     "vi": "tăng đều theo độ tuổi"
+    },
+    {
+     "en": "account for the single largest figure",
+     "vi": "chiếm vị trí cao nhất về số giờ"
+    },
+    {
+     "en": "the youngest of the three groups",
+     "vi": "nhóm trẻ nhất trong ba nhóm"
+    },
+    {
+     "en": "more than three times as long",
+     "vi": "lâu gấp hơn ba lần"
+    },
+    {
+     "en": "take up the bulk of childcare time",
+     "vi": "chiếm phần lớn thời gian chăm sóc trẻ em"
+    },
+    {
+     "en": "run in the opposite direction",
+     "vi": "có xu hướng ngược lại"
+    },
+    {
+     "en": "average weekly hours",
+     "vi": "số giờ trung bình mỗi tuần"
+    },
+    {
+     "en": "unpaid household work",
+     "vi": "công việc gia đình không được trả công"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_a1_11_stacked_bar_export_earnings",
+   "title": "Regional Export Earnings by Sector",
+   "topic": "Business",
+   "outline": [
+    "Dùng thì quá khứ đơn vì biểu đồ trình bày số liệu năm 2024. So sánh các vùng theo thứ tự trên biểu đồ, tránh mô tả sự thay đổi theo thời gian.",
+    "Trong phần tổng quan, nêu rằng tỷ trọng nông nghiệp và đánh bắt thủy sản giảm dần qua các vùng, còn tỷ trọng sản xuất chế tạo tăng dần. Dịch vụ đứng đầu ở năm trong sáu vùng, còn khai khoáng và năng lượng khá ổn định.",
+    "So sánh hai ngành có xu hướng trái chiều. Tỷ trọng nông nghiệp và đánh bắt thủy sản giảm từ 38% xuống 4%, trong khi sản xuất chế tạo tăng từ 13% lên 34%. Hai ngành cùng chiếm 24% ở Southern Lowlands.",
+    "Nêu tỷ trọng dịch vụ từ 37% ở Northern Isles đến 50% ở Capital Region. Lưu ý tại Northern Isles, dịch vụ thấp hơn nông nghiệp và đánh bắt thủy sản 1 điểm phần trăm.",
+    "Gộp khai khoáng và năng lượng vào đoạn nói về dịch vụ, nhấn mạnh tỷ trọng ngành này chỉ dao động từ 11% đến 13% ở cả sáu vùng.",
+    "Chỉ so sánh tỷ trọng trong tổng kim ngạch xuất khẩu của từng vùng. Không kết luận vùng nào có kim ngạch xuất khẩu cao hơn."
+   ],
+   "phrases": [
+    {
+     "en": "account for a share of export earnings",
+     "vi": "chiếm một phần trong tổng kim ngạch xuất khẩu"
+    },
+    {
+     "en": "take the largest slice",
+     "vi": "chiếm tỷ trọng lớn nhất"
+    },
+    {
+     "en": "be a near mirror image of the other pattern",
+     "vi": "có xu hướng gần như đối xứng với xu hướng còn lại"
+    },
+    {
+     "en": "shrink to a fraction of its initial share",
+     "vi": "giảm xuống chỉ còn một phần nhỏ so với tỷ trọng ban đầu"
+    },
+    {
+     "en": "hold at around a tenth",
+     "vi": "duy trì ở mức khoảng một phần mười"
+    },
+    {
+     "en": "in each successive region",
+     "vi": "ở từng vùng tiếp theo theo thứ tự trên biểu đồ"
+    },
+    {
+     "en": "the two shares crossed",
+     "vi": "hai tỷ trọng đổi vị trí cao thấp cho nhau"
+    },
+    {
+     "en": "make up half of export earnings",
+     "vi": "chiếm một nửa tổng kim ngạch xuất khẩu"
+    },
+    {
+     "en": "vary by two percentage points",
+     "vi": "chênh lệch 2 điểm phần trăm"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "manufacturing's expands by almost exactly the amount farming loses",
+     "right": "manufacturing's expands by a smaller amount",
+     "reason": "Agriculture and fishing declined by 34 percentage points across the regions, whereas manufacturing increased by only 21 points."
+    },
+    {
+     "wrong": "Services take the largest slice everywhere, and mining's slice is the same wherever it is cut.",
+     "right": "Services took the largest slice in five of the six regions, and the share of mining and energy varied only slightly.",
+     "reason": "Agriculture and fishing led in the Northern Isles at 38% compared with 37% for services, and mining and energy ranged from 11% to 13%."
+    },
+    {
+     "wrong": "Services led in all six regions, edging up from 37% to exactly half of Capital Region earnings, so their advantage grew even where it was already largest.",
+     "right": "Services led in five regions, with their share ranging from 37% in the Northern Isles to exactly half of Capital Region earnings.",
+     "reason": "Services ranked second in the Northern Isles, and their lead over the next largest sector narrowed from 16 percentage points in the Southern Lowlands to 13 on the East Coast."
+    }
+   ]
+  }
+ ]
+}

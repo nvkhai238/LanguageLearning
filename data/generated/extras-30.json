@@ -1,0 +1,1082 @@
+{
+ "items": [
+  {
+   "word": "exhaustion",
+   "image": true,
+   "collocations": [
+    "physical exhaustion",
+    "mental exhaustion"
+   ],
+   "family": [
+    "exhaust (v.)",
+    "exhausted (adj.)",
+    "exhausting (adj.)"
+   ],
+   "synonyms": [
+    "fatigue"
+   ]
+  },
+  {
+   "word": "exhibition",
+   "image": true,
+   "collocations": [
+    "art exhibition",
+    "hold an exhibition"
+   ],
+   "family": [
+    "exhibit (v.)",
+    "exhibit (n.)",
+    "exhibitor (n.)"
+   ],
+   "synonyms": [
+    "show",
+    "display"
+   ]
+  },
+  {
+   "word": "exist",
+   "image": true,
+   "collocations": [
+    "already exist",
+    "continue to exist",
+    "exist in nature"
+   ],
+   "family": [
+    "existence (n.)",
+    "existing (adj.)",
+    "existent (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "expectation",
+   "image": true,
+   "collocations": [
+    "in expectation of",
+    "meet expectations",
+    "exceed expectations",
+    "high expectations"
+   ],
+   "family": [
+    "expect (v.)",
+    "expected (adj.)",
+    "unexpected (adj.)"
+   ],
+   "synonyms": [
+    "anticipation"
+   ]
+  },
+  {
+   "word": "expenditure",
+   "image": true,
+   "collocations": [
+    "public expenditure",
+    "capital expenditure"
+   ],
+   "family": [
+    "expend (v.)"
+   ],
+   "synonyms": [
+    "spending",
+    "outlay"
+   ]
+  },
+  {
+   "word": "expense",
+   "image": true,
+   "collocations": [
+    "living expenses",
+    "cover the expense",
+    "spare no expense"
+   ],
+   "family": [
+    "expensive (adj.)",
+    "inexpensive (adj.)",
+    "expenditure (n.)"
+   ],
+   "synonyms": [
+    "cost",
+    "expenditure"
+   ]
+  },
+  {
+   "word": "experimental",
+   "image": true,
+   "collocations": [
+    "experimental evidence",
+    "experimental design",
+    "experimental method"
+   ],
+   "family": [
+    "experiment (n.)",
+    "experiment (v.)",
+    "experimentally (adv.)",
+    "experimentation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "expert",
+   "image": true,
+   "collocations": [
+    "an expert on",
+    "medical expert"
+   ],
+   "family": [
+    "expertise (n.)",
+    "expertly (adv.)"
+   ],
+   "synonyms": [
+    "specialist"
+   ]
+  },
+  {
+   "word": "expertise",
+   "image": true,
+   "collocations": [
+    "technical expertise",
+    "expertise in",
+    "develop expertise",
+    "draw on expertise"
+   ],
+   "family": [
+    "expert (n.)",
+    "expert (adj.)",
+    "expertly (adv.)"
+   ],
+   "synonyms": [
+    "specialist knowledge",
+    "know-how"
+   ]
+  },
+  {
+   "word": "explanation",
+   "image": true,
+   "collocations": [
+    "clear explanation",
+    "give an explanation",
+    "explanation for",
+    "explanation of"
+   ],
+   "family": [
+    "explain (v.)",
+    "explanatory (adj.)",
+    "explainable (adj.)"
+   ],
+   "synonyms": [
+    "clarification"
+   ]
+  },
+  {
+   "word": "explicit",
+   "image": true,
+   "collocations": [
+    "explicit instructions",
+    "explicit consent",
+    "explicit reference",
+    "make explicit"
+   ],
+   "family": [
+    "explicitly (adv.)",
+    "explicitness (n.)"
+   ],
+   "synonyms": [
+    "clear",
+    "unambiguous",
+    "unequivocal"
+   ]
+  },
+  {
+   "word": "explore",
+   "image": true,
+   "collocations": [
+    "explore the area"
+   ],
+   "family": [
+    "exploration (n.)",
+    "explorer (n.)",
+    "exploratory (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "expose",
+   "image": true,
+   "collocations": [
+    "expose someone to risk",
+    "expose children to music"
+   ],
+   "family": [
+    "exposure (n.)",
+    "exposed (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "express",
+   "image": true,
+   "collocations": [
+    "express concern",
+    "express an opinion"
+   ],
+   "family": [
+    "expression (n.)",
+    "expressive (adj.)",
+    "expressively (adv.)"
+   ],
+   "synonyms": [
+    "convey",
+    "communicate"
+   ]
+  },
+  {
+   "word": "expression",
+   "image": true,
+   "collocations": [
+    "freedom of expression",
+    "an expression of gratitude"
+   ],
+   "family": [
+    "express (v.)",
+    "expressive (adj.)",
+    "expressively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "expressly",
+   "image": true,
+   "collocations": [
+    "expressly prohibit",
+    "expressly state"
+   ],
+   "family": [
+    "express (v.)",
+    "expression (n.)"
+   ],
+   "synonyms": [
+    "explicitly",
+    "specifically"
+   ]
+  },
+  {
+   "word": "extend",
+   "image": true,
+   "collocations": [
+    "extend a deadline",
+    "extend a network"
+   ],
+   "family": [
+    "extension (n.)",
+    "extensive (adj.)",
+    "extensively (adv.)",
+    "extendable (adj.)"
+   ],
+   "synonyms": [
+    "lengthen"
+   ]
+  },
+  {
+   "word": "extinct",
+   "image": true,
+   "collocations": [
+    "become extinct",
+    "extinct species"
+   ],
+   "family": [
+    "extinction (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "extinction",
+   "image": true,
+   "collocations": [
+    "face extinction",
+    "on the brink of extinction",
+    "mass extinction",
+    "prevent extinction"
+   ],
+   "family": [
+    "extinct (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "extraction",
+   "image": true,
+   "collocations": [
+    "mineral extraction",
+    "oil extraction"
+   ],
+   "family": [
+    "extract (v.)",
+    "extractor (n.)"
+   ],
+   "synonyms": [
+    "removal"
+   ]
+  },
+  {
+   "word": "facet",
+   "image": true,
+   "collocations": [
+    "a facet of life",
+    "every facet",
+    "a different facet"
+   ],
+   "family": [
+    "faceted (adj.)",
+    "multifaceted (adj.)"
+   ],
+   "synonyms": [
+    "aspect",
+    "dimension"
+   ]
+  },
+  {
+   "word": "facilitate",
+   "image": true,
+   "collocations": [
+    "facilitate communication",
+    "facilitate learning",
+    "facilitate access"
+   ],
+   "family": [
+    "facilitation (n.)",
+    "facilitator (n.)"
+   ],
+   "synonyms": [
+    "ease",
+    "assist"
+   ]
+  },
+  {
+   "word": "factual",
+   "image": true,
+   "collocations": [
+    "factual information",
+    "factual accuracy",
+    "a factual account"
+   ],
+   "family": [
+    "fact (n.)",
+    "factually (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "faint",
+   "image": true,
+   "collocations": [
+    "faint light",
+    "faint smell",
+    "faint hope"
+   ],
+   "family": [
+    "faintly (adv.)",
+    "faintness (n.)"
+   ],
+   "synonyms": [
+    "weak"
+   ]
+  },
+  {
+   "word": "familiar",
+   "image": true,
+   "collocations": [
+    "familiar to",
+    "a familiar face",
+    "look familiar"
+   ],
+   "family": [
+    "familiarity (n.)",
+    "unfamiliar (adj.)",
+    "familiarise (v.)"
+   ],
+   "synonyms": [
+    "recognisable"
+   ]
+  },
+  {
+   "word": "famine",
+   "image": true,
+   "collocations": [
+    "widespread famine",
+    "famine relief",
+    "prevent famine"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "farming",
+   "image": true,
+   "collocations": [
+    "organic farming",
+    "dairy farming",
+    "intensive farming",
+    "sustainable farming"
+   ],
+   "family": [
+    "farm (n.)",
+    "farm (v.)",
+    "farmer (n.)"
+   ],
+   "synonyms": [
+    "agriculture"
+   ]
+  },
+  {
+   "word": "feasible",
+   "image": true,
+   "collocations": [
+    "a feasible solution",
+    "economically feasible",
+    "technically feasible",
+    "a feasible alternative"
+   ],
+   "family": [
+    "feasibility (n.)",
+    "infeasible (adj.)"
+   ],
+   "synonyms": [
+    "practical",
+    "viable"
+   ]
+  },
+  {
+   "word": "feature",
+   "image": true,
+   "collocations": [
+    "a key feature"
+   ],
+   "family": [
+    "featured (adj.)",
+    "featureless (adj.)"
+   ],
+   "synonyms": [
+    "characteristic",
+    "attribute"
+   ]
+  },
+  {
+   "word": "fee",
+   "image": true,
+   "collocations": [
+    "tuition fees",
+    "entrance fee",
+    "legal fees",
+    "pay a fee"
+   ],
+   "family": [],
+   "synonyms": [
+    "charge"
+   ]
+  },
+  {
+   "word": "fertilizer",
+   "image": true,
+   "collocations": [
+    "chemical fertilizer",
+    "organic fertilizer",
+    "apply fertilizer"
+   ],
+   "family": [
+    "fertilize (v.)",
+    "fertile (adj.)",
+    "fertility (n.)",
+    "fertilization (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "fibre",
+   "image": true,
+   "collocations": [
+    "natural fibres"
+   ],
+   "family": [
+    "fibrous (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "figure",
+   "image": true,
+   "collocations": [
+    "sales figures",
+    "a rough figure"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "financing",
+   "image": true,
+   "collocations": [
+    "secure financing",
+    "project financing",
+    "financing costs"
+   ],
+   "family": [
+    "finance (n.)",
+    "finance (v.)",
+    "financial (adj.)",
+    "financially (adv.)"
+   ],
+   "synonyms": [
+    "funding"
+   ]
+  },
+  {
+   "word": "finding",
+   "image": true,
+   "collocations": [
+    "research findings",
+    "key findings",
+    "publish the findings"
+   ],
+   "family": [
+    "find (v.)",
+    "finder (n.)"
+   ],
+   "synonyms": [
+    "result"
+   ]
+  },
+  {
+   "word": "findings",
+   "image": true,
+   "collocations": [
+    "research findings",
+    "key findings",
+    "publish findings",
+    "preliminary findings"
+   ],
+   "family": [
+    "find (v.)",
+    "finding (n.)"
+   ],
+   "synonyms": [
+    "results",
+    "conclusions"
+   ]
+  },
+  {
+   "word": "finite",
+   "image": true,
+   "collocations": [
+    "finite resources",
+    "a finite amount"
+   ],
+   "family": [
+    "infinite (adj.)",
+    "finiteness (n.)"
+   ],
+   "synonyms": [
+    "limited"
+   ]
+  },
+  {
+   "word": "fixed",
+   "image": true,
+   "collocations": [
+    "fixed price",
+    "fixed income",
+    "fixed rate",
+    "fixed term"
+   ],
+   "family": [
+    "fix (v.)"
+   ],
+   "synonyms": [
+    "set",
+    "unchanging"
+   ]
+  },
+  {
+   "word": "flavour",
+   "image": true,
+   "collocations": [
+    "rich flavour",
+    "add flavour"
+   ],
+   "family": [
+    "flavoured (adj.)",
+    "flavouring (n.)",
+    "flavourful (adj.)"
+   ],
+   "synonyms": [
+    "taste"
+   ]
+  },
+  {
+   "word": "flaw",
+   "image": true,
+   "collocations": [
+    "a fundamental flaw",
+    "a design flaw",
+    "a fatal flaw",
+    "a flaw in the argument"
+   ],
+   "family": [
+    "flawed (adj.)",
+    "flawless (adj.)",
+    "flawlessly (adv.)"
+   ],
+   "synonyms": [
+    "defect",
+    "fault",
+    "imperfection"
+   ]
+  },
+  {
+   "word": "flexibility",
+   "image": true,
+   "collocations": [
+    "offer flexibility",
+    "greater flexibility",
+    "improve flexibility",
+    "flexibility in working hours"
+   ],
+   "family": [
+    "flexible (adj.)",
+    "flexibly (adv.)",
+    "inflexible (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "flock",
+   "image": true,
+   "collocations": [
+    "a flock of sheep",
+    "a flock of birds"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "flood",
+   "image": true,
+   "collocations": [
+    "flash flood",
+    "flood defences",
+    "flood damage"
+   ],
+   "family": [
+    "flooding (n.)",
+    "flooded (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "flora",
+   "image": true,
+   "collocations": [
+    "native flora",
+    "local flora",
+    "flora and fauna"
+   ],
+   "family": [
+    "floral (adj.)"
+   ],
+   "synonyms": [
+    "plant life",
+    "vegetation"
+   ]
+  },
+  {
+   "word": "fluency",
+   "image": true,
+   "collocations": [
+    "fluency in English",
+    "oral fluency",
+    "develop fluency"
+   ],
+   "family": [
+    "fluent (adj.)",
+    "fluently (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "fluent",
+   "image": true,
+   "collocations": [
+    "fluent in English",
+    "a fluent speaker"
+   ],
+   "family": [
+    "fluency (n.)",
+    "fluently (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "fluorescent",
+   "image": true,
+   "collocations": [
+    "fluorescent lighting",
+    "fluorescent tube"
+   ],
+   "family": [
+    "fluorescence (n.)",
+    "fluoresce (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "focus",
+   "image": true,
+   "collocations": [
+    "focus on"
+   ],
+   "family": [
+    "focused (adj.)",
+    "unfocused (adj.)",
+    "refocus (v.)",
+    "focal (adj.)"
+   ],
+   "synonyms": [
+    "concentrate"
+   ]
+  },
+  {
+   "word": "forbid",
+   "image": true,
+   "collocations": [
+    "forbid someone to do something",
+    "forbid someone from doing something",
+    "strictly forbidden"
+   ],
+   "family": [
+    "forbidden (adj.)"
+   ],
+   "synonyms": [
+    "prohibit",
+    "ban"
+   ]
+  },
+  {
+   "word": "force",
+   "image": true,
+   "collocations": [
+    "gravitational force"
+   ],
+   "family": [
+    "forceful (adj.)",
+    "forcefully (adv.)",
+    "forced (adj.)",
+    "forcibly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "forecast",
+   "image": true,
+   "collocations": [
+    "weather forecast",
+    "economic forecast"
+   ],
+   "family": [
+    "forecaster (n.)",
+    "forecasting (n.)"
+   ],
+   "synonyms": [
+    "prediction"
+   ]
+  },
+  {
+   "word": "foresee",
+   "image": true,
+   "collocations": [
+    "foresee problems",
+    "foresee consequences",
+    "difficult to foresee"
+   ],
+   "family": [
+    "foreseeable (adj.)",
+    "unforeseen (adj.)"
+   ],
+   "synonyms": [
+    "anticipate",
+    "predict"
+   ]
+  },
+  {
+   "word": "formerly",
+   "image": true,
+   "collocations": [
+    "formerly known as",
+    "formerly owned by",
+    "formerly used for"
+   ],
+   "family": [
+    "former (adj.)"
+   ],
+   "synonyms": [
+    "previously",
+    "once"
+   ]
+  },
+  {
+   "word": "formulation",
+   "image": true,
+   "collocations": [
+    "policy formulation",
+    "the formulation of a theory"
+   ],
+   "family": [
+    "formulate (v.)",
+    "reformulate (v.)",
+    "reformulation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "forthcoming",
+   "image": true,
+   "collocations": [
+    "a forthcoming report",
+    "forthcoming elections"
+   ],
+   "family": [],
+   "synonyms": [
+    "upcoming"
+   ]
+  },
+  {
+   "word": "foster",
+   "image": true,
+   "collocations": [
+    "foster creativity",
+    "foster cooperation"
+   ],
+   "family": [],
+   "synonyms": [
+    "encourage",
+    "nurture",
+    "promote"
+   ]
+  },
+  {
+   "word": "found",
+   "image": true,
+   "collocations": [
+    "found a company",
+    "found a school",
+    "found a charity"
+   ],
+   "family": [
+    "founder (n.)",
+    "foundation (n.)",
+    "founding (adj.)"
+   ],
+   "synonyms": [
+    "establish",
+    "set up"
+   ]
+  },
+  {
+   "word": "fragile",
+   "image": true,
+   "collocations": [
+    "fragile glass",
+    "fragile ecosystem"
+   ],
+   "family": [
+    "fragility (n.)"
+   ],
+   "synonyms": [
+    "delicate",
+    "breakable"
+   ]
+  },
+  {
+   "word": "fragment",
+   "image": true,
+   "collocations": [
+    "a fragment of glass",
+    "bone fragments"
+   ],
+   "family": [
+    "fragmentation (n.)",
+    "fragmented (adj.)",
+    "fragmentary (adj.)"
+   ],
+   "synonyms": [
+    "piece",
+    "shard"
+   ]
+  },
+  {
+   "word": "frame",
+   "image": true,
+   "collocations": [
+    "a picture frame",
+    "a bicycle frame"
+   ],
+   "family": [
+    "framework (n.)",
+    "framing (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "framework",
+   "image": true,
+   "collocations": [
+    "legal framework",
+    "theoretical framework",
+    "provide a framework",
+    "within the framework of"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "freedom",
+   "image": true,
+   "collocations": [
+    "freedom of speech",
+    "freedom to choose",
+    "academic freedom"
+   ],
+   "family": [
+    "free (adj.)",
+    "free (v.)",
+    "freely (adv.)"
+   ],
+   "synonyms": [
+    "liberty"
+   ]
+  },
+  {
+   "word": "freelance",
+   "image": true,
+   "collocations": [
+    "freelance writer",
+    "freelance work"
+   ],
+   "family": [
+    "freelancer (n.)"
+   ],
+   "synonyms": [
+    "self-employed"
+   ]
+  },
+  {
+   "word": "freight",
+   "image": true,
+   "collocations": [
+    "air freight",
+    "freight train",
+    "freight charges",
+    "rail freight"
+   ],
+   "family": [],
+   "synonyms": [
+    "cargo"
+   ]
+  },
+  {
+   "word": "frequent",
+   "image": true,
+   "collocations": [
+    "frequent visits",
+    "frequent delays",
+    "a frequent visitor",
+    "frequent changes"
+   ],
+   "family": [
+    "frequency (n.)",
+    "frequently (adv.)",
+    "infrequent (adj.)"
+   ],
+   "synonyms": [
+    "regular",
+    "repeated"
+   ]
+  },
+  {
+   "word": "friction",
+   "image": true,
+   "collocations": [
+    "reduce friction",
+    "friction between surfaces"
+   ],
+   "family": [
+    "frictional (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "frustration",
+   "image": true,
+   "collocations": [
+    "in frustration",
+    "a sense of frustration",
+    "express frustration",
+    "growing frustration"
+   ],
+   "family": [
+    "frustrate (v.)",
+    "frustrated (adj.)",
+    "frustrating (adj.)"
+   ],
+   "synonyms": [
+    "annoyance",
+    "exasperation"
+   ]
+  },
+  {
+   "word": "fulfil",
+   "image": true,
+   "collocations": [
+    "fulfil a promise",
+    "fulfil requirements"
+   ],
+   "family": [
+    "fulfilment (n.)",
+    "fulfilling (adj.)",
+    "unfulfilled (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "fulfillment",
+   "image": true,
+   "collocations": [
+    "personal fulfillment",
+    "a sense of fulfillment"
+   ],
+   "family": [
+    "fulfill (v.)",
+    "fulfilled (adj.)",
+    "fulfilling (adj.)"
+   ],
+   "synonyms": [
+    "satisfaction"
+   ]
+  },
+  {
+   "word": "function",
+   "image": true,
+   "collocations": [
+    "perform a function",
+    "basic function"
+   ],
+   "family": [
+    "functional (adj.)",
+    "functionally (adv.)",
+    "functionality (n.)"
+   ],
+   "synonyms": [
+    "purpose",
+    "role"
+   ]
+  }
+ ]
+}

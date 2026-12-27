@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "dissatisfaction",
+   "topic": "Emotions",
+   "def": "A feeling that something is not as good as you hoped or expected.",
+   "vi": "sự không hài lòng, sự bất mãn",
+   "example": "Many passengers expressed dissatisfaction with the frequent delays on this train route.",
+   "exampleVi": "Nhiều hành khách bày tỏ sự không hài lòng vì tàu trên tuyến này thường xuyên bị trễ."
+  },
+  {
+   "word": "dissertation",
+   "topic": "Education",
+   "def": "A long piece of research writing completed as part of a university degree.",
+   "vi": "luận văn, luận án",
+   "example": "She spent six months collecting data for her dissertation on urban transport.",
+   "exampleVi": "Cô ấy dành sáu tháng thu thập dữ liệu cho luận văn về giao thông đô thị."
+  },
+  {
+   "word": "dissipate",
+   "topic": "General",
+   "def": "To gradually disappear or cause something to spread out and disappear.",
+   "vi": "tan dần, tiêu tan, làm tan đi",
+   "example": "The morning fog began to dissipate as the sun rose higher.",
+   "exampleVi": "Sương mù buổi sáng bắt đầu tan dần khi mặt trời lên cao hơn."
+  },
+  {
+   "word": "distinct",
+   "topic": "General",
+   "def": "Clearly different or separate from something else.",
+   "vi": "khác biệt rõ rệt, riêng biệt",
+   "example": "The island has two distinct seasons, one wet and one dry.",
+   "exampleVi": "Hòn đảo có hai mùa rõ rệt, một mùa mưa và một mùa khô."
+  },
+  {
+   "word": "distinction",
+   "topic": "General",
+   "def": "A difference that makes it possible to tell two things apart.",
+   "vi": "sự khác biệt, sự phân biệt",
+   "example": "There is an important distinction between earning money and saving it.",
+   "exampleVi": "Có sự khác biệt quan trọng giữa việc kiếm tiền và tiết kiệm tiền."
+  },
+  {
+   "word": "distinguish",
+   "topic": "General",
+   "def": "To recognize how two or more people or things are different.",
+   "vi": "phân biệt, nhận ra sự khác biệt",
+   "example": "Young children sometimes find it difficult to distinguish between fact and fiction.",
+   "exampleVi": "Trẻ nhỏ đôi khi gặp khó khăn trong việc phân biệt sự thật với chuyện hư cấu."
+  },
+  {
+   "word": "distort",
+   "topic": "Communication",
+   "def": "To present information in a way that gives people a false impression.",
+   "vi": "bóp méo, xuyên tạc, làm sai lệch",
+   "example": "Leaving out important details can distort the results of a survey.",
+   "exampleVi": "Việc bỏ qua những chi tiết quan trọng có thể làm sai lệch kết quả khảo sát."
+  },
+  {
+   "word": "distortion",
+   "topic": "Communication",
+   "def": "A change in how information is presented that makes it inaccurate or misleading.",
+   "vi": "sự bóp méo, sự xuyên tạc, sự sai lệch",
+   "example": "The journalist described the headline as a serious distortion of the facts.",
+   "exampleVi": "Nhà báo cho rằng tiêu đề bài viết đã bóp méo sự thật một cách nghiêm trọng."
+  },
+  {
+   "word": "distract",
+   "topic": "Psychology",
+   "def": "To take someone's attention away from what they are doing.",
+   "vi": "làm mất tập trung, làm phân tâm",
+   "example": "Constant phone notifications can distract students while they are studying.",
+   "exampleVi": "Thông báo điện thoại liên tục có thể khiến học sinh mất tập trung khi học bài."
+  },
+  {
+   "word": "distraction",
+   "topic": "Psychology",
+   "def": "Something that takes your attention away from what you are doing.",
+   "vi": "điều gây xao nhãng, yếu tố gây mất tập trung",
+   "example": "For some students, background music is a distraction when reading difficult texts.",
+   "exampleVi": "Đối với một số học sinh, nhạc nền khiến các em mất tập trung khi đọc những văn bản khó."
+  },
+  {
+   "word": "distress",
+   "topic": "Emotions",
+   "def": "A strong feeling of worry, sadness, or emotional pain.",
+   "vi": "sự đau khổ, nỗi lo âu, sự đau buồn",
+   "example": "The sudden loss of her job caused her considerable distress.",
+   "exampleVi": "Việc đột ngột mất việc khiến cô ấy vô cùng lo âu."
+  },
+  {
+   "word": "distribute",
+   "topic": "General",
+   "def": "To give or deliver something to several people or places.",
+   "vi": "phân phát, phân phối",
+   "example": "Volunteers distributed food and clean water to families affected by the floods.",
+   "exampleVi": "Các tình nguyện viên phân phát thực phẩm và nước sạch cho những gia đình bị ảnh hưởng bởi lũ lụt."
+  },
+  {
+   "word": "disturbance",
+   "topic": "General",
+   "def": "Something that interrupts a peaceful situation or stops an activity from continuing normally.",
+   "vi": "sự quấy nhiễu, sự xáo trộn, sự gián đoạn",
+   "example": "The construction work caused considerable disturbance to residents living nearby.",
+   "exampleVi": "Hoạt động xây dựng gây nhiều xáo trộn trong sinh hoạt của cư dân gần đó."
+  },
+  {
+   "word": "divergence",
+   "topic": "General",
+   "def": "A difference in opinions, methods, or the way things develop.",
+   "vi": "sự khác biệt, sự bất đồng, sự phân kỳ",
+   "example": "The debate revealed a growing divergence of opinion among the committee members.",
+   "exampleVi": "Cuộc tranh luận cho thấy các thành viên ủy ban ngày càng bất đồng quan điểm."
+  },
+  {
+   "word": "diverse",
+   "topic": "Society",
+   "def": "Including many different types of people or things.",
+   "vi": "đa dạng, phong phú",
+   "example": "The university attracts students from diverse cultural and social backgrounds.",
+   "exampleVi": "Trường đại học thu hút sinh viên đến từ nhiều nền văn hóa và hoàn cảnh xã hội khác nhau."
+  },
+  {
+   "word": "divide",
+   "topic": "General",
+   "def": "To separate something into parts or share it among several people.",
+   "vi": "chia, chia ra, phân chia",
+   "example": "We divided the project into smaller tasks that everyone could manage.",
+   "exampleVi": "Chúng tôi chia dự án thành những nhiệm vụ nhỏ hơn để ai cũng có thể đảm nhận."
+  },
+  {
+   "word": "doctrine",
+   "topic": "Society",
+   "def": "A belief or set of principles taught or supported by a particular group.",
+   "vi": "học thuyết, giáo lý",
+   "example": "The political party adopted a doctrine that limited government involvement in business.",
+   "exampleVi": "Đảng chính trị đó thông qua một học thuyết hạn chế sự can thiệp của chính phủ vào hoạt động kinh doanh."
+  },
+  {
+   "word": "domain",
+   "topic": "General",
+   "def": "A particular area of knowledge, activity, or responsibility.",
+   "vi": "lĩnh vực, phạm vi",
+   "example": "Data analysis is no longer the exclusive domain of professional researchers.",
+   "exampleVi": "Phân tích dữ liệu không còn là lĩnh vực dành riêng cho các nhà nghiên cứu chuyên nghiệp."
+  },
+  {
+   "word": "dormant",
+   "topic": "Science",
+   "def": "Temporarily inactive but able to become active again.",
+   "vi": "tạm ngừng hoạt động, ở trạng thái ngủ",
+   "example": "Some seeds remain dormant for years until conditions are right for growth.",
+   "exampleVi": "Một số hạt giống ở trạng thái ngủ suốt nhiều năm cho đến khi có điều kiện thích hợp để phát triển."
+  },
+  {
+   "word": "doubt",
+   "topic": "Psychology",
+   "def": "A feeling of uncertainty about whether something is true or possible.",
+   "vi": "sự nghi ngờ, sự hoài nghi, nỗi băn khoăn",
+   "example": "I have serious doubts about whether we can finish the project on time.",
+   "exampleVi": "Tôi rất nghi ngờ khả năng chúng ta có thể hoàn thành dự án đúng hạn."
+  },
+  {
+   "word": "downside",
+   "topic": "General",
+   "def": "A disadvantage or negative feature of a situation or decision.",
+   "vi": "mặt trái, nhược điểm, bất lợi",
+   "example": "The main downside of working from home is the lack of social contact.",
+   "exampleVi": "Nhược điểm lớn nhất của việc làm tại nhà là ít có cơ hội giao tiếp với mọi người."
+  },
+  {
+   "word": "downward",
+   "topic": "General",
+   "def": "Moving or pointing towards a lower position, level, or amount.",
+   "vi": "hướng xuống, đi xuống, giảm dần",
+   "example": "The graph shows a steady downward trend in household electricity use.",
+   "exampleVi": "Biểu đồ cho thấy lượng điện sinh hoạt có xu hướng giảm đều."
+  },
+  {
+   "word": "draft",
+   "topic": "Communication",
+   "def": "An early version of a piece of writing that may be changed later.",
+   "vi": "bản nháp, bản thảo, dự thảo",
+   "example": "My tutor suggested several changes to the first draft of my essay.",
+   "exampleVi": "Giảng viên hướng dẫn đề xuất một số chỉnh sửa cho bản nháp đầu tiên của bài luận của tôi."
+  },
+  {
+   "word": "drastic",
+   "topic": "General",
+   "def": "Extreme or severe enough to cause a major change.",
+   "vi": "mạnh tay, quyết liệt, nghiêm trọng",
+   "example": "The company took drastic measures to avoid going out of business.",
+   "exampleVi": "Công ty đã áp dụng những biện pháp quyết liệt để tránh phải ngừng kinh doanh."
+  },
+  {
+   "word": "drift",
+   "topic": "General",
+   "def": "To move slowly without control, carried by air or water.",
+   "vi": "trôi, trôi dạt, bay lững lờ",
+   "example": "The small boat drifted away from the shore while we were fishing.",
+   "exampleVi": "Chiếc thuyền nhỏ trôi dần ra xa bờ khi chúng tôi đang câu cá."
+  },
+  {
+   "word": "drought",
+   "topic": "Environment",
+   "def": "A long period when there is little or no rain.",
+   "vi": "hạn hán, đợt khô hạn",
+   "example": "A severe drought destroyed much of the region's rice crop.",
+   "exampleVi": "Một đợt hạn hán nghiêm trọng đã phá hủy phần lớn diện tích lúa của vùng này."
+  },
+  {
+   "word": "drug",
+   "topic": "Health",
+   "def": "A substance used to prevent or treat an illness.",
+   "vi": "thuốc, dược phẩm",
+   "example": "Researchers are testing a new drug to treat a rare disease.",
+   "exampleVi": "Các nhà nghiên cứu đang thử nghiệm một loại thuốc mới để điều trị một căn bệnh hiếm gặp."
+  },
+  {
+   "word": "dual",
+   "topic": "General",
+   "def": "Having two parts, features, or purposes.",
+   "vi": "kép, có hai chức năng",
+   "example": "The park serves a dual purpose as a playground and a wildlife habitat.",
+   "exampleVi": "Công viên có hai chức năng, vừa là sân chơi vừa là nơi sinh sống của động vật hoang dã."
+  },
+  {
+   "word": "dubious",
+   "topic": "Psychology",
+   "def": "Feeling uncertain about whether something is true, useful, or likely to succeed.",
+   "vi": "hoài nghi, ngờ vực, chưa tin tưởng",
+   "example": "Many teachers were dubious about the benefits of replacing textbooks with tablets.",
+   "exampleVi": "Nhiều giáo viên hoài nghi về lợi ích của việc thay sách giáo khoa bằng máy tính bảng."
+  },
+  {
+   "word": "due",
+   "topic": "General",
+   "def": "Required to be paid or handed in by a particular time.",
+   "vi": "đến hạn, phải nộp, phải trả",
+   "example": "Our final assignment is due on Friday, so we should start today.",
+   "exampleVi": "Hạn nộp bài tập cuối kỳ là thứ Sáu, nên hôm nay chúng ta phải bắt đầu làm thôi."
+  },
+  {
+   "word": "dwarf",
+   "topic": "General",
+   "def": "To make something look very small by comparison.",
+   "vi": "làm cho trông nhỏ bé, lấn át",
+   "example": "The new skyscrapers dwarf the old houses along the river.",
+   "exampleVi": "Những tòa nhà chọc trời mới xây khiến các ngôi nhà cũ ven sông trông thật nhỏ bé."
+  },
+  {
+   "word": "dwelling",
+   "topic": "Society",
+   "def": "A house, flat, or other place where someone lives.",
+   "vi": "nhà ở, nơi cư trú",
+   "example": "The old factory was converted into several affordable dwellings for local families.",
+   "exampleVi": "Nhà máy cũ được cải tạo thành nhiều căn nhà giá phải chăng cho các gia đình địa phương."
+  },
+  {
+   "word": "dwindle",
+   "topic": "General",
+   "def": "To gradually become smaller in amount, size, or number.",
+   "vi": "giảm dần, vơi dần, hao hụt dần",
+   "example": "Our food supplies began to dwindle after a week in the mountains.",
+   "exampleVi": "Lượng thực phẩm dự trữ của chúng tôi bắt đầu vơi dần sau một tuần ở trên núi."
+  },
+  {
+   "word": "earthquake",
+   "topic": "Environment",
+   "def": "A sudden shaking of the ground caused by movement beneath the Earth's surface.",
+   "vi": "động đất, trận động đất",
+   "example": "A powerful earthquake damaged hundreds of buildings in the coastal town.",
+   "exampleVi": "Một trận động đất mạnh đã làm hư hại hàng trăm tòa nhà ở thị trấn ven biển."
+  },
+  {
+   "word": "ecology",
+   "topic": "Science",
+   "def": "The study of how living things interact with each other and their environment.",
+   "vi": "sinh thái học",
+   "example": "Students studying ecology learn how changes in rainfall affect plant and animal populations.",
+   "exampleVi": "Sinh viên học môn sinh thái học tìm hiểu sự thay đổi lượng mưa ảnh hưởng thế nào đến các quần thể động thực vật."
+  },
+  {
+   "word": "economically",
+   "topic": "Business",
+   "def": "In a way that relates to money, trade, or the production of goods and services.",
+   "vi": "về mặt kinh tế, xét về kinh tế",
+   "example": "The region depends heavily on tourism and is economically vulnerable to travel restrictions.",
+   "exampleVi": "Khu vực này phụ thuộc nhiều vào du lịch nên dễ bị tổn thương về mặt kinh tế khi việc đi lại bị hạn chế."
+  },
+  {
+   "word": "economics",
+   "topic": "Education",
+   "def": "The study of how societies produce, share, and use goods and resources.",
+   "vi": "kinh tế học",
+   "example": "She studied economics to understand why prices rise and fall.",
+   "exampleVi": "Cô ấy học kinh tế học để hiểu vì sao giá cả tăng giảm."
+  },
+  {
+   "word": "ecosystem",
+   "topic": "Environment",
+   "def": "A community of living things and their physical environment interacting as a system.",
+   "vi": "hệ sinh thái",
+   "example": "Plastic pollution threatens the entire marine ecosystem, from tiny organisms to whales.",
+   "exampleVi": "Ô nhiễm nhựa đe dọa toàn bộ hệ sinh thái biển, từ những sinh vật nhỏ bé đến cá voi."
+  },
+  {
+   "word": "educate",
+   "topic": "Education",
+   "def": "To teach someone and help them develop knowledge or skills.",
+   "vi": "giáo dục, dạy, trang bị kiến thức cho",
+   "example": "The campaign aims to educate children about the importance of personal hygiene.",
+   "exampleVi": "Chiến dịch nhằm giáo dục trẻ em về tầm quan trọng của việc giữ vệ sinh cá nhân."
+  },
+  {
+   "word": "effect",
+   "topic": "General",
+   "def": "A change or result caused by something.",
+   "vi": "tác động, ảnh hưởng, kết quả",
+   "example": "Regular exercise has a positive effect on my mood and energy levels.",
+   "exampleVi": "Tập thể dục thường xuyên có tác động tích cực đến tâm trạng và giúp tôi cảm thấy tràn đầy năng lượng hơn."
+  },
+  {
+   "word": "effectiveness",
+   "topic": "General",
+   "def": "The degree to which something achieves the result it was intended to produce.",
+   "vi": "mức độ hiệu quả, hiệu quả",
+   "example": "Researchers measured the effectiveness of the reading programme by comparing test scores.",
+   "exampleVi": "Các nhà nghiên cứu đánh giá hiệu quả của chương trình luyện đọc bằng cách so sánh điểm kiểm tra."
+  },
+  {
+   "word": "efficiency",
+   "topic": "General",
+   "def": "The ability to achieve results without wasting time, energy, or resources.",
+   "vi": "hiệu suất, hiệu quả sử dụng nguồn lực",
+   "example": "The new machines improved production efficiency by using less energy per item.",
+   "exampleVi": "Máy móc mới giúp tăng hiệu suất sản xuất nhờ tiêu thụ ít năng lượng hơn cho mỗi sản phẩm."
+  },
+  {
+   "word": "effort",
+   "topic": "General",
+   "def": "The physical or mental energy needed to achieve something.",
+   "vi": "nỗ lực, công sức, sự cố gắng",
+   "example": "Learning to speak another language fluently takes time and effort.",
+   "exampleVi": "Học cách nói thành thạo một ngoại ngữ đòi hỏi thời gian và công sức."
+  },
+  {
+   "word": "elaboration",
+   "topic": "Communication",
+   "def": "The addition of details to explain an idea more fully.",
+   "vi": "sự giải thích thêm, sự trình bày chi tiết",
+   "example": "Your argument is clear, but the final point needs further elaboration.",
+   "exampleVi": "Lập luận của bạn rõ ràng, nhưng ý cuối cần được giải thích kỹ hơn."
+  },
+  {
+   "word": "elderly",
+   "topic": "Society",
+   "def": "Advanced in age, especially when describing people.",
+   "vi": "cao tuổi, lớn tuổi",
+   "example": "Local volunteers help elderly residents carry groceries home from the market.",
+   "exampleVi": "Các tình nguyện viên địa phương giúp cư dân cao tuổi mang đồ từ chợ về nhà."
+  },
+  {
+   "word": "elect",
+   "topic": "Society",
+   "def": "To choose someone for an official position by voting.",
+   "vi": "bầu, bầu chọn",
+   "example": "Students elect a new representative at the beginning of each school year.",
+   "exampleVi": "Học sinh bầu một đại diện mới vào đầu mỗi năm học."
+  },
+  {
+   "word": "elicit",
+   "topic": "Communication",
+   "def": "To cause someone to give information or show a particular reaction.",
+   "vi": "gợi ra, khơi gợi, thu được",
+   "example": "Open questions often elicit more detailed responses than simple yes-or-no questions.",
+   "exampleVi": "Câu hỏi mở thường gợi ra những câu trả lời chi tiết hơn câu hỏi chỉ cần trả lời có hoặc không."
+  },
+  {
+   "word": "eliminate",
+   "topic": "General",
+   "def": "To remove something completely or get rid of it.",
+   "vi": "loại bỏ, xóa bỏ, loại trừ",
+   "example": "The new online system eliminates the need to fill out paper forms.",
+   "exampleVi": "Nhờ hệ thống trực tuyến mới, mọi người không còn phải điền biểu mẫu giấy."
+  },
+  {
+   "word": "elimination",
+   "topic": "General",
+   "def": "The complete removal of something unwanted or unnecessary.",
+   "vi": "sự loại bỏ, việc xóa bỏ, sự loại trừ",
+   "example": "The elimination of unnecessary paperwork saved employees several hours each week.",
+   "exampleVi": "Việc loại bỏ các thủ tục giấy tờ không cần thiết giúp nhân viên tiết kiệm vài giờ mỗi tuần."
+  },
+  {
+   "word": "elsewhere",
+   "topic": "General",
+   "def": "In or to a different place.",
+   "vi": "ở nơi khác, đến nơi khác",
+   "example": "When the local factory closed, many workers had to look for jobs elsewhere.",
+   "exampleVi": "Khi nhà máy địa phương đóng cửa, nhiều công nhân phải tìm việc ở nơi khác."
+  },
+  {
+   "word": "embryo",
+   "topic": "Science",
+   "def": "An animal or plant in the earliest stages of development.",
+   "vi": "phôi, phôi thai",
+   "example": "Each seed contains a tiny embryo that can develop into a new plant.",
+   "exampleVi": "Mỗi hạt giống chứa một phôi nhỏ có thể phát triển thành cây mới."
+  },
+  {
+   "word": "emerge",
+   "topic": "General",
+   "def": "To become visible or known after being hidden or unknown.",
+   "vi": "xuất hiện, lộ ra, hé lộ",
+   "example": "As the fog cleared, the mountains slowly emerged in the distance.",
+   "exampleVi": "Khi sương mù tan, những ngọn núi dần hiện ra ở phía xa."
+  },
+  {
+   "word": "emergency",
+   "topic": "General",
+   "def": "A serious and unexpected situation that needs immediate action.",
+   "vi": "tình huống khẩn cấp, trường hợp khẩn cấp",
+   "example": "In an emergency, use the stairs and leave the building immediately.",
+   "exampleVi": "Trong trường hợp khẩn cấp, hãy đi cầu thang bộ và rời khỏi tòa nhà ngay lập tức."
+  },
+  {
+   "word": "emigrate",
+   "topic": "Society",
+   "def": "To leave your own country to live permanently in another country.",
+   "vi": "di cư ra nước ngoài, ra nước ngoài định cư",
+   "example": "Her grandparents emigrated from Italy to Canada in search of better opportunities.",
+   "exampleVi": "Ông bà cô ấy rời Ý sang Canada định cư để tìm kiếm những cơ hội tốt hơn."
+  },
+  {
+   "word": "emission",
+   "topic": "Environment",
+   "def": "A substance released into the environment, especially a gas that causes pollution.",
+   "vi": "khí thải, chất thải phát tán ra môi trường",
+   "example": "The city plans to reduce vehicle emissions by improving public transport.",
+   "exampleVi": "Thành phố dự định giảm lượng khí thải từ các phương tiện giao thông bằng cách cải thiện giao thông công cộng."
+  },
+  {
+   "word": "emit",
+   "topic": "Science",
+   "def": "To release gas, heat, light, or sound.",
+   "vi": "phát ra, tỏa ra, thải ra",
+   "example": "LED bulbs emit very little heat compared with traditional light bulbs.",
+   "exampleVi": "Bóng đèn LED tỏa ra rất ít nhiệt so với bóng đèn truyền thống."
+  },
+  {
+   "word": "emotion",
+   "topic": "Emotions",
+   "def": "A strong feeling such as happiness, fear, anger, or sadness.",
+   "vi": "cảm xúc, xúc cảm",
+   "example": "Children often express their emotions through drawings before they can describe them in words.",
+   "exampleVi": "Trẻ em thường thể hiện cảm xúc qua tranh vẽ trước khi biết diễn tả bằng lời."
+  },
+  {
+   "word": "empirical",
+   "topic": "Science",
+   "def": "Based on evidence from observation or experiments rather than theory alone.",
+   "vi": "dựa trên thực nghiệm, dựa trên quan sát thực tế",
+   "example": "The researchers found little empirical evidence to support their original theory.",
+   "exampleVi": "Các nhà nghiên cứu tìm thấy rất ít bằng chứng thực nghiệm ủng hộ lý thuyết ban đầu của họ."
+  },
+  {
+   "word": "employ",
+   "topic": "Work",
+   "def": "To pay someone to work for you.",
+   "vi": "thuê, tuyển dụng, sử dụng lao động",
+   "example": "The new factory employs more than two hundred local workers.",
+   "exampleVi": "Nhà máy mới thuê hơn hai trăm lao động địa phương."
+  },
+  {
+   "word": "empower",
+   "topic": "Society",
+   "def": "To give someone the confidence or control to make decisions about their own life.",
+   "vi": "trao quyền, giúp tự chủ, giúp tự tin hơn",
+   "example": "Financial education can empower young adults to make their own investment decisions.",
+   "exampleVi": "Kiến thức tài chính có thể giúp người trẻ tự tin đưa ra quyết định đầu tư của riêng mình."
+  },
+  {
+   "word": "enact",
+   "topic": "Society",
+   "def": "To officially make a proposal into a law.",
+   "vi": "ban hành, thông qua thành luật",
+   "example": "Parliament enacted a law to protect workers from unfair treatment.",
+   "exampleVi": "Quốc hội đã ban hành một đạo luật bảo vệ người lao động khỏi bị đối xử bất công."
+  },
+  {
+   "word": "enclose",
+   "topic": "General",
+   "def": "To surround an area with a wall, fence, or other barrier.",
+   "vi": "bao quanh, vây quanh, rào quanh",
+   "example": "A high wooden fence encloses the garden behind the house.",
+   "exampleVi": "Một hàng rào gỗ cao bao quanh khu vườn phía sau ngôi nhà."
+  }
+ ]
+}

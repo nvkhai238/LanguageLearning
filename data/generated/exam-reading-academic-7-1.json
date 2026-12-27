@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Đoạn A cho biết nhà cửa và mộ phần được người ta chủ ý sắp đặt, còn đống rác thì không, như câu \"A rubbish heap is edited by nobody.\" Vì vậy, chọn i. Đoạn này chỉ nhắc đến sân sau như một nơi tìm thấy rác, còn câu hỏi có bao nhiêu hộ dùng chung một đống rác ở ix thuộc đoạn G.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Đoạn B giải thích rằng các lớp rác chồng lên nhau theo thứ tự hình thành nên lớp sâu nhất thường lâu đời nhất. Động vật đào hang, trẻ em đào bới hay tường đổ đều có thể làm xáo trộn thứ tự ấy. Tiêu đề ii bao quát cả hai ý này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Đoạn C cho biết những vật rẻ tiền như đồ gốm thường giúp xác định niên đại của lớp rác vì kiểu dáng thay đổi đều đặn và người ta thường xuyên thay đồ mới. Vì vậy, chọn iii. Đoạn có nhắc đến tiền xu nhưng không giải thích tiền xu đến thị trấn bằng cách nào như tiêu đề x.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Đoạn D đối chiếu những vật liệu thường còn lại như xương, vỏ sò, đồ gốm với những vật liệu dễ phân hủy như vải, da và gỗ, nên chọn v. Hai điều kiện khiến quá trình phân hủy ngừng lại ở tiêu đề vi được trình bày trong đoạn E.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Đoạn E nêu hai điều kiện khiến quá trình phân hủy thông thường ngừng lại là đất ngập nước thường xuyên và đất rất khô, nên chọn vi. Con mương ở Verdon minh họa cho điều kiện thứ nhất. Tiêu đề v nói về những vật thường phân hủy hoặc còn lại ở đoạn D.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Đoạn F cho biết rây có mắt lưới 10 mm để lọt gần hết xương cá. Khi dùng rây có mắt lưới 2 mm, các nhà khảo cổ ghi nhận tỷ lệ cá trong khẩu phần cao hơn hẳn, nên chọn vii. Tiêu đề viii không phù hợp vì đoạn này nói về lượng xương thu được, không đề cập đến việc đếm dân số.",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Chọn FALSE vì đoạn C nói rõ \"What a coin does not give is the date the layer did form\". Tiền xu có thể lưu hành hàng chục năm nên chỉ cho biết mốc thời gian sớm nhất mà lớp rác có thể hình thành.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Đoạn E cho biết con mương ở Verdon đã bị bồi lấp, có nước đọng từ thời Trung cổ và chứa nhiều di vật. Bài đọc không cho biết mục đích ban đầu khi đào mương. Việc tìm thấy rác trong mương hay việc mương đọng nước đều không đủ để xác định mục đích đó, nên chọn NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Chọn TRUE vì đoạn F xác nhận tỷ lệ cá được ghi nhận tăng lên do các nhà khảo cổ dùng rây có mắt lưới nhỏ hơn. Bài đọc cũng nói rõ nguyên nhân không phải do cư dân thay đổi thói quen.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Chọn FALSE vì đoạn G cho biết chỉ một số nhà khảo cổ mặc định rằng đống rác ở sân sau là của một hộ, còn những người khác cho rằng giả định ấy thiếu căn cứ. Câu \"The argument has not been settled\" xác nhận họ vẫn chưa thống nhất.",
+   "keyProblem": ""
+  },
+  {
+   "n": 11,
+   "explanation": "Đoạn E cho biết con mương có nước đọng từ thời Trung cổ qua cụm \"held water from the medieval period onwards\". Chỉ cần điền \"medieval\" vì đề đã có sẵn từ \"period\" sau chỗ trống.",
+   "keyProblem": ""
+  },
+  {
+   "n": 12,
+   "explanation": "Đoạn E viết \"leather shoe soles cut down for reuse\", nghĩa là đế giày bằng da đã được cắt nhỏ lại để tái sử dụng. Sau \"for\" ở đây cần danh từ \"reuse\", còn \"leather\" chỉ chất liệu của đế giày.",
+   "keyProblem": ""
+  },
+  {
+   "n": 13,
+   "explanation": "Trong ba loại di vật, bọ cánh cứng cung cấp nhiều thông tin nhất vì tỷ lệ các loài cho biết môi trường xung quanh con mương. Đoạn E viết rõ \"the beetles proved the most informative\", nên chọn \"beetles\" thay vì \"seeds\". Động từ \"were\" trong đề cũng đòi hỏi danh từ số nhiều.",
+   "keyProblem": ""
+  }
+ ]
+}

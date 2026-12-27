@@ -1,0 +1,194 @@
+{
+ "items": [
+  {
+   "id": "wp_a1_03_line_freight_by_mode",
+   "title": "Freight Transport in Norland",
+   "topic": "Business",
+   "outline": [
+    "Dùng thì quá khứ đơn vì giai đoạn 2000–2025 đã kết thúc. Có thể dùng quá khứ hoàn thành để nhấn mạnh mức tăng đã đạt được vào năm 2010.",
+    "Ở phần tổng quan, nêu rõ đường bộ luôn dẫn đầu nhưng tăng chậm dần, đường sắt tăng nhanh nhất trong nửa sau giai đoạn và đường ống gần như không đổi.",
+    "Nhóm hai phương thức có khối lượng vận chuyển tăng vào cùng một đoạn. Đường bộ tăng từ 118 lên 138 triệu tấn, trong đó phần lớn mức tăng diễn ra trước năm 2010.",
+    "Đối chiếu với đường sắt, từ 46 triệu tấn giảm xuống 44 triệu tấn năm 2005 rồi tăng mạnh lên 96 triệu tấn năm 2025. Nhấn mạnh đường sắt vượt vận tải biển ven bờ vào khoảng năm 2015.",
+    "Ở đoạn còn lại, so sánh vận tải biển ven bờ giảm đều từ 62 xuống 54 triệu tấn với vận tải bằng đường ống chỉ dao động trong khoảng 30–32 triệu tấn."
+   ],
+   "phrases": [
+    {
+     "en": "gain ground on coastal shipping",
+     "vi": "thu hẹp khoảng cách với vận tải biển ven bờ"
+    },
+    {
+     "en": "level off at around 138 million tonnes",
+     "vi": "dần ổn định ở mức khoảng 138 triệu tấn"
+    },
+    {
+     "en": "a sharp rise in rail freight",
+     "vi": "sự gia tăng mạnh về khối lượng hàng hóa vận chuyển bằng đường sắt"
+    },
+    {
+     "en": "lose ground steadily",
+     "vi": "dần mất vị thế"
+    },
+    {
+     "en": "hold at between 30 and 32 million tonnes",
+     "vi": "duy trì trong khoảng 30–32 triệu tấn"
+    },
+    {
+     "en": "be overtaken by rail",
+     "vi": "bị đường sắt vượt qua"
+    },
+    {
+     "en": "more than double",
+     "vi": "tăng lên hơn gấp đôi"
+    },
+    {
+     "en": "remain the dominant mode of transport",
+     "vi": "tiếp tục là phương thức vận tải chiếm ưu thế"
+    },
+    {
+     "en": "at five-year intervals",
+     "vi": "cứ mỗi năm năm một lần"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "Below them the picture was static or shrinking.",
+     "right": "The other two modes showed little change or a decline.",
+     "reason": "Coastal shipping carried more freight than rail in 2000, 2005 and 2010, so the other two modes were not consistently below both growing modes."
+    }
+   ]
+  },
+  {
+   "id": "wp_a1_04_line_subject_enrolments",
+   "title": "University Enrolments by Subject in Norland",
+   "topic": "Education",
+   "outline": [
+    "Dùng thì quá khứ đơn để mô tả số sinh viên trong giai đoạn 2000–2025. Chú ý đơn vị trên trục tung là nghìn sinh viên.",
+    "Ở phần tổng quan, nêu sự thay đổi thứ hạng của nhóm kỹ thuật và máy tính từ thấp nhất lên cao nhất, trong khi nhóm nhân văn giảm liên tục. Nhóm sức khỏe và giáo dục gần như ổn định, còn nhóm kinh doanh và luật đạt đỉnh rồi giảm.",
+    "Nhóm hai ngành có xu hướng trái ngược vào cùng một đoạn. Số sinh viên kỹ thuật và máy tính tăng từ 38.000 lên 92.000, đặc biệt nhanh sau năm 2015, còn số sinh viên nhân văn giảm từ 55.000 xuống 30.000.",
+    "Nêu thời điểm nhóm kỹ thuật và máy tính vượt nhóm nhân văn vào khoảng năm 2011, sau đó khoảng cách giữa hai nhóm ngày càng lớn.",
+    "Ở đoạn còn lại, mô tả nhóm kinh doanh và luật tăng từ 62.000 lên mức đỉnh 80.000 vào năm 2015 rồi giảm xuống 72.000. So sánh với nhóm sức khỏe và giáo dục chỉ tăng từ 44.000 lên 48.000."
+   ],
+   "phrases": [
+    {
+     "en": "peak at 80,000 in 2015",
+     "vi": "đạt đỉnh 80.000 sinh viên vào năm 2015"
+    },
+    {
+     "en": "a steady decline in humanities enrolments",
+     "vi": "sự sụt giảm đều đặn về số sinh viên theo học nhóm ngành nhân văn"
+    },
+    {
+     "en": "climb past the humanities",
+     "vi": "vượt nhóm ngành nhân văn về số sinh viên"
+    },
+    {
+     "en": "remain broadly unchanged",
+     "vi": "nhìn chung vẫn giữ ở mức ổn định"
+    },
+    {
+     "en": "shed students in every interval",
+     "vi": "giảm số sinh viên qua từng khoảng thời gian"
+    },
+    {
+     "en": "the fastest-growing of the four groups",
+     "vi": "nhóm có tốc độ tăng nhanh nhất trong bốn nhóm"
+    },
+    {
+     "en": "reverse the ranking of the two groups",
+     "vi": "đảo ngược thứ hạng của hai nhóm"
+    },
+    {
+     "en": "go into decline",
+     "vi": "bắt đầu giảm"
+    },
+    {
+     "en": "more than double to 92,000",
+     "vi": "tăng lên hơn gấp đôi, đạt 92.000 sinh viên"
+    },
+    {
+     "en": "the gap between the two groups widened",
+     "vi": "khoảng cách giữa hai nhóm ngày càng lớn"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "what changed across the period was not the size of the student body but its distribution",
+     "right": "both the total number of students and their distribution across subject groups changed over the period",
+     "reason": "The combined enrolment of the four groups rose from 199,000 in 2000 to 242,000 in 2025."
+    },
+    {
+     "wrong": "The other two rose barely or not at all.",
+     "right": "Business and law rose to a peak before declining, while health and education grew only slightly.",
+     "reason": "Business and law increased from 62,000 to 80,000 before falling to 72,000, a net gain of 10,000 students."
+    }
+   ]
+  },
+  {
+   "id": "wp_a1_05_line_library_museum_visits",
+   "title": "Library and Museum Visits in Verdon",
+   "topic": "Culture",
+   "outline": [
+    "Dùng thì quá khứ đơn cho toàn bộ giai đoạn 2010–2025. Đơn vị là triệu lượt ghé thăm mỗi năm.",
+    "Ở phần tổng quan, nêu rõ số lượt đến thư viện giảm liên tục, số lượt đến bảo tàng tăng liên tục và bảo tàng vượt thư viện vào khoảng năm 2021.",
+    "Chia hai đoạn thân bài theo thời gian để so sánh cả hai địa điểm trong từng giai đoạn. Tránh viết một đoạn riêng cho mỗi đường biểu diễn.",
+    "Từ năm 2010 đến năm 2019, thư viện vẫn dẫn đầu dù số lượt đến giảm từ 12,4 xuống 8,6 triệu. Trong khi đó, con số của bảo tàng tăng từ 5,2 lên 7,5 triệu, khiến khoảng cách thu hẹp.",
+    "Sau năm 2019, hai đường cắt nhau vào khoảng năm 2021. Đến năm 2022, bảo tàng đã dẫn trước với 8,1 triệu lượt so với 7,4 triệu lượt của thư viện. Năm 2025, hai con số tương ứng là 8,6 và 6,8 triệu."
+   ],
+   "phrases": [
+    {
+     "en": "draw level with libraries",
+     "vi": "ngang bằng thư viện về số lượt ghé thăm"
+    },
+    {
+     "en": "the gap between the two narrowed",
+     "vi": "khoảng cách giữa hai bên thu hẹp"
+    },
+    {
+     "en": "in every interval",
+     "vi": "trong từng khoảng thời gian giữa hai mốc"
+    },
+    {
+     "en": "pull ahead of libraries",
+     "vi": "vượt thư viện về số lượt ghé thăm"
+    },
+    {
+     "en": "attract 8.6 million visits",
+     "vi": "thu hút 8,6 triệu lượt khách"
+    },
+    {
+     "en": "lose roughly half of their annual visits",
+     "vi": "mất khoảng một nửa số lượt ghé thăm hằng năm"
+    },
+    {
+     "en": "at the start of the period",
+     "vi": "vào đầu giai đoạn"
+    },
+    {
+     "en": "a steady fall in library visits",
+     "vi": "sự sụt giảm đều đặn về số lượt đến thư viện"
+    },
+    {
+     "en": "rise from 5.2 to 8.6 million visits",
+     "vi": "tăng từ 5,2 lên 8,6 triệu lượt ghé thăm"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "public libraries were 12.4 million visits in 2010",
+     "right": "visits to public libraries totalled 12.4 million in 2010",
+     "reason": "The figure measures visits, so the subject must refer to visits rather than the libraries themselves."
+    },
+    {
+     "wrong": "museums were 5.2 million visits in 2010",
+     "right": "visits to museums totalled 5.2 million in 2010",
+     "reason": "The original wording incorrectly equates museums with a number of visits."
+    },
+    {
+     "wrong": "In 2022, museums were 8.1 million and libraries were 7.4 million, so museums became bigger than libraries.",
+     "right": "In 2022, museums received 8.1 million visits and libraries received 7.4 million, so museums attracted more visits than libraries.",
+     "reason": "The figures compare the numbers of visits to the two types of institution, not their numbers or physical sizes."
+    }
+   ]
+  }
+ ]
+}

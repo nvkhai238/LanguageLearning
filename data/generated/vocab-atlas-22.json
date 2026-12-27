@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "specify",
+   "topic": "Communication",
+   "def": "to say exactly and clearly what is needed or meant",
+   "vi": "nêu rõ, chỉ định, quy định cụ thể",
+   "example": "Please specify the size and colour you want when you order online.",
+   "exampleVi": "Vui lòng nêu rõ kích cỡ và màu sắc bạn muốn khi đặt hàng trực tuyến."
+  },
+  {
+   "word": "spectrum",
+   "topic": "General",
+   "def": "a wide range of different but related ideas, qualities, or possibilities",
+   "vi": "phạm vi, dải, sự đa dạng",
+   "example": "The debate attracted speakers from across the political spectrum, from conservatives to radicals.",
+   "exampleVi": "Cuộc tranh luận thu hút diễn giả thuộc mọi khuynh hướng chính trị, từ bảo thủ đến cấp tiến."
+  },
+  {
+   "word": "split",
+   "topic": "General",
+   "def": "to divide something into two or more parts or groups",
+   "vi": "chia, tách, chia nhỏ",
+   "example": "The teacher will split the class into four groups for the project.",
+   "exampleVi": "Giáo viên sẽ chia lớp thành bốn nhóm để làm dự án."
+  },
+  {
+   "word": "spread",
+   "topic": "Health",
+   "def": "to reach or affect more and more people or places",
+   "vi": "lan rộng, lây lan, lan truyền",
+   "example": "Flu can spread quickly in crowded offices and classrooms during the winter.",
+   "exampleVi": "Bệnh cúm có thể lây lan nhanh chóng trong văn phòng và lớp học đông người vào mùa đông."
+  },
+  {
+   "word": "spur",
+   "topic": "Business",
+   "def": "to encourage someone to act or make something develop faster",
+   "vi": "thúc đẩy, khích lệ",
+   "example": "The government hopes that lower taxes will spur investment in small businesses.",
+   "exampleVi": "Chính phủ hy vọng việc giảm thuế sẽ thúc đẩy đầu tư vào các doanh nghiệp nhỏ."
+  },
+  {
+   "word": "stabilize",
+   "topic": "Business",
+   "def": "to become or make something steady and unlikely to change suddenly",
+   "vi": "ổn định, làm ổn định, bình ổn",
+   "example": "The central bank raised interest rates to stabilize prices after months of inflation.",
+   "exampleVi": "Ngân hàng trung ương đã tăng lãi suất để bình ổn giá cả sau nhiều tháng lạm phát."
+  },
+  {
+   "word": "staff",
+   "topic": "Work",
+   "def": "all the people who work for a company or organisation",
+   "vi": "nhân viên, đội ngũ nhân viên",
+   "example": "The hotel staff were friendly and helped us carry our bags upstairs.",
+   "exampleVi": "Nhân viên khách sạn rất thân thiện và đã giúp chúng tôi mang hành lý lên lầu."
+  },
+  {
+   "word": "stagnation",
+   "topic": "Business",
+   "def": "a situation in which something stops growing, developing, or making progress",
+   "vi": "sự trì trệ, sự đình trệ",
+   "example": "After ten years of economic stagnation, wages were no higher than before.",
+   "exampleVi": "Sau mười năm kinh tế trì trệ, tiền lương vẫn không cao hơn trước."
+  },
+  {
+   "word": "standpoint",
+   "topic": "Communication",
+   "def": "a particular way of considering or judging a subject",
+   "vi": "quan điểm, góc độ, lập trường",
+   "example": "From an environmental standpoint, taking the train is much better than flying.",
+   "exampleVi": "Xét từ góc độ môi trường, đi tàu hỏa tốt hơn nhiều so với đi máy bay."
+  },
+  {
+   "word": "starvation",
+   "topic": "Health",
+   "def": "great suffering or death caused by having no food for a long time",
+   "vi": "sự chết đói, nạn đói, tình trạng đói lả",
+   "example": "Without emergency food aid, thousands of families could die of starvation this year.",
+   "exampleVi": "Nếu không có viện trợ lương thực khẩn cấp, hàng nghìn gia đình có thể chết đói trong năm nay."
+  },
+  {
+   "word": "state",
+   "topic": "General",
+   "def": "the condition that someone or something is in at a certain time",
+   "vi": "tình trạng, trạng thái",
+   "example": "The old house was in a terrible state, with broken windows and wet walls.",
+   "exampleVi": "Ngôi nhà cũ ở trong tình trạng tồi tệ, cửa sổ thì vỡ còn tường thì ẩm ướt."
+  },
+  {
+   "word": "statement",
+   "topic": "Communication",
+   "def": "something said or written that gives information or an opinion",
+   "vi": "lời tuyên bố, phát biểu, câu nhận định",
+   "example": "The company released a statement explaining why its website had stopped working.",
+   "exampleVi": "Công ty đã đưa ra tuyên bố giải thích vì sao trang web của họ ngừng hoạt động."
+  },
+  {
+   "word": "static",
+   "topic": "General",
+   "def": "staying the same and not moving, changing, or developing",
+   "vi": "tĩnh, không thay đổi, đứng yên",
+   "example": "House prices remained static for two years before they started rising again.",
+   "exampleVi": "Giá nhà không thay đổi trong hai năm trước khi bắt đầu tăng trở lại."
+  },
+  {
+   "word": "stationary",
+   "topic": "Travel",
+   "def": "standing still and not changing position",
+   "vi": "đứng yên, không di chuyển",
+   "example": "The bus hit a stationary car that was parked beside the road.",
+   "exampleVi": "Chiếc xe buýt đã đâm vào một chiếc ô tô đang đỗ yên bên đường."
+  },
+  {
+   "word": "statistic",
+   "topic": "Science",
+   "def": "a fact shown as a number, taken from collected information",
+   "vi": "số liệu thống kê, con số thống kê",
+   "example": "One worrying statistic shows that a third of all food is wasted.",
+   "exampleVi": "Một số liệu thống kê đáng lo ngại cho thấy một phần ba tổng lượng thực phẩm bị lãng phí."
+  },
+  {
+   "word": "statistical",
+   "topic": "Science",
+   "def": "connected with collecting and studying information in the form of numbers",
+   "vi": "thuộc thống kê, mang tính thống kê",
+   "example": "Researchers used statistical analysis to compare the exam results of both groups.",
+   "exampleVi": "Các nhà nghiên cứu đã dùng phân tích thống kê để so sánh kết quả thi của cả hai nhóm."
+  },
+  {
+   "word": "steadily",
+   "topic": "General",
+   "def": "gradually and at an even rate, without sudden changes",
+   "vi": "đều đặn, một cách ổn định",
+   "example": "The number of online shoppers has grown steadily over the past ten years.",
+   "exampleVi": "Số người mua sắm trực tuyến đã tăng đều đặn trong mười năm qua."
+  },
+  {
+   "word": "steep",
+   "topic": "Travel",
+   "def": "going up or down at a sharp angle",
+   "vi": "dốc, dốc đứng",
+   "example": "The path was so steep that we had to stop and rest several times.",
+   "exampleVi": "Con đường dốc đến mức chúng tôi phải dừng lại nghỉ nhiều lần."
+  },
+  {
+   "word": "stereotype",
+   "topic": "Society",
+   "def": "a fixed and too simple idea about what a group of people is like",
+   "vi": "khuôn mẫu, định kiến rập khuôn",
+   "example": "The film challenges the stereotype that women are not good at science.",
+   "exampleVi": "Bộ phim thách thức định kiến rập khuôn rằng phụ nữ không giỏi khoa học."
+  },
+  {
+   "word": "stimulate",
+   "topic": "Business",
+   "def": "to help something develop or become more active",
+   "vi": "kích thích, thúc đẩy",
+   "example": "Lower interest rates may stimulate the economy by encouraging people to spend more.",
+   "exampleVi": "Lãi suất thấp hơn có thể kích thích nền kinh tế bằng cách khuyến khích người dân chi tiêu nhiều hơn."
+  },
+  {
+   "word": "stimulation",
+   "topic": "Psychology",
+   "def": "something that makes the mind or body more active",
+   "vi": "sự kích thích",
+   "example": "Young children need plenty of mental stimulation, such as games, stories, and music.",
+   "exampleVi": "Trẻ nhỏ cần nhiều sự kích thích trí não, chẳng hạn như trò chơi, truyện kể và âm nhạc."
+  },
+  {
+   "word": "stimulus",
+   "topic": "Business",
+   "def": "something that causes activity, growth, or change",
+   "vi": "tác nhân kích thích, động lực thúc đẩy",
+   "example": "The new airport provided a powerful stimulus to tourism in the region.",
+   "exampleVi": "Sân bay mới đã tạo ra động lực thúc đẩy mạnh mẽ cho ngành du lịch trong vùng."
+  },
+  {
+   "word": "straightforward",
+   "topic": "General",
+   "def": "simple to do or understand",
+   "vi": "đơn giản, dễ hiểu",
+   "example": "The application process is straightforward and takes only about ten minutes to complete.",
+   "exampleVi": "Quy trình nộp đơn rất đơn giản và chỉ mất khoảng mười phút để hoàn thành."
+  },
+  {
+   "word": "strain",
+   "topic": "Work",
+   "def": "pressure or difficulty that tests a person's or system's strength or resources",
+   "vi": "áp lực, sự căng thẳng, gánh nặng",
+   "example": "Working two jobs put a great strain on her health and family life.",
+   "exampleVi": "Làm hai công việc đã gây áp lực lớn lên sức khỏe và cuộc sống gia đình của cô ấy."
+  },
+  {
+   "word": "strategy",
+   "topic": "Business",
+   "def": "a careful plan for reaching a particular goal",
+   "vi": "chiến lược",
+   "example": "The company needs a new marketing strategy to attract younger customers.",
+   "exampleVi": "Công ty cần một chiến lược tiếp thị mới để thu hút khách hàng trẻ hơn."
+  },
+  {
+   "word": "streamline",
+   "topic": "Business",
+   "def": "to make a process simpler, faster, and more effective",
+   "vi": "tinh gọn, tối ưu hóa, đơn giản hóa",
+   "example": "The hospital introduced new software to streamline the process of booking appointments.",
+   "exampleVi": "Bệnh viện đã đưa vào sử dụng phần mềm mới để tinh gọn quy trình đặt lịch hẹn."
+  },
+  {
+   "word": "strict",
+   "topic": "Education",
+   "def": "demanding that people always obey rules or behave properly",
+   "vi": "nghiêm khắc, nghiêm ngặt",
+   "example": "Our school has strict rules about using mobile phones during lessons.",
+   "exampleVi": "Trường chúng tôi có quy định nghiêm ngặt về việc dùng điện thoại di động trong giờ học."
+  },
+  {
+   "word": "strike",
+   "topic": "Work",
+   "def": "a period when workers refuse to work in order to demand better conditions",
+   "vi": "cuộc đình công, cuộc bãi công",
+   "example": "Train drivers began a three-day strike to demand higher pay and shorter hours.",
+   "exampleVi": "Các lái tàu đã bắt đầu cuộc đình công ba ngày để đòi tăng lương và giảm giờ làm."
+  },
+  {
+   "word": "strive",
+   "topic": "Work",
+   "def": "to make a great effort to achieve something",
+   "vi": "phấn đấu, nỗ lực, cố gắng hết sức",
+   "example": "We strive to give every customer the best possible service.",
+   "exampleVi": "Chúng tôi luôn nỗ lực mang đến cho mọi khách hàng dịch vụ tốt nhất có thể."
+  },
+  {
+   "word": "structure",
+   "topic": "General",
+   "def": "the way the parts of something are organised and joined together",
+   "vi": "cấu trúc, kết cấu, cơ cấu",
+   "example": "A good essay has a clear structure with an introduction, body, and conclusion.",
+   "exampleVi": "Một bài luận tốt có cấu trúc rõ ràng gồm mở bài, thân bài và kết luận."
+  },
+  {
+   "word": "subjective",
+   "topic": "Psychology",
+   "def": "based on personal feelings or opinions instead of facts",
+   "vi": "chủ quan",
+   "example": "Beauty is subjective, so people often disagree about which paintings are attractive.",
+   "exampleVi": "Cái đẹp mang tính chủ quan, vì vậy mọi người thường bất đồng về việc bức tranh nào đẹp."
+  },
+  {
+   "word": "submerge",
+   "topic": "Environment",
+   "def": "to go or put something completely under water or another liquid",
+   "vi": "nhấn chìm, làm ngập, lặn xuống",
+   "example": "Rising sea levels could submerge many low-lying islands by the end of the century.",
+   "exampleVi": "Mực nước biển dâng có thể nhấn chìm nhiều hòn đảo thấp vào cuối thế kỷ này."
+  },
+  {
+   "word": "submission",
+   "topic": "Education",
+   "def": "the act of formally giving in work or documents, or the work itself",
+   "vi": "sự nộp, bài nộp, hồ sơ nộp",
+   "example": "The deadline for the submission of your final essay is next Friday.",
+   "exampleVi": "Hạn nộp bài luận cuối kỳ của các bạn là thứ Sáu tuần sau."
+  },
+  {
+   "word": "substitute",
+   "topic": "General",
+   "def": "a person or thing that takes the place of another",
+   "vi": "vật thay thế, người thay thế",
+   "example": "Many people now use oat milk as a substitute for cow's milk.",
+   "exampleVi": "Ngày nay nhiều người dùng sữa yến mạch làm thứ thay thế cho sữa bò."
+  },
+  {
+   "word": "suburb",
+   "topic": "Society",
+   "def": "an area of homes away from the centre of a city",
+   "vi": "vùng ngoại ô, khu ngoại thành",
+   "example": "They moved to a quiet suburb because houses in the city centre were expensive.",
+   "exampleVi": "Họ chuyển đến một vùng ngoại ô yên tĩnh vì nhà ở trung tâm thành phố quá đắt."
+  },
+  {
+   "word": "successive",
+   "topic": "General",
+   "def": "coming one after another without a break",
+   "vi": "liên tiếp, kế tiếp nhau",
+   "example": "The team won the championship for three successive years, from 2021 to 2023.",
+   "exampleVi": "Đội đã giành chức vô địch trong ba năm liên tiếp, từ năm 2021 đến năm 2023."
+  },
+  {
+   "word": "successor",
+   "topic": "Work",
+   "def": "a person who takes a job or position after someone else leaves it",
+   "vi": "người kế nhiệm, người kế vị",
+   "example": "The director will retire in June, and her successor has already been chosen.",
+   "exampleVi": "Nữ giám đốc sẽ nghỉ hưu vào tháng Sáu, và người kế nhiệm bà đã được chọn."
+  },
+  {
+   "word": "sue",
+   "topic": "Society",
+   "def": "to take a person or organisation to court, usually to get money",
+   "vi": "kiện, khởi kiện",
+   "example": "She decided to sue the company after being injured by its faulty product.",
+   "exampleVi": "Cô ấy quyết định kiện công ty sau khi bị thương do sản phẩm lỗi của họ."
+  },
+  {
+   "word": "sufficient",
+   "topic": "General",
+   "def": "as much as is needed for a particular purpose",
+   "vi": "đủ, đầy đủ",
+   "example": "Make sure you have sufficient time to check your answers before the exam ends.",
+   "exampleVi": "Hãy đảm bảo bạn có đủ thời gian kiểm tra lại câu trả lời trước khi hết giờ thi."
+  },
+  {
+   "word": "sufficiently",
+   "topic": "General",
+   "def": "to a degree that is enough for a particular purpose",
+   "vi": "đủ, một cách đầy đủ",
+   "example": "He had not recovered sufficiently from his illness to return to work.",
+   "exampleVi": "Anh ấy vẫn chưa hồi phục đủ sau trận ốm để quay lại làm việc."
+  },
+  {
+   "word": "suitable",
+   "topic": "General",
+   "def": "right or acceptable for a particular person, purpose, or situation",
+   "vi": "phù hợp, thích hợp",
+   "example": "This film is not suitable for young children because it is very violent.",
+   "exampleVi": "Bộ phim này không phù hợp với trẻ nhỏ vì nó rất bạo lực."
+  },
+  {
+   "word": "sum",
+   "topic": "Business",
+   "def": "an amount of money",
+   "vi": "số tiền, khoản tiền",
+   "example": "They spent a large sum of money on repairing their old house.",
+   "exampleVi": "Họ đã chi một khoản tiền lớn để sửa chữa ngôi nhà cũ của mình."
+  },
+  {
+   "word": "summarize",
+   "topic": "Education",
+   "def": "to give only the main points of something in a short form",
+   "vi": "tóm tắt, tóm lược",
+   "example": "Read the article carefully, then summarize the main ideas in three sentences.",
+   "exampleVi": "Hãy đọc kỹ bài báo, sau đó tóm tắt các ý chính trong ba câu."
+  },
+  {
+   "word": "summary",
+   "topic": "Education",
+   "def": "a short description that gives only the main points of something",
+   "vi": "bản tóm tắt, phần tóm lược",
+   "example": "She wrote a one-page summary of the report for her busy manager.",
+   "exampleVi": "Cô ấy đã viết một bản tóm tắt báo cáo dài một trang cho người quản lý bận rộn của mình."
+  },
+  {
+   "word": "superiority",
+   "topic": "General",
+   "def": "the fact of being better, stronger, or more powerful than others",
+   "vi": "sự vượt trội, tính ưu việt, ưu thế",
+   "example": "The team showed its superiority by winning every match in the tournament.",
+   "exampleVi": "Đội đã thể hiện sự vượt trội của mình khi thắng mọi trận đấu trong giải."
+  },
+  {
+   "word": "supersede",
+   "topic": "Technology",
+   "def": "to take the place of something older or less useful",
+   "vi": "thay thế",
+   "example": "Experts believe electric cars will eventually supersede vehicles that run on petrol.",
+   "exampleVi": "Các chuyên gia tin rằng ô tô điện cuối cùng sẽ thay thế các phương tiện chạy bằng xăng."
+  },
+  {
+   "word": "supervise",
+   "topic": "Work",
+   "def": "to watch and guide people to make sure things are done correctly",
+   "vi": "giám sát, trông coi, hướng dẫn",
+   "example": "An experienced nurse will supervise the new students while they treat patients.",
+   "exampleVi": "Một y tá giàu kinh nghiệm sẽ giám sát các sinh viên mới khi họ chăm sóc bệnh nhân."
+  },
+  {
+   "word": "supposedly",
+   "topic": "Communication",
+   "def": "as many people say or believe, although it may not be true",
+   "vi": "được cho là, nghe nói là",
+   "example": "This supposedly healthy drink actually contains more sugar than a chocolate bar.",
+   "exampleVi": "Thức uống được cho là tốt cho sức khỏe này thực ra chứa nhiều đường hơn một thanh sô-cô-la."
+  },
+  {
+   "word": "supposition",
+   "topic": "Science",
+   "def": "an idea that is believed to be true without enough proof",
+   "vi": "sự giả định, sự phỏng đoán, giả thiết",
+   "example": "His argument was based on supposition because he had no real evidence.",
+   "exampleVi": "Lập luận của anh ta dựa trên sự phỏng đoán vì anh ta không có bằng chứng thực sự nào."
+  },
+  {
+   "word": "suppress",
+   "topic": "Emotions",
+   "def": "to stop a feeling or physical reaction from being shown",
+   "vi": "kìm nén, nén lại, kiềm chế",
+   "example": "He tried to suppress his anger and answer the rude customer politely.",
+   "exampleVi": "Anh ấy cố kìm nén cơn giận và trả lời vị khách thô lỗ một cách lịch sự."
+  },
+  {
+   "word": "suppression",
+   "topic": "Society",
+   "def": "the use of force or power to stop an activity or expression",
+   "vi": "sự đàn áp, sự trấn áp, sự ngăn chặn",
+   "example": "Journalists around the world condemned the government's suppression of free speech.",
+   "exampleVi": "Các nhà báo trên khắp thế giới đã lên án việc chính phủ đàn áp quyền tự do ngôn luận."
+  },
+  {
+   "word": "supreme",
+   "topic": "Society",
+   "def": "having the highest rank, power, or importance",
+   "vi": "tối cao, cao nhất",
+   "example": "The king once held supreme power, and nobody could question his decisions.",
+   "exampleVi": "Nhà vua từng nắm quyền lực tối cao, và không ai có thể chất vấn các quyết định của ông."
+  },
+  {
+   "word": "surmise",
+   "topic": "Psychology",
+   "def": "to guess that something is true from the little evidence available",
+   "vi": "phỏng đoán, suy đoán",
+   "example": "From the empty shelves, we can only surmise that the shop has closed permanently.",
+   "exampleVi": "Nhìn những kệ hàng trống trơn, chúng tôi chỉ có thể phỏng đoán rằng cửa hàng đã đóng cửa hẳn."
+  },
+  {
+   "word": "surpass",
+   "topic": "General",
+   "def": "to be or become better or greater than someone or something",
+   "vi": "vượt qua, vượt trội hơn",
+   "example": "Online sales are expected to surpass sales in traditional shops next year.",
+   "exampleVi": "Doanh số bán hàng trực tuyến dự kiến sẽ vượt qua doanh số tại các cửa hàng truyền thống vào năm tới."
+  },
+  {
+   "word": "surround",
+   "topic": "General",
+   "def": "to be or go all around something or someone",
+   "vi": "bao quanh, vây quanh, bao vây",
+   "example": "Tall trees surround the lake, so you cannot see it from the road.",
+   "exampleVi": "Những hàng cây cao bao quanh hồ nên bạn không thể nhìn thấy nó từ ngoài đường."
+  },
+  {
+   "word": "surroundings",
+   "topic": "Environment",
+   "def": "everything that is around a person or place, including the conditions there",
+   "vi": "môi trường xung quanh, khung cảnh xung quanh",
+   "example": "It took her several weeks to feel comfortable in her new surroundings.",
+   "exampleVi": "Cô ấy mất vài tuần mới cảm thấy thoải mái trong môi trường xung quanh mới."
+  },
+  {
+   "word": "survey",
+   "topic": "Society",
+   "def": "a set of questions asked to many people to collect information or opinions",
+   "vi": "cuộc khảo sát, cuộc điều tra",
+   "example": "A recent survey found that most students prefer studying in the library.",
+   "exampleVi": "Một cuộc khảo sát gần đây cho thấy hầu hết sinh viên thích học ở thư viện hơn."
+  },
+  {
+   "word": "survive",
+   "topic": "Health",
+   "def": "to continue to live after danger, illness, or difficult conditions",
+   "vi": "sống sót, sinh tồn",
+   "example": "Only a few plants can survive in the desert without regular rain.",
+   "exampleVi": "Chỉ một vài loài thực vật có thể sống sót trên sa mạc khi không có mưa thường xuyên."
+  },
+  {
+   "word": "susceptible",
+   "topic": "Health",
+   "def": "likely to be affected or harmed by something",
+   "vi": "dễ bị ảnh hưởng, dễ mắc, nhạy cảm",
+   "example": "Older people are more susceptible to infections because their immune systems are weaker.",
+   "exampleVi": "Người cao tuổi dễ mắc các bệnh nhiễm trùng hơn vì hệ miễn dịch của họ yếu hơn."
+  },
+  {
+   "word": "suspicion",
+   "topic": "Emotions",
+   "def": "a feeling that something is wrong, although there is no clear proof",
+   "vi": "sự nghi ngờ, mối nghi ngờ",
+   "example": "His strange behaviour raised the suspicion that he was hiding something.",
+   "exampleVi": "Hành vi kỳ lạ của anh ta làm dấy lên sự nghi ngờ rằng anh ta đang che giấu điều gì đó."
+  },
+  {
+   "word": "symbol",
+   "topic": "Culture",
+   "def": "a sign, object, or picture that represents an idea, quality, or group",
+   "vi": "biểu tượng, ký hiệu",
+   "example": "The white dove is a symbol of peace in many countries.",
+   "exampleVi": "Chim bồ câu trắng là biểu tượng của hòa bình ở nhiều quốc gia."
+  },
+  {
+   "word": "symmetry",
+   "topic": "Science",
+   "def": "the quality of having two sides or halves that match exactly",
+   "vi": "sự đối xứng, tính đối xứng",
+   "example": "The perfect symmetry of a butterfly's wings makes both sides look the same.",
+   "exampleVi": "Sự đối xứng hoàn hảo của đôi cánh bướm khiến hai bên trông giống hệt nhau."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Đoạn A cho biết các kỹ sư được thưởng khi chôn lấp sông, và quy mô công trình càng lớn thì phần thưởng càng cao. Vì vậy, họ có động lực để chôn lấp sông trên quy mô lớn nhất có thể. Đáp án là TRUE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Đoạn B viết \"most cost less than the flood defences they were designed to replace\", nghĩa là phần lớn các dự án có chi phí thấp hơn những công trình chống lũ mà chúng thay thế. Câu hỏi lại dùng \"more\", nên đáp án là FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Đoạn C cho biết nước trong cống ngầm hấp thụ nhiệt từ mặt đường và các tòa nhà phía trên. Khi đến hạ lưu, nước nóng hơn mức bình thường vài độ, đúng như câu hỏi nêu. Đáp án là TRUE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Đoạn D cho biết số lượng động vật không xương sống phục hồi chậm hơn và ở một số đoạn sông vẫn chưa bằng mức ở thượng nguồn của chính con sông đó. Bài đọc không so sánh với các con sông đã được khơi thông ở những nơi khác tại Mỹ, nên đáp án là NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Đoạn F cho biết hai dự án ở Anh bị hủy \"at the design stage\", tức là khi vẫn đang trong giai đoạn thiết kế. Cả hai đều chưa khởi công, trái với nhận định trong câu hỏi, nên đáp án là FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Đoạn C viết \"An open channel can be widened\", nghĩa là lòng kênh hở có thể được mở rộng. Đáp án là \"widened\". Phần có thể để cho ngập nước là vùng đất bên cạnh kênh.",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Đoạn D cho biết các nhà nghiên cứu \"recorded eleven fish species\" trong vòng bốn năm. Con số 11 chỉ số loài cá, nên cần điền đủ \"fish species\". Nếu chỉ điền \"fish\", câu sẽ có nghĩa là họ đếm được 11 con cá.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Đoạn E viết \"the city recovered part of its costs through higher land taxes\", nên đáp án là \"land taxes\". Giá bất động sản tăng, còn khoản tiền thành phố thu được là thuế đất.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Đoạn F dùng cụm \"untreated runoff from roads\" để chỉ nước chảy tràn từ mặt đường chưa qua xử lý, nên đáp án là \"runoff\". Từ \"pollution\" chỉ tình trạng ô nhiễm mà người dân sẽ phải tiếp xúc nếu sông được đưa trở lại mặt đất.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Đoạn B gọi việc đưa sông đã bị chôn lấp trở lại ngoài trời là \"daylighting\". Từ \"culvert\" chỉ cống ngầm, còn \"excavates\" chỉ một thao tác trong quá trình này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 11,
+   "explanation": "Đoạn D liệt kê những loài chim xuất hiện đầu tiên là \"gulls, mallards and pigeons\". Câu hỏi đã nêu hai loài còn lại, nên đáp án là \"mallards\". Từ \"generalists\" là tên gọi chung của cả nhóm.",
+   "keyProblem": ""
+  },
+  {
+   "n": 12,
+   "explanation": "Đoạn G liệt kê bốn yếu tố mà một dòng sông cần để hoạt động bình thường trong cụm \"width, shade, gravel and time\". Yếu tố còn thiếu trong câu hỏi là \"gravel\", nghĩa là sỏi.",
+   "keyProblem": ""
+  },
+  {
+   "n": 13,
+   "explanation": "Đoạn G cho biết các thành phố chỉ tạo cảnh quan để ngắm sông sẽ nhận lại \"an expensive ornament\", tức một món đồ trang trí đắt tiền. Chỉ những thành phố cung cấp đủ chiều rộng, bóng râm, sỏi và thời gian mới có được \"a working river\".",
+   "keyProblem": ""
+  }
+ ]
+}

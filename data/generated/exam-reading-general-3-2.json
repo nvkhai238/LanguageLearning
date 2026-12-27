@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 15,
+   "explanation": "Đoạn B nêu rõ bước đầu tiên khi có người bị thương là gọi nhân viên sơ cứu, tức \"first-aider\". \"fire point\" là nơi niêm yết danh sách nhân viên sơ cứu, còn người giám sát được thông báo ở bước sau.",
+   "keyProblem": ""
+  },
+  {
+   "n": 16,
+   "explanation": "Đoạn B cho biết sau khi nhân viên sơ cứu tiếp nhận người bị thương, người phát hiện sự việc phải kể lại cho người giám sát trực ca, tức \"duty supervisor\". Cần dùng đầy đủ chức danh ở bước này. \"safety officer\" chỉ nhận bản sao biên bản sau đó.",
+   "keyProblem": ""
+  },
+  {
+   "n": 17,
+   "explanation": "Đoạn C cho biết người giám sát ghi sự việc vào sổ tai nạn, tức \"accident book\", trong vòng 24 giờ. \"gatehouse\" là nơi cất giữ cuốn sổ, còn \"intranet\" là nơi lưu danh sách nhân viên sơ cứu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 18,
+   "explanation": "Đoạn C nêu rõ bản sao của mỗi mục ghi trong sổ được gửi cho \"safety officer\" ngay trong tuần đó. Theo đoạn D, \"site manager\" nhận kết luận của hội đồng xem xét các trường hợp bị thương nghiêm trọng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 19,
+   "explanation": "Đoạn A cho biết hồ sơ được dùng để tìm ra những điểm lặp lại giữa các sự việc, tức \"patterns\". Chỉ khi ghi nhận cả những sự việc nhỏ thì mới thấy được những điểm này. Bài đọc cũng bác bỏ mục đích quy trách nhiệm nên không chọn \"blame\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 20,
+   "explanation": "Câu cuối đoạn A cho biết các nhà thầu làm việc tại cơ sở cũng tuân theo quy trình như nhân viên, nên điền \"contractors\". Người giám sát được nhắc đến vì họ được phổ biến quy định không phạt người báo cáo sự cố suýt gây thương tích.",
+   "keyProblem": ""
+  },
+  {
+   "n": 21,
+   "explanation": "Đoạn B yêu cầu không di chuyển người bị thương trừ khi việc để họ ở nguyên vị trí khiến họ gặp thêm nguy hiểm. Câu hỏi dùng \"only when\" để diễn đạt điều kiện này. Chỉ điền \"danger\" sẽ làm mất ý nguy hiểm tăng thêm mà từ \"further\" thể hiện.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Đoạn C ghi rõ \"the book itself is kept in the gatehouse for three years\", nghĩa là cuốn sổ được cất tại nhà bảo vệ trong ba năm. Cần điền tên địa điểm là \"gatehouse\", vì câu hỏi đã nêu tên cuốn sổ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Đoạn D quy định hội đồng phải có một thành viên không làm việc tại bộ phận liên quan. Từ \"concerned\" trong bài có cùng nghĩa với \"involved\" trong câu hỏi. Cụm \"the department concerned\" chỉ một bộ phận cụ thể nên điền \"department\" ở số ít.",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Đoạn E cho biết nhân viên họp đánh giá với người quản lý trực tiếp, tức \"line manager\", và người này ấn định ngày họp trước ít nhất ba tuần. Theo đoạn H, \"head of department\" chỉ được mời dự cuộc họp thứ hai nếu hai bên không giải quyết được bất đồng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Đoạn F yêu cầu nhân viên nộp lại phiếu tự đánh giá trước cuộc họp \"five working days\", nên điền \"five\". Mốc \"ten\" ở đoạn H là thời hạn để người quản lý viết bản tóm tắt sau cuộc họp.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Đoạn G ghi rõ \"The company removed the scale in 2019\". Công ty bỏ thang điểm vào năm 2019 vì nhân viên cho biết họ chỉ nhớ điểm số mà quên nội dung trao đổi. \"three parts\" chỉ số phần của cuộc họp.",
+   "keyProblem": ""
+  },
+  {
+   "n": 27,
+   "explanation": "Đoạn H cho biết tiền lương được quyết định riêng vào mùa xuân và hoàn toàn không được bàn đến trong buổi đánh giá. Vì câu hỏi yêu cầu nêu nội dung được quyết định nên điền \"Pay\", còn \"spring\" chỉ thời điểm.",
+   "keyProblem": ""
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "items": [
+  {
+   "id": "wp_a1_06_line_water_demand_projection",
+   "title": "Water Demand by Sector in Norland",
+   "topic": "Environment",
+   "outline": [
+    "Dùng thì quá khứ đơn cho số liệu từ năm 2000 đến năm 2020. Với số liệu từ năm 2030 trở đi, dùng các cấu trúc dự báo như “is projected to” hoặc “is expected to”.",
+    "Trong phần tổng quan, nêu rằng nông nghiệp ban đầu có nhu cầu nước cao nhất nhưng dự kiến sẽ bị các hộ gia đình vượt qua ngay sau năm 2030. Ngành sản xuất năng lượng tăng nhanh nhất, còn công nghiệp gần như không đổi.",
+    "Nhóm hai đối tượng có nhu cầu tăng để so sánh. Nhu cầu của các hộ gia đình tăng từ 3,1 lên 5,9 tỷ lít mỗi ngày, còn ngành sản xuất năng lượng tăng từ 1,2 lên 5,2 tỷ lít mỗi ngày theo dự báo.",
+    "Đối chiếu xu hướng giảm liên tục của nông nghiệp, từ 6,2 xuống 4,0 tỷ lít mỗi ngày, với mức dao động rất nhỏ của công nghiệp, từ 2,4 đến 2,5 tỷ lít mỗi ngày.",
+    "Tránh dùng “will” để khẳng định chắc chắn các mức dự báo và không suy đoán nguyên nhân thay đổi nhu cầu nước."
+   ],
+   "phrases": [
+    {
+     "en": "be projected to reach 5.9 billion litres per day",
+     "vi": "được dự báo sẽ đạt 5,9 tỷ lít mỗi ngày"
+    },
+    {
+     "en": "on current projections",
+     "vi": "theo các dự báo hiện tại"
+    },
+    {
+     "en": "demand for water",
+     "vi": "nhu cầu sử dụng nước"
+    },
+    {
+     "en": "account for the largest share of water demand",
+     "vi": "chiếm tỷ trọng lớn nhất trong tổng nhu cầu nước"
+    },
+    {
+     "en": "remain flat at around 2.5 billion litres per day",
+     "vi": "duy trì ổn định ở mức khoảng 2,5 tỷ lít mỗi ngày"
+    },
+    {
+     "en": "climb steadily to 4.4 billion litres per day",
+     "vi": "tăng đều lên 4,4 tỷ lít mỗi ngày"
+    },
+    {
+     "en": "be forecast to fall to 4 billion litres per day",
+     "vi": "được dự báo sẽ giảm xuống còn 4 tỷ lít mỗi ngày"
+    },
+    {
+     "en": "the steepest increase of all",
+     "vi": "mức tăng mạnh nhất trong tất cả các nhóm"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "a change of leadership rather than a change of total",
+     "right": "both a change of leadership and an increase in total demand",
+     "reason": "Total daily demand rises from 12.9 billion litres in 2000 to a projected 17.6 billion in 2050."
+    },
+    {
+     "wrong": "is forecast to end the period exactly where it began",
+     "right": "is forecast to end the period slightly above its initial level",
+     "reason": "Industrial demand starts at 2.4 billion litres per day and is projected to finish at 2.5 billion."
+    }
+   ]
+  },
+  {
+   "id": "wp_a1_07_line_telephone_broadband",
+   "title": "Telephone and Broadband Connections in Norland",
+   "topic": "Technology",
+   "outline": [
+    "Dùng thì quá khứ đơn vì toàn bộ số liệu thuộc giai đoạn đã kết thúc, từ năm 1995 đến năm 2020.",
+    "Trong phần tổng quan, nêu rằng thuê bao di động tăng mạnh nhất và cuối kỳ đạt bình quân hơn một thuê bao mỗi người. Điện thoại cố định đạt đỉnh năm 2000 rồi giảm, còn băng thông rộng cố định liên tục tăng.",
+    "Nhóm hai dịch vụ có số kết nối tăng để so sánh. Thuê bao di động tăng từ 3 lên 133 trên 100 dân, với tốc độ tăng chậm dần về cuối kỳ, còn băng thông rộng tăng từ 0 lên 39.",
+    "Mô tả riêng điện thoại cố định, từ 48 đường dây trên 100 dân lên mức đỉnh 56 vào năm 2000 rồi giảm xuống 24 vào năm 2020.",
+    "Nêu thời điểm ước tính điện thoại cố định bị thuê bao di động vượt qua vào khoảng năm 2003 và bị băng thông rộng vượt qua vào khoảng năm 2014.",
+    "Giữ nguyên đơn vị số kết nối trên 100 dân. Một người có thể có nhiều thuê bao di động nên mức 133 là hợp lý và không nên đổi thành tỷ lệ phần trăm dân số."
+   ],
+   "phrases": [
+    {
+     "en": "connections per hundred people",
+     "vi": "số kết nối trên 100 dân"
+    },
+    {
+     "en": "reach a peak of 56 connections per hundred people",
+     "vi": "đạt đỉnh 56 kết nối trên 100 dân"
+    },
+    {
+     "en": "grow from a negligible base",
+     "vi": "tăng từ mức ban đầu rất thấp"
+    },
+    {
+     "en": "go into long-term decline",
+     "vi": "bắt đầu một giai đoạn suy giảm kéo dài"
+    },
+    {
+     "en": "outnumber fixed telephone lines by 109 per hundred people",
+     "vi": "nhiều hơn số đường dây điện thoại cố định 109 kết nối trên 100 dân"
+    },
+    {
+     "en": "begin to level off after 2015",
+     "vi": "bắt đầu chững lại sau năm 2015"
+    },
+    {
+     "en": "overtake fixed telephone lines in the mid-2000s",
+     "vi": "vượt số đường dây điện thoại cố định vào giữa những năm 2000"
+    },
+    {
+     "en": "trail behind mobile subscriptions",
+     "vi": "thấp hơn số thuê bao di động"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "Broadband climbed evenly",
+     "right": "Broadband climbed throughout the period",
+     "reason": "Broadband connections increased by 2, 12, 13, 7 and 5 per hundred people in successive five-year intervals, so the increases were uneven."
+    },
+    {
+     "wrong": "its growth levelled off after 2010",
+     "right": "its growth slowed after 2010",
+     "reason": "Mobile subscriptions continued to rise from 104 in 2010 to 126 in 2015 and 133 in 2020, with progressively smaller gains."
+    },
+    {
+     "wrong": "rose evenly to 39",
+     "right": "rose at a decreasing rate to 39",
+     "reason": "After 2005, broadband connections rose by 13, then 7, then 5 per hundred people over successive five-year intervals."
+    }
+   ]
+  },
+  {
+   "id": "wp_a1_08_grouped_bar_device_ownership",
+   "title": "Household Electronic Device Ownership in Ashfield",
+   "topic": "Technology",
+   "outline": [
+    "Dùng thì quá khứ đơn để so sánh tỷ lệ hộ gia đình sở hữu từng loại thiết bị vào hai năm 2014 và 2024.",
+    "Trong phần tổng quan, nhấn mạnh mức tăng mạnh của TV thông minh và điện thoại thông minh, mức giảm lớn của điện thoại cố định và sự ổn định tương đối của máy chơi game.",
+    "Nhóm ba loại thiết bị có tỷ lệ sở hữu tăng. TV thông minh tăng mạnh nhất, từ 22% lên 81%, điện thoại thông minh tăng từ 61% lên 94%, còn máy tính bảng chỉ tăng từ 39% lên 44%.",
+    "Nhóm ba loại thiết bị giảm rõ rệt. Điện thoại cố định giảm từ 74% xuống 26%, máy in từ 57% xuống 34% và máy tính từ 84% xuống 71%.",
+    "Đề cập riêng máy chơi game vì tỷ lệ sở hữu gần như không đổi, chỉ giảm nhẹ từ 33% xuống 31%.",
+    "Dùng điểm phần trăm khi diễn đạt chênh lệch giữa hai tỷ lệ, chẳng hạn điện thoại thông minh tăng 33 điểm phần trăm."
+   ],
+   "phrases": [
+    {
+     "en": "ownership of smartphones rose to 94%",
+     "vi": "tỷ lệ sở hữu điện thoại thông minh tăng lên 94%"
+    },
+    {
+     "en": "shed 48 percentage points",
+     "vi": "giảm 48 điểm phần trăm"
+    },
+    {
+     "en": "be found in more than nine households in ten",
+     "vi": "có mặt ở hơn chín trong số mười hộ gia đình"
+    },
+    {
+     "en": "nearly quadruple",
+     "vi": "tăng lên gần gấp bốn lần"
+    },
+    {
+     "en": "become less common among households",
+     "vi": "trở nên ít phổ biến hơn trong các hộ gia đình"
+    },
+    {
+     "en": "largely hold its ground",
+     "vi": "nhìn chung vẫn giữ được mức ban đầu"
+    },
+    {
+     "en": "the sharpest fall of all",
+     "vi": "mức giảm mạnh nhất trong tất cả các nhóm"
+    },
+    {
+     "en": "buck the trend",
+     "vi": "đi ngược xu hướng chung"
+    },
+    {
+     "en": "the most widely owned device",
+     "vi": "thiết bị được nhiều hộ gia đình sở hữu nhất"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "devices with a connected screen spread rapidly through Ashfield households over the decade, while devices that do a single job retreated just as quickly",
+     "right": "smart televisions and smartphones became much more common in Ashfield households over the decade, while landline telephones and printers became less common",
+     "reason": "The original generalisation overlooks the fall in computer ownership from 84% to 71% and the modest rise in tablet ownership from 39% to 44%."
+    },
+    {
+     "wrong": "Three devices became markedly more common.",
+     "right": "Three devices became more common.",
+     "reason": "Tablet ownership increased by only five percentage points, much less than the gains of 59 and 33 points for smart televisions and smartphones respectively."
+    },
+    {
+     "wrong": "it neither spread nor retreated",
+     "right": "it declined only slightly",
+     "reason": "Games console ownership fell from 33% to 31%, so it was nearly stable but did decline."
+    }
+   ]
+  }
+ ]
+}

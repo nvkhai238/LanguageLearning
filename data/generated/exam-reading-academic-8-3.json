@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "n": 27,
+   "explanation": "Đoạn C khẳng định \"The labour argument was out of date on the day it was made.\" Khi đó, máy móc đã giúp giảm chi phí sản xuất hàng loạt các chi tiết trang trí, nên lập luận về sự lãng phí công sức đã lỗi thời ngay từ đầu. Điều tác giả vẫn công nhận chỉ liên quan đến điều kiện lao động, nên chọn NO.",
+   "keyProblem": ""
+  },
+  {
+   "n": 28,
+   "explanation": "Ở đoạn D, tác giả thừa nhận cách giải thích của Lindholm lý giải được giọng điệu của các tập sách nhỏ, nhưng nhận xét \"The evidence for it is uneven, however.\" Một số công trình giản dị nhất lại do chính những người được cho là bị gạt ra ngoài đặt làm. Vì vậy, tác giả chưa bị thuyết phục, nên chọn NO.",
+   "keyProblem": ""
+  },
+  {
+   "n": 29,
+   "explanation": "Ở đoạn E, chính tác giả đánh giá cách diễn giải của Trewin là \"the version worth keeping\", nên chọn YES. Điều đáng phản đối là việc tạo ấn tượng sai về kết cấu, chẳng hạn như làm đường gờ trông có vẻ chịu lực, còn họa tiết in thể hiện rõ là họa tiết in thì không có gì gian dối.",
+   "keyProblem": ""
+  },
+  {
+   "n": 30,
+   "explanation": "Đoạn F cho biết kiểu thiết kế trơn đòi hỏi độ chính xác cao và đôi khi mất nhiều thời gian thi công hơn. Tuy nhiên, bài đọc không cho biết khách hàng có phản đối việc trả thêm tiền cho độ chính xác đó hay không, nên chọn NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 31,
+   "explanation": "Đoạn H nêu thành quả lâu dài của phong trào là \"a change in what a designer is required to defend\". Trước đây, một chi tiết có thể xuất hiện vì đã thành thông lệ, còn sau đó nhà thiết kế phải giải thích lý do đưa từng chi tiết vào bản vẽ. Vì vậy, chọn YES.",
+   "keyProblem": ""
+  },
+  {
+   "n": 32,
+   "explanation": "Cuối đoạn B, tác giả nói mỗi lập luận phản đối đều có \"a different kind of evidence behind it\", nên chọn B. Cụm \"almost nobody separated them\" cho thấy người ta thường gộp cả ba lập luận lại, trái với ý A rằng chúng hiếm khi được nêu cùng lúc.",
+   "keyProblem": ""
+  },
+  {
+   "n": 33,
+   "explanation": "Đoạn C cho biết máy móc đã giúp việc sản xuất hàng loạt cùng một mẫu đường gờ rẻ hơn việc hoàn thiện bề mặt trơn với cùng độ chính xác, nên chọn A. Bài đọc không nói thợ chạm khắc được trả công cao hơn mức các nhà cải cách nêu ra, nên B không có căn cứ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 34,
+   "explanation": "Đoạn D nhận xét về cách lý giải dựa trên giai cấp rằng \"It fits the pamphlets much better than it fits the buildings\", nên chọn B. A đảo ngược ý tác giả vì cách lý giải này giải thích được giọng điệu khinh miệt trong các tập sách nhỏ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 35,
+   "explanation": "Đoạn F viết \"It moved from the carver to the fitter\", nghĩa là công việc chuyển từ thợ chạm khắc sang thợ lắp ráp. Bề mặt trơn đòi hỏi các mối nối phải khít và phẳng, còn các chi tiết cố định phải được giấu kín, nên chọn B. A sai vì công việc ấy vẫn còn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 36,
+   "explanation": "Ở đoạn H, tác giả cho rằng đếm số đường gờ là cách đánh giá sai thành quả của phong trào. Tác giả đề xuất xem xét việc nhà thiết kế phải giải thích lý do sử dụng từng chi tiết, nên chọn A. Sự trở lại của họa tiết trang trí ở phương án B là nội dung của đoạn G.",
+   "keyProblem": ""
+  },
+  {
+   "n": 37,
+   "explanation": "Đoạn A nhận xét về cách các nhà cải cách dùng từ ngữ gợi đến việc chữa bệnh khi nói về trang trí. Cách gọi đó khiến một sở thích cá nhân có vẻ như một lỗi cần khắc phục. Đoạn D cũng bàn về giọng điệu, nhưng dùng nó để xem xét cách lý giải dựa trên giai cấp.",
+   "keyProblem": ""
+  },
+  {
+   "n": 38,
+   "explanation": "Đoạn E phân biệt rõ qua câu \"The target, on this account, was never decoration but pretence.\" Đường gờ tạo cảm giác giả rằng nó chịu lực thì đáng bị phản đối, còn họa tiết in không gây hiểu lầm về kết cấu. Đoạn B chỉ nêu lập luận phản đối về mặt kết cấu mà chưa phân biệt hai trường hợp này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 39,
+   "explanation": "Đoạn G cho biết các cơ quan bảo tồn từng cho phép tháo bỏ các chi tiết trang trí nội thất nhưng sau đó bắt đầu từ chối cấp phép. Đoạn E cũng nhắc đến việc tháo bỏ đồ trang trí, song chỉ giải thích nguyên nhân là do hiểu sai lập luận, không đề cập đến thay đổi trong việc cấp phép.",
+   "keyProblem": ""
+  },
+  {
+   "n": 40,
+   "explanation": "Lập luận thứ ba ở đoạn B cho rằng \"an ornamented object becomes unfashionable while a plain one merely becomes old\", tức là đồ vật có trang trí sẽ lỗi mốt, còn đồ vật trơn chỉ cũ đi. Đoạn F bác bỏ lập luận này khi cho biết phong cách trơn cũng lỗi mốt, nên không chọn F.",
+   "keyProblem": ""
+  }
+ ]
+}

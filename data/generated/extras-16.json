@@ -1,0 +1,968 @@
+{
+ "items": [
+  {
+   "word": "conventional",
+   "image": true,
+   "collocations": [
+    "conventional methods",
+    "conventional wisdom",
+    "conventional medicine",
+    "conventional farming"
+   ],
+   "family": [
+    "convention (n.)",
+    "conventionally (adv.)",
+    "unconventional (adj.)"
+   ],
+   "synonyms": [
+    "traditional",
+    "standard"
+   ]
+  },
+  {
+   "word": "peer",
+   "image": true,
+   "collocations": [
+    "peer pressure",
+    "peer group"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "prevention",
+   "image": true,
+   "collocations": [
+    "disease prevention",
+    "crime prevention",
+    "fire prevention"
+   ],
+   "family": [
+    "prevent (v.)",
+    "preventive (adj.)",
+    "preventable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "coward",
+   "image": true,
+   "collocations": [
+    "a complete coward",
+    "call someone a coward"
+   ],
+   "family": [
+    "cowardly (adj.)",
+    "cowardice (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "humble",
+   "image": true,
+   "collocations": [
+    "remain humble",
+    "in my humble opinion"
+   ],
+   "family": [
+    "humbly (adv.)",
+    "humility (n.)",
+    "humbleness (n.)"
+   ],
+   "synonyms": [
+    "modest",
+    "unassuming"
+   ]
+  },
+  {
+   "word": "digest",
+   "image": false,
+   "collocations": [
+    "a monthly digest"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "thesis",
+   "image": true,
+   "collocations": [
+    "doctoral thesis",
+    "write a thesis",
+    "submit a thesis"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "earnings",
+   "image": true,
+   "collocations": [
+    "annual earnings",
+    "average earnings",
+    "earnings growth"
+   ],
+   "family": [
+    "earn (v.)",
+    "earner (n.)"
+   ],
+   "synonyms": [
+    "income"
+   ]
+  },
+  {
+   "word": "vitamin",
+   "image": true,
+   "collocations": [
+    "vitamin deficiency",
+    "vitamin supplements",
+    "rich in vitamins"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "microwave",
+   "image": true,
+   "collocations": [
+    "microwave oven"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "superb",
+   "image": true,
+   "collocations": [
+    "superb performance",
+    "superb quality",
+    "superb view"
+   ],
+   "family": [
+    "superbly (adv.)"
+   ],
+   "synonyms": [
+    "excellent",
+    "outstanding",
+    "splendid"
+   ]
+  },
+  {
+   "word": "attendance",
+   "image": true,
+   "collocations": [
+    "school attendance",
+    "attendance rate",
+    "poor attendance",
+    "compulsory attendance"
+   ],
+   "family": [
+    "attend (v.)",
+    "attendee (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "carnival",
+   "image": true,
+   "collocations": [
+    "a carnival parade",
+    "a carnival atmosphere",
+    "an annual carnival"
+   ],
+   "family": [],
+   "synonyms": [
+    "festival"
+   ]
+  },
+  {
+   "word": "innovation",
+   "image": true,
+   "collocations": [
+    "technological innovation",
+    "encourage innovation",
+    "product innovation"
+   ],
+   "family": [
+    "innovate (v.)",
+    "innovative (adj.)",
+    "innovator (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "petty",
+   "image": true,
+   "collocations": [
+    "petty crime",
+    "petty theft",
+    "petty arguments"
+   ],
+   "family": [
+    "pettiness (n.)"
+   ],
+   "synonyms": [
+    "trivial",
+    "minor"
+   ]
+  },
+  {
+   "word": "alter",
+   "image": true,
+   "collocations": [
+    "alter plans",
+    "alter significantly",
+    "alter the appearance"
+   ],
+   "family": [
+    "alteration (n.)",
+    "unaltered (adj.)"
+   ],
+   "synonyms": [
+    "change",
+    "modify"
+   ]
+  },
+  {
+   "word": "completion",
+   "image": true,
+   "collocations": [
+    "on completion",
+    "near completion",
+    "successful completion",
+    "completion date"
+   ],
+   "family": [
+    "complete (v.)",
+    "complete (adj.)",
+    "completely (adv.)",
+    "incomplete (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "clause",
+   "image": false,
+   "collocations": [
+    "main clause",
+    "relative clause"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "chop",
+   "image": true,
+   "collocations": [
+    "chop vegetables",
+    "chop wood"
+   ],
+   "family": [
+    "chopper (n.)",
+    "chopped (adj.)"
+   ],
+   "synonyms": [
+    "cut"
+   ]
+  },
+  {
+   "word": "width",
+   "image": true,
+   "collocations": [
+    "measure the width",
+    "in width",
+    "full width"
+   ],
+   "family": [
+    "wide (adj.)",
+    "widen (v.)",
+    "widely (adv.)"
+   ],
+   "synonyms": [
+    "breadth"
+   ]
+  },
+  {
+   "word": "arch",
+   "image": true,
+   "collocations": [
+    "stone arch",
+    "arch bridge"
+   ],
+   "family": [
+    "arched (adj.)",
+    "archway (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "adequate",
+   "image": true,
+   "collocations": [
+    "adequate funding",
+    "adequate preparation",
+    "adequate for the task"
+   ],
+   "family": [
+    "adequacy (n.)",
+    "adequately (adv.)",
+    "inadequate (adj.)",
+    "inadequacy (n.)"
+   ],
+   "synonyms": [
+    "sufficient",
+    "satisfactory"
+   ]
+  },
+  {
+   "word": "triangle",
+   "image": true,
+   "collocations": [
+    "right-angled triangle",
+    "equilateral triangle"
+   ],
+   "family": [
+    "triangular (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "spite",
+   "image": true,
+   "collocations": [
+    "out of spite",
+    "pure spite"
+   ],
+   "family": [
+    "spiteful (adj.)",
+    "spitefully (adv.)"
+   ],
+   "synonyms": [
+    "malice"
+   ]
+  },
+  {
+   "word": "pirate",
+   "image": true,
+   "collocations": [
+    "pirate ship",
+    "pirate films"
+   ],
+   "family": [
+    "piracy (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "sneak",
+   "image": true,
+   "collocations": [
+    "sneak out",
+    "sneak into"
+   ],
+   "family": [
+    "sneaky (adj.)",
+    "sneakily (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "terrace",
+   "image": true,
+   "collocations": [
+    "a roof terrace",
+    "a sunny terrace"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "pursuit",
+   "image": true,
+   "collocations": [
+    "in pursuit of",
+    "the pursuit of knowledge"
+   ],
+   "family": [
+    "pursue (v.)",
+    "pursuer (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "testify",
+   "image": true,
+   "collocations": [
+    "testify in court",
+    "testify against someone"
+   ],
+   "family": [
+    "testimony (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "withdraw",
+   "image": false,
+   "collocations": [
+    "withdraw an application",
+    "withdraw support"
+   ],
+   "family": [
+    "withdrawal (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "trek",
+   "image": true,
+   "collocations": [
+    "a mountain trek",
+    "go on a trek"
+   ],
+   "family": [
+    "trekker (n.)",
+    "trekking (n.)"
+   ],
+   "synonyms": [
+    "hike"
+   ]
+  },
+  {
+   "word": "navigate",
+   "image": true,
+   "collocations": [
+    "navigate through traffic",
+    "navigate unfamiliar terrain"
+   ],
+   "family": [
+    "navigation (n.)",
+    "navigator (n.)",
+    "navigational (adj.)",
+    "navigable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "tomb",
+   "image": true,
+   "collocations": [
+    "ancient tomb",
+    "royal tomb"
+   ],
+   "family": [
+    "tombstone (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "acute",
+   "image": true,
+   "collocations": [
+    "acute shortage",
+    "acute pain",
+    "acute illness"
+   ],
+   "family": [
+    "acutely (adv.)",
+    "acuteness (n.)"
+   ],
+   "synonyms": [
+    "severe"
+   ]
+  },
+  {
+   "word": "sweep",
+   "image": true,
+   "collocations": [
+    "sweep the floor"
+   ],
+   "family": [
+    "sweeper (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "slap",
+   "image": false,
+   "collocations": [],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "segment",
+   "image": true,
+   "collocations": [
+    "market segment",
+    "orange segment"
+   ],
+   "family": [
+    "segmentation (n.)",
+    "segmented (adj.)"
+   ],
+   "synonyms": [
+    "section",
+    "portion"
+   ]
+  },
+  {
+   "word": "yacht",
+   "image": true,
+   "collocations": [
+    "sailing yacht",
+    "luxury yacht",
+    "yacht racing"
+   ],
+   "family": [
+    "yachting (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "mansion",
+   "image": true,
+   "collocations": [
+    "a luxurious mansion",
+    "a historic mansion",
+    "a sprawling mansion"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "tuition",
+   "image": true,
+   "collocations": [
+    "tuition fees",
+    "pay tuition"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "provision",
+   "image": true,
+   "collocations": [
+    "provision of services",
+    "healthcare provision"
+   ],
+   "family": [
+    "provide (v.)",
+    "provider (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "hollow",
+   "image": true,
+   "collocations": [
+    "a hollow tree"
+   ],
+   "family": [
+    "hollowness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "coral",
+   "image": true,
+   "collocations": [
+    "coral reef",
+    "coral bleaching",
+    "coral colony",
+    "coral restoration"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "threaten",
+   "image": false,
+   "collocations": [
+    "threaten someone's safety",
+    "threaten livelihoods"
+   ],
+   "family": [
+    "threat (n.)",
+    "threatened (adj.)"
+   ],
+   "synonyms": [
+    "endanger"
+   ]
+  },
+  {
+   "word": "verse",
+   "image": false,
+   "collocations": [
+    "the opening verse"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "cope",
+   "image": true,
+   "collocations": [
+    "cope with stress",
+    "cope with change",
+    "cope well"
+   ],
+   "family": [
+    "coping (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "mixture",
+   "image": true,
+   "collocations": [
+    "a mixture of",
+    "stir the mixture",
+    "a rich mixture"
+   ],
+   "family": [
+    "mix (v.)",
+    "mixed (adj.)",
+    "mixer (n.)"
+   ],
+   "synonyms": [
+    "blend",
+    "combination"
+   ]
+  },
+  {
+   "word": "trophy",
+   "image": true,
+   "collocations": [
+    "win a trophy",
+    "lift the trophy",
+    "a trophy cabinet"
+   ],
+   "family": [],
+   "synonyms": [
+    "prize",
+    "award"
+   ]
+  },
+  {
+   "word": "sack",
+   "image": false,
+   "collocations": [
+    "sack someone for misconduct"
+   ],
+   "family": [
+    "sacking (n.)"
+   ],
+   "synonyms": [
+    "dismiss",
+    "fire"
+   ]
+  },
+  {
+   "word": "subtle",
+   "image": true,
+   "collocations": [
+    "a subtle difference",
+    "a subtle hint",
+    "subtle influence",
+    "a subtle flavour"
+   ],
+   "family": [
+    "subtly (adv.)",
+    "subtlety (n.)"
+   ],
+   "synonyms": [
+    "slight"
+   ]
+  },
+  {
+   "word": "demanding",
+   "image": true,
+   "collocations": [
+    "physically demanding",
+    "mentally demanding",
+    "demanding job"
+   ],
+   "family": [
+    "demand (v.)",
+    "demand (n.)",
+    "undemanding (adj.)"
+   ],
+   "synonyms": [
+    "challenging",
+    "exacting"
+   ]
+  },
+  {
+   "word": "relay",
+   "image": true,
+   "collocations": [
+    "relay race"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "ally",
+   "image": true,
+   "collocations": [
+    "a close ally",
+    "a powerful ally"
+   ],
+   "family": [
+    "alliance (n.)",
+    "allied (adj.)"
+   ],
+   "synonyms": [
+    "supporter",
+    "partner"
+   ]
+  },
+  {
+   "word": "modest",
+   "image": true,
+   "collocations": [
+    "modest about one's achievements"
+   ],
+   "family": [
+    "modesty (n.)",
+    "modestly (adv.)",
+    "immodest (adj.)"
+   ],
+   "synonyms": [
+    "humble"
+   ]
+  },
+  {
+   "word": "cooperative",
+   "image": true,
+   "collocations": [
+    "cooperative approach"
+   ],
+   "family": [
+    "cooperate (v.)",
+    "cooperation (n.)",
+    "cooperatively (adv.)"
+   ],
+   "synonyms": [
+    "helpful"
+   ]
+  },
+  {
+   "word": "outlook",
+   "image": true,
+   "collocations": [
+    "outlook on life",
+    "positive outlook",
+    "broaden your outlook"
+   ],
+   "family": [],
+   "synonyms": [
+    "perspective"
+   ]
+  },
+  {
+   "word": "royalty",
+   "image": true,
+   "collocations": [
+    "a member of royalty"
+   ],
+   "family": [
+    "royal (adj.)",
+    "royally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "veteran",
+   "image": false,
+   "collocations": [
+    "a veteran of",
+    "a war veteran"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "expedition",
+   "image": true,
+   "collocations": [
+    "a scientific expedition",
+    "go on an expedition",
+    "lead an expedition",
+    "an expedition to Antarctica"
+   ],
+   "family": [
+    "expeditionary (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "assess",
+   "image": true,
+   "collocations": [
+    "assess the impact",
+    "assess the risk",
+    "assess performance",
+    "assess the damage"
+   ],
+   "family": [
+    "assessment (n.)",
+    "assessor (n.)"
+   ],
+   "synonyms": [
+    "evaluate",
+    "appraise"
+   ]
+  },
+  {
+   "word": "microphone",
+   "image": true,
+   "collocations": [
+    "speak into a microphone",
+    "a wireless microphone",
+    "a microphone stand"
+   ],
+   "family": [],
+   "synonyms": [
+    "mic"
+   ]
+  },
+  {
+   "word": "separately",
+   "image": true,
+   "collocations": [
+    "sold separately",
+    "pay separately",
+    "separately from"
+   ],
+   "family": [
+    "separate (adj.)",
+    "separate (v.)",
+    "separation (n.)"
+   ],
+   "synonyms": [
+    "individually"
+   ]
+  },
+  {
+   "word": "cooperate",
+   "image": true,
+   "collocations": [
+    "cooperate with",
+    "cooperate on a project",
+    "cooperate closely"
+   ],
+   "family": [
+    "cooperation (n.)",
+    "cooperative (adj.)",
+    "cooperatively (adv.)"
+   ],
+   "synonyms": [
+    "collaborate"
+   ]
+  },
+  {
+   "word": "lick",
+   "image": true,
+   "collocations": [
+    "lick your lips",
+    "lick an ice cream"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "striking",
+   "image": true,
+   "collocations": [
+    "striking contrast",
+    "striking resemblance",
+    "striking difference"
+   ],
+   "family": [
+    "strikingly (adv.)",
+    "strike (v.)"
+   ],
+   "synonyms": [
+    "remarkable",
+    "conspicuous"
+   ]
+  },
+  {
+   "word": "skilled",
+   "image": true,
+   "collocations": [
+    "skilled worker",
+    "highly skilled",
+    "skilled at",
+    "skilled labour"
+   ],
+   "family": [
+    "skill (n.)",
+    "skilful (adj.)",
+    "skilfully (adv.)",
+    "unskilled (adj.)"
+   ],
+   "synonyms": [
+    "proficient",
+    "competent"
+   ]
+  },
+  {
+   "word": "corridor",
+   "image": true,
+   "collocations": [
+    "a narrow corridor",
+    "along the corridor"
+   ],
+   "family": [],
+   "synonyms": [
+    "passage",
+    "hallway"
+   ]
+  },
+  {
+   "word": "melody",
+   "image": true,
+   "collocations": [
+    "gentle melody",
+    "catchy melody",
+    "compose a melody"
+   ],
+   "family": [
+    "melodic (adj.)",
+    "melodious (adj.)"
+   ],
+   "synonyms": [
+    "tune"
+   ]
+  },
+  {
+   "word": "evaluate",
+   "image": true,
+   "collocations": [
+    "evaluate the impact",
+    "evaluate effectiveness",
+    "evaluate performance",
+    "critically evaluate"
+   ],
+   "family": [
+    "evaluation (n.)",
+    "evaluator (n.)",
+    "evaluative (adj.)"
+   ],
+   "synonyms": [
+    "assess",
+    "appraise"
+   ]
+  },
+  {
+   "word": "spark",
+   "image": true,
+   "collocations": [],
+   "family": [],
+   "synonyms": []
+  }
+ ]
+}

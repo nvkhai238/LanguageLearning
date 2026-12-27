@@ -1,0 +1,156 @@
+{
+ "items": [
+  {
+   "id": "wp_t2pa04_problem_solution_volunteering_decline",
+   "title": "The Decline in Community Volunteering",
+   "topic": "Society",
+   "outline": [
+    "Mở bài nêu quan điểm rằng nhiều người vẫn muốn giúp đỡ cộng đồng nhưng ngại nhận công việc không có thời hạn cụ thể.",
+    "Thân bài 1 phân tích nguy cơ các hoạt động phải dừng hẳn khi người phụ trách nghỉ. Lấy ví dụ một câu lạc bộ bóng đá thiếu người đặt sân và đưa đón cầu thủ.",
+    "Giải thích thêm rằng những người ở lại phải gánh hết công việc, khiến tổ chức dễ phải đóng cửa nếu chỉ một thành viên bị ốm.",
+    "Thân bài 2 đề xuất chia công việc thành các nhiệm vụ có thời lượng và ngày kết thúc rõ ràng, đồng thời giao cho chính quyền địa phương xử lý các thủ tục chung.",
+    "Kết bài ưu tiên giải pháp hỗ trợ hành chính vì biện pháp này có thể cứu cả những nhóm không còn đủ người để tuyển thêm tình nguyện viên.",
+    "Dùng thì hiện tại đơn để phân tích vấn đề và dùng can hoặc could để đề xuất giải pháp. Tránh bàn về việc dạy các giá trị đạo đức ở trường vì hướng này không giải quyết tình trạng quá tải."
+   ],
+   "phrases": [
+    {
+     "en": "give up their time",
+     "vi": "dành thời gian của mình để giúp đỡ người khác"
+    },
+    {
+     "en": "take on responsibility for running a club",
+     "vi": "nhận trách nhiệm điều hành một câu lạc bộ"
+    },
+    {
+     "en": "fall on the shoulders of a few members",
+     "vi": "dồn lên vai một vài thành viên"
+    },
+    {
+     "en": "be run on a shoestring",
+     "vi": "hoạt động với kinh phí rất eo hẹp"
+    },
+    {
+     "en": "step down from a committee position",
+     "vi": "thôi giữ một chức vụ trong ban điều hành"
+    },
+    {
+     "en": "an open-ended commitment",
+     "vi": "một cam kết không có thời hạn cụ thể"
+    },
+    {
+     "en": "free volunteers up to organise activities",
+     "vi": "giúp tình nguyện viên có thêm thời gian tổ chức các hoạt động"
+    },
+    {
+     "en": "be one illness away from closing",
+     "vi": "có nguy cơ phải đóng cửa nếu chỉ một người bị ốm"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_t2pa05_problem_solution_new_teachers_leaving",
+   "title": "Why New Teachers Leave the Profession",
+   "topic": "Education",
+   "outline": [
+    "Mở bài thừa nhận ảnh hưởng của tiền lương, sau đó tập trung vào khối lượng công việc lớn và sự thiếu hỗ trợ trong những năm đầu đi dạy.",
+    "Thân bài 1 so sánh giáo viên mới phải tự soạn từng bài dù lịch dạy gần kín với đồng nghiệp lâu năm đã có sẵn tài liệu.",
+    "Phân tích nguyên nhân thứ hai là giáo viên hướng dẫn không được giảm giờ dạy nên chỉ có thể tranh thủ trao đổi với người mới.",
+    "Thân bài 2 đề xuất chính phủ cấp kinh phí để giảm số tiết dạy trong năm đầu. Nhà trường cần bố trí giờ hướng dẫn có trả lương và tổ chức chia sẻ kế hoạch giảng dạy.",
+    "Kết bài ưu tiên giảm số tiết dạy và giải thích vì sao giữ chân giáo viên có thể ít tốn kém hơn tuyển người thay thế.",
+    "Dùng thì hiện tại đơn để trình bày nguyên nhân và dùng should hoặc could để đề xuất biện pháp. Tránh thêm ý tăng lương ở cuối bài nếu chưa giải thích tác dụng và nguồn kinh phí."
+   ],
+   "phrases": [
+    {
+     "en": "leave the profession",
+     "vi": "bỏ nghề"
+    },
+    {
+     "en": "a heavy workload",
+     "vi": "khối lượng công việc lớn"
+    },
+    {
+     "en": "released time for mentoring",
+     "vi": "thời gian được miễn nhiệm vụ thường lệ để hướng dẫn đồng nghiệp"
+    },
+    {
+     "en": "a front-loaded workload",
+     "vi": "khối lượng công việc dồn nhiều vào giai đoạn đầu"
+    },
+    {
+     "en": "on top of a full teaching timetable",
+     "vi": "ngoài việc phải đảm đương đủ số tiết dạy"
+    },
+    {
+     "en": "retain staff",
+     "vi": "giữ chân nhân viên"
+    },
+    {
+     "en": "eat into teachers' own time",
+     "vi": "lấn vào thời gian riêng của giáo viên"
+    },
+    {
+     "en": "recover the cost of reducing teaching hours",
+     "vi": "bù đắp chi phí cho việc giảm giờ dạy"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_t2pa06_problem_solution_farm_river_pollution",
+   "title": "River Pollution from Agricultural Run-off",
+   "topic": "Environment",
+   "outline": [
+    "Mở bài phân biệt ô nhiễm từ một đường ống xả thải với ô nhiễm từ nhiều cánh đồng. Nêu quan điểm cần kiểm soát lượng chất dinh dưỡng đưa vào đất ngay tại từng trang trại.",
+    "Thân bài 1 giải thích vì sao khó quy trách nhiệm khi nước mưa cuốn phân bón và chất thải chăn nuôi từ nhiều nơi xuống cùng một con sông.",
+    "Phân tích động cơ bón phân dư thừa. So với thiệt hại do mất mùa, chi phí bón thêm phân khá thấp nên nông dân có xu hướng bón dư để phòng rủi ro.",
+    "Thân bài 2 đề xuất yêu cầu từng trang trại kê khai lượng dinh dưỡng đầu vào và đầu ra, sau đó chỉ thu phí trên phần dư thừa.",
+    "Đề xuất dùng ngân sách công để trả cho nông dân duy trì dải cây ven sông và trồng cây che phủ đất vào mùa đông nhằm giữ lại chất dinh dưỡng trước khi chúng trôi xuống sông.",
+    "Kết bài ưu tiên biện pháp thu phí vì nó tác động trực tiếp đến quyết định bón bao nhiêu phân. Dùng thì hiện tại đơn để giải thích cơ chế và tránh chuyển sang lời khuyên ăn ít thịt."
+   ],
+   "phrases": [
+    {
+     "en": "wash off the land",
+     "vi": "bị nước cuốn trôi khỏi mặt đất"
+    },
+    {
+     "en": "be traced back to a single source",
+     "vi": "có thể truy về một nguồn duy nhất"
+    },
+    {
+     "en": "run-off from farmland",
+     "vi": "nước chảy tràn từ đất nông nghiệp"
+    },
+    {
+     "en": "an incentive to over-apply fertiliser",
+     "vi": "động cơ khiến nông dân bón quá nhiều phân"
+    },
+    {
+     "en": "take up nutrients",
+     "vi": "hấp thụ chất dinh dưỡng"
+    },
+    {
+     "en": "act as a buffer between fields and rivers",
+     "vi": "đóng vai trò là vùng đệm giữa đồng ruộng và sông ngòi"
+    },
+    {
+     "en": "at the point of application",
+     "vi": "ngay tại nơi bón phân"
+    },
+    {
+     "en": "be fit to swim in",
+     "vi": "đủ sạch để bơi lội"
+    },
+    {
+     "en": "a levy on surplus nutrients",
+     "vi": "khoản phí đánh vào lượng chất dinh dưỡng dư thừa"
+    },
+    {
+     "en": "winter cover crops",
+     "vi": "cây trồng che phủ đất vào mùa đông"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

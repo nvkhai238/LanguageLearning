@@ -1,0 +1,174 @@
+{
+ "items": [
+  {
+   "id": "wp_a1_18_table_tourist_arrivals_stays",
+   "title": "Tourist Arrivals and Stays in Norland",
+   "topic": "Travel",
+   "outline": [
+    "Dùng thì quá khứ đơn vì cả hai mốc 2014 và 2024 đều đã qua.",
+    "Nêu xu hướng chung là phần lớn các vùng đón nhiều khách hơn nhưng thời gian lưu trú trung bình lại giảm. Hai vùng có thời gian lưu trú tăng, còn một vùng gần như không thay đổi.",
+    "Nhóm thủ đô, vùng duyên hải phía nam và vùng hồ phía bắc vào cùng một đoạn. So sánh mức tăng lượt khách và mức giảm thời gian lưu trú ở từng nơi.",
+    "Ở đoạn tiếp theo, đối chiếu vùng núi phía tây, nơi cả hai chỉ số đều tăng, với quần đảo, nơi lượng khách giảm nhưng thời gian lưu trú tăng lên mức cao nhất là 12,5 đêm.",
+    "Đề cập ngắn gọn đến vùng đồng bằng phía đông vì lượng khách chỉ tăng từ 1,1 lên 1,2 triệu lượt và thời gian lưu trú giảm từ 4,4 xuống 4,3 đêm.",
+    "Phân biệt rõ hai đơn vị là triệu lượt khách và số đêm trung bình mỗi chuyến. Không gộp hai chỉ số thành một con số."
+   ],
+   "phrases": [
+    {
+     "en": "tourist arrivals",
+     "vi": "số lượt khách du lịch đến"
+    },
+    {
+     "en": "the average length of stay",
+     "vi": "thời gian lưu trú trung bình"
+    },
+    {
+     "en": "shorten by half a night",
+     "vi": "rút ngắn nửa đêm lưu trú"
+    },
+    {
+     "en": "run counter to the pattern",
+     "vi": "đi ngược xu hướng chung"
+    },
+    {
+     "en": "hold visitors for longer",
+     "vi": "giữ chân du khách lâu hơn"
+    },
+    {
+     "en": "nearly triple",
+     "vi": "tăng lên gần gấp ba"
+    },
+    {
+     "en": "barely move on either measure",
+     "vi": "hầu như không thay đổi ở cả hai chỉ số"
+    },
+    {
+     "en": "the longest stays of all",
+     "vi": "thời gian lưu trú dài nhất trong tất cả các vùng"
+    },
+    {
+     "en": "rise by almost two-thirds",
+     "vi": "tăng gần hai phần ba"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "a third moved on neither measure",
+     "right": "a third barely moved on either measure",
+     "reason": "In the eastern plains, arrivals rose from 1.1 to 1.2 million and the average stay fell from 4.4 to 4.3 nights."
+    }
+   ]
+  },
+  {
+   "id": "wp_a2_01_process_floor_tiles",
+   "title": "Ceramic Floor Tile Manufacturing in Norland",
+   "topic": "Technology",
+   "outline": [
+    "Dùng thì hiện tại đơn, chủ yếu ở thể bị động, vì sơ đồ mô tả quy trình sản xuất chung và không nêu người thực hiện.",
+    "Khái quát ba giai đoạn chính gồm chuẩn bị nguyên liệu, tạo hình và nung gạch, sau cùng là hoàn thiện để giao hàng. Quy trình diễn ra theo một chiều, không có bước nào quay lại công đoạn trước.",
+    "Trong đoạn thân bài đầu, mô tả cách khai thác đất sét từ mỏ lộ thiên, trộn với cát và nước, sau đó nghiền mịn và rây thành bột.",
+    "Trong đoạn tiếp theo, trình bày lần lượt các bước ép bột vào khuôn vuông dưới áp suất cao, hong khô trong phòng ấm 24 giờ, phun men màu lên mặt trên và nung ở 1.100°C.",
+    "Kết thúc bằng việc để gạch nguội, phân loại, xếp chồng và đóng gói để giao cho các cửa hàng vật liệu xây dựng.",
+    "Kết nối các công đoạn bằng mệnh đề chỉ thời gian, tránh liên tục mở đầu câu bằng “firstly”, “next” hoặc “then”."
+   ],
+   "phrases": [
+    {
+     "en": "be fed into a mixing tank",
+     "vi": "được đưa vào bồn trộn"
+    },
+    {
+     "en": "be ground to a fine powder",
+     "vi": "được nghiền thành bột mịn"
+    },
+    {
+     "en": "pass through a sieve",
+     "vi": "đi qua rây"
+    },
+    {
+     "en": "be pressed into square moulds",
+     "vi": "được ép vào khuôn vuông"
+    },
+    {
+     "en": "be subjected to high pressure",
+     "vi": "chịu áp suất cao"
+    },
+    {
+     "en": "be left to dry for 24 hours",
+     "vi": "được để khô trong 24 giờ"
+    },
+    {
+     "en": "be sprayed with a coloured glaze",
+     "vi": "được phun một lớp men màu"
+    },
+    {
+     "en": "be fired in a kiln at a temperature of 1,100°C",
+     "vi": "được nung trong lò ở nhiệt độ 1.100°C"
+    },
+    {
+     "en": "be graded and packed for delivery",
+     "vi": "được phân loại và đóng gói để giao hàng"
+    },
+    {
+     "en": "the end product",
+     "vi": "thành phẩm"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_a2_02_process_moth_life_cycle",
+   "title": "The Garden Moth Life Cycle",
+   "topic": "Animals",
+   "outline": [
+    "Dùng thì hiện tại đơn ở thể chủ động để mô tả các hoạt động tự nhiên của loài bướm đêm.",
+    "Khái quát bốn giai đoạn gồm trứng, sâu non phát triển, nhộng trong kén và bướm trưởng thành. Một vòng đời kéo dài một năm, tính từ lứa trứng này đến lứa trứng tiếp theo.",
+    "Trong đoạn thân bài đầu, mô tả bướm cái đẻ trứng thành cụm ở mặt dưới lá. Sau khoảng 10 ngày, trứng nở thành sâu non.",
+    "Tiếp tục mô tả sâu non ăn lá, lớn nhanh và lột xác bốn lần trong quá trình phát triển.",
+    "Ở đoạn tiếp theo, trình bày cách sâu non nhả tơ tạo kén trên thân cây, nhộng ở trong kén suốt mùa đông và bướm trưởng thành ra khỏi kén vào mùa xuân rồi hong khô cánh.",
+    "Khép lại vòng đời bằng việc bướm giao phối và bướm cái trở lại đẻ trứng trên lá. Dùng “hatch” và “emerge” ở thể chủ động."
+   ],
+   "phrases": [
+    {
+     "en": "lay eggs on the underside of a leaf",
+     "vi": "đẻ trứng ở mặt dưới lá"
+    },
+    {
+     "en": "a cluster of eggs",
+     "vi": "một cụm trứng"
+    },
+    {
+     "en": "hatch after about ten days",
+     "vi": "nở sau khoảng mười ngày"
+    },
+    {
+     "en": "feed on the leaf",
+     "vi": "ăn lá cây"
+    },
+    {
+     "en": "shed its skin four times",
+     "vi": "lột xác bốn lần"
+    },
+    {
+     "en": "spin a silk cocoon",
+     "vi": "nhả tơ tạo kén"
+    },
+    {
+     "en": "remain inside the cocoon throughout the winter",
+     "vi": "ở trong kén suốt mùa đông"
+    },
+    {
+     "en": "emerge from the cocoon in spring",
+     "vi": "ra khỏi kén vào mùa xuân"
+    },
+    {
+     "en": "dry its wings",
+     "vi": "hong khô cánh"
+    },
+    {
+     "en": "give rise to the next generation",
+     "vi": "sinh ra thế hệ tiếp theo"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

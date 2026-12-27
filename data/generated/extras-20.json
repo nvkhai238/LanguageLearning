@@ -1,0 +1,1035 @@
+{
+ "items": [
+  {
+   "word": "tranquil",
+   "image": true,
+   "collocations": [
+    "a tranquil setting",
+    "tranquil waters",
+    "a tranquil atmosphere"
+   ],
+   "family": [
+    "tranquillity (n.)",
+    "tranquilly (adv.)"
+   ],
+   "synonyms": [
+    "peaceful",
+    "calm",
+    "serene"
+   ]
+  },
+  {
+   "word": "ferocious",
+   "image": true,
+   "collocations": [
+    "a ferocious animal"
+   ],
+   "family": [
+    "ferociously (adv.)",
+    "ferocity (n.)"
+   ],
+   "synonyms": [
+    "fierce",
+    "savage"
+   ]
+  },
+  {
+   "word": "depict",
+   "image": true,
+   "collocations": [
+    "depict daily life",
+    "depict someone as",
+    "accurately depict"
+   ],
+   "family": [
+    "depiction (n.)"
+   ],
+   "synonyms": [
+    "portray",
+    "represent"
+   ]
+  },
+  {
+   "word": "concur",
+   "image": true,
+   "collocations": [
+    "concur with someone",
+    "concur that"
+   ],
+   "family": [
+    "concurrence (n.)"
+   ],
+   "synonyms": [
+    "agree"
+   ]
+  },
+  {
+   "word": "ploy",
+   "image": true,
+   "collocations": [
+    "marketing ploy",
+    "a clever ploy",
+    "a tactical ploy"
+   ],
+   "family": [],
+   "synonyms": [
+    "tactic",
+    "stratagem"
+   ]
+  },
+  {
+   "word": "portray",
+   "image": true,
+   "collocations": [
+    "portray someone as",
+    "accurately portray"
+   ],
+   "family": [
+    "portrayal (n.)"
+   ],
+   "synonyms": [
+    "depict",
+    "represent"
+   ]
+  },
+  {
+   "word": "crumble",
+   "image": true,
+   "collocations": [
+    "crumble into pieces",
+    "crumble away"
+   ],
+   "family": [
+    "crumb (n.)",
+    "crumbly (adj.)"
+   ],
+   "synonyms": [
+    "disintegrate",
+    "collapse"
+   ]
+  },
+  {
+   "word": "conformity",
+   "image": true,
+   "collocations": [
+    "social conformity",
+    "conformity to standards",
+    "in conformity with",
+    "pressure for conformity"
+   ],
+   "family": [
+    "conform (v.)",
+    "conformist (n.)",
+    "nonconformity (n.)"
+   ],
+   "synonyms": [
+    "compliance"
+   ]
+  },
+  {
+   "word": "formulate",
+   "image": true,
+   "collocations": [
+    "formulate a plan",
+    "formulate a policy",
+    "formulate a hypothesis",
+    "formulate a response"
+   ],
+   "family": [
+    "formulation (n.)",
+    "reformulate (v.)"
+   ],
+   "synonyms": [
+    "devise",
+    "develop"
+   ]
+  },
+  {
+   "word": "loom",
+   "image": true,
+   "collocations": [
+    "loom over",
+    "loom large"
+   ],
+   "family": [
+    "looming (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "outset",
+   "image": true,
+   "collocations": [
+    "at the outset",
+    "from the outset",
+    "at the outset of"
+   ],
+   "family": [],
+   "synonyms": [
+    "beginning",
+    "start"
+   ]
+  },
+  {
+   "word": "conscientious",
+   "image": true,
+   "collocations": [
+    "a conscientious worker",
+    "a conscientious student",
+    "conscientious about your work"
+   ],
+   "family": [
+    "conscientiously (adv.)",
+    "conscientiousness (n.)",
+    "conscience (n.)"
+   ],
+   "synonyms": [
+    "diligent",
+    "careful",
+    "thorough"
+   ]
+  },
+  {
+   "word": "bulky",
+   "image": true,
+   "collocations": [
+    "bulky furniture",
+    "bulky items",
+    "bulky equipment"
+   ],
+   "family": [
+    "bulk (n.)",
+    "bulkiness (n.)"
+   ],
+   "synonyms": [
+    "unwieldy"
+   ]
+  },
+  {
+   "word": "oblige",
+   "image": true,
+   "collocations": [
+    "be obliged to do something"
+   ],
+   "family": [
+    "obligation (n.)",
+    "obligatory (adj.)"
+   ],
+   "synonyms": [
+    "compel",
+    "require"
+   ]
+  },
+  {
+   "word": "crumb",
+   "image": true,
+   "collocations": [
+    "bread crumbs",
+    "biscuit crumbs"
+   ],
+   "family": [
+    "crumble (v.)",
+    "crumbly (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "lavatory",
+   "image": true,
+   "collocations": [
+    "public lavatory",
+    "lavatory door",
+    "lavatory facilities"
+   ],
+   "family": [],
+   "synonyms": [
+    "toilet",
+    "washroom"
+   ]
+  },
+  {
+   "word": "prolific",
+   "image": true,
+   "collocations": [
+    "a prolific writer",
+    "a prolific artist"
+   ],
+   "family": [
+    "prolifically (adv.)"
+   ],
+   "synonyms": [
+    "productive"
+   ]
+  },
+  {
+   "word": "physique",
+   "image": true,
+   "collocations": [
+    "muscular physique",
+    "slim physique",
+    "powerful physique"
+   ],
+   "family": [],
+   "synonyms": [
+    "build"
+   ]
+  },
+  {
+   "word": "reminiscent",
+   "image": true,
+   "collocations": [
+    "reminiscent of childhood",
+    "strongly reminiscent of",
+    "vaguely reminiscent of"
+   ],
+   "family": [
+    "reminisce (v.)",
+    "reminiscence (n.)"
+   ],
+   "synonyms": [
+    "evocative"
+   ]
+  },
+  {
+   "word": "panoramic",
+   "image": true,
+   "collocations": [
+    "panoramic view",
+    "panoramic photograph",
+    "panoramic windows"
+   ],
+   "family": [
+    "panorama (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "comprise",
+   "image": true,
+   "collocations": [
+    "comprise several sections",
+    "comprise a range of services"
+   ],
+   "family": [],
+   "synonyms": [
+    "consist of",
+    "include"
+   ]
+  },
+  {
+   "word": "elevate",
+   "image": false,
+   "collocations": [
+    "elevate standards",
+    "elevate someone to a position"
+   ],
+   "family": [
+    "elevation (n.)",
+    "elevated (adj.)",
+    "elevator (n.)"
+   ],
+   "synonyms": [
+    "raise",
+    "lift"
+   ]
+  },
+  {
+   "word": "carpentry",
+   "image": true,
+   "collocations": [
+    "carpentry skills",
+    "carpentry workshop",
+    "basic carpentry",
+    "carpentry tools"
+   ],
+   "family": [
+    "carpenter (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "abound",
+   "image": true,
+   "collocations": [
+    "opportunities abound",
+    "rumours abound"
+   ],
+   "family": [],
+   "synonyms": [
+    "proliferate"
+   ]
+  },
+  {
+   "word": "chisel",
+   "image": false,
+   "collocations": [
+    "chisel away"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "flicker",
+   "image": false,
+   "collocations": [
+    "a flicker of hope",
+    "a flicker of recognition"
+   ],
+   "family": [
+    "flickering (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "advantageous",
+   "image": true,
+   "collocations": [
+    "advantageous to someone",
+    "mutually advantageous",
+    "advantageous position"
+   ],
+   "family": [
+    "advantage (n.)",
+    "disadvantage (n.)",
+    "disadvantageous (adj.)"
+   ],
+   "synonyms": [
+    "beneficial",
+    "favourable"
+   ]
+  },
+  {
+   "word": "occupant",
+   "image": true,
+   "collocations": [
+    "previous occupant",
+    "building occupants",
+    "vehicle occupants"
+   ],
+   "family": [
+    "occupy (v.)",
+    "occupied (adj.)",
+    "occupancy (n.)",
+    "occupation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "tangle",
+   "image": false,
+   "collocations": [
+    "get tangled"
+   ],
+   "family": [
+    "tangled (adj.)",
+    "untangle (v.)",
+    "entangle (v.)",
+    "entanglement (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "degrade",
+   "image": true,
+   "collocations": [
+    "degrade soil quality",
+    "degrade the environment"
+   ],
+   "family": [
+    "degradation (n.)",
+    "degradable (adj.)"
+   ],
+   "synonyms": [
+    "damage"
+   ]
+  },
+  {
+   "word": "drawback",
+   "image": true,
+   "collocations": [
+    "a major drawback",
+    "the main drawback",
+    "a drawback of"
+   ],
+   "family": [],
+   "synonyms": [
+    "disadvantage",
+    "downside"
+   ]
+  },
+  {
+   "word": "explanatory",
+   "image": true,
+   "collocations": [
+    "explanatory notes",
+    "explanatory material"
+   ],
+   "family": [
+    "explain (v.)",
+    "explanation (n.)",
+    "self-explanatory (adj.)"
+   ],
+   "synonyms": [
+    "clarifying"
+   ]
+  },
+  {
+   "word": "resilience",
+   "image": true,
+   "collocations": [
+    "build resilience",
+    "emotional resilience",
+    "community resilience",
+    "show remarkable resilience"
+   ],
+   "family": [
+    "resilient (adj.)",
+    "resiliently (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "evoke",
+   "image": true,
+   "collocations": [
+    "evoke memories",
+    "evoke emotions",
+    "evoke an image",
+    "evoke sympathy"
+   ],
+   "family": [
+    "evocation (n.)",
+    "evocative (adj.)"
+   ],
+   "synonyms": [
+    "arouse"
+   ]
+  },
+  {
+   "word": "repel",
+   "image": true,
+   "collocations": [
+    "repel insects",
+    "repel an attack",
+    "repel water"
+   ],
+   "family": [
+    "repellent (adj.)"
+   ],
+   "synonyms": [
+    "drive away"
+   ]
+  },
+  {
+   "word": "macabre",
+   "image": true,
+   "collocations": [
+    "macabre humour",
+    "macabre imagery",
+    "macabre tale"
+   ],
+   "family": [],
+   "synonyms": [
+    "gruesome",
+    "ghoulish"
+   ]
+  },
+  {
+   "word": "dismay",
+   "image": false,
+   "collocations": [
+    "be dismayed at"
+   ],
+   "family": [
+    "dismayed (adj.)",
+    "dismaying (adj.)"
+   ],
+   "synonyms": [
+    "distress"
+   ]
+  },
+  {
+   "word": "impede",
+   "image": true,
+   "collocations": [
+    "impede progress",
+    "impede development",
+    "impede movement"
+   ],
+   "family": [
+    "impediment (n.)"
+   ],
+   "synonyms": [
+    "hinder",
+    "hamper",
+    "obstruct"
+   ]
+  },
+  {
+   "word": "relinquish",
+   "image": true,
+   "collocations": [
+    "relinquish control",
+    "relinquish power",
+    "relinquish a claim"
+   ],
+   "family": [
+    "relinquishment (n.)"
+   ],
+   "synonyms": [
+    "give up",
+    "surrender"
+   ]
+  },
+  {
+   "word": "counsel",
+   "image": true,
+   "collocations": [
+    "seek counsel",
+    "wise counsel"
+   ],
+   "family": [
+    "counsellor (n.)",
+    "counselling (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "proposition",
+   "image": true,
+   "collocations": [
+    "a business proposition",
+    "an attractive proposition"
+   ],
+   "family": [
+    "propose (v.)",
+    "proposal (n.)"
+   ],
+   "synonyms": [
+    "proposal",
+    "suggestion"
+   ]
+  },
+  {
+   "word": "hull",
+   "image": true,
+   "collocations": [
+    "a ship's hull",
+    "a steel hull"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "herald",
+   "image": true,
+   "collocations": [
+    "herald a new era",
+    "herald the arrival of"
+   ],
+   "family": [],
+   "synonyms": [
+    "signal",
+    "announce"
+   ]
+  },
+  {
+   "word": "provincial",
+   "image": true,
+   "collocations": [
+    "provincial government",
+    "provincial capital"
+   ],
+   "family": [
+    "province (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "hypothesis",
+   "image": true,
+   "collocations": [
+    "test a hypothesis",
+    "formulate a hypothesis",
+    "support a hypothesis",
+    "reject a hypothesis"
+   ],
+   "family": [
+    "hypothetical (adj.)",
+    "hypothetically (adv.)",
+    "hypothesise (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "parameter",
+   "image": true,
+   "collocations": [
+    "key parameter",
+    "set parameters",
+    "within the parameters"
+   ],
+   "family": [
+    "parametric (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "vicinity",
+   "image": true,
+   "collocations": [
+    "in the vicinity of",
+    "the immediate vicinity"
+   ],
+   "family": [],
+   "synonyms": [
+    "neighbourhood"
+   ]
+  },
+  {
+   "word": "cognitive",
+   "image": true,
+   "collocations": [
+    "cognitive development",
+    "cognitive ability",
+    "cognitive decline",
+    "cognitive function"
+   ],
+   "family": [
+    "cognition (n.)",
+    "cognitively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "residue",
+   "image": true,
+   "collocations": [
+    "sticky residue",
+    "chemical residue",
+    "pesticide residues",
+    "leave a residue"
+   ],
+   "family": [
+    "residual (adj.)"
+   ],
+   "synonyms": [
+    "remnants"
+   ]
+  },
+  {
+   "word": "spatial",
+   "image": true,
+   "collocations": [
+    "spatial awareness",
+    "spatial distribution",
+    "spatial reasoning"
+   ],
+   "family": [
+    "space (n.)",
+    "spatially (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "solitary",
+   "image": true,
+   "collocations": [
+    "a solitary life",
+    "a solitary figure",
+    "solitary activities"
+   ],
+   "family": [
+    "solitude (n.)"
+   ],
+   "synonyms": [
+    "lone"
+   ]
+  },
+  {
+   "word": "methodology",
+   "image": true,
+   "collocations": [
+    "research methodology",
+    "develop a methodology",
+    "rigorous methodology"
+   ],
+   "family": [
+    "method (n.)",
+    "methodological (adj.)",
+    "methodologically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "correlation",
+   "image": true,
+   "collocations": [
+    "strong correlation",
+    "positive correlation",
+    "negative correlation",
+    "correlation between"
+   ],
+   "family": [
+    "correlate (v.)",
+    "correlated (adj.)",
+    "correlational (adj.)"
+   ],
+   "synonyms": [
+    "association",
+    "relationship"
+   ]
+  },
+  {
+   "word": "paramount",
+   "image": true,
+   "collocations": [
+    "of paramount importance",
+    "paramount concern",
+    "paramount consideration"
+   ],
+   "family": [],
+   "synonyms": [
+    "supreme",
+    "overriding"
+   ]
+  },
+  {
+   "word": "prone",
+   "image": true,
+   "collocations": [
+    "prone to injury",
+    "prone to flooding",
+    "accident-prone"
+   ],
+   "family": [
+    "proneness (n.)"
+   ],
+   "synonyms": [
+    "susceptible",
+    "vulnerable"
+   ]
+  },
+  {
+   "word": "residual",
+   "image": true,
+   "collocations": [
+    "residual heat",
+    "residual chemicals",
+    "residual effects"
+   ],
+   "family": [
+    "residue (n.)"
+   ],
+   "synonyms": [
+    "remaining",
+    "leftover"
+   ]
+  },
+  {
+   "word": "equilibrium",
+   "image": true,
+   "collocations": [
+    "maintain equilibrium",
+    "restore equilibrium",
+    "market equilibrium",
+    "dynamic equilibrium"
+   ],
+   "family": [],
+   "synonyms": [
+    "balance"
+   ]
+  },
+  {
+   "word": "utilize",
+   "image": true,
+   "collocations": [
+    "utilize resources",
+    "fully utilize",
+    "utilize available space"
+   ],
+   "family": [
+    "utilization (n.)",
+    "utilizable (adj.)"
+   ],
+   "synonyms": [
+    "use",
+    "employ"
+   ]
+  },
+  {
+   "word": "vortex",
+   "image": true,
+   "collocations": [
+    "a swirling vortex",
+    "be sucked into a vortex"
+   ],
+   "family": [],
+   "synonyms": [
+    "whirlpool"
+   ]
+  },
+  {
+   "word": "synthesis",
+   "image": true,
+   "collocations": [
+    "a synthesis of ideas"
+   ],
+   "family": [
+    "synthesise (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "brink",
+   "image": true,
+   "collocations": [
+    "on the brink of collapse",
+    "bring back from the brink",
+    "push to the brink"
+   ],
+   "family": [],
+   "synonyms": [
+    "verge",
+    "edge"
+   ]
+  },
+  {
+   "word": "tactic",
+   "image": true,
+   "collocations": [
+    "effective tactic",
+    "marketing tactic",
+    "change tactics"
+   ],
+   "family": [
+    "tactical (adj.)",
+    "tactically (adv.)",
+    "tactician (n.)"
+   ],
+   "synonyms": [
+    "method",
+    "ploy"
+   ]
+  },
+  {
+   "word": "combustion",
+   "image": true,
+   "collocations": [
+    "fuel combustion",
+    "complete combustion",
+    "internal combustion engine",
+    "spontaneous combustion"
+   ],
+   "family": [
+    "combustible (adj.)",
+    "combust (v.)"
+   ],
+   "synonyms": [
+    "burning"
+   ]
+  },
+  {
+   "word": "vocational",
+   "image": true,
+   "collocations": [
+    "vocational training",
+    "vocational education",
+    "vocational qualifications",
+    "vocational course"
+   ],
+   "family": [
+    "vocation (n.)",
+    "vocationally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "practitioner",
+   "image": true,
+   "collocations": [
+    "general practitioner",
+    "medical practitioner",
+    "experienced practitioner"
+   ],
+   "family": [
+    "practice (n.)",
+    "practise (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "nostalgia",
+   "image": true,
+   "collocations": [
+    "nostalgia for the past",
+    "a wave of nostalgia",
+    "evoke nostalgia"
+   ],
+   "family": [
+    "nostalgic (adj.)",
+    "nostalgically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "rhetoric",
+   "image": true,
+   "collocations": [
+    "empty rhetoric",
+    "political rhetoric"
+   ],
+   "family": [
+    "rhetorical (adj.)",
+    "rhetorically (adv.)",
+    "rhetorician (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "eminent",
+   "image": true,
+   "collocations": [
+    "eminent scholar",
+    "eminent scientist",
+    "internationally eminent"
+   ],
+   "family": [
+    "eminence (n.)"
+   ],
+   "synonyms": [
+    "distinguished",
+    "renowned"
+   ]
+  },
+  {
+   "word": "adhere",
+   "image": true,
+   "collocations": [
+    "adhere to guidelines",
+    "adhere to principles"
+   ],
+   "family": [
+    "adherence (n.)",
+    "adherent (n.)"
+   ],
+   "synonyms": [
+    "stick"
+   ]
+  },
+  {
+   "word": "reconcile",
+   "image": true,
+   "collocations": [
+    "reconcile A with B",
+    "reconcile differences"
+   ],
+   "family": [
+    "reconciliation (n.)",
+    "reconcilable (adj.)",
+    "irreconcilable (adj.)"
+   ],
+   "synonyms": []
+  }
+ ]
+}

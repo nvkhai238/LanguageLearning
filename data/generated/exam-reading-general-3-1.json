@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Đoạn E cho biết Chapel Corner phục vụ bữa sáng hằng ngày và bữa tối từ thứ Hai đến thứ Sáu. Ở A, B và D, các khoản đã tính vào tiền thuê đều là chi phí tiện ích hoặc thuế, không có bữa ăn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Đoạn D cho biết Harbour View chỉ cho thuê từ ngày 1 tháng 9 đến hết tháng 5 vì chủ nhà sẽ về ở vào mùa hè. A và B chỉ quy định thời gian thuê tối thiểu, không nêu thời điểm nào trong năm nhà ngừng cho thuê.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Đoạn B yêu cầu người thuê dưới 25 tuổi phải có người bảo lãnh ký cam kết trả tiền thuê nếu người thuê không trả. Hai thư giới thiệu ở A không có nội dung cam kết trả tiền thay cho người thuê.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Đoạn C cho biết có chỗ đỗ xe phía sau tòa nhà và phí sử dụng đã tính vào tiền thuê, nên người thuê không phải trả thêm. Đoạn F chỉ đề cập đến tuyến xe buýt, không nói đến chỗ đỗ xe.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Đoạn F nêu rõ khoản đặt cọc bằng sáu tuần tiền thuê sẽ do chương trình bảo vệ tiền đặt cọc của Norland giữ. A cũng yêu cầu đặt cọc nhưng trong quảng cáo không nói ai sẽ giữ tiền.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Đáp án là TRUE vì đoạn G ghi rõ thời hạn nộp tiền đặt cọc là \"within thirty days of the tenancy starting\". Sáu tháng là thời hạn thuê tối thiểu để hợp đồng thuộc diện bắt buộc áp dụng quy định này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Đáp án là FALSE vì cuối đoạn G nêu rõ những chủ nhà cho thuê phòng trong chính ngôi nhà mình đang ở được miễn áp dụng quy định này. Họ có thể tự nguyện tham gia chương trình.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Đoạn G cho biết những chủ nhà thuộc diện được miễn có thể tự nguyện tham gia chương trình. Từ \"voluntarily\" chỉ nói đến quyền lựa chọn tham gia, còn bài đọc không cho biết họ có phải trả phí hay không, nên đáp án là NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Đáp án là TRUE vì đoạn H hướng dẫn người thuê \"write to the landlord first\" nếu sau 30 ngày vẫn chưa nhận được giấy xác nhận. Chương trình chỉ có thể can thiệp sau khi người thuê đã trực tiếp liên hệ với chủ nhà.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Đáp án là FALSE vì đoạn I khẳng định \"Fair wear and tear is never a valid deduction.\" Chủ nhà có thể đề xuất khấu trừ tiền do hư hỏng, nhưng từ \"never\" loại trừ mọi trường hợp hao mòn do sử dụng bình thường, kể cả khi có bằng chứng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 11,
+   "explanation": "Đoạn I cho biết cả hai bên đều có quyền yêu cầu phân xử miễn phí và chương trình sẽ giữ tiền đặt cọc trong lúc chờ quyết định. Bài đọc không nêu kết quả phân xử nên không thể biết người thuê có thắng trong đa số vụ tranh chấp hay không. Đáp án là NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 12,
+   "explanation": "Đoạn J yêu cầu mang theo \"proof of address\", tức giấy tờ chứng minh địa chỉ cư trú. Thư của bác sĩ trước đây chỉ cần mang theo nếu có và không phải là giấy tờ được yêu cầu để chứng minh nơi ở.",
+   "keyProblem": ""
+  },
+  {
+   "n": 13,
+   "explanation": "Đoạn K viết \"Registration takes about a week.\" Cần giữ nguyên \"about a week\" vì đây là khoảng thời gian ước tính. Ba tháng ở đoạn J là thời gian cư trú để đủ điều kiện đăng ký.",
+   "keyProblem": ""
+  },
+  {
+   "n": 14,
+   "explanation": "Theo đoạn K, dịch vụ y tế ngoài giờ hoạt động từ 6 giờ tối đến 8 giờ sáng hôm sau, nên 2 giờ sáng vẫn nằm trong khung giờ này. Cần ghi đầy đủ số điện thoại \"0800 555 118\" của dịch vụ này.",
+   "keyProblem": ""
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 14,
+   "explanation": "Đoạn A cho biết lượng nhiệt thải còn lớn hơn lượng nhiệt dùng để sưởi ấm các tòa nhà, nhưng nhiệt độ lại quá thấp để tận dụng. Vì vậy, chọn i. Đáp án ii không phù hợp vì đường ống chỉ được nhắc đến để minh họa vì sao nhiệt thải khó sử dụng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 15,
+   "explanation": "Đoạn B mô tả hệ thống đường ống và nhấn mạnh rằng nhiệt độ vận hành chi phối hầu hết các yếu tố khác của mạng lưới, nên chọn ii. Đáp án iv nói về mức chênh lệch nhiệt độ mà bơm nhiệt phải khắc phục, nội dung được giải thích ở đoạn D.",
+   "keyProblem": ""
+  },
+  {
+   "n": 16,
+   "explanation": "Đoạn C mở đầu bằng câu \"Once the network temperature falls, sources that were useless become usable.\" Sau đó, tác giả liệt kê những nguồn nhiệt có thể tận dụng được, nên chọn iii. Đáp án ii không phù hợp vì việc giảm nhiệt độ chỉ là điều kiện để sử dụng các nguồn nhiệt này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 17,
+   "explanation": "Đoạn D giải thích rằng hiệu suất của bơm nhiệt phụ thuộc gần như hoàn toàn vào độ chênh lệch giữa nhiệt độ nguồn và nhiệt độ cần đạt, nên chọn iv. Đáp án ii không phù hợp vì câu cuối khẳng định bơm nhiệt được hưởng lợi nhiều nhất khi mạng lưới vận hành ở nhiệt độ thấp.",
+   "keyProblem": ""
+  },
+  {
+   "n": 18,
+   "explanation": "Đoạn E cho biết chi phí đường ống được tính theo mét, nên lượng nhiệt bán được trên mỗi mét đường ống quyết định khu vực nào có thể triển khai mạng lưới với chi phí hợp lý. Vì vậy, chọn v. Đáp án vi nói về khó khăn của khách hàng sau khi kết nối, thuộc đoạn F.",
+   "keyProblem": ""
+  },
+  {
+   "n": 19,
+   "explanation": "Đoạn D cho biết khi tăng nhiệt độ nước từ 12 lên 50 độ, máy có thể cung cấp \"four units of heat for one of electricity\", nên điền \"four\". Đáp án \"two\" ứng với trường hợp tăng lên 80 độ, còn \"twelve\" là nhiệt độ ban đầu của nước.",
+   "keyProblem": ""
+  },
+  {
+   "n": 20,
+   "explanation": "Khi tăng nhiệt độ nước lên 80 độ, đoạn D cho biết \"the same machine may deliver barely two\", nên điền \"two\". Mức \"four\" chỉ áp dụng khi tăng nhiệt độ nước lên 50 độ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 21,
+   "explanation": "Đoạn B mô tả các hệ thống đầu tiên bằng cụm \"circulated water above ninety degrees\", nên điền \"ninety\". Mức 12 độ được nhắc đến khi nói về nước trong cống và nguồn nhiệt của bơm nhiệt.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Đoạn B mô tả bộ trao đổi nhiệt là \"a heat exchanger about the size of a wardrobe\", tức có kích thước xấp xỉ một chiếc tủ quần áo. Vì vậy, điền \"wardrobe\". Từ \"boiler\" chỉ thiết bị được thay thế, còn \"substation\" là tên của trạm trao đổi nhiệt.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Đoạn E viết \"Pipework is the dominant cost of a heat network\", nên khoản chi phí lớn nhất là hệ thống đường ống. Câu hỏi đảo trật tự các thành phần nên điền \"pipework\" ở cuối câu. Từ \"trench\" chỉ rãnh đào để đặt ống.",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Đoạn E gọi lượng nhiệt bán được trên mỗi mét đường ống là \"linear heat density\". Câu hỏi đã có sẵn \"linear heat\", nên chỉ cần điền \"density\". Từ \"geography\" nói đến sự phân bố của mạng lưới mà chỉ số này giúp giải thích.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Đoạn F viết \"A household connected to a heat network cannot change supplier\", nên điền \"supplier\". Vì đường ống chỉ nối đến một nơi, hộ gia đình không thể đổi nhà cung cấp. Từ \"monopoly\" mô tả tình trạng độc quyền dẫn đến hạn chế này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Đoạn G viết \"A network is a fifty-year asset\", nên điền \"fifty-year\" và giữ nguyên dấu gạch nối. Mốc 15 năm là khoảng thời gian mà một trung tâm dữ liệu có thể được xây lại hoặc di dời, không phải tuổi thọ của mạng lưới.",
+   "keyProblem": ""
+  }
+ ]
+}

@@ -1,0 +1,1111 @@
+{
+ "items": [
+  {
+   "word": "position",
+   "image": true,
+   "collocations": [
+    "sitting position"
+   ],
+   "family": [
+    "positional (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "possess",
+   "image": true,
+   "collocations": [
+    "possess skills",
+    "possess knowledge",
+    "possess property"
+   ],
+   "family": [
+    "possession (n.)",
+    "possessor (n.)",
+    "possessive (adj.)"
+   ],
+   "synonyms": [
+    "have"
+   ]
+  },
+  {
+   "word": "postpone",
+   "image": true,
+   "collocations": [
+    "postpone a meeting",
+    "postpone a decision",
+    "postpone until further notice"
+   ],
+   "family": [
+    "postponement (n.)"
+   ],
+   "synonyms": [
+    "delay",
+    "defer"
+   ]
+  },
+  {
+   "word": "potent",
+   "image": true,
+   "collocations": [
+    "potent drug",
+    "potent symbol",
+    "potent force",
+    "potent reminder"
+   ],
+   "family": [
+    "potency (n.)"
+   ],
+   "synonyms": [
+    "powerful",
+    "strong"
+   ]
+  },
+  {
+   "word": "pottery",
+   "image": true,
+   "collocations": [
+    "handmade pottery",
+    "pottery class",
+    "pottery wheel",
+    "pottery fragments"
+   ],
+   "family": [
+    "potter (n.)",
+    "pot (n.)"
+   ],
+   "synonyms": [
+    "ceramics"
+   ]
+  },
+  {
+   "word": "power",
+   "image": true,
+   "collocations": [
+    "political power",
+    "the power to decide"
+   ],
+   "family": [
+    "powerful (adj.)",
+    "powerless (adj.)",
+    "powerfully (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "powerful",
+   "image": true,
+   "collocations": [
+    "powerful engine",
+    "powerful influence",
+    "powerful argument"
+   ],
+   "family": [
+    "power (n.)",
+    "powerfully (adv.)",
+    "powerless (adj.)"
+   ],
+   "synonyms": [
+    "strong"
+   ]
+  },
+  {
+   "word": "practicable",
+   "image": true,
+   "collocations": [
+    "practicable solution",
+    "reasonably practicable",
+    "as soon as practicable"
+   ],
+   "family": [
+    "practicability (n.)",
+    "impracticable (adj.)"
+   ],
+   "synonyms": [
+    "feasible",
+    "workable"
+   ]
+  },
+  {
+   "word": "pragmatic",
+   "image": true,
+   "collocations": [
+    "pragmatic approach",
+    "pragmatic solution",
+    "pragmatic decision"
+   ],
+   "family": [
+    "pragmatically (adv.)",
+    "pragmatism (n.)",
+    "pragmatist (n.)"
+   ],
+   "synonyms": [
+    "practical",
+    "realistic"
+   ]
+  },
+  {
+   "word": "precaution",
+   "image": true,
+   "collocations": [
+    "take precautions",
+    "as a precaution",
+    "safety precautions",
+    "a precaution against fire"
+   ],
+   "family": [
+    "precautionary (adj.)"
+   ],
+   "synonyms": [
+    "safeguard"
+   ]
+  },
+  {
+   "word": "precede",
+   "image": true,
+   "collocations": [
+    "immediately precede",
+    "precede the introduction of",
+    "be preceded by"
+   ],
+   "family": [
+    "preceding (adj.)",
+    "precedence (n.)"
+   ],
+   "synonyms": [
+    "come before"
+   ]
+  },
+  {
+   "word": "precedence",
+   "image": true,
+   "collocations": [
+    "take precedence over",
+    "give precedence to",
+    "have precedence over"
+   ],
+   "family": [],
+   "synonyms": [
+    "priority"
+   ]
+  },
+  {
+   "word": "preceding",
+   "image": true,
+   "collocations": [
+    "the preceding year",
+    "the preceding paragraph",
+    "the immediately preceding period"
+   ],
+   "family": [
+    "precede (v.)",
+    "precedence (n.)"
+   ],
+   "synonyms": [
+    "previous",
+    "prior"
+   ]
+  },
+  {
+   "word": "precipitate",
+   "image": true,
+   "collocations": [
+    "precipitate a crisis",
+    "precipitate change"
+   ],
+   "family": [],
+   "synonyms": [
+    "trigger"
+   ]
+  },
+  {
+   "word": "preclude",
+   "image": true,
+   "collocations": [
+    "preclude the possibility",
+    "preclude someone from doing something",
+    "preclude further discussion"
+   ],
+   "family": [
+    "preclusion (n.)"
+   ],
+   "synonyms": [
+    "prevent"
+   ]
+  },
+  {
+   "word": "predator",
+   "image": true,
+   "collocations": [
+    "natural predator",
+    "apex predator",
+    "predator population"
+   ],
+   "family": [
+    "predation (n.)",
+    "predatory (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "predict",
+   "image": true,
+   "collocations": [
+    "predict the outcome",
+    "accurately predict",
+    "difficult to predict"
+   ],
+   "family": [
+    "prediction (n.)",
+    "predictable (adj.)",
+    "unpredictable (adj.)",
+    "predictive (adj.)"
+   ],
+   "synonyms": [
+    "forecast",
+    "foresee"
+   ]
+  },
+  {
+   "word": "predictable",
+   "image": true,
+   "collocations": [
+    "predictable outcome",
+    "predictable pattern",
+    "highly predictable"
+   ],
+   "family": [
+    "predict (v.)",
+    "prediction (n.)",
+    "predictability (n.)",
+    "predictably (adv.)"
+   ],
+   "synonyms": [
+    "foreseeable"
+   ]
+  },
+  {
+   "word": "prediction",
+   "image": true,
+   "collocations": [
+    "make a prediction",
+    "accurate prediction",
+    "prediction model"
+   ],
+   "family": [
+    "predict (v.)",
+    "predictable (adj.)",
+    "unpredictable (adj.)",
+    "predictive (adj.)"
+   ],
+   "synonyms": [
+    "forecast"
+   ]
+  },
+  {
+   "word": "predisposition",
+   "image": true,
+   "collocations": [
+    "genetic predisposition",
+    "a predisposition to diabetes",
+    "a predisposition towards anxiety"
+   ],
+   "family": [
+    "predispose (v.)",
+    "predisposed (adj.)"
+   ],
+   "synonyms": [
+    "susceptibility"
+   ]
+  },
+  {
+   "word": "predominance",
+   "image": true,
+   "collocations": [
+    "a predominance of",
+    "economic predominance",
+    "predominance over"
+   ],
+   "family": [
+    "predominant (adj.)",
+    "predominantly (adv.)",
+    "predominate (v.)"
+   ],
+   "synonyms": [
+    "dominance",
+    "preponderance"
+   ]
+  },
+  {
+   "word": "preferable",
+   "image": true,
+   "collocations": [
+    "preferable to",
+    "far preferable",
+    "a preferable alternative"
+   ],
+   "family": [
+    "prefer (v.)",
+    "preference (n.)",
+    "preferably (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "preference",
+   "image": true,
+   "collocations": [
+    "a preference for",
+    "personal preference",
+    "in preference to"
+   ],
+   "family": [
+    "prefer (v.)",
+    "preferable (adj.)",
+    "preferably (adv.)",
+    "preferential (adj.)"
+   ],
+   "synonyms": [
+    "liking"
+   ]
+  },
+  {
+   "word": "prejudice",
+   "image": true,
+   "collocations": [
+    "racial prejudice",
+    "prejudice against",
+    "challenge prejudice"
+   ],
+   "family": [
+    "prejudiced (adj.)"
+   ],
+   "synonyms": [
+    "bias"
+   ]
+  },
+  {
+   "word": "premature",
+   "image": true,
+   "collocations": [
+    "a premature baby",
+    "premature death",
+    "premature ageing"
+   ],
+   "family": [
+    "prematurely (adv.)",
+    "prematurity (n.)"
+   ],
+   "synonyms": [
+    "early",
+    "untimely"
+   ]
+  },
+  {
+   "word": "preoccupy",
+   "image": true,
+   "collocations": [
+    "be preoccupied with work",
+    "preoccupy someone's mind"
+   ],
+   "family": [
+    "preoccupied (adj.)",
+    "preoccupation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "prescribe",
+   "image": true,
+   "collocations": [
+    "prescribe medication",
+    "prescribe treatment",
+    "prescribe antibiotics"
+   ],
+   "family": [
+    "prescription (n.)",
+    "prescriber (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "preservation",
+   "image": true,
+   "collocations": [
+    "heritage preservation",
+    "food preservation"
+   ],
+   "family": [
+    "preserve (v.)",
+    "preservative (n.)",
+    "preserved (adj.)"
+   ],
+   "synonyms": [
+    "protection",
+    "conservation"
+   ]
+  },
+  {
+   "word": "preserve",
+   "image": true,
+   "collocations": [
+    "preserve cultural heritage",
+    "preserve biodiversity",
+    "preserve food"
+   ],
+   "family": [
+    "preservation (n.)",
+    "preservative (n.)"
+   ],
+   "synonyms": [
+    "protect",
+    "conserve"
+   ]
+  },
+  {
+   "word": "pressure",
+   "image": true,
+   "collocations": [
+    "under pressure",
+    "put pressure on"
+   ],
+   "family": [
+    "press (v.)",
+    "pressurise (v.)",
+    "pressurised (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "prestige",
+   "image": true,
+   "collocations": [
+    "international prestige",
+    "gain prestige",
+    "social prestige",
+    "a matter of prestige"
+   ],
+   "family": [
+    "prestigious (adj.)"
+   ],
+   "synonyms": [
+    "status",
+    "standing"
+   ]
+  },
+  {
+   "word": "presumably",
+   "image": true,
+   "collocations": [
+    "presumably because",
+    "presumably intended to"
+   ],
+   "family": [
+    "presume (v.)",
+    "presumption (n.)"
+   ],
+   "synonyms": [
+    "probably"
+   ]
+  },
+  {
+   "word": "prevail",
+   "image": true,
+   "collocations": [
+    "prevailing conditions"
+   ],
+   "family": [
+    "prevailing (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "prevailing",
+   "image": true,
+   "collocations": [
+    "prevailing view",
+    "prevailing conditions",
+    "prevailing attitude"
+   ],
+   "family": [
+    "prevail (v.)"
+   ],
+   "synonyms": [
+    "dominant",
+    "predominant"
+   ]
+  },
+  {
+   "word": "prevent",
+   "image": true,
+   "collocations": [
+    "prevent accidents",
+    "prevent disease",
+    "prevent someone from doing"
+   ],
+   "family": [
+    "prevention (n.)",
+    "preventive (adj.)",
+    "preventable (adj.)"
+   ],
+   "synonyms": [
+    "stop"
+   ]
+  },
+  {
+   "word": "prey",
+   "image": true,
+   "collocations": [
+    "birds of prey"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "primarily",
+   "image": true,
+   "collocations": [
+    "primarily responsible for",
+    "primarily concerned with",
+    "primarily due to"
+   ],
+   "family": [
+    "primary (adj.)"
+   ],
+   "synonyms": [
+    "mainly",
+    "chiefly",
+    "principally"
+   ]
+  },
+  {
+   "word": "primate",
+   "image": true,
+   "collocations": [
+    "primate species",
+    "primate behaviour",
+    "non-human primates"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "primitive",
+   "image": true,
+   "collocations": [
+    "primitive tools",
+    "primitive conditions"
+   ],
+   "family": [
+    "primitively (adv.)"
+   ],
+   "synonyms": [
+    "rudimentary",
+    "basic"
+   ]
+  },
+  {
+   "word": "principal",
+   "image": true,
+   "collocations": [
+    "the principal reason",
+    "a principal aim"
+   ],
+   "family": [
+    "principally (adv.)"
+   ],
+   "synonyms": [
+    "main",
+    "chief",
+    "primary"
+   ]
+  },
+  {
+   "word": "probability",
+   "image": true,
+   "collocations": [
+    "high probability",
+    "probability of success",
+    "in all probability",
+    "probability theory"
+   ],
+   "family": [
+    "probable (adj.)",
+    "probably (adv.)",
+    "improbable (adj.)"
+   ],
+   "synonyms": [
+    "likelihood",
+    "chance"
+   ]
+  },
+  {
+   "word": "probable",
+   "image": true,
+   "collocations": [
+    "probable cause",
+    "probable outcome",
+    "highly probable"
+   ],
+   "family": [
+    "probably (adv.)",
+    "probability (n.)",
+    "improbable (adj.)"
+   ],
+   "synonyms": [
+    "likely"
+   ]
+  },
+  {
+   "word": "processing",
+   "image": true,
+   "collocations": [
+    "food processing",
+    "processing plant",
+    "processing time"
+   ],
+   "family": [
+    "process (v.)",
+    "process (n.)",
+    "processor (n.)",
+    "processed (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "procure",
+   "image": true,
+   "collocations": [
+    "procure equipment",
+    "procure supplies",
+    "procure funding"
+   ],
+   "family": [
+    "procurement (n.)"
+   ],
+   "synonyms": [
+    "obtain",
+    "acquire",
+    "secure"
+   ]
+  },
+  {
+   "word": "produce",
+   "image": true,
+   "collocations": [
+    "produce electricity",
+    "produce results"
+   ],
+   "family": [
+    "production (n.)",
+    "producer (n.)",
+    "productive (adj.)",
+    "productivity (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "production",
+   "image": true,
+   "collocations": [
+    "mass production",
+    "food production",
+    "production costs"
+   ],
+   "family": [
+    "produce (v.)",
+    "producer (n.)",
+    "product (n.)",
+    "productive (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "productive",
+   "image": true,
+   "collocations": [
+    "a productive discussion",
+    "a productive day"
+   ],
+   "family": [
+    "produce (v.)",
+    "production (n.)",
+    "productivity (n.)",
+    "productively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "profession",
+   "image": true,
+   "collocations": [
+    "enter a profession",
+    "by profession",
+    "the medical profession"
+   ],
+   "family": [
+    "professional (adj.)",
+    "professionally (adv.)",
+    "professionalism (n.)"
+   ],
+   "synonyms": [
+    "occupation",
+    "career"
+   ]
+  },
+  {
+   "word": "professional",
+   "image": true,
+   "collocations": [
+    "professional advice",
+    "professional development",
+    "professional athlete"
+   ],
+   "family": [
+    "profession (n.)",
+    "professionally (adv.)",
+    "professionalism (n.)",
+    "unprofessional (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "proficiency",
+   "image": true,
+   "collocations": [
+    "proficiency in English",
+    "language proficiency",
+    "proficiency test",
+    "demonstrate proficiency"
+   ],
+   "family": [
+    "proficient (adj.)",
+    "proficiently (adv.)"
+   ],
+   "synonyms": [
+    "competence",
+    "skill"
+   ]
+  },
+  {
+   "word": "proficient",
+   "image": true,
+   "collocations": [
+    "proficient in English",
+    "proficient at using software",
+    "highly proficient"
+   ],
+   "family": [
+    "proficiency (n.)",
+    "proficiently (adv.)"
+   ],
+   "synonyms": [
+    "skilled",
+    "competent"
+   ]
+  },
+  {
+   "word": "progressive",
+   "image": true,
+   "collocations": [
+    "progressive policies",
+    "progressive outlook"
+   ],
+   "family": [
+    "progress (n.)",
+    "progress (v.)",
+    "progressively (adv.)",
+    "progression (n.)"
+   ],
+   "synonyms": [
+    "forward-thinking"
+   ]
+  },
+  {
+   "word": "prohibit",
+   "image": true,
+   "collocations": [
+    "strictly prohibit",
+    "prohibit someone from doing something",
+    "prohibit the use of"
+   ],
+   "family": [
+    "prohibition (n.)",
+    "prohibitive (adj.)",
+    "prohibitively (adv.)"
+   ],
+   "synonyms": [
+    "ban",
+    "forbid"
+   ]
+  },
+  {
+   "word": "prohibited",
+   "image": true,
+   "collocations": [
+    "strictly prohibited",
+    "prohibited by law",
+    "prohibited items"
+   ],
+   "family": [
+    "prohibit (v.)",
+    "prohibition (n.)",
+    "prohibitive (adj.)"
+   ],
+   "synonyms": [
+    "forbidden",
+    "banned"
+   ]
+  },
+  {
+   "word": "prominence",
+   "image": true,
+   "collocations": [
+    "gain prominence",
+    "rise to prominence",
+    "give prominence to"
+   ],
+   "family": [
+    "prominent (adj.)",
+    "prominently (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "prominent",
+   "image": true,
+   "collocations": [
+    "a prominent role",
+    "a prominent figure",
+    "a prominent position"
+   ],
+   "family": [
+    "prominence (n.)",
+    "prominently (adv.)"
+   ],
+   "synonyms": [
+    "notable"
+   ]
+  },
+  {
+   "word": "promising",
+   "image": true,
+   "collocations": [
+    "promising results",
+    "promising career",
+    "promising young artist",
+    "look promising"
+   ],
+   "family": [
+    "promise (n.)",
+    "promise (v.)",
+    "promisingly (adv.)"
+   ],
+   "synonyms": [
+    "encouraging"
+   ]
+  },
+  {
+   "word": "propagate",
+   "image": true,
+   "collocations": [
+    "propagate ideas",
+    "propagate misinformation"
+   ],
+   "family": [
+    "propagation (n.)",
+    "propagator (n.)"
+   ],
+   "synonyms": [
+    "spread",
+    "disseminate"
+   ]
+  },
+  {
+   "word": "proportion",
+   "image": true,
+   "collocations": [
+    "a large proportion of"
+   ],
+   "family": [
+    "proportional (adj.)",
+    "proportionally (adv.)",
+    "proportionate (adj.)",
+    "disproportionate (adj.)"
+   ],
+   "synonyms": [
+    "share",
+    "percentage"
+   ]
+  },
+  {
+   "word": "propose",
+   "image": true,
+   "collocations": [
+    "propose a solution",
+    "propose doing something",
+    "propose a motion"
+   ],
+   "family": [
+    "proposal (n.)",
+    "proposer (n.)"
+   ],
+   "synonyms": [
+    "suggest"
+   ]
+  },
+  {
+   "word": "propulsion",
+   "image": true,
+   "collocations": [
+    "propulsion system",
+    "electric propulsion",
+    "jet propulsion"
+   ],
+   "family": [
+    "propel (v.)",
+    "propeller (n.)",
+    "propulsive (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "prosecution",
+   "image": true,
+   "collocations": [
+    "face prosecution",
+    "criminal prosecution"
+   ],
+   "family": [
+    "prosecute (v.)",
+    "prosecutor (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "prospect",
+   "image": true,
+   "collocations": [
+    "the prospect of",
+    "a realistic prospect"
+   ],
+   "family": [
+    "prospective (adj.)"
+   ],
+   "synonyms": [
+    "possibility"
+   ]
+  },
+  {
+   "word": "prosperity",
+   "image": true,
+   "collocations": [
+    "economic prosperity",
+    "shared prosperity",
+    "long-term prosperity"
+   ],
+   "family": [
+    "prosper (v.)",
+    "prosperous (adj.)"
+   ],
+   "synonyms": [
+    "affluence",
+    "wealth"
+   ]
+  },
+  {
+   "word": "prosperous",
+   "image": true,
+   "collocations": [
+    "prosperous economy",
+    "prosperous nation",
+    "prosperous future"
+   ],
+   "family": [
+    "prosper (v.)",
+    "prosperity (n.)"
+   ],
+   "synonyms": [
+    "thriving",
+    "affluent",
+    "wealthy"
+   ]
+  },
+  {
+   "word": "protectionism",
+   "image": true,
+   "collocations": [
+    "trade protectionism",
+    "rising protectionism",
+    "resort to protectionism"
+   ],
+   "family": [
+    "protectionist (adj.)",
+    "protection (n.)",
+    "protect (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "protein",
+   "image": true,
+   "collocations": [
+    "high in protein",
+    "a source of protein",
+    "plant protein",
+    "protein intake"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "protest",
+   "image": true,
+   "collocations": [
+    "peaceful protest",
+    "protest against",
+    "in protest at"
+   ],
+   "family": [
+    "protester (n.)",
+    "protestation (n.)"
+   ],
+   "synonyms": [
+    "demonstration"
+   ]
+  },
+  {
+   "word": "prototype",
+   "image": true,
+   "collocations": [
+    "build a prototype",
+    "test a prototype",
+    "a working prototype"
+   ],
+   "family": [
+    "prototyping (n.)",
+    "prototypical (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "protracted",
+   "image": true,
+   "collocations": [
+    "protracted negotiations",
+    "protracted dispute",
+    "protracted delay",
+    "protracted illness"
+   ],
+   "family": [
+    "protract (v.)",
+    "protraction (n.)"
+   ],
+   "synonyms": [
+    "prolonged",
+    "drawn-out",
+    "lengthy"
+   ]
+  }
+ ]
+}

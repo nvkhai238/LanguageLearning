@@ -1,0 +1,978 @@
+{
+ "items": [
+  {
+   "word": "pole",
+   "image": true,
+   "collocations": [
+    "a tent pole"
+   ],
+   "family": [],
+   "synonyms": [
+    "rod"
+   ]
+  },
+  {
+   "word": "prisoner",
+   "image": true,
+   "collocations": [
+    "release a prisoner",
+    "prisoner of war",
+    "take someone prisoner"
+   ],
+   "family": [
+    "prison (n.)",
+    "imprison (v.)",
+    "imprisonment (n.)"
+   ],
+   "synonyms": [
+    "inmate"
+   ]
+  },
+  {
+   "word": "settlement",
+   "image": false,
+   "collocations": [
+    "a rural settlement"
+   ],
+   "family": [
+    "settle (v.)",
+    "settler (n.)",
+    "settled (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "satisfaction",
+   "image": true,
+   "collocations": [
+    "job satisfaction",
+    "customer satisfaction",
+    "a sense of satisfaction"
+   ],
+   "family": [
+    "satisfy (v.)",
+    "satisfied (adj.)",
+    "satisfying (adj.)",
+    "satisfactory (adj.)"
+   ],
+   "synonyms": [
+    "contentment",
+    "fulfilment"
+   ]
+  },
+  {
+   "word": "divine",
+   "image": true,
+   "collocations": [
+    "divine intervention",
+    "divine power"
+   ],
+   "family": [
+    "divinity (n.)",
+    "divinely (adv.)"
+   ],
+   "synonyms": [
+    "heavenly"
+   ]
+  },
+  {
+   "word": "chaos",
+   "image": true,
+   "collocations": [
+    "in chaos",
+    "cause chaos",
+    "complete chaos",
+    "traffic chaos"
+   ],
+   "family": [
+    "chaotic (adj.)",
+    "chaotically (adv.)"
+   ],
+   "synonyms": [
+    "disorder",
+    "confusion"
+   ]
+  },
+  {
+   "word": "carpet",
+   "image": true,
+   "collocations": [
+    "lay a carpet",
+    "fitted carpet",
+    "carpet cleaning"
+   ],
+   "family": [
+    "carpeted (adj.)",
+    "carpeting (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "applause",
+   "image": true,
+   "collocations": [
+    "a round of applause",
+    "thunderous applause",
+    "burst into applause"
+   ],
+   "family": [
+    "applaud (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "democratic",
+   "image": true,
+   "collocations": [
+    "democratic society",
+    "democratic elections",
+    "democratic process",
+    "democratic principles"
+   ],
+   "family": [
+    "democracy (n.)",
+    "democratically (adv.)",
+    "democratise (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "puzzle",
+   "image": true,
+   "collocations": [
+    "solve a puzzle",
+    "a jigsaw puzzle",
+    "a crossword puzzle"
+   ],
+   "family": [
+    "puzzled (adj.)",
+    "puzzling (adj.)",
+    "puzzlement (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "announce",
+   "image": true,
+   "collocations": [
+    "announce plans",
+    "announce a decision",
+    "announce the results"
+   ],
+   "family": [
+    "announcement (n.)",
+    "announcer (n.)",
+    "unannounced (adj.)"
+   ],
+   "synonyms": [
+    "declare"
+   ]
+  },
+  {
+   "word": "jungle",
+   "image": true,
+   "collocations": [
+    "dense jungle",
+    "jungle canopy"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "locate",
+   "image": true,
+   "collocations": [
+    "locate a fault",
+    "locate the source"
+   ],
+   "family": [
+    "location (n.)",
+    "relocate (v.)",
+    "relocation (n.)",
+    "locator (n.)"
+   ],
+   "synonyms": [
+    "find"
+   ]
+  },
+  {
+   "word": "steam",
+   "image": true,
+   "collocations": [
+    "steam engine",
+    "give off steam"
+   ],
+   "family": [
+    "steamer (n.)",
+    "steamy (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "terminal",
+   "image": true,
+   "collocations": [
+    "airport terminal"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "resident",
+   "image": false,
+   "collocations": [
+    "resident in"
+   ],
+   "family": [
+    "reside (v.)",
+    "residence (n.)",
+    "residential (adj.)",
+    "residency (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "mutual",
+   "image": true,
+   "collocations": [
+    "mutual respect"
+   ],
+   "family": [
+    "mutually (adv.)"
+   ],
+   "synonyms": [
+    "reciprocal",
+    "shared"
+   ]
+  },
+  {
+   "word": "burden",
+   "image": true,
+   "collocations": [
+    "financial burden",
+    "ease the burden",
+    "bear the burden"
+   ],
+   "family": [
+    "burdensome (adj.)"
+   ],
+   "synonyms": [
+    "load"
+   ]
+  },
+  {
+   "word": "mechanical",
+   "image": true,
+   "collocations": [
+    "mechanical engineering",
+    "mechanical failure",
+    "mechanical parts"
+   ],
+   "family": [
+    "mechanically (adv.)",
+    "mechanic (n.)",
+    "mechanics (n.)",
+    "mechanism (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "intense",
+   "image": true,
+   "collocations": [
+    "intense heat",
+    "intense pressure",
+    "intense competition",
+    "intense concentration"
+   ],
+   "family": [
+    "intensely (adv.)",
+    "intensity (n.)",
+    "intensify (v.)"
+   ],
+   "synonyms": [
+    "extreme"
+   ]
+  },
+  {
+   "word": "preparation",
+   "image": true,
+   "collocations": [
+    "in preparation for",
+    "make preparations",
+    "food preparation",
+    "thorough preparation"
+   ],
+   "family": [
+    "prepare (v.)",
+    "prepared (adj.)",
+    "preparatory (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "accent",
+   "image": true,
+   "collocations": [
+    "regional accent",
+    "strong accent",
+    "speak with an accent"
+   ],
+   "family": [
+    "accented (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "biology",
+   "image": true,
+   "collocations": [
+    "study biology",
+    "marine biology",
+    "human biology",
+    "molecular biology"
+   ],
+   "family": [
+    "biological (adj.)",
+    "biologically (adv.)",
+    "biologist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "visa",
+   "image": true,
+   "collocations": [
+    "apply for a visa",
+    "student visa",
+    "visa application",
+    "visa requirements"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "arrow",
+   "image": true,
+   "collocations": [
+    "follow the arrow",
+    "an arrow points to"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "invitation",
+   "image": true,
+   "collocations": [
+    "accept an invitation",
+    "decline an invitation",
+    "an invitation to dinner",
+    "by invitation only"
+   ],
+   "family": [
+    "invite (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "belief",
+   "image": false,
+   "collocations": [
+    "religious beliefs",
+    "a widely held belief",
+    "contrary to popular belief"
+   ],
+   "family": [
+    "believe (v.)",
+    "believable (adj.)",
+    "believer (n.)",
+    "disbelief (n.)"
+   ],
+   "synonyms": [
+    "conviction"
+   ]
+  },
+  {
+   "word": "data",
+   "image": true,
+   "collocations": [
+    "collect data",
+    "analyse data",
+    "personal data",
+    "data protection"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "project",
+   "image": true,
+   "collocations": [
+    "a research project",
+    "carry out a project"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "community",
+   "image": true,
+   "collocations": [
+    "local community",
+    "community centre",
+    "scientific community",
+    "sense of community"
+   ],
+   "family": [
+    "communal (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "media",
+   "image": true,
+   "collocations": [
+    "mass media",
+    "media coverage",
+    "social media",
+    "the media"
+   ],
+   "family": [
+    "medium (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "energy",
+   "image": false,
+   "collocations": [
+    "renewable energy",
+    "energy consumption",
+    "save energy"
+   ],
+   "family": [
+    "energetic (adj.)",
+    "energetically (adv.)",
+    "energise (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "master",
+   "image": false,
+   "collocations": [
+    "a master of"
+   ],
+   "family": [
+    "mastery (n.)",
+    "masterful (adj.)",
+    "masterfully (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "version",
+   "image": true,
+   "collocations": [
+    "the latest version",
+    "an updated version",
+    "a film version"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "stock",
+   "image": true,
+   "collocations": [
+    "in stock",
+    "out of stock"
+   ],
+   "family": [
+    "stockist (n.)",
+    "restock (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "estate",
+   "image": true,
+   "collocations": [
+    "a country estate"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "profile",
+   "image": false,
+   "collocations": [
+    "a detailed profile"
+   ],
+   "family": [
+    "profile (v.)",
+    "profiling (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "client",
+   "image": true,
+   "collocations": [
+    "potential client",
+    "client needs",
+    "client base",
+    "client confidentiality"
+   ],
+   "family": [],
+   "synonyms": [
+    "customer"
+   ]
+  },
+  {
+   "word": "grand",
+   "image": true,
+   "collocations": [
+    "a grand staircase",
+    "a grand opening"
+   ],
+   "family": [
+    "grandly (adv.)",
+    "grandeur (n.)",
+    "grandness (n.)"
+   ],
+   "synonyms": [
+    "magnificent",
+    "impressive",
+    "splendid"
+   ]
+  },
+  {
+   "word": "learning",
+   "image": true,
+   "collocations": [
+    "lifelong learning",
+    "independent learning",
+    "a learning environment",
+    "a steep learning curve"
+   ],
+   "family": [
+    "learn (v.)",
+    "learner (n.)",
+    "learned (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "shipping",
+   "image": true,
+   "collocations": [
+    "shipping costs",
+    "free shipping",
+    "shipping industry"
+   ],
+   "family": [
+    "ship (n.)",
+    "ship (v.)",
+    "shipment (n.)",
+    "shipper (n.)"
+   ],
+   "synonyms": [
+    "transportation",
+    "delivery"
+   ]
+  },
+  {
+   "word": "user",
+   "image": true,
+   "collocations": [
+    "user account",
+    "user feedback",
+    "regular user"
+   ],
+   "family": [
+    "use (v.)",
+    "useful (adj.)",
+    "usable (adj.)",
+    "usage (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "conference",
+   "image": true,
+   "collocations": [
+    "attend a conference",
+    "hold a conference",
+    "conference venue"
+   ],
+   "family": [
+    "conferencing (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "payment",
+   "image": false,
+   "collocations": [
+    "make a payment",
+    "payment in advance",
+    "monthly payment",
+    "payment method"
+   ],
+   "family": [
+    "pay (v.)",
+    "payable (adj.)",
+    "payer (n.)",
+    "repayment (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "lower",
+   "image": false,
+   "collocations": [
+    "lower your voice"
+   ],
+   "family": [
+    "low (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "contract",
+   "image": true,
+   "collocations": [
+    "sign a contract",
+    "employment contract",
+    "breach of contract"
+   ],
+   "family": [
+    "contractual (adj.)",
+    "contractor (n.)"
+   ],
+   "synonyms": [
+    "agreement"
+   ]
+  },
+  {
+   "word": "particular",
+   "image": true,
+   "collocations": [
+    "a particular reason"
+   ],
+   "family": [
+    "particularly (adv.)"
+   ],
+   "synonyms": [
+    "specific"
+   ]
+  },
+  {
+   "word": "loan",
+   "image": true,
+   "collocations": [
+    "take out a loan",
+    "repay a loan",
+    "student loan"
+   ],
+   "family": [
+    "lender (n.)",
+    "lending (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "environment",
+   "image": true,
+   "collocations": [
+    "protect the environment",
+    "natural environment"
+   ],
+   "family": [
+    "environmental (adj.)",
+    "environmentally (adv.)",
+    "environmentalist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "quote",
+   "image": false,
+   "collocations": [
+    "a direct quote"
+   ],
+   "family": [
+    "quotation (n.)",
+    "quotable (adj.)",
+    "misquote (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "minister",
+   "image": true,
+   "collocations": [
+    "education minister",
+    "prime minister"
+   ],
+   "family": [
+    "ministry (n.)",
+    "ministerial (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "thread",
+   "image": true,
+   "collocations": [
+    "sewing thread"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "evil",
+   "image": true,
+   "collocations": [
+    "an evil intention"
+   ],
+   "family": [],
+   "synonyms": [
+    "wicked"
+   ]
+  },
+  {
+   "word": "faith",
+   "image": true,
+   "collocations": [
+    "have faith in",
+    "lose faith in"
+   ],
+   "family": [
+    "faithful (adj.)",
+    "faithfully (adv.)",
+    "faithless (adj.)"
+   ],
+   "synonyms": [
+    "trust",
+    "confidence",
+    "belief"
+   ]
+  },
+  {
+   "word": "friendly",
+   "image": true,
+   "collocations": [
+    "friendly smile",
+    "friendly atmosphere",
+    "friendly towards newcomers"
+   ],
+   "family": [
+    "friend (n.)",
+    "friendship (n.)",
+    "friendliness (n.)",
+    "unfriendly (adj.)"
+   ],
+   "synonyms": [
+    "welcoming",
+    "amiable"
+   ]
+  },
+  {
+   "word": "western",
+   "image": true,
+   "collocations": [
+    "the western coast",
+    "western regions"
+   ],
+   "family": [
+    "west (n.)",
+    "westward (adv.)",
+    "westerner (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "neither",
+   "image": false,
+   "collocations": [
+    "neither do I"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "division",
+   "image": true,
+   "collocations": [
+    "division of labour",
+    "division of responsibilities"
+   ],
+   "family": [
+    "divide (v.)",
+    "divided (adj.)",
+    "divisive (adj.)"
+   ],
+   "synonyms": [
+    "split"
+   ]
+  },
+  {
+   "word": "reference",
+   "image": false,
+   "collocations": [
+    "provide a reference"
+   ],
+   "family": [
+    "refer (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "technical",
+   "image": true,
+   "collocations": [
+    "technical skills",
+    "technical support",
+    "technical problem"
+   ],
+   "family": [
+    "technically (adv.)",
+    "technician (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "commission",
+   "image": false,
+   "collocations": [
+    "earn commission"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "understanding",
+   "image": false,
+   "collocations": [
+    "an understanding friend"
+   ],
+   "family": [
+    "understand (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "feedback",
+   "image": true,
+   "collocations": [
+    "constructive feedback",
+    "give feedback on",
+    "customer feedback",
+    "ask for feedback"
+   ],
+   "family": [
+    "feed back (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "cable",
+   "image": true,
+   "collocations": [
+    "power cable",
+    "fibre-optic cable",
+    "undersea cable"
+   ],
+   "family": [
+    "cabling (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "corporate",
+   "image": true,
+   "collocations": [
+    "corporate culture",
+    "corporate responsibility",
+    "corporate profits",
+    "corporate identity"
+   ],
+   "family": [
+    "corporation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "prime",
+   "image": true,
+   "collocations": [
+    "prime concern"
+   ],
+   "family": [
+    "primacy (n.)"
+   ],
+   "synonyms": [
+    "main",
+    "chief"
+   ]
+  },
+  {
+   "word": "tough",
+   "image": false,
+   "collocations": [
+    "tough material"
+   ],
+   "family": [
+    "toughness (n.)",
+    "toughen (v.)"
+   ],
+   "synonyms": [
+    "resilient",
+    "durable"
+   ]
+  },
+  {
+   "word": "executive",
+   "image": false,
+   "collocations": [
+    "executive power",
+    "executive board"
+   ],
+   "family": [
+    "execute (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "database",
+   "image": true,
+   "collocations": [
+    "search a database",
+    "update a database",
+    "customer database"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "multiple",
+   "image": true,
+   "collocations": [
+    "multiple causes",
+    "multiple choice",
+    "multiple sources"
+   ],
+   "family": [
+    "multiply (v.)",
+    "multiplicity (n.)"
+   ],
+   "synonyms": [
+    "numerous",
+    "several"
+   ]
+  }
+ ]
+}

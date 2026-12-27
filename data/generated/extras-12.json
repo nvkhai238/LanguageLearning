@@ -1,0 +1,943 @@
+{
+ "items": [
+  {
+   "word": "developing",
+   "image": true,
+   "collocations": [
+    "developing countries",
+    "developing economies"
+   ],
+   "family": [
+    "develop (v.)",
+    "development (n.)",
+    "developed (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "domestic",
+   "image": true,
+   "collocations": [
+    "domestic market",
+    "domestic flight"
+   ],
+   "family": [
+    "domestically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "valid",
+   "image": true,
+   "collocations": [
+    "valid ticket",
+    "valid for"
+   ],
+   "family": [
+    "validity (n.)",
+    "validate (v.)",
+    "validation (n.)",
+    "invalid (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "hook",
+   "image": true,
+   "collocations": [
+    "coat hook"
+   ],
+   "family": [
+    "hooked (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "gross",
+   "image": true,
+   "collocations": [
+    "gross income",
+    "gross domestic product",
+    "gross profit"
+   ],
+   "family": [],
+   "synonyms": [
+    "total"
+   ]
+  },
+  {
+   "word": "assessment",
+   "image": true,
+   "collocations": [
+    "continuous assessment",
+    "carry out an assessment"
+   ],
+   "family": [
+    "assess (v.)",
+    "assessor (n.)"
+   ],
+   "synonyms": [
+    "evaluation",
+    "appraisal"
+   ]
+  },
+  {
+   "word": "specifically",
+   "image": true,
+   "collocations": [
+    "specifically designed for"
+   ],
+   "family": [
+    "specific (adj.)",
+    "specify (v.)",
+    "specification (n.)"
+   ],
+   "synonyms": [
+    "expressly"
+   ]
+  },
+  {
+   "word": "suffering",
+   "image": true,
+   "collocations": [
+    "alleviate suffering",
+    "human suffering",
+    "unnecessary suffering"
+   ],
+   "family": [
+    "suffer (v.)",
+    "sufferer (n.)"
+   ],
+   "synonyms": [
+    "distress",
+    "pain",
+    "anguish"
+   ]
+  },
+  {
+   "word": "deck",
+   "image": true,
+   "collocations": [
+    "on deck",
+    "upper deck"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "laptop",
+   "image": true,
+   "collocations": [
+    "laptop computer",
+    "laptop charger",
+    "laptop battery"
+   ],
+   "family": [],
+   "synonyms": [
+    "notebook computer"
+   ]
+  },
+  {
+   "word": "creation",
+   "image": true,
+   "collocations": [
+    "job creation",
+    "the creation of wealth"
+   ],
+   "family": [
+    "create (v.)",
+    "creator (n.)",
+    "creative (adj.)",
+    "creativity (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "underground",
+   "image": true,
+   "collocations": [
+    "underground station",
+    "underground car park"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "seal",
+   "image": false,
+   "collocations": [],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "lighting",
+   "image": true,
+   "collocations": [
+    "street lighting",
+    "natural lighting",
+    "poor lighting",
+    "lighting effects"
+   ],
+   "family": [
+    "light (n.)",
+    "light (v.)"
+   ],
+   "synonyms": [
+    "illumination"
+   ]
+  },
+  {
+   "word": "salary",
+   "image": true,
+   "collocations": [
+    "annual salary",
+    "starting salary",
+    "salary increase",
+    "competitive salary"
+   ],
+   "family": [
+    "salaried (adj.)"
+   ],
+   "synonyms": [
+    "pay"
+   ]
+  },
+  {
+   "word": "fate",
+   "image": false,
+   "collocations": [
+    "seal someone's fate",
+    "suffer the same fate"
+   ],
+   "family": [
+    "fated (adj.)",
+    "fateful (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "constant",
+   "image": false,
+   "collocations": [
+    "constant pressure",
+    "constant temperature",
+    "remain constant"
+   ],
+   "family": [
+    "constantly (adv.)",
+    "constancy (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "operator",
+   "image": true,
+   "collocations": [
+    "machine operator",
+    "telephone operator"
+   ],
+   "family": [
+    "operate (v.)",
+    "operation (n.)",
+    "operational (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "swing",
+   "image": false,
+   "collocations": [
+    "a playground swing"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "originally",
+   "image": true,
+   "collocations": [
+    "originally planned",
+    "originally intended for",
+    "originally from"
+   ],
+   "family": [
+    "origin (n.)",
+    "original (adj.)",
+    "originality (n.)"
+   ],
+   "synonyms": [
+    "initially",
+    "at first"
+   ]
+  },
+  {
+   "word": "existing",
+   "image": true,
+   "collocations": [
+    "existing infrastructure",
+    "existing customers",
+    "existing conditions"
+   ],
+   "family": [
+    "exist (v.)",
+    "existence (n.)",
+    "existent (adj.)"
+   ],
+   "synonyms": [
+    "current",
+    "present"
+   ]
+  },
+  {
+   "word": "aircraft",
+   "image": true,
+   "collocations": [
+    "commercial aircraft",
+    "passenger aircraft",
+    "light aircraft",
+    "aircraft maintenance"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "universal",
+   "image": true,
+   "collocations": [
+    "universal access",
+    "universal healthcare",
+    "universal appeal"
+   ],
+   "family": [
+    "universally (adv.)",
+    "universality (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "input",
+   "image": false,
+   "collocations": [
+    "valuable input"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "alliance",
+   "image": true,
+   "collocations": [
+    "form an alliance",
+    "strategic alliance",
+    "military alliance"
+   ],
+   "family": [
+    "ally (n.)",
+    "ally (v.)",
+    "allied (adj.)"
+   ],
+   "synonyms": [
+    "coalition",
+    "partnership"
+   ]
+  },
+  {
+   "word": "solar",
+   "image": true,
+   "collocations": [
+    "solar energy",
+    "solar panels",
+    "the solar system",
+    "a solar eclipse"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "mask",
+   "image": true,
+   "collocations": [
+    "wear a mask",
+    "face mask"
+   ],
+   "family": [
+    "masked (adj.)",
+    "unmask (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "faculty",
+   "image": true,
+   "collocations": [
+    "the faculty of science"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "tail",
+   "image": true,
+   "collocations": [
+    "wag its tail",
+    "a bushy tail"
+   ],
+   "family": [
+    "tailless (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "candidate",
+   "image": true,
+   "collocations": [
+    "candidate for a position",
+    "suitable candidate",
+    "election candidate"
+   ],
+   "family": [
+    "candidacy (n.)"
+   ],
+   "synonyms": [
+    "applicant"
+   ]
+  },
+  {
+   "word": "deputy",
+   "image": true,
+   "collocations": [
+    "deputy director",
+    "deputy head",
+    "appoint a deputy",
+    "act as deputy"
+   ],
+   "family": [
+    "deputise (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "recipe",
+   "image": true,
+   "collocations": [
+    "follow a recipe"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "urban",
+   "image": true,
+   "collocations": [
+    "urban development",
+    "urban areas",
+    "urban planning",
+    "urban population"
+   ],
+   "family": [
+    "urbanisation (n.)",
+    "urbanise (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "noble",
+   "image": true,
+   "collocations": [
+    "noble cause",
+    "noble gesture"
+   ],
+   "family": [
+    "nobility (n.)",
+    "nobly (adv.)"
+   ],
+   "synonyms": [
+    "honourable"
+   ]
+  },
+  {
+   "word": "ease",
+   "image": false,
+   "collocations": [
+    "with ease"
+   ],
+   "family": [
+    "easy (adj.)",
+    "easily (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "assembly",
+   "image": false,
+   "collocations": [
+    "assembly line"
+   ],
+   "family": [
+    "assemble (v.)",
+    "disassemble (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "translation",
+   "image": false,
+   "collocations": [
+    "accurate translation",
+    "machine translation",
+    "literal translation",
+    "translation into English"
+   ],
+   "family": [
+    "translate (v.)",
+    "translator (n.)",
+    "translatable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "genius",
+   "image": true,
+   "collocations": [
+    "a mathematical genius",
+    "creative genius",
+    "a genius at"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "navigation",
+   "image": true,
+   "collocations": [
+    "satellite navigation",
+    "a navigation system"
+   ],
+   "family": [
+    "navigate (v.)",
+    "navigator (n.)",
+    "navigational (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "plot",
+   "image": true,
+   "collocations": [
+    "a complex plot"
+   ],
+   "family": [],
+   "synonyms": [
+    "storyline"
+   ]
+  },
+  {
+   "word": "convention",
+   "image": true,
+   "collocations": [
+    "social convention",
+    "by convention"
+   ],
+   "family": [
+    "conventional (adj.)",
+    "conventionally (adv.)",
+    "unconventional (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "replacement",
+   "image": true,
+   "collocations": [
+    "a replacement for",
+    "replacement parts"
+   ],
+   "family": [
+    "replace (v.)",
+    "replaceable (adj.)",
+    "irreplaceable (adj.)"
+   ],
+   "synonyms": [
+    "substitute"
+   ]
+  },
+  {
+   "word": "rear",
+   "image": false,
+   "collocations": [
+    "rear window"
+   ],
+   "family": [],
+   "synonyms": [
+    "back"
+   ]
+  },
+  {
+   "word": "external",
+   "image": true,
+   "collocations": [
+    "external walls",
+    "for external use only"
+   ],
+   "family": [
+    "externally (adv.)"
+   ],
+   "synonyms": [
+    "outer",
+    "outside"
+   ]
+  },
+  {
+   "word": "torture",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "torturer (n.)",
+    "tortured (adj.)"
+   ],
+   "synonyms": [
+    "torment"
+   ]
+  },
+  {
+   "word": "decent",
+   "image": true,
+   "collocations": [
+    "decent housing",
+    "a decent salary"
+   ],
+   "family": [
+    "decency (n.)",
+    "decently (adv.)"
+   ],
+   "synonyms": [
+    "satisfactory"
+   ]
+  },
+  {
+   "word": "reverse",
+   "image": true,
+   "collocations": [
+    "reverse a decision",
+    "reverse a trend"
+   ],
+   "family": [
+    "reversal (n.)",
+    "reversible (adj.)",
+    "irreversible (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "pearl",
+   "image": true,
+   "collocations": [
+    "pearl necklace",
+    "cultured pearl",
+    "a string of pearls"
+   ],
+   "family": [
+    "pearly (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "eagle",
+   "image": true,
+   "collocations": [
+    "a golden eagle",
+    "a bald eagle",
+    "an eagle's nest"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "mercy",
+   "image": true,
+   "collocations": [
+    "show mercy",
+    "beg for mercy",
+    "without mercy"
+   ],
+   "family": [
+    "merciful (adj.)",
+    "merciless (adj.)",
+    "mercifully (adv.)"
+   ],
+   "synonyms": [
+    "compassion",
+    "leniency"
+   ]
+  },
+  {
+   "word": "circuit",
+   "image": true,
+   "collocations": [
+    "electrical circuit",
+    "short circuit",
+    "circuit board"
+   ],
+   "family": [
+    "circuitry (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "perspective",
+   "image": true,
+   "collocations": [
+    "from a different perspective",
+    "broaden your perspective"
+   ],
+   "family": [],
+   "synonyms": [
+    "viewpoint",
+    "outlook"
+   ]
+  },
+  {
+   "word": "execution",
+   "image": true,
+   "collocations": [
+    "execution of a plan",
+    "flawless execution"
+   ],
+   "family": [
+    "execute (v.)"
+   ],
+   "synonyms": [
+    "implementation"
+   ]
+  },
+  {
+   "word": "fraud",
+   "image": true,
+   "collocations": [
+    "commit fraud",
+    "identity fraud",
+    "insurance fraud"
+   ],
+   "family": [
+    "fraudulent (adj.)",
+    "fraudulently (adv.)",
+    "fraudster (n.)"
+   ],
+   "synonyms": [
+    "deception"
+   ]
+  },
+  {
+   "word": "evaluation",
+   "image": true,
+   "collocations": [
+    "carry out an evaluation",
+    "performance evaluation",
+    "critical evaluation",
+    "evaluation criteria"
+   ],
+   "family": [
+    "evaluate (v.)",
+    "evaluative (adj.)",
+    "evaluator (n.)"
+   ],
+   "synonyms": [
+    "assessment",
+    "appraisal"
+   ]
+  },
+  {
+   "word": "assault",
+   "image": true,
+   "collocations": [
+    "physical assault",
+    "an assault on someone",
+    "report an assault"
+   ],
+   "family": [
+    "assailant (n.)"
+   ],
+   "synonyms": [
+    "attack"
+   ]
+  },
+  {
+   "word": "literally",
+   "image": true,
+   "collocations": [
+    "take something literally",
+    "translate literally",
+    "literally true"
+   ],
+   "family": [
+    "literal (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "headquarters",
+   "image": true,
+   "collocations": [
+    "corporate headquarters",
+    "regional headquarters",
+    "headquarters staff"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "evolution",
+   "image": false,
+   "collocations": [
+    "the evolution of technology"
+   ],
+   "family": [
+    "evolve (v.)",
+    "evolutionary (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "necessarily",
+   "image": true,
+   "collocations": [
+    "not necessarily",
+    "necessarily involve",
+    "necessarily imply"
+   ],
+   "family": [
+    "necessary (adj.)",
+    "necessity (n.)",
+    "unnecessary (adj.)"
+   ],
+   "synonyms": [
+    "inevitably"
+   ]
+  },
+  {
+   "word": "spin",
+   "image": true,
+   "collocations": [
+    "spin round"
+   ],
+   "family": [
+    "spinner (n.)",
+    "spinning (n.)"
+   ],
+   "synonyms": [
+    "rotate",
+    "revolve"
+   ]
+  },
+  {
+   "word": "madam",
+   "image": true,
+   "collocations": [
+    "Dear Madam",
+    "yes, madam"
+   ],
+   "family": [],
+   "synonyms": [
+    "ma'am"
+   ]
+  },
+  {
+   "word": "transmission",
+   "image": true,
+   "collocations": [
+    "data transmission",
+    "live transmission"
+   ],
+   "family": [
+    "transmit (v.)",
+    "transmitter (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "punch",
+   "image": false,
+   "collocations": [
+    "throw a punch"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "costume",
+   "image": true,
+   "collocations": [
+    "a costume designer",
+    "a costume party"
+   ],
+   "family": [
+    "costumed (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "cheat",
+   "image": true,
+   "collocations": [
+    "cheat in an exam",
+    "cheat at cards"
+   ],
+   "family": [
+    "cheating (n.)",
+    "cheater (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "trunk",
+   "image": true,
+   "collocations": [
+    "tree trunk"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "radar",
+   "image": true,
+   "collocations": [
+    "radar system",
+    "radar screen",
+    "weather radar"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "medication",
+   "image": true,
+   "collocations": [
+    "take medication",
+    "prescribe medication",
+    "be on medication"
+   ],
+   "family": [
+    "medicate (v.)",
+    "medicated (adj.)"
+   ],
+   "synonyms": [
+    "medicine"
+   ]
+  },
+  {
+   "word": "messenger",
+   "image": true,
+   "collocations": [
+    "send a messenger",
+    "bike messenger",
+    "act as a messenger"
+   ],
+   "family": [
+    "message (n.)"
+   ],
+   "synonyms": [
+    "courier"
+   ]
+  }
+ ]
+}

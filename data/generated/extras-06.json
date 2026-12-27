@@ -1,0 +1,1004 @@
+{
+ "items": [
+  {
+   "word": "instance",
+   "image": true,
+   "collocations": [
+    "for instance",
+    "in this instance",
+    "an isolated instance"
+   ],
+   "family": [],
+   "synonyms": [
+    "example"
+   ]
+  },
+  {
+   "word": "commit",
+   "image": true,
+   "collocations": [
+    "commit a crime"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "attend",
+   "image": true,
+   "collocations": [
+    "attend a meeting",
+    "attend school"
+   ],
+   "family": [
+    "attendance (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "shame",
+   "image": true,
+   "collocations": [
+    "feel shame",
+    "a sense of shame"
+   ],
+   "family": [
+    "ashamed (adj.)",
+    "shameful (adj.)",
+    "shameless (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "crisis",
+   "image": true,
+   "collocations": [
+    "face a crisis",
+    "housing crisis",
+    "crisis management",
+    "in times of crisis"
+   ],
+   "family": [],
+   "synonyms": [
+    "emergency"
+   ]
+  },
+  {
+   "word": "prize",
+   "image": true,
+   "collocations": [
+    "win a prize",
+    "first prize",
+    "prize money"
+   ],
+   "family": [],
+   "synonyms": [
+    "award"
+   ]
+  },
+  {
+   "word": "ordinary",
+   "image": true,
+   "collocations": [
+    "ordinary people",
+    "ordinary life",
+    "an ordinary day",
+    "out of the ordinary"
+   ],
+   "family": [
+    "ordinarily (adv.)",
+    "extraordinary (adj.)"
+   ],
+   "synonyms": [
+    "normal",
+    "usual",
+    "unremarkable"
+   ]
+  },
+  {
+   "word": "disaster",
+   "image": true,
+   "collocations": [
+    "natural disaster",
+    "disaster relief",
+    "avert disaster"
+   ],
+   "family": [
+    "disastrous (adj.)",
+    "disastrously (adv.)"
+   ],
+   "synonyms": [
+    "catastrophe",
+    "calamity"
+   ]
+  },
+  {
+   "word": "rank",
+   "image": false,
+   "collocations": [
+    "in order of rank"
+   ],
+   "family": [
+    "ranking (n.)",
+    "ranked (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "swear",
+   "image": false,
+   "collocations": [
+    "swear to do something",
+    "swear an oath"
+   ],
+   "family": [],
+   "synonyms": [
+    "vow"
+   ]
+  },
+  {
+   "word": "sand",
+   "image": true,
+   "collocations": [
+    "fine sand",
+    "a grain of sand",
+    "sand dunes"
+   ],
+   "family": [
+    "sandy (adj.)",
+    "sandpaper (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "deserve",
+   "image": true,
+   "collocations": [
+    "deserve praise",
+    "deserve attention",
+    "deserve to win"
+   ],
+   "family": [
+    "deserving (adj.)",
+    "undeserved (adj.)"
+   ],
+   "synonyms": [
+    "merit"
+   ]
+  },
+  {
+   "word": "platform",
+   "image": true,
+   "collocations": [
+    "railway platform"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "surely",
+   "image": true,
+   "collocations": [
+    "surely not"
+   ],
+   "family": [
+    "sure (adj.)"
+   ],
+   "synonyms": [
+    "certainly",
+    "undoubtedly"
+   ]
+  },
+  {
+   "word": "introduction",
+   "image": false,
+   "collocations": [
+    "a brief introduction",
+    "an introduction to"
+   ],
+   "family": [
+    "introduce (v.)",
+    "introductory (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "element",
+   "image": true,
+   "collocations": [
+    "a key element"
+   ],
+   "family": [],
+   "synonyms": [
+    "component",
+    "factor"
+   ]
+  },
+  {
+   "word": "conduct",
+   "image": false,
+   "collocations": [
+    "code of conduct"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "respond",
+   "image": true,
+   "collocations": [
+    "respond to a question",
+    "respond promptly",
+    "respond positively"
+   ],
+   "family": [
+    "response (n.)",
+    "respondent (n.)",
+    "responsive (adj.)",
+    "responsiveness (n.)"
+   ],
+   "synonyms": [
+    "reply"
+   ]
+  },
+  {
+   "word": "sword",
+   "image": true,
+   "collocations": [
+    "draw a sword",
+    "a sword blade"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "behalf",
+   "image": true,
+   "collocations": [
+    "on behalf of someone",
+    "on someone's behalf",
+    "act on behalf of"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "cultural",
+   "image": true,
+   "collocations": [
+    "cultural heritage",
+    "cultural diversity",
+    "cultural differences",
+    "cultural activities"
+   ],
+   "family": [
+    "culture (n.)",
+    "culturally (adv.)",
+    "multicultural (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "electrical",
+   "image": true,
+   "collocations": [
+    "electrical equipment",
+    "electrical engineering",
+    "electrical fault",
+    "electrical wiring"
+   ],
+   "family": [
+    "electric (adj.)",
+    "electricity (n.)",
+    "electrically (adv.)",
+    "electrician (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "permanent",
+   "image": true,
+   "collocations": [
+    "permanent damage",
+    "permanent resident",
+    "permanent job",
+    "permanent address"
+   ],
+   "family": [
+    "permanently (adv.)",
+    "permanence (n.)",
+    "impermanent (adj.)"
+   ],
+   "synonyms": [
+    "lasting"
+   ]
+  },
+  {
+   "word": "aside",
+   "image": true,
+   "collocations": [
+    "step aside"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "essential",
+   "image": true,
+   "collocations": [
+    "essential for survival",
+    "essential services",
+    "essential equipment"
+   ],
+   "family": [
+    "essentially (adv.)",
+    "essence (n.)",
+    "nonessential (adj.)"
+   ],
+   "synonyms": [
+    "necessary",
+    "vital",
+    "indispensable"
+   ]
+  },
+  {
+   "word": "initial",
+   "image": false,
+   "collocations": [],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "silent",
+   "image": true,
+   "collocations": [
+    "remain silent",
+    "fall silent"
+   ],
+   "family": [
+    "silence (n.)",
+    "silence (v.)",
+    "silently (adv.)"
+   ],
+   "synonyms": [
+    "quiet"
+   ]
+  },
+  {
+   "word": "chase",
+   "image": false,
+   "collocations": [
+    "a high-speed chase"
+   ],
+   "family": [
+    "chaser (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "tongue",
+   "image": true,
+   "collocations": [
+    "stick out your tongue",
+    "bite your tongue"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "possibility",
+   "image": true,
+   "collocations": [
+    "a real possibility",
+    "the possibility of",
+    "rule out the possibility"
+   ],
+   "family": [
+    "possible (adj.)",
+    "possibly (adv.)",
+    "impossible (adj.)",
+    "impossibility (n.)"
+   ],
+   "synonyms": [
+    "chance",
+    "prospect"
+   ]
+  },
+  {
+   "word": "presentation",
+   "image": true,
+   "collocations": [
+    "give a presentation",
+    "oral presentation"
+   ],
+   "family": [
+    "present (v.)",
+    "presenter (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "transportation",
+   "image": true,
+   "collocations": [
+    "public transportation",
+    "transportation costs",
+    "transportation network",
+    "transportation of goods"
+   ],
+   "family": [
+    "transport (v.)",
+    "transportable (adj.)",
+    "transporter (n.)"
+   ],
+   "synonyms": [
+    "transport"
+   ]
+  },
+  {
+   "word": "poetry",
+   "image": true,
+   "collocations": [
+    "write poetry",
+    "poetry collection",
+    "poetry reading",
+    "modern poetry"
+   ],
+   "family": [
+    "poem (n.)",
+    "poet (n.)",
+    "poetic (adj.)",
+    "poetically (adv.)"
+   ],
+   "synonyms": [
+    "verse"
+   ]
+  },
+  {
+   "word": "entirely",
+   "image": true,
+   "collocations": [
+    "entirely different",
+    "entirely dependent on",
+    "not entirely"
+   ],
+   "family": [
+    "entire (adj.)",
+    "entirety (n.)"
+   ],
+   "synonyms": [
+    "completely",
+    "wholly",
+    "totally"
+   ]
+  },
+  {
+   "word": "incident",
+   "image": true,
+   "collocations": [
+    "report an incident",
+    "a serious incident",
+    "an isolated incident",
+    "without incident"
+   ],
+   "family": [],
+   "synonyms": [
+    "event",
+    "occurrence"
+   ]
+  },
+  {
+   "word": "wing",
+   "image": true,
+   "collocations": [
+    "spread your wings",
+    "left wing"
+   ],
+   "family": [
+    "winged (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "approval",
+   "image": true,
+   "collocations": [
+    "obtain approval",
+    "seek approval",
+    "give approval"
+   ],
+   "family": [
+    "approve (v.)",
+    "disapprove (v.)",
+    "disapproval (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "combination",
+   "image": true,
+   "collocations": [
+    "a combination of",
+    "in combination with",
+    "winning combination"
+   ],
+   "family": [
+    "combine (v.)",
+    "combined (adj.)"
+   ],
+   "synonyms": [
+    "mixture",
+    "blend"
+   ]
+  },
+  {
+   "word": "historical",
+   "image": true,
+   "collocations": [
+    "historical records",
+    "historical evidence",
+    "historical context",
+    "historical novel"
+   ],
+   "family": [
+    "history (n.)",
+    "historian (n.)",
+    "historically (adv.)",
+    "historic (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "laughter",
+   "image": true,
+   "collocations": [
+    "burst into laughter",
+    "roar with laughter",
+    "a burst of laughter",
+    "infectious laughter"
+   ],
+   "family": [
+    "laugh (v.)",
+    "laughing (adj.)",
+    "laughable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "passion",
+   "image": true,
+   "collocations": [
+    "a passion for music",
+    "develop a passion for",
+    "pursue your passion"
+   ],
+   "family": [
+    "passionate (adj.)",
+    "passionately (adv.)",
+    "dispassionate (adj.)"
+   ],
+   "synonyms": [
+    "enthusiasm",
+    "ardour"
+   ]
+  },
+  {
+   "word": "permit",
+   "image": true,
+   "collocations": [
+    "permit someone to do something",
+    "weather permitting"
+   ],
+   "family": [
+    "permission (n.)",
+    "permissible (adj.)"
+   ],
+   "synonyms": [
+    "allow",
+    "authorize"
+   ]
+  },
+  {
+   "word": "valuable",
+   "image": true,
+   "collocations": [
+    "valuable experience",
+    "valuable advice",
+    "a valuable contribution",
+    "valuable jewellery"
+   ],
+   "family": [
+    "value (n.)",
+    "valuation (n.)",
+    "invaluable (adj.)",
+    "valuables (n.)"
+   ],
+   "synonyms": [
+    "useful"
+   ]
+  },
+  {
+   "word": "practical",
+   "image": false,
+   "collocations": [
+    "practical solution",
+    "practical advice"
+   ],
+   "family": [
+    "practically (adv.)",
+    "practicality (n.)",
+    "impractical (adj.)"
+   ],
+   "synonyms": [
+    "useful"
+   ]
+  },
+  {
+   "word": "ignore",
+   "image": true,
+   "collocations": [
+    "ignore a warning",
+    "ignore the evidence",
+    "completely ignore"
+   ],
+   "family": [],
+   "synonyms": [
+    "disregard"
+   ]
+  },
+  {
+   "word": "destination",
+   "image": true,
+   "collocations": [
+    "reach your destination",
+    "tourist destination",
+    "final destination"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "designer",
+   "image": true,
+   "collocations": [
+    "fashion designer",
+    "graphic designer",
+    "interior designer"
+   ],
+   "family": [
+    "design (v.)",
+    "design (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "definition",
+   "image": true,
+   "collocations": [
+    "a clear definition",
+    "a broad definition"
+   ],
+   "family": [
+    "define (v.)",
+    "definable (adj.)",
+    "undefined (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "approximately",
+   "image": true,
+   "collocations": [
+    "approximately equal",
+    "approximately half",
+    "approximately double"
+   ],
+   "family": [
+    "approximate (adj.)",
+    "approximate (v.)",
+    "approximation (n.)"
+   ],
+   "synonyms": [
+    "about",
+    "roughly",
+    "around"
+   ]
+  },
+  {
+   "word": "leadership",
+   "image": true,
+   "collocations": [
+    "leadership skills",
+    "strong leadership",
+    "under the leadership of"
+   ],
+   "family": [
+    "lead (v.)",
+    "leader (n.)",
+    "leading (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "affect",
+   "image": true,
+   "collocations": [
+    "affect health",
+    "adversely affect",
+    "deeply affect someone",
+    "affect performance"
+   ],
+   "family": [
+    "affected (adj.)",
+    "unaffected (adj.)"
+   ],
+   "synonyms": [
+    "influence",
+    "impact"
+   ]
+  },
+  {
+   "word": "academic",
+   "image": true,
+   "collocations": [
+    "academic achievement",
+    "academic research",
+    "academic year",
+    "academic qualifications"
+   ],
+   "family": [
+    "academically (adv.)",
+    "academia (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "soil",
+   "image": false,
+   "collocations": [
+    "soil your clothes"
+   ],
+   "family": [
+    "soiled (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "bullet",
+   "image": true,
+   "collocations": [
+    "fire a bullet",
+    "bullet wound"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "comedy",
+   "image": true,
+   "collocations": [
+    "romantic comedy",
+    "a comedy series"
+   ],
+   "family": [
+    "comedian (n.)",
+    "comic (adj.)",
+    "comedic (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "reduce",
+   "image": true,
+   "collocations": [
+    "reduce costs",
+    "reduce emissions",
+    "reduce the risk",
+    "reduce waste"
+   ],
+   "family": [
+    "reduction (n.)",
+    "reduced (adj.)"
+   ],
+   "synonyms": [
+    "decrease",
+    "lessen"
+   ]
+  },
+  {
+   "word": "strip",
+   "image": true,
+   "collocations": [
+    "a strip of paper"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "unable",
+   "image": true,
+   "collocations": [
+    "be unable to attend",
+    "be unable to afford",
+    "be unable to cope"
+   ],
+   "family": [
+    "able (adj.)",
+    "ability (n.)",
+    "inability (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "associate",
+   "image": true,
+   "collocations": [
+    "associate A with B",
+    "be associated with"
+   ],
+   "family": [
+    "association (n.)",
+    "associated (adj.)"
+   ],
+   "synonyms": [
+    "connect",
+    "link"
+   ]
+  },
+  {
+   "word": "logo",
+   "image": true,
+   "collocations": [
+    "company logo",
+    "design a logo",
+    "distinctive logo"
+   ],
+   "family": [],
+   "synonyms": [
+    "emblem"
+   ]
+  },
+  {
+   "word": "reserve",
+   "image": false,
+   "collocations": [
+    "nature reserve"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "relative",
+   "image": false,
+   "collocations": [
+    "relative importance",
+    "relative to"
+   ],
+   "family": [
+    "relatively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "horrible",
+   "image": true,
+   "collocations": [
+    "a horrible smell",
+    "a horrible experience",
+    "horrible weather"
+   ],
+   "family": [
+    "horribly (adv.)",
+    "horror (n.)",
+    "horrify (v.)",
+    "horrific (adj.)"
+   ],
+   "synonyms": [
+    "awful",
+    "terrible",
+    "dreadful"
+   ]
+  },
+  {
+   "word": "engaged",
+   "image": true,
+   "collocations": [
+    "get engaged",
+    "engaged to someone"
+   ],
+   "family": [
+    "engagement (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "typical",
+   "image": true,
+   "collocations": [
+    "a typical example",
+    "typical of",
+    "a typical day"
+   ],
+   "family": [
+    "typically (adv.)",
+    "atypical (adj.)"
+   ],
+   "synonyms": [
+    "usual"
+   ]
+  },
+  {
+   "word": "emotional",
+   "image": true,
+   "collocations": [
+    "emotional support",
+    "emotional well-being",
+    "emotional development"
+   ],
+   "family": [
+    "emotion (n.)",
+    "emotionally (adv.)",
+    "unemotional (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "buyer",
+   "image": true,
+   "collocations": [
+    "potential buyer",
+    "first-time buyer",
+    "a buyer's market"
+   ],
+   "family": [
+    "buy (v.)",
+    "buying (n.)"
+   ],
+   "synonyms": [
+    "purchaser"
+   ]
+  },
+  {
+   "word": "bureau",
+   "image": true,
+   "collocations": [
+    "tourist bureau",
+    "statistics bureau",
+    "news bureau"
+   ],
+   "family": [],
+   "synonyms": [
+    "office",
+    "agency"
+   ]
+  },
+  {
+   "word": "cycle",
+   "image": true,
+   "collocations": [
+    "life cycle",
+    "water cycle",
+    "vicious cycle"
+   ],
+   "family": [
+    "cyclical (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "sequence",
+   "image": true,
+   "collocations": [
+    "in sequence",
+    "a sequence of events",
+    "the correct sequence"
+   ],
+   "family": [
+    "sequential (adj.)",
+    "sequentially (adv.)"
+   ],
+   "synonyms": [
+    "series"
+   ]
+  }
+ ]
+}

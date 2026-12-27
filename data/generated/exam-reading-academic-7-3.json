@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "n": 27,
+   "explanation": "Cuối đoạn A, tác giả nhận xét rằng các lần nâng tuổi nghỉ học rất ít dựa vào bằng chứng về hiệu quả của năm học thêm. Cụm \"What is striking\" cho thấy tác giả trực tiếp đánh giá vấn đề này, nên đáp án là YES, không phải NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 28,
+   "explanation": "Đoạn B cho biết Halloran phát hiện nhóm buộc phải học thêm có thu nhập cao hơn ở tuổi trung niên. Đoạn C nêu ý kiến của Devanney về vai trò của bằng cấp, nhưng bài đọc không cho biết Halloran đồng ý hay phản đối cách giải thích này. Vì vậy, đáp án là NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 29,
+   "explanation": "Trong đoạn D, chính tác giả nhận xét rằng chương trình cho năm học bắt buộc mới thường được soạn gấp, nên đáp án là YES. Okorie chỉ là người mô tả một trường hợp cụ thể minh họa cho nhận xét đó.",
+   "keyProblem": ""
+  },
+  {
+   "n": 30,
+   "explanation": "Đoạn F cho thấy tác giả thừa nhận thời điểm cải cách trùng với lúc thất nghiệp gia tăng, nhưng cho rằng điều đó chưa đủ để kết luận thất nghiệp là động cơ thực sự. Tác giả còn đưa ra cách giải thích khác, nên đáp án là NO.",
+   "keyProblem": ""
+  },
+  {
+   "n": 31,
+   "explanation": "Đoạn G nêu quan điểm lợi ích tăng tương ứng với số năm đi học để bác bỏ quan điểm đó. Hai cuộc cải cách cùng kéo dài thời gian đi học thêm một năm lại cho kết quả khác nhau, nên đáp án là NO.",
+   "keyProblem": ""
+  },
+  {
+   "n": 32,
+   "explanation": "Đoạn C trình bày lập luận của Devanney (B) rằng bằng cấp giúp ứng viên được ưu tiên hơn khi tuyển dụng dù năng suất không tăng. Halloran (A) chỉ ghi nhận mức chênh lệch thu nhập, không đưa ra cách giải thích này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 33,
+   "explanation": "Đoạn D cho biết Okorie (C) tìm hiểu nội dung học của nhóm học sinh đầu tiên chịu tác động của cải cách. Các em được dạy lại bản rút gọn của phần kiến thức mà đa số đã học. Strand (D) nghiên cứu những trường nào giữ được học sinh ở lại.",
+   "keyProblem": ""
+  },
+  {
+   "n": 34,
+   "explanation": "Đoạn B mô tả cách so sánh hai nhóm sinh cách nhau vài tháng, một nhóm thuộc diện phải học thêm theo luật mới và nhóm kia thì không. Halloran (A) đã áp dụng cách so sánh này, còn Devanney (B) đưa ra ý kiến về nguyên nhân chênh lệch thu nhập.",
+   "keyProblem": ""
+  },
+  {
+   "n": 35,
+   "explanation": "Theo đoạn E, Strand (D) phát hiện các trường giữ được học sinh đã sớm đưa vào các khóa học thực hành mà không cần chỉ đạo từ cấp trên. Thậm chí có hai trường hợp làm trái chỉ đạo. Okorie (C) chủ yếu tìm hiểu học sinh được dạy những gì.",
+   "keyProblem": ""
+  },
+  {
+   "n": 36,
+   "explanation": "Đoạn F viết \"unemployment among the young was rising fast\", nghĩa là tình trạng thất nghiệp trong giới trẻ gia tăng nhanh chóng. Điền \"unemployment\" vì dùng \"work\" sẽ đảo ngược ý của bài đọc.",
+   "keyProblem": ""
+  },
+  {
+   "n": 37,
+   "explanation": "Đoạn F viết \"the educational language as decoration\", nghĩa là Bramwell cho rằng những lời lẽ về giáo dục chỉ dùng để tô điểm cho chính sách. Vì vậy, điền \"decoration\". Từ \"cynicism\" xuất hiện trong phần tác giả phản hồi quan điểm của Bramwell.",
+   "keyProblem": ""
+  },
+  {
+   "n": 38,
+   "explanation": "Đoạn G viết \"The earnings gain survives most attempts to explain it away\", nghĩa là hầu hết các cách lý giải nhằm bác bỏ mức tăng thu nhập đều không thành công. Sau \"attempts to\" cần động từ nguyên mẫu \"explain\", còn \"away\" đã có sẵn trong câu hỏi.",
+   "keyProblem": ""
+  },
+  {
+   "n": 39,
+   "explanation": "Đoạn G nêu giả định mà tác giả bác bỏ bằng cụm \"an additional year is a quantity\", nên điền \"quantity\". Từ \"stock\" được dùng để nói về toàn bộ quá trình đi học, còn \"proportion\" nằm trong cụm \"in proportion\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 40,
+   "explanation": "Đoạn H dùng cụm \"a bridge into work or into further study\" để ví năm học cuối như một cầu nối giúp học sinh đi làm hoặc học tiếp. Vì vậy, điền \"bridge\". Từ \"object\" nằm ở phần sau của câu, khi tác giả so sánh hai kiểu năm học cuối.",
+   "keyProblem": ""
+  }
+ ]
+}

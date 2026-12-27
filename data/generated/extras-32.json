@@ -1,0 +1,1106 @@
+{
+ "items": [
+  {
+   "word": "immigrate",
+   "image": true,
+   "collocations": [
+    "immigrate to a country"
+   ],
+   "family": [
+    "immigration (n.)",
+    "immigrant (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "immigration",
+   "image": true,
+   "collocations": [
+    "immigration policy",
+    "immigration control",
+    "immigration officer"
+   ],
+   "family": [
+    "immigrate (v.)",
+    "immigrant (n.)",
+    "migration (n.)",
+    "emigration (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "imminent",
+   "image": true,
+   "collocations": [
+    "imminent danger",
+    "an imminent threat",
+    "imminent collapse"
+   ],
+   "family": [
+    "imminence (n.)",
+    "imminently (adv.)"
+   ],
+   "synonyms": [
+    "impending"
+   ]
+  },
+  {
+   "word": "immune",
+   "image": true,
+   "collocations": [
+    "immune to infection",
+    "the immune system",
+    "an immune response"
+   ],
+   "family": [
+    "immunity (n.)",
+    "immunise (v.)",
+    "immunisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "impact",
+   "image": true,
+   "collocations": [
+    "have an impact on",
+    "environmental impact",
+    "impact on communities"
+   ],
+   "family": [
+    "impactful (adj.)"
+   ],
+   "synonyms": [
+    "effect",
+    "influence"
+   ]
+  },
+  {
+   "word": "impart",
+   "image": true,
+   "collocations": [
+    "impart knowledge",
+    "impart information",
+    "impart skills"
+   ],
+   "family": [],
+   "synonyms": [
+    "convey",
+    "communicate"
+   ]
+  },
+  {
+   "word": "impartial",
+   "image": true,
+   "collocations": [
+    "impartial advice",
+    "impartial judge",
+    "remain impartial"
+   ],
+   "family": [
+    "impartiality (n.)",
+    "impartially (adv.)",
+    "partial (adj.)"
+   ],
+   "synonyms": [
+    "unbiased",
+    "neutral",
+    "fair"
+   ]
+  },
+  {
+   "word": "imperative",
+   "image": true,
+   "collocations": [
+    "it is imperative that"
+   ],
+   "family": [
+    "imperatively (adv.)"
+   ],
+   "synonyms": [
+    "essential",
+    "crucial",
+    "vital"
+   ]
+  },
+  {
+   "word": "implication",
+   "image": true,
+   "collocations": [
+    "implications for employment",
+    "far-reaching implications"
+   ],
+   "family": [
+    "imply (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "implicit",
+   "image": true,
+   "collocations": [
+    "implicit agreement",
+    "implicit in",
+    "implicit assumption"
+   ],
+   "family": [
+    "implicitly (adv.)"
+   ],
+   "synonyms": [
+    "unstated",
+    "implied"
+   ]
+  },
+  {
+   "word": "imply",
+   "image": true,
+   "collocations": [
+    "imply that",
+    "not necessarily imply",
+    "strongly imply"
+   ],
+   "family": [
+    "implication (n.)",
+    "implied (adj.)"
+   ],
+   "synonyms": [
+    "suggest"
+   ]
+  },
+  {
+   "word": "importance",
+   "image": true,
+   "collocations": [
+    "attach importance to",
+    "of great importance",
+    "recognise the importance of"
+   ],
+   "family": [
+    "important (adj.)",
+    "importantly (adv.)",
+    "unimportant (adj.)"
+   ],
+   "synonyms": [
+    "significance"
+   ]
+  },
+  {
+   "word": "impose",
+   "image": true,
+   "collocations": [
+    "impose restrictions on",
+    "impose a tax on"
+   ],
+   "family": [
+    "imposition (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "impractical",
+   "image": true,
+   "collocations": [
+    "an impractical solution",
+    "highly impractical",
+    "impractical for everyday use"
+   ],
+   "family": [
+    "practical (adj.)",
+    "impracticality (n.)",
+    "impractically (adv.)"
+   ],
+   "synonyms": [
+    "unworkable",
+    "unrealistic"
+   ]
+  },
+  {
+   "word": "inaccessible",
+   "image": true,
+   "collocations": [
+    "inaccessible to visitors",
+    "an inaccessible area",
+    "largely inaccessible"
+   ],
+   "family": [
+    "accessible (adj.)",
+    "accessibility (n.)",
+    "inaccessibility (n.)",
+    "access (n.)"
+   ],
+   "synonyms": [
+    "unreachable"
+   ]
+  },
+  {
+   "word": "inaccurate",
+   "image": true,
+   "collocations": [
+    "inaccurate information",
+    "inaccurate estimate",
+    "factually inaccurate"
+   ],
+   "family": [
+    "accurate (adj.)",
+    "accuracy (n.)",
+    "inaccuracy (n.)",
+    "inaccurately (adv.)"
+   ],
+   "synonyms": [
+    "incorrect",
+    "erroneous"
+   ]
+  },
+  {
+   "word": "inadequate",
+   "image": true,
+   "collocations": [
+    "inadequate funding",
+    "inadequate facilities",
+    "inadequate for the task"
+   ],
+   "family": [
+    "adequate (adj.)",
+    "inadequately (adv.)",
+    "inadequacy (n.)"
+   ],
+   "synonyms": [
+    "insufficient",
+    "unsatisfactory"
+   ]
+  },
+  {
+   "word": "incentive",
+   "image": true,
+   "collocations": [
+    "financial incentive",
+    "provide an incentive",
+    "incentive to work"
+   ],
+   "family": [
+    "incentivise (v.)"
+   ],
+   "synonyms": [
+    "inducement"
+   ]
+  },
+  {
+   "word": "incineration",
+   "image": true,
+   "collocations": [
+    "waste incineration",
+    "incineration plant",
+    "incineration process"
+   ],
+   "family": [
+    "incinerate (v.)",
+    "incinerator (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "incinerator",
+   "image": true,
+   "collocations": [
+    "waste incinerator",
+    "industrial incinerator",
+    "incinerator emissions"
+   ],
+   "family": [
+    "incinerate (v.)",
+    "incineration (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "incline",
+   "image": true,
+   "collocations": [
+    "incline towards a view",
+    "be inclined to agree"
+   ],
+   "family": [
+    "inclination (n.)",
+    "inclined (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "inclined",
+   "image": true,
+   "collocations": [
+    "be inclined to agree",
+    "feel inclined to"
+   ],
+   "family": [
+    "incline (v.)",
+    "inclination (n.)"
+   ],
+   "synonyms": [
+    "disposed",
+    "willing"
+   ]
+  },
+  {
+   "word": "incompatible",
+   "image": true,
+   "collocations": [
+    "incompatible with",
+    "mutually incompatible",
+    "incompatible goals"
+   ],
+   "family": [
+    "compatible (adj.)",
+    "compatibility (n.)",
+    "incompatibility (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "inconsistency",
+   "image": true,
+   "collocations": [
+    "inconsistency between accounts",
+    "internal inconsistency"
+   ],
+   "family": [
+    "inconsistent (adj.)",
+    "inconsistently (adv.)",
+    "consistent (adj.)",
+    "consistency (n.)"
+   ],
+   "synonyms": [
+    "discrepancy",
+    "contradiction"
+   ]
+  },
+  {
+   "word": "increasing",
+   "image": true,
+   "collocations": [
+    "increasing demand",
+    "increasing pressure",
+    "an increasing number of",
+    "increasing concern"
+   ],
+   "family": [
+    "increase (v.)",
+    "increase (n.)",
+    "increasingly (adv.)"
+   ],
+   "synonyms": [
+    "growing",
+    "rising"
+   ]
+  },
+  {
+   "word": "increasingly",
+   "image": true,
+   "collocations": [
+    "increasingly important",
+    "increasingly common",
+    "increasingly concerned",
+    "increasingly difficult"
+   ],
+   "family": [
+    "increase (v.)",
+    "increase (n.)",
+    "increasing (adj.)"
+   ],
+   "synonyms": [
+    "progressively"
+   ]
+  },
+  {
+   "word": "incur",
+   "image": true,
+   "collocations": [
+    "incur costs",
+    "incur losses",
+    "incur debt",
+    "incur a penalty"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "indeed",
+   "image": true,
+   "collocations": [
+    "indeed the case"
+   ],
+   "family": [],
+   "synonyms": [
+    "certainly",
+    "truly"
+   ]
+  },
+  {
+   "word": "independence",
+   "image": true,
+   "collocations": [
+    "financial independence",
+    "gain independence",
+    "maintain independence",
+    "independence from"
+   ],
+   "family": [
+    "independent (adj)",
+    "independently (adv)",
+    "depend (v)",
+    "dependence (n)"
+   ],
+   "synonyms": [
+    "autonomy",
+    "self-reliance"
+   ]
+  },
+  {
+   "word": "independently",
+   "image": true,
+   "collocations": [
+    "live independently",
+    "work independently"
+   ],
+   "family": [
+    "independent (adj.)",
+    "independence (n.)",
+    "dependent (adj.)"
+   ],
+   "synonyms": [
+    "autonomously"
+   ]
+  },
+  {
+   "word": "indicate",
+   "image": true,
+   "collocations": [
+    "indicate a need",
+    "clearly indicate",
+    "indicate that"
+   ],
+   "family": [
+    "indication (n.)",
+    "indicator (n.)",
+    "indicative (adj.)"
+   ],
+   "synonyms": [
+    "show"
+   ]
+  },
+  {
+   "word": "indication",
+   "image": true,
+   "collocations": [
+    "a clear indication",
+    "give an indication of",
+    "little indication"
+   ],
+   "family": [
+    "indicate (v.)",
+    "indicative (adj.)",
+    "indicator (n.)"
+   ],
+   "synonyms": [
+    "sign",
+    "signal"
+   ]
+  },
+  {
+   "word": "indicative",
+   "image": true,
+   "collocations": [
+    "indicative of"
+   ],
+   "family": [
+    "indicate (v.)",
+    "indication (n.)",
+    "indicator (n.)"
+   ],
+   "synonyms": [
+    "suggestive"
+   ]
+  },
+  {
+   "word": "indifference",
+   "image": true,
+   "collocations": [
+    "indifference to suffering",
+    "public indifference",
+    "show indifference"
+   ],
+   "family": [
+    "indifferent (adj.)",
+    "indifferently (adv.)"
+   ],
+   "synonyms": [
+    "apathy",
+    "unconcern"
+   ]
+  },
+  {
+   "word": "indifferent",
+   "image": true,
+   "collocations": [
+    "indifferent to",
+    "remain indifferent"
+   ],
+   "family": [
+    "indifference (n.)",
+    "indifferently (adv.)"
+   ],
+   "synonyms": [
+    "unconcerned",
+    "apathetic"
+   ]
+  },
+  {
+   "word": "indigenous",
+   "image": true,
+   "collocations": [
+    "indigenous peoples",
+    "indigenous languages",
+    "indigenous species",
+    "indigenous to an area"
+   ],
+   "family": [],
+   "synonyms": [
+    "native"
+   ]
+  },
+  {
+   "word": "indirect",
+   "image": true,
+   "collocations": [
+    "indirect impact",
+    "indirect taxes"
+   ],
+   "family": [
+    "indirectly (adv.)",
+    "direct (adj.)",
+    "directly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "indirectly",
+   "image": true,
+   "collocations": [
+    "indirectly affect",
+    "indirectly responsible for",
+    "directly or indirectly"
+   ],
+   "family": [
+    "indirect (adj.)",
+    "direct (adj.)",
+    "directly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "indispensable",
+   "image": true,
+   "collocations": [
+    "indispensable to",
+    "indispensable for",
+    "an indispensable tool",
+    "play an indispensable role"
+   ],
+   "family": [
+    "dispensable (adj.)",
+    "indispensability (n.)"
+   ],
+   "synonyms": [
+    "essential",
+    "vital",
+    "necessary"
+   ]
+  },
+  {
+   "word": "industrialize",
+   "image": true,
+   "collocations": [
+    "industrialize rapidly",
+    "a highly industrialized country",
+    "newly industrialized economies"
+   ],
+   "family": [
+    "industry (n.)",
+    "industrial (adj.)",
+    "industrialization (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ineffective",
+   "image": true,
+   "collocations": [
+    "ineffective treatment",
+    "ineffective policy",
+    "prove ineffective"
+   ],
+   "family": [
+    "effective (adj.)",
+    "ineffectively (adv.)",
+    "ineffectiveness (n.)"
+   ],
+   "synonyms": [
+    "unsuccessful",
+    "ineffectual"
+   ]
+  },
+  {
+   "word": "inefficiency",
+   "image": true,
+   "collocations": [
+    "operational inefficiency",
+    "reduce inefficiency",
+    "administrative inefficiency"
+   ],
+   "family": [
+    "inefficient (adj.)",
+    "inefficiently (adv.)",
+    "efficiency (n.)",
+    "efficient (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "inertia",
+   "image": true,
+   "collocations": [
+    "institutional inertia",
+    "overcome inertia"
+   ],
+   "family": [
+    "inert (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "inevitable",
+   "image": true,
+   "collocations": [
+    "inevitable consequences",
+    "inevitable change",
+    "almost inevitable"
+   ],
+   "family": [
+    "inevitably (adv.)",
+    "inevitability (n.)"
+   ],
+   "synonyms": [
+    "unavoidable",
+    "inescapable"
+   ]
+  },
+  {
+   "word": "inevitably",
+   "image": true,
+   "collocations": [
+    "inevitably lead to",
+    "inevitably involve",
+    "almost inevitably"
+   ],
+   "family": [
+    "inevitable (adj.)",
+    "inevitability (n.)"
+   ],
+   "synonyms": [
+    "unavoidably"
+   ]
+  },
+  {
+   "word": "infect",
+   "image": true,
+   "collocations": [
+    "infect someone with a virus",
+    "become infected",
+    "infect a wound"
+   ],
+   "family": [
+    "infection (n.)",
+    "infectious (adj.)",
+    "infected (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "infectious",
+   "image": true,
+   "collocations": [
+    "infectious disease",
+    "highly infectious"
+   ],
+   "family": [
+    "infect (v.)",
+    "infection (n.)",
+    "infectiousness (n.)"
+   ],
+   "synonyms": [
+    "contagious"
+   ]
+  },
+  {
+   "word": "infer",
+   "image": true,
+   "collocations": [
+    "infer from evidence",
+    "infer that",
+    "reasonably infer"
+   ],
+   "family": [
+    "inference (n.)",
+    "inferential (adj.)"
+   ],
+   "synonyms": [
+    "deduce",
+    "conclude"
+   ]
+  },
+  {
+   "word": "inference",
+   "image": true,
+   "collocations": [
+    "draw an inference",
+    "reasonable inference",
+    "inference from evidence"
+   ],
+   "family": [
+    "infer (v.)",
+    "inferential (adj.)"
+   ],
+   "synonyms": [
+    "deduction",
+    "conclusion"
+   ]
+  },
+  {
+   "word": "inferior",
+   "image": true,
+   "collocations": [
+    "inferior to",
+    "inferior quality",
+    "feel inferior"
+   ],
+   "family": [
+    "inferiority (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "infinite",
+   "image": true,
+   "collocations": [
+    "infinite possibilities",
+    "infinite patience",
+    "an infinite supply"
+   ],
+   "family": [
+    "infinity (n.)",
+    "infinitely (adv.)",
+    "finite (adj.)"
+   ],
+   "synonyms": [
+    "limitless",
+    "boundless",
+    "endless"
+   ]
+  },
+  {
+   "word": "inflation",
+   "image": true,
+   "collocations": [
+    "the rate of inflation",
+    "rising inflation",
+    "curb inflation",
+    "keep pace with inflation"
+   ],
+   "family": [
+    "inflate (v.)",
+    "inflationary (adj.)",
+    "inflated (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "inflict",
+   "image": true,
+   "collocations": [
+    "inflict damage on",
+    "inflict pain on",
+    "inflict suffering on"
+   ],
+   "family": [
+    "infliction (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "influence",
+   "image": true,
+   "collocations": [
+    "have an influence on",
+    "a positive influence"
+   ],
+   "family": [
+    "influential (adj.)"
+   ],
+   "synonyms": [
+    "impact"
+   ]
+  },
+  {
+   "word": "influential",
+   "image": true,
+   "collocations": [
+    "influential figure",
+    "highly influential",
+    "influential in shaping policy"
+   ],
+   "family": [
+    "influence (n.)",
+    "influence (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "informal",
+   "image": true,
+   "collocations": [
+    "informal chat",
+    "informal language"
+   ],
+   "family": [
+    "informally (adv.)",
+    "informality (n.)",
+    "formal (adj.)"
+   ],
+   "synonyms": [
+    "casual",
+    "relaxed"
+   ]
+  },
+  {
+   "word": "infringement",
+   "image": true,
+   "collocations": [
+    "copyright infringement",
+    "patent infringement",
+    "infringement of rights"
+   ],
+   "family": [
+    "infringe (v.)"
+   ],
+   "synonyms": [
+    "violation",
+    "breach"
+   ]
+  },
+  {
+   "word": "inhabit",
+   "image": true,
+   "collocations": [
+    "inhabit an island",
+    "inhabit coastal waters",
+    "densely inhabited areas"
+   ],
+   "family": [
+    "inhabitant (n.)",
+    "inhabitable (adj.)",
+    "uninhabited (adj.)"
+   ],
+   "synonyms": [
+    "occupy",
+    "live in"
+   ]
+  },
+  {
+   "word": "inhabitant",
+   "image": true,
+   "collocations": [
+    "local inhabitants",
+    "the inhabitants of a city",
+    "original inhabitants"
+   ],
+   "family": [
+    "inhabit (v.)",
+    "inhabited (adj.)",
+    "uninhabited (adj.)",
+    "inhabitable (adj.)"
+   ],
+   "synonyms": [
+    "resident"
+   ]
+  },
+  {
+   "word": "inherit",
+   "image": true,
+   "collocations": [
+    "inherit property",
+    "inherit a fortune",
+    "inherit from"
+   ],
+   "family": [
+    "inheritance (n.)",
+    "inherited (adj.)",
+    "inheritor (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "inhibit",
+   "image": true,
+   "collocations": [
+    "inhibit growth",
+    "inhibit development",
+    "inhibit enzyme activity"
+   ],
+   "family": [
+    "inhibition (n.)",
+    "inhibitor (n.)",
+    "inhibitory (adj.)",
+    "inhibited (adj.)"
+   ],
+   "synonyms": [
+    "hinder",
+    "restrain",
+    "suppress"
+   ]
+  },
+  {
+   "word": "initiate",
+   "image": true,
+   "collocations": [
+    "initiate negotiations",
+    "initiate a project"
+   ],
+   "family": [
+    "initiation (n.)",
+    "initiator (n.)",
+    "initiative (n.)"
+   ],
+   "synonyms": [
+    "begin",
+    "launch"
+   ]
+  },
+  {
+   "word": "inland",
+   "image": true,
+   "collocations": [
+    "inland areas",
+    "inland waterways"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "innovate",
+   "image": true,
+   "collocations": [
+    "continue to innovate",
+    "innovate in healthcare",
+    "ability to innovate"
+   ],
+   "family": [
+    "innovation (n.)",
+    "innovative (adj.)",
+    "innovator (n.)",
+    "innovatively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "innumerable",
+   "image": true,
+   "collocations": [
+    "innumerable examples",
+    "innumerable opportunities",
+    "innumerable times"
+   ],
+   "family": [
+    "numerous (adj.)",
+    "numerable (adj.)"
+   ],
+   "synonyms": [
+    "countless",
+    "numberless"
+   ]
+  },
+  {
+   "word": "inquiry",
+   "image": true,
+   "collocations": [
+    "public inquiry",
+    "inquiry into"
+   ],
+   "family": [
+    "inquire (v.)"
+   ],
+   "synonyms": [
+    "investigation",
+    "enquiry"
+   ]
+  },
+  {
+   "word": "insert",
+   "image": true,
+   "collocations": [
+    "insert into",
+    "insert a card",
+    "insert an image"
+   ],
+   "family": [
+    "insertion (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "insight",
+   "image": true,
+   "collocations": [
+    "insight into",
+    "gain insight",
+    "provide insight",
+    "valuable insight"
+   ],
+   "family": [
+    "insightful (adj.)"
+   ],
+   "synonyms": [
+    "understanding"
+   ]
+  },
+  {
+   "word": "insignificant",
+   "image": true,
+   "collocations": [
+    "an insignificant amount",
+    "seem insignificant"
+   ],
+   "family": [
+    "significant (adj.)",
+    "insignificance (n.)",
+    "insignificantly (adv.)",
+    "significance (n.)"
+   ],
+   "synonyms": [
+    "negligible",
+    "trivial",
+    "minor"
+   ]
+  },
+  {
+   "word": "insofar",
+   "image": true,
+   "collocations": [
+    "insofar as possible",
+    "insofar as it affects",
+    "insofar as we know"
+   ],
+   "family": [],
+   "synonyms": []
+  }
+ ]
+}

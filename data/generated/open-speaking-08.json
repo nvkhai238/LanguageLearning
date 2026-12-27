@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_money_shopping_001",
+   "topic": "Business",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "a bargain",
+     "vi": "món hời"
+    },
+    {
+     "en": "pay off",
+     "vi": "mang lại kết quả tốt, được đền đáp"
+    },
+    {
+     "en": "value for money",
+     "vi": "đáng đồng tiền"
+    },
+    {
+     "en": "a false economy",
+     "vi": "tiết kiệm kiểu lợi bất cập hại (rẻ lúc đầu nhưng rốt cuộc tốn hơn)"
+    },
+    {
+     "en": "splash out on something",
+     "vi": "vung tiền mua thứ gì đó mình thích"
+    },
+    {
+     "en": "second-hand",
+     "vi": "đồ cũ, đã qua sử dụng"
+    },
+    {
+     "en": "get your money's worth",
+     "vi": "dùng cho đáng số tiền đã bỏ ra"
+    },
+    {
+     "en": "live within your means",
+     "vi": "chi tiêu trong khả năng của mình"
+    },
+    {
+     "en": "tighten your belt",
+     "vi": "thắt lưng buộc bụng"
+    },
+    {
+     "en": "shop around",
+     "vi": "tham khảo giá nhiều nơi trước khi mua"
+    }
+   ]
+  },
+  {
+   "id": "set_sport_free_time_001",
+   "topic": "Health",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "be into something",
+     "vi": "rất thích, mê cái gì đó"
+    },
+    {
+     "en": "take something up",
+     "vi": "bắt đầu chơi hoặc theo đuổi (một môn thể thao, sở thích)"
+    },
+    {
+     "en": "get out of breath",
+     "vi": "thở hổn hển, hụt hơi"
+    },
+    {
+     "en": "switch off",
+     "vi": "tạm gác công việc và lo lắng để đầu óc nghỉ ngơi"
+    },
+    {
+     "en": "be rusty",
+     "vi": "bị xuống tay nghề do lâu không luyện tập"
+    },
+    {
+     "en": "wind down",
+     "vi": "thư giãn dần vào cuối ngày"
+    },
+    {
+     "en": "for the sake of it",
+     "vi": "chỉ vì thích, không nhằm mục đích gì khác"
+    },
+    {
+     "en": "spectator sport",
+     "vi": "môn thể thao chủ yếu để xem"
+    },
+    {
+     "en": "sedentary",
+     "vi": "ít vận động, ngồi nhiều"
+    },
+    {
+     "en": "downtime",
+     "vi": "thời gian nghỉ ngơi, lúc rảnh rỗi"
+    }
+   ]
+  },
+  {
+   "id": "set_delayed_consequences_r2c01",
+   "topic": "Psychology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "in hindsight",
+     "vi": "giờ nhìn lại thì"
+    },
+    {
+     "en": "the penny drops",
+     "vi": "chợt vỡ lẽ, bỗng hiểu ra"
+    },
+    {
+     "en": "end up doing something",
+     "vi": "rốt cuộc lại làm gì đó (ngoài dự tính)"
+    },
+    {
+     "en": "a turning point",
+     "vi": "bước ngoặt"
+    },
+    {
+     "en": "play it safe",
+     "vi": "chọn phương án an toàn"
+    },
+    {
+     "en": "have a bearing on something",
+     "vi": "có ảnh hưởng, liên quan đến điều gì đó"
+    },
+    {
+     "en": "a knock-on effect",
+     "vi": "hệ quả dây chuyền"
+    },
+    {
+     "en": "weigh up the options",
+     "vi": "cân nhắc các lựa chọn"
+    },
+    {
+     "en": "far-reaching",
+     "vi": "có ảnh hưởng sâu rộng"
+    },
+    {
+     "en": "on the strength of something",
+     "vi": "chỉ dựa vào, chỉ vì một điều gì đó"
+    }
+   ]
+  },
+  {
+   "id": "set_childhood_belief_r2c02",
+   "topic": "Psychology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "grow out of something",
+     "vi": "lớn lên thì không còn tin hoặc làm điều gì đó nữa"
+    },
+    {
+     "en": "take something at face value",
+     "vi": "tin ngay điều gì đó mà không nghi ngờ"
+    },
+    {
+     "en": "it dawned on me",
+     "vi": "tôi dần nhận ra"
+    },
+    {
+     "en": "cling to a belief",
+     "vi": "cố bám lấy một niềm tin"
+    },
+    {
+     "en": "make sense of something",
+     "vi": "hiểu được điều khó hiểu"
+    },
+    {
+     "en": "work things out for yourself",
+     "vi": "tự mình tìm hiểu và rút ra kết luận"
+    },
+    {
+     "en": "a rite of passage",
+     "vi": "dấu mốc trưởng thành"
+    },
+    {
+     "en": "look up to someone",
+     "vi": "ngưỡng mộ, kính trọng ai đó"
+    },
+    {
+     "en": "wear off",
+     "vi": "phai dần, mất dần"
+    },
+    {
+     "en": "naive",
+     "vi": "ngây thơ, cả tin"
+    }
+   ]
+  },
+  {
+   "id": "set_fading_tradition_r2c03",
+   "topic": "Culture",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "die out",
+     "vi": "mai một rồi biến mất hẳn"
+    },
+    {
+     "en": "keep something alive",
+     "vi": "gìn giữ, duy trì điều gì đó"
+    },
+    {
+     "en": "hand something down",
+     "vi": "truyền lại cho thế hệ sau"
+    },
+    {
+     "en": "fall by the wayside",
+     "vi": "bị bỏ dở, bị bỏ rơi giữa chừng"
+    },
+    {
+     "en": "go through the motions",
+     "vi": "làm cho có lệ"
+    },
+    {
+     "en": "be steeped in something",
+     "vi": "thấm đẫm, giàu (lịch sử, truyền thống...)"
+    },
+    {
+     "en": "put on a spread",
+     "vi": "bày biện mâm cao cỗ đầy đãi khách"
+    },
+    {
+     "en": "drop in on someone",
+     "vi": "tiện thể ghé thăm ai đó mà không hẹn trước"
+    },
+    {
+     "en": "the done thing",
+     "vi": "điều nên làm theo phép lịch sự, lệ thường"
+    },
+    {
+     "en": "peter out",
+     "vi": "lụi dần rồi chấm dứt"
+    }
+   ]
+  },
+  {
+   "id": "set_hard_honesty_r2c04",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "break something to someone gently",
+     "vi": "lựa lời báo tin buồn cho ai đó"
+    },
+    {
+     "en": "beat about the bush",
+     "vi": "nói vòng vo tam quốc"
+    },
+    {
+     "en": "come clean",
+     "vi": "thú nhận sự thật"
+    },
+    {
+     "en": "have someone's best interests at heart",
+     "vi": "thật lòng muốn điều tốt cho ai đó"
+    },
+    {
+     "en": "bite your tongue",
+     "vi": "cố nhịn không nói ra"
+    },
+    {
+     "en": "a white lie",
+     "vi": "lời nói dối vô hại"
+    },
+    {
+     "en": "get something off your chest",
+     "vi": "nói ra điều canh cánh trong lòng cho nhẹ nhõm"
+    },
+    {
+     "en": "put it bluntly",
+     "vi": "nói thẳng, nói toạc ra"
+    },
+    {
+     "en": "back down",
+     "vi": "nhượng bộ, không khăng khăng nữa"
+    },
+    {
+     "en": "take something on board",
+     "vi": "tiếp thu (góp ý, lời khuyên)"
+    }
+   ]
+  }
+ ]
+}

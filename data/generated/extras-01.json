@@ -1,0 +1,1000 @@
+{
+ "items": [
+  {
+   "word": "service",
+   "image": true,
+   "collocations": [
+    "customer service"
+   ],
+   "family": [
+    "serve (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "general",
+   "image": false,
+   "collocations": [
+    "general overview"
+   ],
+   "family": [
+    "generally (adv.)",
+    "generalise (v.)",
+    "generalisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "security",
+   "image": true,
+   "collocations": [
+    "security measures",
+    "data security",
+    "security guard"
+   ],
+   "family": [
+    "secure (adj.)",
+    "secure (v.)",
+    "securely (adv.)",
+    "insecurity (n.)"
+   ],
+   "synonyms": [
+    "protection",
+    "safety"
+   ]
+  },
+  {
+   "word": "available",
+   "image": true,
+   "collocations": [
+    "readily available",
+    "available to everyone",
+    "available for use",
+    "make something available"
+   ],
+   "family": [
+    "availability (n.)",
+    "unavailable (adj.)"
+   ],
+   "synonyms": [
+    "obtainable",
+    "accessible"
+   ]
+  },
+  {
+   "word": "able",
+   "image": true,
+   "collocations": [
+    "be able to"
+   ],
+   "family": [
+    "ability (n.)",
+    "unable (adj.)",
+    "ably (adv.)"
+   ],
+   "synonyms": [
+    "capable"
+   ]
+  },
+  {
+   "word": "policy",
+   "image": true,
+   "collocations": [
+    "government policy",
+    "implement a policy",
+    "foreign policy"
+   ],
+   "family": [
+    "policymaker (n.)",
+    "policymaking (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "department",
+   "image": true,
+   "collocations": [
+    "sales department",
+    "government department",
+    "department head"
+   ],
+   "family": [
+    "departmental (adj.)"
+   ],
+   "synonyms": [
+    "division",
+    "section"
+   ]
+  },
+  {
+   "word": "press",
+   "image": false,
+   "collocations": [
+    "freedom of the press",
+    "press conference"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "president",
+   "image": true,
+   "collocations": [
+    "elect a president",
+    "presidential election",
+    "vice president"
+   ],
+   "family": [
+    "presidential (adj.)",
+    "presidency (n.)",
+    "preside (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "sort",
+   "image": true,
+   "collocations": [
+    "all sorts of"
+   ],
+   "family": [],
+   "synonyms": [
+    "type",
+    "kind"
+   ]
+  },
+  {
+   "word": "main",
+   "image": true,
+   "collocations": [
+    "main reason",
+    "main entrance",
+    "main concern"
+   ],
+   "family": [
+    "mainly (adv.)"
+   ],
+   "synonyms": [
+    "principal",
+    "chief",
+    "primary"
+   ]
+  },
+  {
+   "word": "total",
+   "image": true,
+   "collocations": [
+    "total cost",
+    "total energy consumption"
+   ],
+   "family": [
+    "totally (adv.)",
+    "totality (n.)"
+   ],
+   "synonyms": [
+    "entire"
+   ]
+  },
+  {
+   "word": "access",
+   "image": true,
+   "collocations": [
+    "access to education",
+    "internet access",
+    "gain access to"
+   ],
+   "family": [
+    "accessible (adj.)",
+    "inaccessible (adj.)",
+    "accessibility (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "property",
+   "image": true,
+   "collocations": [
+    "private property",
+    "intellectual property"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "cell",
+   "image": true,
+   "collocations": [
+    "blood cells",
+    "stem cells"
+   ],
+   "family": [
+    "cellular (adj.)",
+    "unicellular (adj.)",
+    "multicellular (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "rest",
+   "image": true,
+   "collocations": [
+    "have a rest",
+    "get some rest"
+   ],
+   "family": [
+    "restful (adj.)",
+    "restless (adj.)",
+    "rested (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "location",
+   "image": true,
+   "collocations": [
+    "central location",
+    "ideal location",
+    "exact location"
+   ],
+   "family": [
+    "locate (v.)",
+    "located (adj.)",
+    "relocate (v.)"
+   ],
+   "synonyms": [
+    "place",
+    "position",
+    "site"
+   ]
+  },
+  {
+   "word": "privacy",
+   "image": true,
+   "collocations": [
+    "protect privacy",
+    "invasion of privacy",
+    "privacy settings",
+    "in the privacy of your home"
+   ],
+   "family": [
+    "private (adj.)",
+    "privately (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "process",
+   "image": true,
+   "collocations": [
+    "a gradual process",
+    "in the process of"
+   ],
+   "family": [
+    "processing (n.)"
+   ],
+   "synonyms": [
+    "procedure"
+   ]
+  },
+  {
+   "word": "county",
+   "image": true,
+   "collocations": [
+    "county council",
+    "county town",
+    "county boundary"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "insurance",
+   "image": true,
+   "collocations": [
+    "take out insurance",
+    "health insurance",
+    "insurance premium",
+    "insurance claim"
+   ],
+   "family": [
+    "insure (v.)",
+    "insurer (n.)",
+    "insured (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "management",
+   "image": true,
+   "collocations": [
+    "time management",
+    "waste management",
+    "management skills"
+   ],
+   "family": [
+    "manage (v.)",
+    "manager (n.)",
+    "managerial (adj.)",
+    "manageable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "development",
+   "image": true,
+   "collocations": [
+    "economic development",
+    "child development",
+    "sustainable development"
+   ],
+   "family": [
+    "develop (v.)",
+    "developer (n.)",
+    "developing (adj.)",
+    "developmental (adj.)"
+   ],
+   "synonyms": [
+    "growth",
+    "progress"
+   ]
+  },
+  {
+   "word": "current",
+   "image": true,
+   "collocations": [
+    "the current situation",
+    "current affairs"
+   ],
+   "family": [
+    "currently (adv.)"
+   ],
+   "synonyms": [
+    "present",
+    "existing"
+   ]
+  },
+  {
+   "word": "link",
+   "image": true,
+   "collocations": [
+    "a link between"
+   ],
+   "family": [
+    "linked (adj.)",
+    "linkage (n.)"
+   ],
+   "synonyms": [
+    "connection"
+   ]
+  },
+  {
+   "word": "network",
+   "image": true,
+   "collocations": [
+    "transport network",
+    "wireless network",
+    "support network"
+   ],
+   "family": [
+    "networking (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "sometimes",
+   "image": true,
+   "collocations": [
+    "sometimes feel",
+    "sometimes happen",
+    "only sometimes"
+   ],
+   "family": [],
+   "synonyms": [
+    "occasionally",
+    "at times"
+   ]
+  },
+  {
+   "word": "guide",
+   "image": true,
+   "collocations": [
+    "tour guide"
+   ],
+   "family": [
+    "guidance (n.)",
+    "guided (adj.)",
+    "guidebook (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "risk",
+   "image": true,
+   "collocations": [
+    "take a risk",
+    "at risk",
+    "reduce the risk"
+   ],
+   "family": [
+    "risky (adj.)"
+   ],
+   "synonyms": [
+    "danger"
+   ]
+  },
+  {
+   "word": "legal",
+   "image": false,
+   "collocations": [
+    "perfectly legal"
+   ],
+   "family": [
+    "legally (adv.)",
+    "legality (n.)",
+    "illegal (adj.)",
+    "legalise (v.)"
+   ],
+   "synonyms": [
+    "lawful"
+   ]
+  },
+  {
+   "word": "series",
+   "image": true,
+   "collocations": [
+    "a series of events",
+    "a lecture series"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "huge",
+   "image": true,
+   "collocations": [
+    "huge amount",
+    "huge difference",
+    "huge impact",
+    "huge success"
+   ],
+   "family": [
+    "hugely (adv.)"
+   ],
+   "synonyms": [
+    "enormous",
+    "immense",
+    "massive"
+   ]
+  },
+  {
+   "word": "decision",
+   "image": true,
+   "collocations": [
+    "make a decision",
+    "reach a decision",
+    "informed decision",
+    "final decision"
+   ],
+   "family": [
+    "decide (v.)",
+    "decisive (adj.)",
+    "decisively (adv.)",
+    "indecision (n.)"
+   ],
+   "synonyms": [
+    "choice"
+   ]
+  },
+  {
+   "word": "worth",
+   "image": false,
+   "collocations": [
+    "be worth doing",
+    "be worth the effort"
+   ],
+   "family": [
+    "worthless (adj.)",
+    "worthy (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "serious",
+   "image": true,
+   "collocations": [
+    "serious damage",
+    "serious consequences"
+   ],
+   "family": [
+    "seriously (adv.)",
+    "seriousness (n.)"
+   ],
+   "synonyms": [
+    "severe",
+    "grave"
+   ]
+  },
+  {
+   "word": "charge",
+   "image": false,
+   "collocations": [
+    "free of charge"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "previous",
+   "image": true,
+   "collocations": [
+    "previous experience",
+    "previous studies",
+    "the previous year"
+   ],
+   "family": [
+    "previously (adv.)"
+   ],
+   "synonyms": [
+    "prior"
+   ]
+  },
+  {
+   "word": "safety",
+   "image": true,
+   "collocations": [
+    "road safety",
+    "safety standards",
+    "for safety reasons"
+   ],
+   "family": [
+    "safe (adj.)",
+    "safely (adv.)",
+    "unsafe (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "chief",
+   "image": true,
+   "collocations": [
+    "chief concern",
+    "chief reason"
+   ],
+   "family": [
+    "chiefly (adv.)"
+   ],
+   "synonyms": [
+    "main",
+    "principal"
+   ]
+  },
+  {
+   "word": "engine",
+   "image": true,
+   "collocations": [
+    "start the engine",
+    "jet engine"
+   ],
+   "family": [],
+   "synonyms": [
+    "motor"
+   ]
+  },
+  {
+   "word": "equipment",
+   "image": true,
+   "collocations": [
+    "sports equipment",
+    "medical equipment",
+    "safety equipment",
+    "a piece of equipment"
+   ],
+   "family": [
+    "equip (v.)",
+    "equipped (adj.)"
+   ],
+   "synonyms": [
+    "gear"
+   ]
+  },
+  {
+   "word": "involved",
+   "image": true,
+   "collocations": [
+    "get involved in",
+    "actively involved"
+   ],
+   "family": [
+    "involve (v.)",
+    "involvement (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "pain",
+   "image": true,
+   "collocations": [
+    "sharp pain",
+    "chronic pain",
+    "relieve pain"
+   ],
+   "family": [
+    "painful (adj.)",
+    "painless (adj.)",
+    "painfully (adv.)"
+   ],
+   "synonyms": [
+    "ache"
+   ]
+  },
+  {
+   "word": "industry",
+   "image": false,
+   "collocations": [
+    "heavy industry",
+    "the tourism industry",
+    "the manufacturing industry"
+   ],
+   "family": [
+    "industrial (adj.)",
+    "industrialise (v.)",
+    "industrialisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "council",
+   "image": true,
+   "collocations": [
+    "local council",
+    "city council",
+    "council member",
+    "student council"
+   ],
+   "family": [
+    "councillor (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "central",
+   "image": true,
+   "collocations": [
+    "central location"
+   ],
+   "family": [
+    "centrally (adv.)",
+    "centre (n.)",
+    "centralise (v.)",
+    "centralisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "army",
+   "image": true,
+   "collocations": [
+    "join the army",
+    "serve in the army"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "amount",
+   "image": true,
+   "collocations": [
+    "a large amount of",
+    "total amount"
+   ],
+   "family": [],
+   "synonyms": [
+    "quantity"
+   ]
+  },
+  {
+   "word": "financial",
+   "image": true,
+   "collocations": [
+    "financial support",
+    "financial difficulties",
+    "financial stability",
+    "financial services"
+   ],
+   "family": [
+    "finance (n.)",
+    "finance (v.)",
+    "financially (adv.)"
+   ],
+   "synonyms": [
+    "monetary"
+   ]
+  },
+  {
+   "word": "respect",
+   "image": true,
+   "collocations": [
+    "show respect for",
+    "mutual respect"
+   ],
+   "family": [
+    "respectful (adj.)",
+    "respectfully (adv.)",
+    "respectable (adj.)",
+    "disrespect (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "standard",
+   "image": true,
+   "collocations": [
+    "meet a standard",
+    "standard of living",
+    "safety standards"
+   ],
+   "family": [
+    "standardise (v.)",
+    "standardisation (n.)",
+    "substandard (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "career",
+   "image": true,
+   "collocations": [
+    "career prospects",
+    "career development",
+    "pursue a career",
+    "a career in teaching"
+   ],
+   "family": [
+    "careerist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "relationship",
+   "image": true,
+   "collocations": [
+    "build a relationship",
+    "a close relationship"
+   ],
+   "family": [
+    "relate (v.)",
+    "related (adj.)",
+    "relation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "responsible",
+   "image": true,
+   "collocations": [
+    "responsible for"
+   ],
+   "family": [
+    "responsibility (n.)",
+    "responsibly (adv.)",
+    "irresponsible (adj.)",
+    "irresponsibly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "comment",
+   "image": true,
+   "collocations": [
+    "make a comment",
+    "constructive comments",
+    "no comment"
+   ],
+   "family": [
+    "commentary (n.)",
+    "commentator (n.)"
+   ],
+   "synonyms": [
+    "remark"
+   ]
+  },
+  {
+   "word": "protect",
+   "image": true,
+   "collocations": [
+    "protect the environment",
+    "protect against disease",
+    "protect from harm",
+    "protect privacy"
+   ],
+   "family": [
+    "protection (n.)",
+    "protective (adj.)",
+    "protector (n.)",
+    "unprotected (adj.)"
+   ],
+   "synonyms": [
+    "safeguard",
+    "shield"
+   ]
+  },
+  {
+   "word": "season",
+   "image": true,
+   "collocations": [
+    "rainy season"
+   ],
+   "family": [
+    "seasonal (adj.)",
+    "seasonally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "completely",
+   "image": true,
+   "collocations": [
+    "completely different",
+    "completely forget",
+    "completely agree"
+   ],
+   "family": [
+    "complete (adj.)",
+    "completion (n.)",
+    "incomplete (adj.)"
+   ],
+   "synonyms": [
+    "entirely",
+    "totally",
+    "wholly"
+   ]
+  },
+  {
+   "word": "otherwise",
+   "image": true,
+   "collocations": [],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "loss",
+   "image": true,
+   "collocations": [
+    "hearing loss",
+    "job losses"
+   ],
+   "family": [
+    "lose (v.)",
+    "lost (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "delivery",
+   "image": true,
+   "collocations": [
+    "free delivery",
+    "delivery service",
+    "delivery driver"
+   ],
+   "family": [
+    "deliver (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "race",
+   "image": true,
+   "collocations": [
+    "win a race",
+    "a relay race"
+   ],
+   "family": [
+    "racer (n.)",
+    "racing (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "content",
+   "image": true,
+   "collocations": [
+    "online content"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "status",
+   "image": true,
+   "collocations": [
+    "social status",
+    "status symbol"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "beat",
+   "image": true,
+   "collocations": [
+    "beat an opponent"
+   ],
+   "family": [
+    "unbeaten (adj.)"
+   ],
+   "synonyms": [
+    "defeat"
+   ]
+  },
+  {
+   "word": "agreement",
+   "image": true,
+   "collocations": [
+    "reach an agreement",
+    "sign an agreement"
+   ],
+   "family": [
+    "agree (v.)",
+    "disagree (v.)",
+    "disagreement (n.)"
+   ],
+   "synonyms": [
+    "accord"
+   ]
+  },
+  {
+   "word": "treatment",
+   "image": true,
+   "collocations": [
+    "receive treatment",
+    "medical treatment"
+   ],
+   "family": [
+    "treat (v.)",
+    "treatable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "term",
+   "image": false,
+   "collocations": [
+    "terms and conditions"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "protection",
+   "image": true,
+   "collocations": [
+    "protection against",
+    "environmental protection",
+    "provide protection"
+   ],
+   "family": [
+    "protect (v.)",
+    "protective (adj.)",
+    "protector (n.)"
+   ],
+   "synonyms": [
+    "defence"
+   ]
+  },
+  {
+   "word": "professor",
+   "image": true,
+   "collocations": [
+    "university professor",
+    "professor of economics",
+    "visiting professor"
+   ],
+   "family": [
+    "professorship (n.)",
+    "professorial (adj.)"
+   ],
+   "synonyms": []
+  }
+ ]
+}

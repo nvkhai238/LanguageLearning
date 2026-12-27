@@ -1,0 +1,599 @@
+{
+ "items": [
+  {
+   "word": "variable",
+   "image": true,
+   "collocations": [
+    "variable costs",
+    "variable weather"
+   ],
+   "family": [
+    "vary (v.)",
+    "variation (n.)",
+    "variability (n.)",
+    "invariable (adj.)"
+   ],
+   "synonyms": [
+    "changeable"
+   ]
+  },
+  {
+   "word": "variance",
+   "image": true,
+   "collocations": [
+    "variance between groups"
+   ],
+   "family": [
+    "vary (v.)",
+    "variation (n.)",
+    "variable (adj.)",
+    "varied (adj.)"
+   ],
+   "synonyms": [
+    "difference",
+    "discrepancy"
+   ]
+  },
+  {
+   "word": "variant",
+   "image": true,
+   "collocations": [
+    "a variant of",
+    "genetic variant",
+    "regional variant",
+    "variant spelling"
+   ],
+   "family": [
+    "vary (v.)",
+    "variation (n.)",
+    "variable (adj.)",
+    "variety (n.)"
+   ],
+   "synonyms": [
+    "version",
+    "variation"
+   ]
+  },
+  {
+   "word": "variation",
+   "image": true,
+   "collocations": [
+    "seasonal variation",
+    "variation in temperature",
+    "genetic variation"
+   ],
+   "family": [
+    "vary (v.)",
+    "variable (adj.)",
+    "variety (n.)",
+    "varied (adj.)"
+   ],
+   "synonyms": [
+    "difference",
+    "fluctuation"
+   ]
+  },
+  {
+   "word": "vary",
+   "image": true,
+   "collocations": [
+    "vary considerably",
+    "vary from place to place",
+    "vary according to"
+   ],
+   "family": [
+    "variation (n.)",
+    "variety (n.)",
+    "varied (adj.)",
+    "variable (adj.)"
+   ],
+   "synonyms": [
+    "differ",
+    "change"
+   ]
+  },
+  {
+   "word": "vegan",
+   "image": true,
+   "collocations": [],
+   "family": [
+    "veganism (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "vegetarian",
+   "image": true,
+   "collocations": [
+    "become a vegetarian"
+   ],
+   "family": [
+    "vegetarianism (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "velocity",
+   "image": true,
+   "collocations": [
+    "high velocity",
+    "constant velocity",
+    "terminal velocity"
+   ],
+   "family": [],
+   "synonyms": [
+    "speed"
+   ]
+  },
+  {
+   "word": "verbal",
+   "image": true,
+   "collocations": [
+    "a verbal agreement",
+    "verbal communication",
+    "a verbal warning"
+   ],
+   "family": [
+    "verbally (adv.)",
+    "verbalise (v.)",
+    "non-verbal (adj.)"
+   ],
+   "synonyms": [
+    "oral",
+    "spoken"
+   ]
+  },
+  {
+   "word": "verge",
+   "image": true,
+   "collocations": [
+    "on the verge of extinction",
+    "on the verge of doing something"
+   ],
+   "family": [],
+   "synonyms": [
+    "brink",
+    "edge"
+   ]
+  },
+  {
+   "word": "verification",
+   "image": true,
+   "collocations": [
+    "identity verification",
+    "independent verification",
+    "verification process"
+   ],
+   "family": [
+    "verify (v.)",
+    "verifiable (adj.)"
+   ],
+   "synonyms": [
+    "confirmation",
+    "validation"
+   ]
+  },
+  {
+   "word": "verify",
+   "image": true,
+   "collocations": [
+    "verify information",
+    "verify someone's identity",
+    "verify the accuracy of"
+   ],
+   "family": [
+    "verification (n.)",
+    "verifiable (adj.)"
+   ],
+   "synonyms": [
+    "confirm",
+    "check"
+   ]
+  },
+  {
+   "word": "vernacular",
+   "image": true,
+   "collocations": [
+    "the local vernacular",
+    "in the vernacular"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "vessel",
+   "image": true,
+   "collocations": [
+    "a fishing vessel",
+    "a cargo vessel"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "viable",
+   "image": true,
+   "collocations": [
+    "viable option",
+    "economically viable",
+    "viable solution"
+   ],
+   "family": [
+    "viability (n.)"
+   ],
+   "synonyms": [
+    "feasible",
+    "workable"
+   ]
+  },
+  {
+   "word": "viewpoint",
+   "image": true,
+   "collocations": [
+    "from my viewpoint",
+    "express a viewpoint",
+    "opposing viewpoints"
+   ],
+   "family": [
+    "view (n.)"
+   ],
+   "synonyms": [
+    "perspective",
+    "standpoint"
+   ]
+  },
+  {
+   "word": "violate",
+   "image": true,
+   "collocations": [
+    "violate the law",
+    "violate an agreement"
+   ],
+   "family": [
+    "violation (n.)",
+    "violator (n.)"
+   ],
+   "synonyms": [
+    "breach",
+    "contravene"
+   ]
+  },
+  {
+   "word": "violation",
+   "image": true,
+   "collocations": [
+    "a violation of the law",
+    "in violation of",
+    "a traffic violation"
+   ],
+   "family": [
+    "violate (v.)",
+    "violator (n.)"
+   ],
+   "synonyms": [
+    "breach",
+    "infringement"
+   ]
+  },
+  {
+   "word": "violent",
+   "image": true,
+   "collocations": [
+    "violent behaviour",
+    "violent crime"
+   ],
+   "family": [
+    "violence (n.)",
+    "violently (adv.)",
+    "nonviolent (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "visible",
+   "image": true,
+   "collocations": [
+    "clearly visible",
+    "visible to the naked eye",
+    "visible improvement"
+   ],
+   "family": [
+    "visibility (n.)",
+    "invisible (adj.)",
+    "visibly (adv.)"
+   ],
+   "synonyms": [
+    "observable"
+   ]
+  },
+  {
+   "word": "visualize",
+   "image": true,
+   "collocations": [
+    "visualize a scene",
+    "visualize the outcome"
+   ],
+   "family": [
+    "visualization (n.)",
+    "visual (adj.)",
+    "visually (adv.)"
+   ],
+   "synonyms": [
+    "envision",
+    "picture",
+    "imagine"
+   ]
+  },
+  {
+   "word": "volatile",
+   "image": true,
+   "collocations": [
+    "volatile market",
+    "volatile prices"
+   ],
+   "family": [
+    "volatility (n.)"
+   ],
+   "synonyms": [
+    "unstable",
+    "unpredictable"
+   ]
+  },
+  {
+   "word": "vote",
+   "image": true,
+   "collocations": [
+    "vote for",
+    "vote against",
+    "the right to vote"
+   ],
+   "family": [
+    "voter (n.)",
+    "voting (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "vulnerability",
+   "image": true,
+   "collocations": [
+    "vulnerability to flooding",
+    "security vulnerability",
+    "reduce vulnerability"
+   ],
+   "family": [
+    "vulnerable (adj.)",
+    "invulnerable (adj.)",
+    "invulnerability (n.)"
+   ],
+   "synonyms": [
+    "susceptibility"
+   ]
+  },
+  {
+   "word": "vulnerable",
+   "image": true,
+   "collocations": [
+    "vulnerable to disease",
+    "vulnerable groups",
+    "feel vulnerable"
+   ],
+   "family": [
+    "vulnerability (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "warehouse",
+   "image": true,
+   "collocations": [
+    "warehouse worker",
+    "warehouse space",
+    "automated warehouse"
+   ],
+   "family": [
+    "warehousing (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "warn",
+   "image": true,
+   "collocations": [
+    "warn someone about something",
+    "warn against doing something",
+    "warn someone not to do something"
+   ],
+   "family": [
+    "warning (n.)"
+   ],
+   "synonyms": [
+    "alert",
+    "caution"
+   ]
+  },
+  {
+   "word": "wealth",
+   "image": true,
+   "collocations": [
+    "accumulate wealth",
+    "distribution of wealth"
+   ],
+   "family": [
+    "wealthy (adj.)"
+   ],
+   "synonyms": [
+    "riches"
+   ]
+  },
+  {
+   "word": "weigh",
+   "image": true,
+   "collocations": [
+    "weigh yourself"
+   ],
+   "family": [
+    "weight (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "whale",
+   "image": true,
+   "collocations": [
+    "blue whale",
+    "whale watching",
+    "whale conservation"
+   ],
+   "family": [
+    "whaling (n.)",
+    "whaler (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "whereby",
+   "image": true,
+   "collocations": [
+    "a system whereby",
+    "a process whereby",
+    "an arrangement whereby"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "widely",
+   "image": true,
+   "collocations": [
+    "widely available",
+    "widely used",
+    "widely accepted"
+   ],
+   "family": [
+    "wide (adj.)",
+    "widen (v.)",
+    "width (n.)"
+   ],
+   "synonyms": [
+    "extensively",
+    "broadly"
+   ]
+  },
+  {
+   "word": "wildlife",
+   "image": true,
+   "collocations": [
+    "protect wildlife",
+    "wildlife conservation",
+    "a wildlife reserve"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "willingness",
+   "image": true,
+   "collocations": [
+    "willingness to learn",
+    "show willingness",
+    "a willingness to cooperate"
+   ],
+   "family": [
+    "willing (adj.)",
+    "willingly (adv.)",
+    "unwilling (adj.)",
+    "unwillingness (n.)"
+   ],
+   "synonyms": [
+    "readiness"
+   ]
+  },
+  {
+   "word": "withstand",
+   "image": true,
+   "collocations": [
+    "withstand pressure",
+    "withstand extreme temperatures",
+    "withstand strong winds"
+   ],
+   "family": [],
+   "synonyms": [
+    "resist",
+    "endure"
+   ]
+  },
+  {
+   "word": "workload",
+   "image": true,
+   "collocations": [
+    "heavy workload",
+    "manageable workload",
+    "reduce the workload",
+    "share the workload"
+   ],
+   "family": [
+    "work (n.)",
+    "work (v.)",
+    "worker (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "workplace",
+   "image": true,
+   "collocations": [
+    "workplace safety",
+    "in the workplace",
+    "workplace culture",
+    "workplace training"
+   ],
+   "family": [
+    "work (n.)",
+    "work (v.)",
+    "worker (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "worldwide",
+   "image": true,
+   "collocations": [
+    "worldwide demand",
+    "worldwide recognition",
+    "worldwide distribution"
+   ],
+   "family": [],
+   "synonyms": [
+    "global",
+    "international"
+   ]
+  },
+  {
+   "word": "youth",
+   "image": true,
+   "collocations": [
+    "in one's youth"
+   ],
+   "family": [
+    "youthful (adj.)",
+    "youthfulness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "zone",
+   "image": true,
+   "collocations": [
+    "a pedestrian zone",
+    "a residential zone"
+   ],
+   "family": [
+    "zoning (n.)"
+   ],
+   "synonyms": [
+    "area"
+   ]
+  }
+ ]
+}

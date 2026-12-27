@@ -1,0 +1,1053 @@
+{
+ "items": [
+  {
+   "word": "concession",
+   "image": true,
+   "collocations": [
+    "make a concession",
+    "price concessions",
+    "a major concession"
+   ],
+   "family": [
+    "concede (v.)",
+    "concessionary (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "concise",
+   "image": true,
+   "collocations": [
+    "clear and concise",
+    "concise summary",
+    "concise explanation"
+   ],
+   "family": [
+    "concisely (adv.)",
+    "conciseness (n.)",
+    "concision (n.)"
+   ],
+   "synonyms": [
+    "succinct",
+    "brief"
+   ]
+  },
+  {
+   "word": "conclusive",
+   "image": true,
+   "collocations": [
+    "conclusive evidence",
+    "conclusive proof",
+    "conclusive results"
+   ],
+   "family": [
+    "conclude (v.)",
+    "conclusion (n.)",
+    "conclusively (adv.)",
+    "inconclusive (adj.)"
+   ],
+   "synonyms": [
+    "definitive"
+   ]
+  },
+  {
+   "word": "concurrent",
+   "image": true,
+   "collocations": [
+    "concurrent events",
+    "concurrent sessions",
+    "concurrent with"
+   ],
+   "family": [
+    "concurrently (adv.)",
+    "concurrency (n.)"
+   ],
+   "synonyms": [
+    "simultaneous"
+   ]
+  },
+  {
+   "word": "condemn",
+   "image": true,
+   "collocations": [
+    "strongly condemn"
+   ],
+   "family": [
+    "condemnation (n.)"
+   ],
+   "synonyms": [
+    "denounce"
+   ]
+  },
+  {
+   "word": "condition",
+   "image": true,
+   "collocations": [
+    "in good condition"
+   ],
+   "family": [],
+   "synonyms": [
+    "state"
+   ]
+  },
+  {
+   "word": "confident",
+   "image": true,
+   "collocations": [
+    "feel confident",
+    "confident about the future",
+    "confident that"
+   ],
+   "family": [
+    "confidence (n.)",
+    "confidently (adv.)"
+   ],
+   "synonyms": [
+    "self-assured"
+   ]
+  },
+  {
+   "word": "confidential",
+   "image": true,
+   "collocations": [
+    "confidential information",
+    "keep something confidential",
+    "strictly confidential"
+   ],
+   "family": [
+    "confidentiality (n.)",
+    "confidentially (adv.)"
+   ],
+   "synonyms": [
+    "private",
+    "secret"
+   ]
+  },
+  {
+   "word": "confine",
+   "image": true,
+   "collocations": [
+    "confine something to",
+    "confine oneself to"
+   ],
+   "family": [
+    "confinement (n.)",
+    "confined (adj.)"
+   ],
+   "synonyms": [
+    "restrict",
+    "limit"
+   ]
+  },
+  {
+   "word": "confirmation",
+   "image": true,
+   "collocations": [
+    "booking confirmation",
+    "written confirmation",
+    "confirmation of receipt"
+   ],
+   "family": [
+    "confirm (v.)",
+    "confirmed (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "confront",
+   "image": true,
+   "collocations": [
+    "confront a problem",
+    "be confronted with"
+   ],
+   "family": [
+    "confrontation (n.)",
+    "confrontational (adj.)"
+   ],
+   "synonyms": [
+    "face"
+   ]
+  },
+  {
+   "word": "confuse",
+   "image": true,
+   "collocations": [
+    "easily confused"
+   ],
+   "family": [
+    "confusion (n.)",
+    "confused (adj.)",
+    "confusing (adj.)"
+   ],
+   "synonyms": [
+    "puzzle",
+    "bewilder"
+   ]
+  },
+  {
+   "word": "congested",
+   "image": true,
+   "collocations": [
+    "congested roads",
+    "heavily congested",
+    "a congested city centre"
+   ],
+   "family": [
+    "congest (v.)",
+    "congestion (n.)"
+   ],
+   "synonyms": [
+    "crowded",
+    "clogged"
+   ]
+  },
+  {
+   "word": "congestion",
+   "image": true,
+   "collocations": [
+    "traffic congestion",
+    "ease congestion"
+   ],
+   "family": [
+    "congested (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "connection",
+   "image": true,
+   "collocations": [
+    "a connection between"
+   ],
+   "family": [
+    "connect (v.)",
+    "connected (adj.)"
+   ],
+   "synonyms": [
+    "link",
+    "relationship"
+   ]
+  },
+  {
+   "word": "conscious",
+   "image": true,
+   "collocations": [
+    "conscious of"
+   ],
+   "family": [
+    "consciousness (n.)",
+    "consciously (adv.)",
+    "unconscious (adj.)"
+   ],
+   "synonyms": [
+    "aware"
+   ]
+  },
+  {
+   "word": "consecutive",
+   "image": true,
+   "collocations": [
+    "consecutive days",
+    "consecutive victories",
+    "for three consecutive years"
+   ],
+   "family": [
+    "consecutively (adv.)"
+   ],
+   "synonyms": [
+    "successive"
+   ]
+  },
+  {
+   "word": "consensus",
+   "image": true,
+   "collocations": [
+    "reach a consensus",
+    "broad consensus",
+    "consensus on",
+    "build consensus"
+   ],
+   "family": [
+    "consensual (adj.)"
+   ],
+   "synonyms": [
+    "agreement"
+   ]
+  },
+  {
+   "word": "consequence",
+   "image": true,
+   "collocations": [
+    "as a consequence",
+    "face the consequences"
+   ],
+   "family": [
+    "consequent (adj.)",
+    "consequently (adv.)",
+    "consequential (adj.)"
+   ],
+   "synonyms": [
+    "result",
+    "outcome"
+   ]
+  },
+  {
+   "word": "consequently",
+   "image": true,
+   "collocations": [
+    "and consequently"
+   ],
+   "family": [
+    "consequence (n.)",
+    "consequent (adj.)",
+    "consequential (adj.)"
+   ],
+   "synonyms": [
+    "therefore",
+    "thus",
+    "hence"
+   ]
+  },
+  {
+   "word": "conservation",
+   "image": true,
+   "collocations": [
+    "wildlife conservation",
+    "conservation efforts"
+   ],
+   "family": [
+    "conserve (v.)",
+    "conservationist (n.)"
+   ],
+   "synonyms": [
+    "preservation",
+    "protection"
+   ]
+  },
+  {
+   "word": "conservative",
+   "image": true,
+   "collocations": [
+    "conservative views",
+    "conservative approach"
+   ],
+   "family": [
+    "conservatism (n.)",
+    "conservatively (adv.)"
+   ],
+   "synonyms": [
+    "traditional"
+   ]
+  },
+  {
+   "word": "consider",
+   "image": true,
+   "collocations": [
+    "consider doing something",
+    "consider the consequences",
+    "consider all options"
+   ],
+   "family": [
+    "consideration (n.)",
+    "considered (adj.)"
+   ],
+   "synonyms": [
+    "contemplate"
+   ]
+  },
+  {
+   "word": "considerable",
+   "image": true,
+   "collocations": [
+    "considerable amount",
+    "considerable effort",
+    "considerable impact",
+    "considerable progress"
+   ],
+   "family": [
+    "considerably (adv.)"
+   ],
+   "synonyms": [
+    "substantial",
+    "significant"
+   ]
+  },
+  {
+   "word": "considerably",
+   "image": true,
+   "collocations": [
+    "considerably higher",
+    "vary considerably",
+    "reduce considerably"
+   ],
+   "family": [
+    "considerable (adj.)"
+   ],
+   "synonyms": [
+    "significantly",
+    "substantially"
+   ]
+  },
+  {
+   "word": "consist",
+   "image": true,
+   "collocations": [
+    "consist of",
+    "consist mainly of"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "consistency",
+   "image": true,
+   "collocations": [
+    "consistency in quality",
+    "maintain consistency"
+   ],
+   "family": [
+    "consistent (adj.)",
+    "consistently (adv.)",
+    "inconsistent (adj.)",
+    "inconsistency (n.)"
+   ],
+   "synonyms": [
+    "uniformity"
+   ]
+  },
+  {
+   "word": "consolidate",
+   "image": true,
+   "collocations": [
+    "consolidate knowledge",
+    "consolidate power",
+    "consolidate gains"
+   ],
+   "family": [
+    "consolidation (n.)"
+   ],
+   "synonyms": [
+    "strengthen",
+    "reinforce"
+   ]
+  },
+  {
+   "word": "conspicuous",
+   "image": true,
+   "collocations": [
+    "a conspicuous place"
+   ],
+   "family": [
+    "conspicuously (adv.)",
+    "inconspicuous (adj.)"
+   ],
+   "synonyms": [
+    "noticeable"
+   ]
+  },
+  {
+   "word": "constitute",
+   "image": true,
+   "collocations": [
+    "constitute a majority"
+   ],
+   "family": [
+    "constituent (n.)"
+   ],
+   "synonyms": [
+    "form"
+   ]
+  },
+  {
+   "word": "construct",
+   "image": true,
+   "collocations": [
+    "construct a bridge",
+    "construct a model"
+   ],
+   "family": [
+    "construction (n.)",
+    "constructor (n.)",
+    "reconstruct (v.)"
+   ],
+   "synonyms": [
+    "build"
+   ]
+  },
+  {
+   "word": "construe",
+   "image": true,
+   "collocations": [
+    "construe something as",
+    "be construed as criticism",
+    "construe narrowly"
+   ],
+   "family": [
+    "misconstrue (v.)"
+   ],
+   "synonyms": [
+    "interpret",
+    "understand"
+   ]
+  },
+  {
+   "word": "consume",
+   "image": true,
+   "collocations": [
+    "consume energy"
+   ],
+   "family": [
+    "consumer (n.)",
+    "consumption (n.)",
+    "consumable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "consumption",
+   "image": true,
+   "collocations": [
+    "energy consumption",
+    "water consumption",
+    "household consumption"
+   ],
+   "family": [
+    "consume (v.)",
+    "consumer (n.)",
+    "consumable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "contact",
+   "image": true,
+   "collocations": [
+    "keep in contact with",
+    "contact details",
+    "direct contact",
+    "make contact with"
+   ],
+   "family": [
+    "contactable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "container",
+   "image": true,
+   "collocations": [
+    "airtight container",
+    "food container"
+   ],
+   "family": [
+    "contain (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "contaminate",
+   "image": true,
+   "collocations": [
+    "contaminate drinking water",
+    "contaminated food",
+    "contaminated with chemicals"
+   ],
+   "family": [
+    "contamination (n.)",
+    "contaminant (n.)",
+    "contaminated (adj.)"
+   ],
+   "synonyms": [
+    "pollute"
+   ]
+  },
+  {
+   "word": "contemplate",
+   "image": true,
+   "collocations": [
+    "contemplate doing something",
+    "contemplate the future",
+    "contemplate a change"
+   ],
+   "family": [
+    "contemplation (n.)",
+    "contemplative (adj.)"
+   ],
+   "synonyms": [
+    "consider",
+    "ponder"
+   ]
+  },
+  {
+   "word": "contend",
+   "image": true,
+   "collocations": [
+    "contend that"
+   ],
+   "family": [
+    "contention (n.)",
+    "contentious (adj.)"
+   ],
+   "synonyms": [
+    "argue",
+    "maintain"
+   ]
+  },
+  {
+   "word": "contents",
+   "image": true,
+   "collocations": [
+    "contents of a bag"
+   ],
+   "family": [
+    "content (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "context",
+   "image": true,
+   "collocations": [
+    "in context",
+    "out of context",
+    "historical context",
+    "social context"
+   ],
+   "family": [
+    "contextual (adj.)",
+    "contextualise (v.)"
+   ],
+   "synonyms": [
+    "background",
+    "circumstances"
+   ]
+  },
+  {
+   "word": "continent",
+   "image": true,
+   "collocations": [
+    "the African continent",
+    "across continents"
+   ],
+   "family": [
+    "continental (adj.)",
+    "intercontinental (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "continuous",
+   "image": true,
+   "collocations": [
+    "continuous improvement",
+    "continuous monitoring",
+    "continuous flow"
+   ],
+   "family": [
+    "continue (v.)",
+    "continuously (adv.)",
+    "continuity (n.)",
+    "continuation (n.)"
+   ],
+   "synonyms": [
+    "uninterrupted",
+    "unbroken"
+   ]
+  },
+  {
+   "word": "contradict",
+   "image": true,
+   "collocations": [
+    "contradict a claim",
+    "contradict the evidence"
+   ],
+   "family": [
+    "contradiction (n.)",
+    "contradictory (adj.)"
+   ],
+   "synonyms": [
+    "conflict with"
+   ]
+  },
+  {
+   "word": "contradiction",
+   "image": true,
+   "collocations": [
+    "a contradiction between"
+   ],
+   "family": [
+    "contradict (v.)",
+    "contradictory (adj.)"
+   ],
+   "synonyms": [
+    "inconsistency"
+   ]
+  },
+  {
+   "word": "contrary",
+   "image": true,
+   "collocations": [
+    "contrary to expectations",
+    "contrary evidence"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "contribute",
+   "image": true,
+   "collocations": [
+    "contribute funds"
+   ],
+   "family": [
+    "contribution (n.)",
+    "contributor (n.)",
+    "contributory (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "contribution",
+   "image": true,
+   "collocations": [
+    "make a contribution to",
+    "a significant contribution",
+    "a voluntary contribution"
+   ],
+   "family": [
+    "contribute (v.)",
+    "contributor (n.)",
+    "contributory (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "controversial",
+   "image": true,
+   "collocations": [
+    "a controversial issue",
+    "a controversial decision",
+    "highly controversial"
+   ],
+   "family": [
+    "controversy (n.)",
+    "controversially (adv.)",
+    "uncontroversial (adj.)"
+   ],
+   "synonyms": [
+    "contentious"
+   ]
+  },
+  {
+   "word": "controversy",
+   "image": true,
+   "collocations": [
+    "spark controversy",
+    "controversy over",
+    "a subject of controversy",
+    "amid controversy"
+   ],
+   "family": [
+    "controversial (adj.)",
+    "controversially (adv.)",
+    "uncontroversial (adj.)"
+   ],
+   "synonyms": [
+    "disagreement"
+   ]
+  },
+  {
+   "word": "convenience",
+   "image": true,
+   "collocations": [
+    "for convenience",
+    "convenience store"
+   ],
+   "family": [
+    "convenient (adj.)",
+    "conveniently (adv.)",
+    "inconvenience (n.)"
+   ],
+   "synonyms": [
+    "ease"
+   ]
+  },
+  {
+   "word": "conversely",
+   "image": true,
+   "collocations": [
+    "and conversely"
+   ],
+   "family": [
+    "converse (adj.)"
+   ],
+   "synonyms": [
+    "in contrast"
+   ]
+  },
+  {
+   "word": "convince",
+   "image": true,
+   "collocations": [
+    "convince someone of something",
+    "convince someone that"
+   ],
+   "family": [
+    "convinced (adj.)",
+    "convincing (adj.)",
+    "convincingly (adv.)"
+   ],
+   "synonyms": [
+    "persuade"
+   ]
+  },
+  {
+   "word": "coordination",
+   "image": true,
+   "collocations": [
+    "close coordination",
+    "coordination between departments"
+   ],
+   "family": [
+    "coordinate (v.)",
+    "coordinator (n.)",
+    "coordinated (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "correspond",
+   "image": true,
+   "collocations": [
+    "correspond to",
+    "correspond closely"
+   ],
+   "family": [
+    "correspondence (n.)",
+    "corresponding (adj.)",
+    "correspondingly (adv.)"
+   ],
+   "synonyms": [
+    "match"
+   ]
+  },
+  {
+   "word": "correspondence",
+   "image": true,
+   "collocations": [
+    "correspondence with someone",
+    "business correspondence",
+    "correspondence between"
+   ],
+   "family": [
+    "correspond (v.)",
+    "correspondent (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "corresponding",
+   "image": true,
+   "collocations": [
+    "corresponding increase",
+    "corresponding period",
+    "corresponding figures"
+   ],
+   "family": [
+    "correspond (v.)",
+    "correspondence (n.)",
+    "correspondingly (adv.)"
+   ],
+   "synonyms": [
+    "matching"
+   ]
+  },
+  {
+   "word": "cosmopolitan",
+   "image": true,
+   "collocations": [
+    "cosmopolitan city",
+    "cosmopolitan population"
+   ],
+   "family": [
+    "cosmopolitanism (n.)"
+   ],
+   "synonyms": [
+    "international",
+    "multicultural"
+   ]
+  },
+  {
+   "word": "costly",
+   "image": true,
+   "collocations": [
+    "costly repairs"
+   ],
+   "family": [
+    "cost (n.)",
+    "cost (v.)"
+   ],
+   "synonyms": [
+    "expensive"
+   ]
+  },
+  {
+   "word": "counsellor",
+   "image": true,
+   "collocations": [
+    "a school counsellor",
+    "a marriage counsellor"
+   ],
+   "family": [
+    "counsel (v.)",
+    "counselling (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "counterpart",
+   "image": true,
+   "collocations": [
+    "a foreign counterpart",
+    "a rural counterpart",
+    "a digital counterpart"
+   ],
+   "family": [],
+   "synonyms": [
+    "equivalent"
+   ]
+  },
+  {
+   "word": "coursework",
+   "image": true,
+   "collocations": [
+    "submit coursework",
+    "complete coursework",
+    "coursework assessment"
+   ],
+   "family": [
+    "course (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "court",
+   "image": true,
+   "collocations": [
+    "go to court"
+   ],
+   "family": [
+    "courtroom (n.)",
+    "courthouse (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "craftsmanship",
+   "image": true,
+   "collocations": [
+    "fine craftsmanship",
+    "traditional craftsmanship",
+    "quality craftsmanship"
+   ],
+   "family": [
+    "craft (n.)",
+    "craft (v.)",
+    "craftsman (n.)",
+    "craftswoman (n.)"
+   ],
+   "synonyms": [
+    "artisanship"
+   ]
+  },
+  {
+   "word": "creative",
+   "image": true,
+   "collocations": [
+    "creative thinking",
+    "creative writing",
+    "a creative solution"
+   ],
+   "family": [
+    "create (v.)",
+    "creativity (n.)",
+    "creatively (adv.)",
+    "creation (n.)"
+   ],
+   "synonyms": [
+    "imaginative",
+    "inventive"
+   ]
+  },
+  {
+   "word": "credit",
+   "image": true,
+   "collocations": [
+    "buy on credit",
+    "credit card"
+   ],
+   "family": [
+    "creditor (n.)",
+    "creditworthy (adj.)",
+    "creditworthiness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "crime",
+   "image": true,
+   "collocations": [
+    "prevent crime",
+    "crime rate",
+    "violent crime"
+   ],
+   "family": [
+    "criminal (n.)",
+    "criminal (adj.)",
+    "criminality (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "criterion",
+   "image": true,
+   "collocations": [
+    "meet a criterion",
+    "selection criteria",
+    "assessment criteria"
+   ],
+   "family": [],
+   "synonyms": [
+    "standard"
+   ]
+  },
+  {
+   "word": "criticize",
+   "image": true,
+   "collocations": [
+    "strongly criticize",
+    "criticize someone for something",
+    "widely criticized"
+   ],
+   "family": [
+    "criticism (n.)",
+    "critic (n.)",
+    "critical (adj.)",
+    "critically (adv.)"
+   ],
+   "synonyms": [
+    "condemn"
+   ]
+  },
+  {
+   "word": "crop",
+   "image": true,
+   "collocations": [
+    "grow crops",
+    "crop yields"
+   ],
+   "family": [],
+   "synonyms": []
+  }
+ ]
+}

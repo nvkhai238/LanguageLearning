@@ -35,7 +35,7 @@ async function answerAll(page: Page, lesson: TextLesson) {
 }
 
 test('flashcards: a forgotten word comes back and progress survives a reload', async ({ page }) => {
-  await page.goto('#/study')
+  await page.goto('#/study?mode=flip')
   const heading = page.locator('article h2')
   const first = await heading.textContent()
   await page.keyboard.press('2')
@@ -57,17 +57,20 @@ test('flashcards: a forgotten word comes back and progress survives a reload', a
   await page.goto('#/')
   await page.reload()
   await expect(page.getByText('1 ngày học liên tiếp')).toBeVisible()
+  await page.goto('#/progress')
   await expect(page.getByText(/^20\/\d+ đã học/)).toBeVisible()
 })
 
 test('vocabulary: search and filters narrow the list and live in the URL', async ({ page }) => {
-  await page.goto('#/vocab')
+  await page.goto('#/vocab?all=1')
   const count = page.getByRole('status')
   await expect(count).toHaveText(`${words.length} từ`)
   const target = words[10]!
   await page.getByLabel('Tìm từ').pressSequentially(target.word)
   await expect(page.getByLabel('Tìm từ'), 'fast typing loses no letters').toHaveValue(target.word)
-  await expect(page.getByRole('heading', { name: target.word, exact: true })).toBeVisible()
+  await page.locator(`#w-${target.word}`).click()
+  await expect(page.getByText(target.def).first(), 'opening a word shows its meaning').toBeVisible()
+  await page.keyboard.press('Escape')
   await page.getByLabel('Tìm từ').fill('')
   await page.getByLabel('Cấp độ').selectOption(target.level)
   await page.getByLabel('Chủ đề').selectOption(target.topic)
@@ -172,7 +175,7 @@ for (const width of [360, 1280]) {
   test(`no page scrolls sideways at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 800 })
     const skills: Skill[] = ['reading', 'listening', 'writing', 'speaking']
-    const paths = ['', 'vocab', 'study', 'nowhere', ...skills.map((s) => `practice/${s}`), ...skills.map((s) => `lesson/${pick(s).id}`)]
+    const paths = ['', 'vocab', 'vocab?all=1', 'study', 'nowhere', 'practice', 'exams', 'progress', 'mistakes', 'tutor', ...skills.map((s) => `practice/${s}`), ...skills.map((s) => `lesson/${pick(s).id}`)]
     for (const path of paths) {
       await page.goto(`#/${path}`)
       await expect(page.locator('main h1')).toBeAttached()

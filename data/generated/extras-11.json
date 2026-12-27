@@ -1,0 +1,981 @@
+{
+ "items": [
+  {
+   "word": "theme",
+   "image": true,
+   "collocations": [
+    "central theme",
+    "recurring theme"
+   ],
+   "family": [
+    "thematic (adj.)",
+    "thematically (adv.)",
+    "themed (adj.)"
+   ],
+   "synonyms": [
+    "subject",
+    "topic"
+   ]
+  },
+  {
+   "word": "clothing",
+   "image": true,
+   "collocations": [
+    "warm clothing",
+    "protective clothing",
+    "an item of clothing",
+    "clothing industry"
+   ],
+   "family": [
+    "clothe (v.)",
+    "clothes (n.)",
+    "clothed (adj.)"
+   ],
+   "synonyms": [
+    "clothes",
+    "garments"
+   ]
+  },
+  {
+   "word": "actual",
+   "image": true,
+   "collocations": [
+    "actual cost",
+    "actual results",
+    "actual size"
+   ],
+   "family": [
+    "actually (adv.)",
+    "actuality (n.)"
+   ],
+   "synonyms": [
+    "real",
+    "true"
+   ]
+  },
+  {
+   "word": "crew",
+   "image": true,
+   "collocations": [
+    "cabin crew",
+    "crew member"
+   ],
+   "family": [],
+   "synonyms": [
+    "team"
+   ]
+  },
+  {
+   "word": "marketing",
+   "image": true,
+   "collocations": [
+    "marketing strategy",
+    "digital marketing",
+    "marketing campaign"
+   ],
+   "family": [
+    "market (n.)",
+    "market (v.)",
+    "marketer (n.)",
+    "marketable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "investment",
+   "image": true,
+   "collocations": [
+    "investment in infrastructure",
+    "foreign investment",
+    "return on investment"
+   ],
+   "family": [
+    "invest (v.)",
+    "investor (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "species",
+   "image": true,
+   "collocations": [
+    "endangered species",
+    "native species",
+    "invasive species",
+    "species diversity"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "campaign",
+   "image": true,
+   "collocations": [
+    "launch a campaign",
+    "an advertising campaign",
+    "campaign for reform",
+    "campaign against pollution"
+   ],
+   "family": [
+    "campaigner (n.)"
+   ],
+   "synonyms": [
+    "drive"
+   ]
+  },
+  {
+   "word": "willing",
+   "image": true,
+   "collocations": [
+    "be willing to do something",
+    "a willing volunteer",
+    "a willing helper"
+   ],
+   "family": [
+    "willingness (n.)",
+    "willingly (adv.)",
+    "unwilling (adj.)"
+   ],
+   "synonyms": [
+    "ready",
+    "prepared"
+   ]
+  },
+  {
+   "word": "gear",
+   "image": true,
+   "collocations": [
+    "camping gear",
+    "protective gear"
+   ],
+   "family": [],
+   "synonyms": [
+    "equipment",
+    "kit"
+   ]
+  },
+  {
+   "word": "cast",
+   "image": true,
+   "collocations": [
+    "a supporting cast"
+   ],
+   "family": [
+    "casting (n.)",
+    "recast (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "submit",
+   "image": true,
+   "collocations": [
+    "submit an application",
+    "submit a report",
+    "submit something to"
+   ],
+   "family": [
+    "submission (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "mature",
+   "image": true,
+   "collocations": [
+    "a mature attitude",
+    "emotionally mature"
+   ],
+   "family": [
+    "maturity (n.)",
+    "immature (adj.)",
+    "immaturity (n.)"
+   ],
+   "synonyms": [
+    "sensible",
+    "grown-up"
+   ]
+  },
+  {
+   "word": "motion",
+   "image": true,
+   "collocations": [
+    "in motion",
+    "set in motion"
+   ],
+   "family": [
+    "motionless (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "throat",
+   "image": true,
+   "collocations": [
+    "a sore throat",
+    "clear your throat",
+    "throat infection"
+   ],
+   "family": [
+    "throaty (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "primary",
+   "image": true,
+   "collocations": [
+    "primary concern",
+    "primary objective"
+   ],
+   "family": [
+    "primarily (adv.)"
+   ],
+   "synonyms": [
+    "main",
+    "principal"
+   ]
+  },
+  {
+   "word": "skip",
+   "image": true,
+   "collocations": [
+    "skip breakfast",
+    "skip a class",
+    "skip a step"
+   ],
+   "family": [],
+   "synonyms": [
+    "miss"
+   ]
+  },
+  {
+   "word": "core",
+   "image": true,
+   "collocations": [
+    "at the core of"
+   ],
+   "family": [],
+   "synonyms": [
+    "centre"
+   ]
+  },
+  {
+   "word": "purchase",
+   "image": false,
+   "collocations": [
+    "make a purchase",
+    "purchase price",
+    "proof of purchase"
+   ],
+   "family": [
+    "purchaser (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "route",
+   "image": true,
+   "collocations": [
+    "bus route",
+    "alternative route",
+    "trade route"
+   ],
+   "family": [
+    "reroute (v.)",
+    "routing (n.)"
+   ],
+   "synonyms": [
+    "path",
+    "way"
+   ]
+  },
+  {
+   "word": "therapy",
+   "image": true,
+   "collocations": [
+    "speech therapy",
+    "physical therapy",
+    "undergo therapy",
+    "psychological therapy"
+   ],
+   "family": [
+    "therapist (n.)",
+    "therapeutic (adj.)"
+   ],
+   "synonyms": [
+    "treatment"
+   ]
+  },
+  {
+   "word": "prior",
+   "image": true,
+   "collocations": [
+    "prior experience",
+    "prior knowledge",
+    "prior notice"
+   ],
+   "family": [],
+   "synonyms": [
+    "previous",
+    "earlier"
+   ]
+  },
+  {
+   "word": "corporation",
+   "image": true,
+   "collocations": [
+    "multinational corporation",
+    "large corporation"
+   ],
+   "family": [
+    "corporate (adj.)",
+    "incorporate (v.)",
+    "incorporation (n.)"
+   ],
+   "synonyms": [
+    "company",
+    "business"
+   ]
+  },
+  {
+   "word": "seller",
+   "image": true,
+   "collocations": [
+    "online seller",
+    "private seller",
+    "buyers and sellers"
+   ],
+   "family": [
+    "sell (v.)",
+    "sale (n.)"
+   ],
+   "synonyms": [
+    "vendor"
+   ]
+  },
+  {
+   "word": "suck",
+   "image": true,
+   "collocations": [
+    "suck through a straw",
+    "suck up water"
+   ],
+   "family": [
+    "suction (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "remains",
+   "image": false,
+   "collocations": [
+    "archaeological remains"
+   ],
+   "family": [
+    "remain (v.)",
+    "remaining (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "identify",
+   "image": true,
+   "collocations": [
+    "identify a problem",
+    "identify the cause",
+    "identify someone as"
+   ],
+   "family": [
+    "identification (n.)",
+    "identifiable (adj.)",
+    "identity (n.)"
+   ],
+   "synonyms": [
+    "recognize",
+    "pinpoint"
+   ]
+  },
+  {
+   "word": "mate",
+   "image": true,
+   "collocations": [
+    "a close mate"
+   ],
+   "family": [
+    "classmate (n.)",
+    "teammate (n.)"
+   ],
+   "synonyms": [
+    "friend"
+   ]
+  },
+  {
+   "word": "gang",
+   "image": true,
+   "collocations": [
+    "a criminal gang",
+    "gang violence"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "hardware",
+   "image": true,
+   "collocations": [
+    "computer hardware",
+    "hardware upgrade",
+    "hardware failure"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "mortgage",
+   "image": true,
+   "collocations": [
+    "take out a mortgage",
+    "pay off a mortgage",
+    "mortgage repayments",
+    "mortgage interest rates"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "previously",
+   "image": true,
+   "collocations": [
+    "previously unknown",
+    "previously mentioned",
+    "previously published"
+   ],
+   "family": [
+    "previous (adj.)"
+   ],
+   "synonyms": [
+    "formerly",
+    "before",
+    "earlier"
+   ]
+  },
+  {
+   "word": "employee",
+   "image": true,
+   "collocations": [
+    "full-time employee",
+    "employee benefits",
+    "employee training",
+    "employee turnover"
+   ],
+   "family": [
+    "employ (v.)",
+    "employer (n.)",
+    "employment (n.)",
+    "unemployed (adj.)"
+   ],
+   "synonyms": [
+    "worker"
+   ]
+  },
+  {
+   "word": "electronics",
+   "image": false,
+   "collocations": [
+    "consumer electronics",
+    "electronics industry"
+   ],
+   "family": [
+    "electronic (adj.)",
+    "electronically (adv.)",
+    "electron (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "procedure",
+   "image": true,
+   "collocations": [
+    "follow a procedure",
+    "standard procedure"
+   ],
+   "family": [
+    "procedural (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "overall",
+   "image": true,
+   "collocations": [
+    "overall cost",
+    "overall performance",
+    "overall impact",
+    "overall improvement"
+   ],
+   "family": [],
+   "synonyms": [
+    "general"
+   ]
+  },
+  {
+   "word": "phase",
+   "image": true,
+   "collocations": [
+    "an initial phase",
+    "a phase of development"
+   ],
+   "family": [
+    "phased (adj.)"
+   ],
+   "synonyms": [
+    "stage"
+   ]
+  },
+  {
+   "word": "commander",
+   "image": true,
+   "collocations": [
+    "military commander",
+    "naval commander",
+    "commander-in-chief"
+   ],
+   "family": [
+    "command (v.)",
+    "command (n.)",
+    "commanding (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "hunting",
+   "image": true,
+   "collocations": [
+    "illegal hunting",
+    "a hunting ban"
+   ],
+   "family": [
+    "hunt (v.)",
+    "hunter (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "sector",
+   "image": true,
+   "collocations": [
+    "the public sector",
+    "the private sector",
+    "the manufacturing sector",
+    "the service sector"
+   ],
+   "family": [
+    "sectoral (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "divorce",
+   "image": true,
+   "collocations": [
+    "get a divorce",
+    "file for divorce"
+   ],
+   "family": [
+    "divorced (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "profit",
+   "image": true,
+   "collocations": [
+    "make a profit",
+    "net profit",
+    "profit margin"
+   ],
+   "family": [
+    "profitable (adj.)",
+    "profitability (n.)",
+    "profitably (adv.)",
+    "unprofitable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "crack",
+   "image": true,
+   "collocations": [
+    "a crack in the wall"
+   ],
+   "family": [
+    "cracked (adj.)",
+    "cracking (n.)"
+   ],
+   "synonyms": [
+    "split"
+   ]
+  },
+  {
+   "word": "panel",
+   "image": true,
+   "collocations": [
+    "a panel of experts",
+    "a judging panel"
+   ],
+   "family": [
+    "panellist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "rental",
+   "image": true,
+   "collocations": [
+    "car rental",
+    "rental agreement"
+   ],
+   "family": [
+    "rent (v.)",
+    "rent (n.)",
+    "renter (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "certificate",
+   "image": true,
+   "collocations": [
+    "a professional certificate",
+    "award a certificate"
+   ],
+   "family": [
+    "certify (v.)",
+    "certification (n.)",
+    "certified (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "navy",
+   "image": true,
+   "collocations": [
+    "join the navy",
+    "serve in the navy"
+   ],
+   "family": [
+    "naval (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "manual",
+   "image": true,
+   "collocations": [
+    "manual labour",
+    "manual control"
+   ],
+   "family": [
+    "manually (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "relief",
+   "image": true,
+   "collocations": [
+    "a sigh of relief",
+    "to someone's relief"
+   ],
+   "family": [
+    "relieve (v.)",
+    "relieved (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "edit",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "editor (n.)",
+    "editing (n.)",
+    "editable (adj.)",
+    "editorial (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "revolution",
+   "image": true,
+   "collocations": [
+    "political revolution"
+   ],
+   "family": [
+    "revolutionary (adj.)",
+    "revolutionise (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ultimate",
+   "image": true,
+   "collocations": [
+    "ultimate goal",
+    "ultimate responsibility"
+   ],
+   "family": [
+    "ultimately (adv.)"
+   ],
+   "synonyms": [
+    "final"
+   ]
+  },
+  {
+   "word": "priority",
+   "image": true,
+   "collocations": [
+    "top priority",
+    "give priority to",
+    "take priority over",
+    "set priorities"
+   ],
+   "family": [
+    "prior (adj.)",
+    "prioritise (v.)",
+    "prioritisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "sensitive",
+   "image": false,
+   "collocations": [
+    "sensitive to criticism"
+   ],
+   "family": [
+    "sensitivity (n.)",
+    "sensitively (adv.)",
+    "insensitive (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "label",
+   "image": true,
+   "collocations": [
+    "read the label",
+    "food label"
+   ],
+   "family": [
+    "labelling (n.)",
+    "labelled (adj.)"
+   ],
+   "synonyms": [
+    "tag"
+   ]
+  },
+  {
+   "word": "inspector",
+   "image": true,
+   "collocations": [
+    "safety inspector",
+    "building inspector"
+   ],
+   "family": [
+    "inspect (v.)",
+    "inspection (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "spare",
+   "image": true,
+   "collocations": [
+    "spare key",
+    "spare parts"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "relevant",
+   "image": true,
+   "collocations": [
+    "relevant to",
+    "relevant experience",
+    "relevant information",
+    "highly relevant"
+   ],
+   "family": [
+    "relevance (n.)",
+    "irrelevant (adj.)"
+   ],
+   "synonyms": [
+    "pertinent",
+    "applicable"
+   ]
+  },
+  {
+   "word": "anonymous",
+   "image": true,
+   "collocations": [
+    "remain anonymous",
+    "anonymous donor",
+    "anonymous survey",
+    "anonymous source"
+   ],
+   "family": [
+    "anonymity (n.)",
+    "anonymously (adv.)",
+    "anonymise (v.)"
+   ],
+   "synonyms": [
+    "unnamed"
+   ]
+  },
+  {
+   "word": "territory",
+   "image": true,
+   "collocations": [
+    "national territory",
+    "defend territory"
+   ],
+   "family": [
+    "territorial (adj.)",
+    "territorially (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "dawn",
+   "image": true,
+   "collocations": [
+    "at dawn",
+    "from dawn to dusk"
+   ],
+   "family": [],
+   "synonyms": [
+    "daybreak"
+   ]
+  },
+  {
+   "word": "chip",
+   "image": true,
+   "collocations": [
+    "computer chip",
+    "silicon chip"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "statistics",
+   "image": true,
+   "collocations": [
+    "official statistics",
+    "compile statistics",
+    "statistics show that"
+   ],
+   "family": [
+    "statistic (n.)",
+    "statistical (adj.)",
+    "statistically (adv.)",
+    "statistician (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "wolf",
+   "image": true,
+   "collocations": [
+    "a pack of wolves",
+    "a lone wolf"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "acid",
+   "image": true,
+   "collocations": [
+    "acid rain",
+    "stomach acid"
+   ],
+   "family": [
+    "acidic (adj.)",
+    "acidity (n.)",
+    "acidify (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "senator",
+   "image": true,
+   "collocations": [
+    "elect a senator",
+    "serve as a senator",
+    "a senior senator"
+   ],
+   "family": [
+    "senate (n.)",
+    "senatorial (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "factor",
+   "image": true,
+   "collocations": [
+    "key factor",
+    "contributing factor",
+    "risk factor"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "jury",
+   "image": true,
+   "collocations": [
+    "serve on a jury",
+    "jury verdict",
+    "jury member"
+   ],
+   "family": [
+    "juror (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "legend",
+   "image": true,
+   "collocations": [
+    "according to legend",
+    "local legend"
+   ],
+   "family": [
+    "legendary (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "detailed",
+   "image": true,
+   "collocations": [
+    "detailed description",
+    "detailed analysis",
+    "detailed instructions"
+   ],
+   "family": [
+    "detail (n.)",
+    "detail (v.)"
+   ],
+   "synonyms": [
+    "thorough",
+    "comprehensive"
+   ]
+  }
+ ]
+}

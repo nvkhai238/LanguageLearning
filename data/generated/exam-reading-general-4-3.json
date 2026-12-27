@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 28,
+   "explanation": "Đoạn B cho biết các thủ thư lo xe thư viện sẽ lấy mất một phần kinh phí của các chi nhánh vốn đã thiếu tiền, nên chọn C. Phương án B sai vì người phản đối là các thủ thư, còn bài đọc không nói người dân các làng phản đối.",
+   "keyProblem": ""
+  },
+  {
+   "n": 29,
+   "explanation": "Đoạn C cho biết chi phí mở cửa một thư viện chi nhánh hai ngày mỗi tuần còn cao hơn chi phí vận hành xe phục vụ 12 làng trong một tháng. Chính phép so sánh chi phí này đã giải quyết tranh cãi, nên chọn A. Bài đọc không đề cập đến cuộc khảo sát nhu cầu như phương án D.",
+   "keyProblem": ""
+  },
+  {
+   "n": 30,
+   "explanation": "Trong đoạn C, mốc \"from the 1960s\" gắn với những gia đình có chiếc xe duy nhất được một thành viên dùng để đi làm mỗi sáng, nên chọn D. Các trang trại không có ô tô cũng được nhắc đến, nhưng bài đọc không nói họ từng có xe rồi từ bỏ như phương án C.",
+   "keyProblem": ""
+  },
+  {
+   "n": 31,
+   "explanation": "Đoạn E cho biết xe chỉ chở được khoảng một phần mười số sách của một chi nhánh, nên thủ thư phải đoán xem 100 hộ gia đình sẽ muốn đọc gì trong tháng tới. Vì vậy, chọn B. Việc đặt sách trước ở phương án C thực ra giúp giảm bớt khó khăn này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 32,
+   "explanation": "Đoạn G giải thích rằng dịch vụ giao sách tận nhà bận rộn hơn vì dân số ngày càng già đi, nên chọn D. Xe đúng là có thiết bị nâng dành cho người dùng xe lăn như phương án B, nhưng tác giả đã loại trừ những cải tiến của dịch vụ khi giải thích mức tăng này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 33,
+   "explanation": "Đoạn F dùng cụm \"as it happens\" để nói rằng hệ thống ghi nhận lượt mượn ngay khi người đọc mượn sách. Chọn B, \"moment\", vì từ này diễn tả đúng thời điểm đó, còn \"hour\" ở phương án E không thể hiện rõ tính tức thời.",
+   "keyProblem": ""
+  },
+  {
+   "n": 34,
+   "explanation": "Đoạn F viết \"What they do not have is more space\", nghĩa là xe vẫn thiếu không gian, nên chọn C, \"room\". Từ \"width\" ở phương án H chỉ chiều rộng của con đường, yếu tố khiến xe không thể tăng kích thước.",
+   "keyProblem": ""
+  },
+  {
+   "n": 35,
+   "explanation": "Đoạn F cho biết một số khúc cua đã khiến mọi đề xuất dùng xe lớn hơn đều thất bại, nên chọn A, \"blocked\". Từ \"delayed\" ở phương án F chỉ có nghĩa là bị trì hoãn, hàm ý kế hoạch vẫn có thể được thực hiện sau đó.",
+   "keyProblem": ""
+  },
+  {
+   "n": 36,
+   "explanation": "Đoạn H đề xuất đánh giá dịch vụ dựa vào \"where it goes\", tức là những nơi xe đến phục vụ, nên chọn D, \"reaches\". Từ \"counts\" ở phương án G sẽ khiến câu mang nghĩa dịch vụ đếm các địa điểm, không đúng với ý của bản đánh giá.",
+   "keyProblem": ""
+  },
+  {
+   "n": 37,
+   "explanation": "Đoạn D ghi rõ \"once a month\", nên điền \"month\". Xe ghé 10 hoặc 12 khu dân cư trong một ngày, nhưng mỗi nơi chỉ được phục vụ mỗi tháng một lần. Tần suất \"once a fortnight\" áp dụng cho tuyến trường học.",
+   "keyProblem": ""
+  },
+  {
+   "n": 38,
+   "explanation": "Đoạn D viết \"A school route visits four primary schools in a morning\", nên điền \"primary schools\". Nếu chỉ điền \"schools\", bạn sẽ bỏ mất thông tin cụ thể về cấp học là tiểu học.",
+   "keyProblem": ""
+  },
+  {
+   "n": 39,
+   "explanation": "Đoạn D ghi \"for about ten minutes each\", nên điền \"ten\". Trong cụm \"ten or twelve in a day\", số 12 là số lượt ghé thăm trong một ngày, không phải số phút dành cho mỗi nhà.",
+   "keyProblem": ""
+  },
+  {
+   "n": 40,
+   "explanation": "Đoạn D cho biết xe ghé mỗi địa chỉ trên tuyến giao sách tận nhà \"once every three weeks\", nên điền \"three\". Tần suất hai tuần một lần áp dụng cho tuyến trường học.",
+   "keyProblem": ""
+  }
+ ]
+}

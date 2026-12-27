@@ -1,0 +1,178 @@
+{
+ "items": [
+  {
+   "id": "wp_t2od_13_discussion_four_day_working_week",
+   "title": "A Four-Day Week Without Pay Cuts",
+   "topic": "Business",
+   "outline": [
+    "Mở bài nêu quan điểm có điều kiện. Tuần làm việc bốn ngày phù hợp với những công việc đo bằng kết quả và còn nhiều thời gian bị lãng phí.",
+    "Thân bài 1 trình bày lập luận ủng hộ. Giảm các cuộc họp và hạn chế gián đoạn có thể giúp nhân viên văn phòng hoàn thành cùng khối lượng công việc trong thời gian ngắn hơn.",
+    "Có thể nhắc rằng tuần làm việc năm ngày cũng từng là một cải cách để giải thích vì sao không nên mặc nhiên coi lịch làm việc hiện tại là tối ưu.",
+    "Thân bài 2 phân tích công việc đòi hỏi nhân viên phải có mặt như chăm sóc bệnh nhân hoặc đứng lớp. Giảm giờ làm đồng nghĩa với việc giảm thời gian phục vụ hoặc tăng chi phí nhân sự.",
+    "Chỉ ra nguy cơ nhân viên cấp dưới phải gánh phần việc còn lại hoặc trả lời tin nhắn vào ngày nghỉ. Kết luận bằng cách phân biệt các loại công việc.",
+    "Dùng thì hiện tại đơn để trình bày lập luận chung. Tránh bịa kết quả thử nghiệm, tỷ lệ tăng năng suất hoặc khẳng định mọi doanh nghiệp đều nên áp dụng."
+   ],
+   "phrases": [
+    {
+     "en": "cut hours without cutting pay",
+     "vi": "giảm giờ làm mà vẫn giữ nguyên lương"
+    },
+    {
+     "en": "output per hour",
+     "vi": "khối lượng công việc hoàn thành mỗi giờ"
+    },
+    {
+     "en": "absorb the slack",
+     "vi": "tận dụng khoảng thời gian còn dư"
+    },
+    {
+     "en": "at the sharp end",
+     "vi": "ở vị trí trực tiếp chịu tác động"
+    },
+    {
+     "en": "cover a shift",
+     "vi": "làm thay một ca"
+    },
+    {
+     "en": "be spread thinner",
+     "vi": "phải cáng đáng nhiều việc hơn với cùng nguồn lực"
+    },
+    {
+     "en": "on paper",
+     "vi": "trên lý thuyết"
+    },
+    {
+     "en": "a step change in productivity",
+     "vi": "bước tiến rõ rệt về năng suất"
+    },
+    {
+     "en": "compress the working week",
+     "vi": "dồn công việc trong tuần vào ít ngày hơn"
+    },
+    {
+     "en": "a larger payroll",
+     "vi": "tổng chi phí trả lương cao hơn"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": ", and answered that",
+     "right": ", but critics argue that",
+     "reason": "The original coordination incorrectly makes employers the recipients of an answer without establishing that they asked a question or made the proposal."
+    }
+   ]
+  },
+  {
+   "id": "wp_t2od_14_discussion_privacy_of_public_figures",
+   "title": "Privacy Rights of Public Office Holders",
+   "topic": "Society",
+   "outline": [
+    "Mở bài nêu tiêu chí để quyết định có nên công bố thông tin hay không. Điều quan trọng là thông tin đó có liên quan đến cách người giữ chức vụ công sử dụng quyền lực hay không.",
+    "Thân bài 1 trình bày lý do ủng hộ quyền tự do đưa tin. Những thỏa thuận đổi chác lợi ích có thể diễn ra trong các cuộc gặp riêng tư.",
+    "Phân tích thêm nguy cơ chính những người được hưởng lợi từ giới hạn đưa tin lại có quyền đặt ra giới hạn đó.",
+    "Thân bài 2 giải thích vì sao việc phơi bày chuyện gia đình không liên quan đến công vụ có thể khiến người ra tranh cử phải trả giá. Người thân của họ cũng chịu ảnh hưởng dù chưa từng ra tranh cử.",
+    "Nêu hệ quả lâu dài là người có năng lực có thể ngại ứng cử. Kết bài phân biệt lợi ích công chúng với sự tò mò của độc giả.",
+    "Dùng thì hiện tại đơn cho các lập luận chung. Không bịa vụ việc, nêu tên nhân vật cụ thể hoặc chuyển sang phê phán báo chí nói chung."
+   ],
+   "phrases": [
+    {
+     "en": "hold public office",
+     "vi": "giữ chức vụ công"
+    },
+    {
+     "en": "be in the public interest",
+     "vi": "phục vụ lợi ích công chúng"
+    },
+    {
+     "en": "bear on a politician's fitness for office",
+     "vi": "liên quan đến việc một chính trị gia có đủ tư cách đảm nhiệm chức vụ hay không"
+    },
+    {
+     "en": "behind closed doors",
+     "vi": "trong các cuộc gặp kín"
+    },
+    {
+     "en": "draw the line",
+     "vi": "xác định giới hạn cho phép"
+    },
+    {
+     "en": "put qualified candidates off standing for election",
+     "vi": "khiến những ứng viên có năng lực ngại ra tranh cử"
+    },
+    {
+     "en": "be subject to scrutiny",
+     "vi": "chịu sự giám sát chặt chẽ"
+    },
+    {
+     "en": "have a say in setting the rules",
+     "vi": "có tiếng nói trong việc đặt ra các quy định"
+    },
+    {
+     "en": "exercise political power",
+     "vi": "thực thi quyền lực chính trị"
+    },
+    {
+     "en": "shield private conduct from scrutiny",
+     "vi": "bảo vệ hành vi trong đời tư khỏi sự soi xét"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_t2od_15_discussion_space_research_funding",
+   "title": "Government Funding for Space Research",
+   "topic": "Science",
+   "outline": [
+    "Mở bài nêu quan điểm nên tiếp tục tài trợ cho nghiên cứu vũ trụ vì những lợi ích thiết thực từ việc quan sát Trái Đất và ứng dụng công nghệ vào đời sống.",
+    "Thân bài 1 trình bày quan điểm muốn ưu tiên các vấn đề trên Trái Đất. Nhu cầu về nhà ở, chăm sóc sức khỏe và nước sạch rất cấp thiết, trong khi lợi ích từ nghiên cứu có thể đến muộn và khó dự đoán.",
+    "Phân tích thêm chi phí về nhân lực. Các kỹ sư và nhà vật lý tham gia chương trình vũ trụ cũng có thể góp phần giải quyết những vấn đề trước mắt.",
+    "Thân bài 2 giải thích cách vệ tinh theo dõi mùa màng, lũ lụt và hoạt động vận tải biển. Dùng ví dụ tàu thuyền ở lại cảng nhờ nhận được cảnh báo sớm.",
+    "Chỉ ra rằng cắt kinh phí nghiên cứu chưa chắc sẽ giúp xây thêm phòng khám. Kết bài khẳng định nên đánh giá chương trình dựa trên lợi ích thực tế mà nó mang lại.",
+    "Dùng thì hiện tại đơn để mô tả ứng dụng và trình bày quan điểm. Tránh bịa tỷ lệ ngân sách, liệt kê những ứng dụng chưa kiểm chứng hoặc chỉ dựa vào sức hấp dẫn của việc khám phá vũ trụ."
+   ],
+   "phrases": [
+    {
+     "en": "the immediate needs of local communities",
+     "vi": "những nhu cầu cấp thiết của cộng đồng địa phương"
+    },
+    {
+     "en": "a return on investment",
+     "vi": "lợi ích thu được từ khoản đầu tư"
+    },
+    {
+     "en": "monitor crops from orbit",
+     "vi": "theo dõi cây trồng từ quỹ đạo"
+    },
+    {
+     "en": "issue a warning",
+     "vi": "phát cảnh báo"
+    },
+    {
+     "en": "divert money to public services",
+     "vi": "chuyển kinh phí sang các dịch vụ công"
+    },
+    {
+     "en": "in the meantime",
+     "vi": "trong thời gian chờ đợi"
+    },
+    {
+     "en": "stand or fall on practical results",
+     "vi": "thành bại phụ thuộc vào kết quả thực tế"
+    },
+    {
+     "en": "fund space missions",
+     "vi": "tài trợ cho các sứ mệnh không gian"
+    },
+    {
+     "en": "track weather patterns",
+     "vi": "theo dõi diễn biến thời tiết"
+    },
+    {
+     "en": "stay in harbour",
+     "vi": "ở lại cảng"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

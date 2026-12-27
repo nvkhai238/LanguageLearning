@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 15,
+   "explanation": "Đoạn A cho biết vào ngày đầu tiên, nhân viên mới phải đến \"training room\" ở tầng trệt, thay vì đến phòng ban của mình. \"Verdon House\" là tên tòa nhà, còn chỗ trống cần tên căn phòng bên trong.",
+   "keyProblem": ""
+  },
+  {
+   "n": 16,
+   "explanation": "Đoạn A dặn nhân viên mới mang theo giấy tờ tùy thân có ảnh và \"bank details\" để bộ phận trả lương kịp nhập thông tin vào hệ thống. Ảnh dùng cho thẻ chính thức sẽ được chụp sau, nên không cần mang theo ảnh rời.",
+   "keyProblem": ""
+  },
+  {
+   "n": 17,
+   "explanation": "Đoạn B nêu rõ thời gian thử việc là \"six months\". Mốc ba tháng ở đoạn C là lúc đánh giá lần đầu, còn ba tháng gia hạn chỉ áp dụng trong một số trường hợp.",
+   "keyProblem": ""
+  },
+  {
+   "n": 18,
+   "explanation": "Đoạn B cho biết lớp an toàn phòng cháy chữa cháy diễn ra vào chiều thứ Ba hằng tuần, nên cần điền đủ \"Tuesday afternoon\". \"ninety minutes\" là thời lượng của mỗi khóa học trực tuyến.",
+   "keyProblem": ""
+  },
+  {
+   "n": 19,
+   "explanation": "Đoạn C dùng từ \"once\", nghĩa là thời gian thử việc chỉ được gia hạn một lần. Câu hỏi nói có thể gia hạn \"more than once\", nên đáp án là FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 20,
+   "explanation": "Đoạn D cho biết cả hai bên đều tự nguyện tham gia và nhân viên chỉ được khuyên gặp người hỗ trợ ít nhất hai tuần một lần trong ba tháng đầu. Tần suất và thời gian đều đúng, nhưng \"are required\" biến lời khuyên thành yêu cầu bắt buộc, nên đáp án là FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 21,
+   "explanation": "Theo đoạn E, người bắt đầu làm việc sau ngày 12 sẽ nhận lương tháng đó cùng với lương tháng sau. Ngày 20 thuộc trường hợp này nên đáp án là TRUE, dù ngày trả lương thông thường là ngày 25.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Đoạn F cho biết người tạm đảm nhiệm vị trí cao hơn quá bốn tuần sẽ được hưởng phụ cấp và muốn lên ngạch thì phải ứng tuyển vào vị trí còn trống. Việc lên ngạch không tự động cũng không có nghĩa là cơ hội không tăng. Bài đọc không cho biết kinh nghiệm này có giúp tăng cơ hội được bổ nhiệm hay không, nên chọn NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Đoạn H viết \"you are entered automatically unless you choose to leave it\", nghĩa là nhân viên được tự động ghi danh vào chương trình hưu trí mà không cần nộp đơn. Nhân viên có quyền chọn rút khỏi chương trình, nên đáp án là TRUE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Đoạn E cho biết phiếu lương có trên mạng \"three days beforehand\", tức là ba ngày trước khi trả lương. Câu hỏi đã có sẵn \"days\" nên chỉ cần điền \"three\". Ngày 25 là ngày trả lương thông thường.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Đoạn F dùng cụm \"on the anniversary of your appointment\", nghĩa là mỗi năm nhân viên được tăng một bậc lương vào đúng ngày kỷ niệm được bổ nhiệm nếu lần đánh giá gần nhất đạt yêu cầu. Đáp án là \"anniversary\", còn tháng Tư là thời điểm công bố thang lương.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Theo đoạn G, nhân viên trên Grade 7 được nghỉ bù thay cho tiền làm thêm giờ, nên điền \"time off\". Cụm \"time off in lieu\" vượt quá giới hạn hai từ, còn \"plain time\" cho biết mỗi giờ làm thêm được tính thành một giờ nghỉ bù.",
+   "keyProblem": ""
+  },
+  {
+   "n": 27,
+   "explanation": "Đoạn H cho biết người nghỉ việc trong vòng hai năm có thể nhận lại phần mình đã đóng sau khi trừ thuế, nên điền \"less tax\". Cụm \"before tax\" nói về cách trích tiền đóng quỹ từ lương, không phải cách tính khoản hoàn trả.",
+   "keyProblem": ""
+  }
+ ]
+}

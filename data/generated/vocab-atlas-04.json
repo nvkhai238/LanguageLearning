@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "cautious",
+   "topic": "General",
+   "def": "Careful to avoid danger, mistakes, or unnecessary risks.",
+   "vi": "thận trọng, cẩn thận",
+   "example": "Drivers should be especially cautious when travelling on wet roads.",
+   "exampleVi": "Người lái xe nên đặc biệt thận trọng khi đi trên đường ướt."
+  },
+  {
+   "word": "cellular",
+   "topic": "Science",
+   "def": "Relating to the cells that make up living things.",
+   "vi": "thuộc về tế bào, ở cấp độ tế bào",
+   "example": "Scientists are studying how air pollution causes damage at the cellular level.",
+   "exampleVi": "Các nhà khoa học đang nghiên cứu cách ô nhiễm không khí gây tổn thương ở cấp độ tế bào."
+  },
+  {
+   "word": "census",
+   "topic": "Society",
+   "def": "An official count of a population that also collects information about its members.",
+   "vi": "cuộc điều tra dân số, cuộc tổng điều tra dân số",
+   "example": "The latest census revealed a significant increase in the urban population.",
+   "exampleVi": "Cuộc điều tra dân số gần đây nhất cho thấy dân số thành thị đã tăng đáng kể."
+  },
+  {
+   "word": "certainty",
+   "topic": "Psychology",
+   "def": "The state of being completely sure about something.",
+   "vi": "sự chắc chắn, sự tin chắc",
+   "example": "Nobody can say with certainty how the economy will perform next year.",
+   "exampleVi": "Không ai có thể nói chắc chắn nền kinh tế sẽ diễn biến ra sao vào năm tới."
+  },
+  {
+   "word": "certification",
+   "topic": "Work",
+   "def": "Official confirmation that a person or product meets particular standards.",
+   "vi": "sự chứng nhận, chứng nhận",
+   "example": "The company obtained certification after meeting strict environmental standards.",
+   "exampleVi": "Công ty đã được cấp chứng nhận sau khi đáp ứng các tiêu chuẩn môi trường nghiêm ngặt."
+  },
+  {
+   "word": "certify",
+   "topic": "Work",
+   "def": "To confirm officially that something is true or meets particular standards.",
+   "vi": "chứng nhận, xác nhận chính thức",
+   "example": "An independent agency must certify that the equipment meets safety standards.",
+   "exampleVi": "Một cơ quan độc lập phải chứng nhận rằng thiết bị đáp ứng các tiêu chuẩn an toàn."
+  },
+  {
+   "word": "challenge",
+   "topic": "General",
+   "def": "A difficult task or situation that tests your abilities.",
+   "vi": "thử thách, thách thức",
+   "example": "Finding affordable housing is a major challenge for many students.",
+   "exampleVi": "Tìm được chỗ ở vừa túi tiền là một thách thức lớn đối với nhiều sinh viên."
+  },
+  {
+   "word": "challenging",
+   "topic": "General",
+   "def": "Difficult in a way that tests your skills or determination.",
+   "vi": "đầy thử thách, khó khăn",
+   "example": "Learning to express complex ideas in another language can be challenging.",
+   "exampleVi": "Việc học cách diễn đạt những ý tưởng phức tạp bằng một ngôn ngữ khác có thể khá khó khăn."
+  },
+  {
+   "word": "chapter",
+   "topic": "Education",
+   "def": "One of the main sections into which a book is divided.",
+   "vi": "chương sách, chương",
+   "example": "The first chapter explains how children learn their native language.",
+   "exampleVi": "Chương đầu tiên giải thích cách trẻ em học tiếng mẹ đẻ."
+  },
+  {
+   "word": "character",
+   "topic": "Psychology",
+   "def": "The combination of qualities that makes a person or thing distinctive.",
+   "vi": "tính cách, bản tính",
+   "example": "Her willingness to help strangers reveals a lot about her character.",
+   "exampleVi": "Việc cô ấy sẵn lòng giúp đỡ người lạ cho thấy nhiều điều về tính cách của cô ấy."
+  },
+  {
+   "word": "characteristic",
+   "topic": "General",
+   "def": "A quality or feature that is typical of someone or something.",
+   "vi": "đặc điểm, đặc trưng",
+   "example": "One important characteristic of a good teacher is patience.",
+   "exampleVi": "Một đặc điểm quan trọng của giáo viên giỏi là tính kiên nhẫn."
+  },
+  {
+   "word": "characterize",
+   "topic": "General",
+   "def": "To be a typical feature that makes someone or something easy to recognize.",
+   "vi": "là đặc trưng của, tạo nên nét đặc trưng của",
+   "example": "Long, dry summers characterize the climate of this coastal region.",
+   "exampleVi": "Mùa hè kéo dài và khô hạn là đặc trưng của khí hậu vùng ven biển này."
+  },
+  {
+   "word": "charcoal",
+   "topic": "General",
+   "def": "A black material made by heating wood with very little air, often used as fuel.",
+   "vi": "than củi, than gỗ",
+   "example": "We grilled fresh fish over hot charcoal on the beach.",
+   "exampleVi": "Chúng tôi nướng cá tươi trên than củi nóng ngay trên bãi biển."
+  },
+  {
+   "word": "chart",
+   "topic": "Education",
+   "def": "A visual display of information that helps people understand comparisons or changes.",
+   "vi": "biểu đồ, sơ đồ",
+   "example": "The chart shows how electricity consumption changed over ten years.",
+   "exampleVi": "Biểu đồ cho thấy lượng điện tiêu thụ đã thay đổi như thế nào trong mười năm."
+  },
+  {
+   "word": "chemical",
+   "topic": "Science",
+   "def": "A substance used in or produced by a process that changes one substance into another.",
+   "vi": "hóa chất",
+   "example": "The factory released harmful chemicals into a nearby river.",
+   "exampleVi": "Nhà máy đã xả các hóa chất độc hại xuống một con sông gần đó."
+  },
+  {
+   "word": "childhood",
+   "topic": "General",
+   "def": "The period of life when someone is a child.",
+   "vi": "tuổi thơ, thời thơ ấu",
+   "example": "She spent most of her childhood in a small fishing village.",
+   "exampleVi": "Cô ấy đã trải qua phần lớn tuổi thơ ở một làng chài nhỏ."
+  },
+  {
+   "word": "chronic",
+   "topic": "Health",
+   "def": "Lasting for a long time, especially when describing an illness or medical condition.",
+   "vi": "mạn tính, kéo dài",
+   "example": "Chronic back pain makes it difficult for him to sit for long periods.",
+   "exampleVi": "Chứng đau lưng mạn tính khiến anh ấy khó ngồi lâu."
+  },
+  {
+   "word": "chronological",
+   "topic": "General",
+   "def": "Arranged in the order in which events happened.",
+   "vi": "theo trình tự thời gian",
+   "example": "Please arrange these photographs in chronological order, starting with the oldest.",
+   "exampleVi": "Hãy sắp xếp những bức ảnh này theo trình tự thời gian, bắt đầu từ bức cũ nhất."
+  },
+  {
+   "word": "circular",
+   "topic": "General",
+   "def": "Shaped like a circle or moving along a round path.",
+   "vi": "hình tròn, theo vòng tròn",
+   "example": "We sat around a circular table so everyone could see each other.",
+   "exampleVi": "Chúng tôi ngồi quanh một chiếc bàn tròn để mọi người có thể nhìn thấy nhau."
+  },
+  {
+   "word": "circumstance",
+   "topic": "General",
+   "def": "A fact or condition that affects a situation or someone's actions.",
+   "vi": "hoàn cảnh, điều kiện",
+   "example": "Her financial circumstances forced her to leave university early.",
+   "exampleVi": "Hoàn cảnh tài chính buộc cô ấy phải bỏ học đại học giữa chừng."
+  },
+  {
+   "word": "citizen",
+   "topic": "Society",
+   "def": "A legal member of a country who has particular rights and responsibilities.",
+   "vi": "công dân",
+   "example": "Every citizen has a responsibility to obey the country's laws.",
+   "exampleVi": "Mỗi công dân đều có trách nhiệm tuân thủ pháp luật của đất nước mình."
+  },
+  {
+   "word": "citizenship",
+   "topic": "Society",
+   "def": "The legal status of being a member of a particular country.",
+   "vi": "quốc tịch, tư cách công dân",
+   "example": "She applied for Canadian citizenship after living in Toronto for several years.",
+   "exampleVi": "Cô ấy đã nộp đơn xin nhập quốc tịch Canada sau vài năm sống ở Toronto."
+  },
+  {
+   "word": "civic",
+   "topic": "Society",
+   "def": "Relating to a town or city and the way it is governed.",
+   "vi": "thuộc về thành phố, thuộc chính quyền địa phương",
+   "example": "Civic leaders met to discuss improvements to the city's public transport system.",
+   "exampleVi": "Các lãnh đạo thành phố đã họp để thảo luận cách cải thiện hệ thống giao thông công cộng."
+  },
+  {
+   "word": "civilian",
+   "topic": "Society",
+   "def": "A person who is not a member of the armed forces.",
+   "vi": "thường dân, dân thường",
+   "example": "Thousands of civilians left their homes to escape the fighting.",
+   "exampleVi": "Hàng nghìn thường dân đã rời bỏ nhà cửa để tránh giao tranh."
+  },
+  {
+   "word": "civilization",
+   "topic": "History",
+   "def": "An organized society with developed systems of government, culture, and technology.",
+   "vi": "nền văn minh",
+   "example": "The ancient Egyptian civilization developed along the banks of the Nile.",
+   "exampleVi": "Nền văn minh Ai Cập cổ đại phát triển dọc hai bờ sông Nin."
+  },
+  {
+   "word": "claim",
+   "topic": "Communication",
+   "def": "To say that something is true, often without giving enough proof.",
+   "vi": "khẳng định, tuyên bố, cho rằng",
+   "example": "Some advertisements claim that this drink can improve your memory.",
+   "exampleVi": "Một số quảng cáo khẳng định rằng thức uống này có thể cải thiện trí nhớ."
+  },
+  {
+   "word": "clarification",
+   "topic": "Communication",
+   "def": "An explanation that makes something easier to understand.",
+   "vi": "sự làm rõ, lời giải thích thêm",
+   "example": "Several students asked for clarification of the assignment requirements.",
+   "exampleVi": "Một số sinh viên đề nghị giảng viên giải thích rõ hơn về các yêu cầu của bài tập."
+  },
+  {
+   "word": "clarify",
+   "topic": "Communication",
+   "def": "To explain something in a way that makes it easier to understand.",
+   "vi": "làm rõ, giải thích rõ",
+   "example": "Could you clarify what you mean by equal opportunities?",
+   "exampleVi": "Bạn có thể giải thích rõ ý của mình khi nói đến cơ hội bình đẳng không?"
+  },
+  {
+   "word": "clarity",
+   "topic": "Communication",
+   "def": "The quality of being easy to understand.",
+   "vi": "sự rõ ràng, sự sáng rõ",
+   "example": "The examiner praised the clarity of her explanations.",
+   "exampleVi": "Giám khảo khen cách giải thích rõ ràng của cô ấy."
+  },
+  {
+   "word": "clash",
+   "topic": "Society",
+   "def": "A conflict between people, ideas, or events planned for the same time.",
+   "vi": "sự xung đột, sự mâu thuẫn",
+   "example": "A clash of opinions delayed the committee's final decision.",
+   "exampleVi": "Sự bất đồng quan điểm khiến ủy ban chậm đưa ra quyết định cuối cùng."
+  },
+  {
+   "word": "classification",
+   "topic": "Science",
+   "def": "The process of arranging things into groups based on features they share.",
+   "vi": "sự phân loại, việc phân loại",
+   "example": "The classification of animals helps scientists understand relationships between different species.",
+   "exampleVi": "Việc phân loại động vật giúp các nhà khoa học hiểu mối quan hệ giữa các loài."
+  },
+  {
+   "word": "classify",
+   "topic": "Science",
+   "def": "To arrange things into groups according to features they have in common.",
+   "vi": "phân loại, xếp loại",
+   "example": "Researchers classify these plants according to the shape of their leaves.",
+   "exampleVi": "Các nhà nghiên cứu phân loại những loài thực vật này dựa trên hình dạng lá."
+  },
+  {
+   "word": "clue",
+   "topic": "General",
+   "def": "A piece of information that helps you solve a problem or understand something.",
+   "vi": "manh mối, gợi ý",
+   "example": "The surrounding sentences provided a clue to the meaning of the unfamiliar word.",
+   "exampleVi": "Những câu xung quanh giúp người đọc đoán được nghĩa của từ lạ."
+  },
+  {
+   "word": "cluster",
+   "topic": "General",
+   "def": "A group of similar things that are close together.",
+   "vi": "cụm, nhóm, chùm",
+   "example": "A small cluster of houses stood at the foot of the mountain.",
+   "exampleVi": "Một cụm nhà nhỏ nằm dưới chân núi."
+  },
+  {
+   "word": "coal",
+   "topic": "Environment",
+   "def": "A hard black or brown material found underground and burned to produce heat.",
+   "vi": "than đá",
+   "example": "Many power stations still burn coal to generate electricity.",
+   "exampleVi": "Nhiều nhà máy điện vẫn đốt than đá để sản xuất điện."
+  },
+  {
+   "word": "code",
+   "topic": "Technology",
+   "def": "A set of instructions written in a language that a computer can understand.",
+   "vi": "mã lệnh, mã chương trình",
+   "example": "The developer changed a few lines of code to fix the problem.",
+   "exampleVi": "Lập trình viên đã sửa vài dòng mã lệnh để khắc phục sự cố."
+  },
+  {
+   "word": "coherence",
+   "topic": "Communication",
+   "def": "The quality of having ideas that fit together in a clear and logical way.",
+   "vi": "sự mạch lạc, tính logic",
+   "example": "Putting the paragraphs in a logical order improved the coherence of my essay.",
+   "exampleVi": "Việc sắp xếp các đoạn văn theo trình tự hợp lý giúp bài luận của tôi mạch lạc hơn."
+  },
+  {
+   "word": "coherent",
+   "topic": "Communication",
+   "def": "Clear and logical, with ideas or parts that fit together well.",
+   "vi": "mạch lạc, chặt chẽ",
+   "example": "She presented a coherent argument for investing more in public transport.",
+   "exampleVi": "Cô ấy đưa ra lập luận chặt chẽ ủng hộ việc tăng đầu tư vào giao thông công cộng."
+  },
+  {
+   "word": "cohesion",
+   "topic": "Society",
+   "def": "The connection between members of a group that keeps them united.",
+   "vi": "sự gắn kết, sự đoàn kết",
+   "example": "Community events can strengthen social cohesion by bringing neighbours together.",
+   "exampleVi": "Các hoạt động cộng đồng có thể tăng cường sự gắn kết xã hội bằng cách giúp hàng xóm gần gũi nhau hơn."
+  },
+  {
+   "word": "cohesive",
+   "topic": "Society",
+   "def": "Closely connected or united so that all parts work well together.",
+   "vi": "gắn kết, đoàn kết, thống nhất",
+   "example": "Regular practice helped the players become a more cohesive team.",
+   "exampleVi": "Việc tập luyện thường xuyên giúp các cầu thủ trở thành một đội bóng gắn kết hơn."
+  },
+  {
+   "word": "coincide",
+   "topic": "General",
+   "def": "To happen at the same time as something else.",
+   "vi": "trùng thời điểm, diễn ra cùng lúc",
+   "example": "The festival usually coincides with the start of the summer holidays.",
+   "exampleVi": "Lễ hội thường diễn ra đúng vào dịp bắt đầu kỳ nghỉ hè."
+  },
+  {
+   "word": "collapse",
+   "topic": "General",
+   "def": "To fall down suddenly because of damage or a lack of support.",
+   "vi": "sụp đổ, đổ sập",
+   "example": "The old bridge collapsed after several days of heavy rain.",
+   "exampleVi": "Cây cầu cũ đã đổ sập sau nhiều ngày mưa lớn."
+  },
+  {
+   "word": "collection",
+   "topic": "Culture",
+   "def": "A group of objects that someone keeps or displays together.",
+   "vi": "bộ sưu tập",
+   "example": "The museum has an impressive collection of traditional Vietnamese pottery.",
+   "exampleVi": "Bảo tàng có một bộ sưu tập đồ gốm truyền thống Việt Nam rất ấn tượng."
+  },
+  {
+   "word": "colonial",
+   "topic": "History",
+   "def": "Relating to a territory governed by a foreign country.",
+   "vi": "thuộc địa, thuộc thời kỳ thực dân",
+   "example": "Many buildings in the city date back to the French colonial period.",
+   "exampleVi": "Nhiều tòa nhà trong thành phố có từ thời Pháp thuộc."
+  },
+  {
+   "word": "colonialism",
+   "topic": "History",
+   "def": "A system in which a country takes control of another territory and its people.",
+   "vi": "chủ nghĩa thực dân",
+   "example": "The course examines how colonialism shaped education in several African countries.",
+   "exampleVi": "Khóa học tìm hiểu cách chủ nghĩa thực dân định hình nền giáo dục ở một số quốc gia châu Phi."
+  },
+  {
+   "word": "colony",
+   "topic": "History",
+   "def": "A territory controlled and governed by another country.",
+   "vi": "thuộc địa",
+   "example": "India was once a British colony before gaining independence in 1947.",
+   "exampleVi": "Ấn Độ từng là thuộc địa của Anh trước khi giành độc lập vào năm 1947."
+  },
+  {
+   "word": "column",
+   "topic": "General",
+   "def": "A vertical group of words or numbers in a table or on a page.",
+   "vi": "cột",
+   "example": "The final column shows the total cost of each item.",
+   "exampleVi": "Cột cuối cùng cho biết tổng chi phí của từng mặt hàng."
+  },
+  {
+   "word": "combat",
+   "topic": "General",
+   "def": "To take action to stop or reduce something harmful.",
+   "vi": "chống lại, đấu tranh chống, phòng chống",
+   "example": "The city is planting more trees to combat air pollution.",
+   "exampleVi": "Thành phố đang trồng thêm cây xanh để chống ô nhiễm không khí."
+  },
+  {
+   "word": "combine",
+   "topic": "General",
+   "def": "To bring two or more things together to form a whole.",
+   "vi": "kết hợp, phối hợp",
+   "example": "The course combines practical training with lessons on basic theory.",
+   "exampleVi": "Khóa học kết hợp đào tạo thực hành với các bài học về lý thuyết cơ bản."
+  },
+  {
+   "word": "commence",
+   "topic": "General",
+   "def": "To begin something or start happening.",
+   "vi": "bắt đầu, khởi đầu",
+   "example": "Construction of the new railway station will commence in September.",
+   "exampleVi": "Việc xây dựng nhà ga đường sắt mới sẽ bắt đầu vào tháng Chín."
+  },
+  {
+   "word": "commitment",
+   "topic": "Work",
+   "def": "A strong willingness to give your time and effort to something.",
+   "vi": "sự tận tâm, sự hết lòng, sự cam kết",
+   "example": "Her commitment to teaching is evident in the time she spends helping students.",
+   "exampleVi": "Sự tận tâm với nghề dạy học của cô thể hiện qua thời gian cô dành để giúp đỡ học sinh."
+  },
+  {
+   "word": "commonly",
+   "topic": "General",
+   "def": "Often or among many people or in many places.",
+   "vi": "thường, phổ biến, rộng rãi",
+   "example": "Rice flour is commonly used in traditional Vietnamese desserts.",
+   "exampleVi": "Bột gạo thường được dùng trong các món tráng miệng truyền thống của Việt Nam."
+  },
+  {
+   "word": "commonplace",
+   "topic": "General",
+   "def": "Happening or existing so often that it seems ordinary.",
+   "vi": "phổ biến, thường thấy, bình thường",
+   "example": "Online meetings have become commonplace in many workplaces.",
+   "exampleVi": "Các cuộc họp trực tuyến đã trở nên phổ biến ở nhiều nơi làm việc."
+  },
+  {
+   "word": "communicate",
+   "topic": "Communication",
+   "def": "To share information, thoughts, or feelings with other people.",
+   "vi": "giao tiếp, truyền đạt, trao đổi",
+   "example": "Young children often communicate their feelings through facial expressions.",
+   "exampleVi": "Trẻ nhỏ thường thể hiện cảm xúc qua nét mặt."
+  },
+  {
+   "word": "communication",
+   "topic": "Communication",
+   "def": "The process of sharing information, ideas, or feelings with others.",
+   "vi": "sự giao tiếp, sự trao đổi thông tin",
+   "example": "Good communication between teachers and parents helps children learn more effectively.",
+   "exampleVi": "Việc trao đổi thông tin hiệu quả giữa giáo viên và phụ huynh giúp trẻ học tốt hơn."
+  },
+  {
+   "word": "commute",
+   "topic": "Work",
+   "def": "To travel regularly between your home and your workplace.",
+   "vi": "đi làm hằng ngày, đi lại giữa nhà và nơi làm việc",
+   "example": "She commutes by train from the suburbs to the city centre every weekday.",
+   "exampleVi": "Mỗi ngày từ thứ Hai đến thứ Sáu, cô ấy đi tàu từ ngoại ô vào trung tâm thành phố để làm việc."
+  },
+  {
+   "word": "comparative",
+   "topic": "Education",
+   "def": "Examining two or more things to discover how they are similar or different.",
+   "vi": "mang tính so sánh, đối chiếu",
+   "example": "The researchers conducted a comparative study of education systems in three countries.",
+   "exampleVi": "Các nhà nghiên cứu đã thực hiện một nghiên cứu so sánh hệ thống giáo dục của ba quốc gia."
+  },
+  {
+   "word": "comparatively",
+   "topic": "General",
+   "def": "To a certain degree when measured against something else.",
+   "vi": "tương đối, khá, nếu so sánh thì",
+   "example": "Housing here is comparatively cheap compared with housing in the capital.",
+   "exampleVi": "Giá nhà ở đây tương đối rẻ so với giá nhà ở thủ đô."
+  },
+  {
+   "word": "compensate",
+   "topic": "Business",
+   "def": "To give someone money or something else for harm or loss they have suffered.",
+   "vi": "bồi thường, đền bù",
+   "example": "The airline agreed to compensate passengers for their lost luggage.",
+   "exampleVi": "Hãng hàng không đồng ý bồi thường cho hành khách vì hành lý bị thất lạc."
+  },
+  {
+   "word": "compete",
+   "topic": "General",
+   "def": "To try to win or succeed against other people or groups.",
+   "vi": "cạnh tranh, tranh tài, thi đấu",
+   "example": "Several local companies are competing for the same government contract.",
+   "exampleVi": "Một số công ty địa phương đang cạnh tranh để giành cùng một hợp đồng của chính phủ."
+  },
+  {
+   "word": "competent",
+   "topic": "Work",
+   "def": "Having enough knowledge and skill to do something well.",
+   "vi": "có năng lực, thành thạo",
+   "example": "A competent manager knows how to resolve conflicts within a team.",
+   "exampleVi": "Một người quản lý có năng lực biết cách giải quyết mâu thuẫn trong nhóm."
+  },
+  {
+   "word": "competitiveness",
+   "topic": "Business",
+   "def": "The ability to succeed against others in a market or activity.",
+   "vi": "khả năng cạnh tranh, sức cạnh tranh",
+   "example": "Investing in modern technology can improve a company's competitiveness in global markets.",
+   "exampleVi": "Đầu tư vào công nghệ hiện đại có thể nâng cao sức cạnh tranh của doanh nghiệp trên thị trường toàn cầu."
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_makes_you_laugh_103",
+   "topic": "Culture",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "have a dry sense of humour",
+     "vi": "có khiếu hài hước tỉnh bơ, thâm thúy"
+    },
+    {
+     "en": "keep a straight face",
+     "vi": "giữ vẻ mặt nghiêm túc, nhịn cười"
+    },
+    {
+     "en": "crack someone up",
+     "vi": "làm ai đó cười nghiêng ngả"
+    },
+    {
+     "en": "see the funny side",
+     "vi": "nhìn ra khía cạnh hài hước của sự việc"
+    },
+    {
+     "en": "take yourself too seriously",
+     "vi": "quá nghiêm túc về bản thân, không biết tự cười mình"
+    },
+    {
+     "en": "an in-joke",
+     "vi": "câu đùa chỉ người trong nhóm mới hiểu"
+    },
+    {
+     "en": "poke fun at someone",
+     "vi": "trêu chọc ai đó"
+    },
+    {
+     "en": "break the tension",
+     "vi": "xua tan bầu không khí căng thẳng"
+    },
+    {
+     "en": "laugh something off",
+     "vi": "cười xòa cho qua chuyện"
+    },
+    {
+     "en": "witty",
+     "vi": "dí dỏm, hóm hỉnh"
+    }
+   ]
+  },
+  {
+   "id": "set_useful_advice_104",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "take someone's advice",
+     "vi": "nghe theo lời khuyên của ai đó"
+    },
+    {
+     "en": "a piece of advice",
+     "vi": "một lời khuyên"
+    },
+    {
+     "en": "talk something over with someone",
+     "vi": "bàn bạc kỹ chuyện gì với ai đó"
+    },
+    {
+     "en": "second-guess yourself",
+     "vi": "cứ hoài nghi quyết định của chính mình"
+    },
+    {
+     "en": "go with your gut",
+     "vi": "quyết định theo linh cảm, trực giác"
+    },
+    {
+     "en": "weigh up the options",
+     "vi": "cân nhắc các lựa chọn"
+    },
+    {
+     "en": "well-intentioned",
+     "vi": "có ý tốt, có thiện chí"
+    },
+    {
+     "en": "in hindsight",
+     "vi": "giờ nhìn lại thì mới thấy"
+    },
+    {
+     "en": "make up your mind",
+     "vi": "đưa ra quyết định, quyết định dứt khoát"
+    },
+    {
+     "en": "have someone's best interests at heart",
+     "vi": "thật lòng muốn điều tốt nhất cho ai đó"
+    }
+   ]
+  },
+  {
+   "id": "set_met_once_105",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "strike up a conversation",
+     "vi": "bắt chuyện với người lạ"
+    },
+    {
+     "en": "get chatting to someone",
+     "vi": "tình cờ trò chuyện với ai đó"
+    },
+    {
+     "en": "a complete stranger",
+     "vi": "một người hoàn toàn xa lạ"
+    },
+    {
+     "en": "come across as something",
+     "vi": "tạo ấn tượng là người như thế nào đó"
+    },
+    {
+     "en": "hit it off with someone",
+     "vi": "hợp nhau ngay từ lần đầu gặp"
+    },
+    {
+     "en": "stick in your mind",
+     "vi": "in sâu trong tâm trí"
+    },
+    {
+     "en": "make small talk",
+     "vi": "nói chuyện xã giao"
+    },
+    {
+     "en": "open up to someone",
+     "vi": "mở lòng, tâm sự với ai đó"
+    },
+    {
+     "en": "on the off chance",
+     "vi": "cầu may, phòng khi may ra được"
+    },
+    {
+     "en": "a passing acquaintance",
+     "vi": "người chỉ quen biết sơ sơ"
+    }
+   ]
+  },
+  {
+   "id": "set_explaining_hard_106",
+   "topic": "Education",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "put something in plain English",
+     "vi": "diễn đạt điều gì bằng lời lẽ đơn giản, dễ hiểu"
+    },
+    {
+     "en": "talk over someone's head",
+     "vi": "nói quá cao siêu khiến người nghe không hiểu"
+    },
+    {
+     "en": "break something down",
+     "vi": "chia nhỏ vấn đề ra cho dễ hiểu"
+    },
+    {
+     "en": "get your head round something",
+     "vi": "hiểu ra được điều gì khó"
+    },
+    {
+     "en": "walk someone through something",
+     "vi": "hướng dẫn ai đó từng bước một"
+    },
+    {
+     "en": "the penny dropped",
+     "vi": "cuối cùng cũng vỡ lẽ ra"
+    },
+    {
+     "en": "jargon",
+     "vi": "biệt ngữ, thuật ngữ chuyên ngành khó hiểu với người ngoài"
+    },
+    {
+     "en": "make sense of something",
+     "vi": "hiểu được điều gì rối rắm"
+    },
+    {
+     "en": "spell something out",
+     "vi": "giải thích cặn kẽ, nói rõ ràng từng điều"
+    },
+    {
+     "en": "patronising",
+     "vi": "tỏ vẻ bề trên, coi người khác như không biết gì"
+    }
+   ]
+  },
+  {
+   "id": "set_unexpected_kindness_107",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "go out of your way",
+     "vi": "cất công, không quản phiền hà để làm gì"
+    },
+    {
+     "en": "do someone a favour",
+     "vi": "giúp ai đó một việc"
+    },
+    {
+     "en": "think nothing of it",
+     "vi": "coi việc giúp đỡ đó chẳng có gì to tát"
+    },
+    {
+     "en": "be taken aback",
+     "vi": "sững sờ, ngỡ ngàng"
+    },
+    {
+     "en": "help someone out",
+     "vi": "giúp đỡ ai đó lúc cần"
+    },
+    {
+     "en": "at your own expense",
+     "vi": "tự bỏ tiền túi"
+    },
+    {
+     "en": "return the favour",
+     "vi": "đáp lại sự giúp đỡ, trả ơn"
+    },
+    {
+     "en": "look out for each other",
+     "vi": "để ý, quan tâm giúp đỡ lẫn nhau"
+    },
+    {
+     "en": "no strings attached",
+     "vi": "không kèm điều kiện gì, không đòi hỏi đáp lại"
+    },
+    {
+     "en": "stranded",
+     "vi": "bị mắc kẹt, không có cách nào rời đi"
+    }
+   ]
+  },
+  {
+   "id": "set_family_routine_108",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "get into the habit of doing something",
+     "vi": "hình thành thói quen làm gì"
+    },
+    {
+     "en": "set aside time for something",
+     "vi": "dành riêng thời gian cho việc gì"
+    },
+    {
+     "en": "without fail",
+     "vi": "đều đặn, không bỏ lần nào"
+    },
+    {
+     "en": "be a creature of habit",
+     "vi": "là người sống theo thói quen"
+    },
+    {
+     "en": "catch up with someone",
+     "vi": "hỏi han, cập nhật tình hình của ai đó"
+    },
+    {
+     "en": "quality time",
+     "vi": "thời gian trọn vẹn dành cho nhau"
+    },
+    {
+     "en": "drift into a routine",
+     "vi": "dần dần hình thành một nếp sinh hoạt lúc nào không hay"
+    },
+    {
+     "en": "a bit of a ritual",
+     "vi": "một thói quen gần như thành nghi thức"
+    },
+    {
+     "en": "like clockwork",
+     "vi": "đều đặn và đúng giờ như đồng hồ"
+    },
+    {
+     "en": "make a point of doing something",
+     "vi": "luôn chủ ý làm việc gì vì thấy nó quan trọng"
+    }
+   ]
+  }
+ ]
+}

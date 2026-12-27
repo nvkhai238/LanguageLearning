@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "abandon",
+   "topic": "General",
+   "def": "To leave a person or place with no intention of returning.",
+   "vi": "bỏ rơi, bỏ lại, từ bỏ",
+   "example": "The family had to abandon their home after the severe floods.",
+   "exampleVi": "Gia đình đó buộc phải bỏ lại nhà cửa sau những trận lũ nghiêm trọng."
+  },
+  {
+   "word": "abide",
+   "topic": "Society",
+   "def": "To obey a rule or accept and follow a decision or agreement.",
+   "vi": "tuân thủ, chấp hành",
+   "example": "All students must abide by the rules of the examination centre.",
+   "exampleVi": "Tất cả thí sinh phải tuân thủ nội quy của điểm thi."
+  },
+  {
+   "word": "abnormal",
+   "topic": "Health",
+   "def": "Different from what is usual or expected, often in a worrying way.",
+   "vi": "bất thường, khác thường",
+   "example": "The doctor noticed an abnormal pattern in the patient's heartbeat.",
+   "exampleVi": "Bác sĩ nhận thấy nhịp tim của bệnh nhân có dấu hiệu bất thường."
+  },
+  {
+   "word": "abolish",
+   "topic": "Society",
+   "def": "To officially put an end to a law, system, or practice.",
+   "vi": "bãi bỏ, xóa bỏ",
+   "example": "The government plans to abolish tuition fees at public universities.",
+   "exampleVi": "Chính phủ dự định bãi bỏ học phí tại các trường đại học công lập."
+  },
+  {
+   "word": "abrupt",
+   "topic": "General",
+   "def": "Happening suddenly and often without any warning.",
+   "vi": "đột ngột, bất ngờ",
+   "example": "An abrupt change in temperature damaged many of the crops.",
+   "exampleVi": "Nhiệt độ thay đổi đột ngột khiến nhiều loại cây trồng bị thiệt hại."
+  },
+  {
+   "word": "absent",
+   "topic": "Education",
+   "def": "Not in a place where you are expected to be.",
+   "vi": "vắng mặt, vắng",
+   "example": "Three students were absent from class because of the flu.",
+   "exampleVi": "Ba học sinh nghỉ học vì bị cúm."
+  },
+  {
+   "word": "abundance",
+   "topic": "Environment",
+   "def": "A very large amount of something, often more than is needed.",
+   "vi": "sự dồi dào, lượng lớn",
+   "example": "The forest provides an abundance of food for local wildlife.",
+   "exampleVi": "Khu rừng cung cấp nguồn thức ăn dồi dào cho các loài động vật hoang dã trong vùng."
+  },
+  {
+   "word": "abundant",
+   "topic": "Environment",
+   "def": "Existing or available in very large quantities.",
+   "vi": "dồi dào, phong phú",
+   "example": "The region has abundant supplies of fresh water throughout the year.",
+   "exampleVi": "Khu vực này có nguồn nước ngọt dồi dào quanh năm."
+  },
+  {
+   "word": "accelerate",
+   "topic": "General",
+   "def": "To move faster or make a process happen more quickly.",
+   "vi": "tăng tốc, đẩy nhanh",
+   "example": "The government introduced new measures to accelerate the economic recovery.",
+   "exampleVi": "Chính phủ đưa ra các biện pháp mới để đẩy nhanh quá trình phục hồi kinh tế."
+  },
+  {
+   "word": "acceleration",
+   "topic": "Science",
+   "def": "An increase in speed or in the rate at which something happens.",
+   "vi": "sự tăng tốc, sự gia tăng tốc độ",
+   "example": "The car's rapid acceleration pushed us back into our seats.",
+   "exampleVi": "Chiếc xe tăng tốc nhanh khiến chúng tôi bị ép sát vào lưng ghế."
+  },
+  {
+   "word": "acceptable",
+   "topic": "General",
+   "def": "Good enough or suitable for a particular purpose or situation.",
+   "vi": "chấp nhận được, phù hợp",
+   "example": "The teacher said that a handwritten essay was perfectly acceptable.",
+   "exampleVi": "Giáo viên nói rằng nộp bài luận viết tay là hoàn toàn chấp nhận được."
+  },
+  {
+   "word": "accessible",
+   "topic": "Society",
+   "def": "Easy for people to reach, enter, obtain, or use.",
+   "vi": "dễ tiếp cận, dễ sử dụng",
+   "example": "The new lift makes the library accessible to wheelchair users.",
+   "exampleVi": "Thang máy mới giúp người sử dụng xe lăn dễ dàng vào thư viện."
+  },
+  {
+   "word": "accomplish",
+   "topic": "Work",
+   "def": "To succeed in doing something that requires effort or skill.",
+   "vi": "hoàn thành, thực hiện thành công",
+   "example": "We accomplished all our tasks before the end of the day.",
+   "exampleVi": "Chúng tôi đã hoàn thành mọi nhiệm vụ trước khi hết ngày."
+  },
+  {
+   "word": "accord",
+   "topic": "Society",
+   "def": "A formal agreement between countries, groups, or organisations.",
+   "vi": "hiệp định, thỏa thuận chính thức",
+   "example": "The two countries signed a peace accord after years of conflict.",
+   "exampleVi": "Hai nước đã ký một hiệp định hòa bình sau nhiều năm xung đột."
+  },
+  {
+   "word": "accordingly",
+   "topic": "General",
+   "def": "In a way that is suitable for the situation.",
+   "vi": "cho phù hợp, theo đó",
+   "example": "The weather may change quickly, so please dress accordingly.",
+   "exampleVi": "Thời tiết có thể thay đổi nhanh chóng, vì vậy hãy mặc đồ cho phù hợp."
+  },
+  {
+   "word": "accounting",
+   "topic": "Business",
+   "def": "The work or study of recording and reporting financial information.",
+   "vi": "kế toán, ngành kế toán",
+   "example": "She studied accounting to learn how businesses manage their financial records.",
+   "exampleVi": "Cô ấy học kế toán để tìm hiểu cách doanh nghiệp quản lý sổ sách tài chính."
+  },
+  {
+   "word": "accumulation",
+   "topic": "General",
+   "def": "The gradual collection or increase of something over time.",
+   "vi": "sự tích tụ, sự tích lũy",
+   "example": "The accumulation of dust can damage sensitive electronic equipment.",
+   "exampleVi": "Bụi tích tụ lâu ngày có thể làm hỏng các thiết bị điện tử nhạy cảm."
+  },
+  {
+   "word": "accuracy",
+   "topic": "Science",
+   "def": "The degree to which something is correct and free from mistakes.",
+   "vi": "độ chính xác, tính chính xác",
+   "example": "Researchers repeated the experiment to check the accuracy of their results.",
+   "exampleVi": "Các nhà nghiên cứu lặp lại thí nghiệm để kiểm tra độ chính xác của kết quả."
+  },
+  {
+   "word": "achieve",
+   "topic": "General",
+   "def": "To successfully reach a goal through effort.",
+   "vi": "đạt được, thực hiện được",
+   "example": "She worked hard to achieve her goal of studying abroad.",
+   "exampleVi": "Cô ấy đã nỗ lực để đạt được mục tiêu đi du học."
+  },
+  {
+   "word": "achievement",
+   "topic": "Education",
+   "def": "Something important that you have done successfully through effort or skill.",
+   "vi": "thành tích, thành tựu",
+   "example": "Winning a national science competition was a remarkable achievement for our team.",
+   "exampleVi": "Giành chiến thắng trong cuộc thi khoa học cấp quốc gia là một thành tích đáng tự hào của đội chúng tôi."
+  },
+  {
+   "word": "acknowledgment",
+   "topic": "Communication",
+   "def": "The act of accepting that something is true or recognising someone's contribution.",
+   "vi": "sự thừa nhận, sự ghi nhận",
+   "example": "The award was an acknowledgment of her years of voluntary work.",
+   "exampleVi": "Giải thưởng là sự ghi nhận những năm tháng cô ấy làm công tác tình nguyện."
+  },
+  {
+   "word": "acquire",
+   "topic": "Business",
+   "def": "To obtain something or become its owner.",
+   "vi": "có được, mua lại",
+   "example": "The company plans to acquire a smaller competitor next year.",
+   "exampleVi": "Công ty dự định mua lại một đối thủ nhỏ hơn vào năm tới."
+  },
+  {
+   "word": "activate",
+   "topic": "Technology",
+   "def": "To make a device, system, or process start working.",
+   "vi": "kích hoạt, khởi động",
+   "example": "Press the green button to activate the emergency alarm.",
+   "exampleVi": "Nhấn nút màu xanh lá để kích hoạt chuông báo động khẩn cấp."
+  },
+  {
+   "word": "adapt",
+   "topic": "General",
+   "def": "To change how you behave or do things to suit new conditions.",
+   "vi": "thích nghi, điều chỉnh",
+   "example": "International students often need time to adapt to a new culture.",
+   "exampleVi": "Du học sinh thường cần thời gian để thích nghi với một nền văn hóa mới."
+  },
+  {
+   "word": "adaptation",
+   "topic": "Environment",
+   "def": "The process of changing to suit new conditions.",
+   "vi": "sự thích nghi, sự thích ứng",
+   "example": "Adaptation to climate change is essential for many coastal communities.",
+   "exampleVi": "Việc thích ứng với biến đổi khí hậu rất cần thiết đối với nhiều cộng đồng ven biển."
+  },
+  {
+   "word": "addition",
+   "topic": "General",
+   "def": "The act of putting something extra into something else.",
+   "vi": "sự bổ sung, việc thêm vào",
+   "example": "The addition of fresh herbs improved the flavour of the soup.",
+   "exampleVi": "Việc thêm rau thơm tươi giúp món súp đậm đà hơn."
+  },
+  {
+   "word": "additional",
+   "topic": "General",
+   "def": "Extra or more than what is already available.",
+   "vi": "bổ sung, thêm",
+   "example": "Students can request additional time to complete the assignment.",
+   "exampleVi": "Sinh viên có thể xin thêm thời gian để hoàn thành bài tập."
+  },
+  {
+   "word": "adequately",
+   "topic": "General",
+   "def": "Well enough or in a large enough amount for a particular purpose.",
+   "vi": "một cách đầy đủ, đủ mức cần thiết",
+   "example": "The school must ensure that all teachers are adequately trained.",
+   "exampleVi": "Nhà trường phải đảm bảo tất cả giáo viên đều được đào tạo đầy đủ."
+  },
+  {
+   "word": "adjacent",
+   "topic": "General",
+   "def": "Located next to or very close to something.",
+   "vi": "liền kề, sát bên",
+   "example": "The hotel is adjacent to the city's main railway station.",
+   "exampleVi": "Khách sạn nằm ngay cạnh nhà ga xe lửa chính của thành phố."
+  },
+  {
+   "word": "administer",
+   "topic": "Work",
+   "def": "To manage an organisation or take responsibility for running a system.",
+   "vi": "quản lý, điều hành",
+   "example": "A local charity administers the scholarship programme for disadvantaged students.",
+   "exampleVi": "Một tổ chức từ thiện địa phương quản lý chương trình học bổng dành cho học sinh có hoàn cảnh khó khăn."
+  },
+  {
+   "word": "admission",
+   "topic": "Education",
+   "def": "Permission to enter a place or become a member of an institution.",
+   "vi": "quyền vào, sự chấp thuận cho nhập học",
+   "example": "She applied for admission to three universities in Australia.",
+   "exampleVi": "Cô ấy đã nộp đơn xin nhập học tại ba trường đại học ở Úc."
+  },
+  {
+   "word": "admit",
+   "topic": "Communication",
+   "def": "To accept that something is true, especially when you would prefer to deny it.",
+   "vi": "thừa nhận, thú nhận",
+   "example": "He finally admitted that he had made a serious mistake.",
+   "exampleVi": "Cuối cùng anh ấy cũng thừa nhận mình đã phạm một sai lầm nghiêm trọng."
+  },
+  {
+   "word": "adolescent",
+   "topic": "Society",
+   "def": "A young person who is developing from a child into an adult.",
+   "vi": "người ở tuổi vị thành niên, thanh thiếu niên",
+   "example": "Many adolescents feel pressure to dress like their friends.",
+   "exampleVi": "Nhiều thanh thiếu niên cảm thấy áp lực phải ăn mặc giống bạn bè."
+  },
+  {
+   "word": "adopt",
+   "topic": "General",
+   "def": "To begin using a particular idea, method, or approach.",
+   "vi": "áp dụng, tiếp nhận",
+   "example": "Many schools have adopted new methods of teaching foreign languages.",
+   "exampleVi": "Nhiều trường học đã áp dụng các phương pháp dạy ngoại ngữ mới."
+  },
+  {
+   "word": "advanced",
+   "topic": "Technology",
+   "def": "Using highly developed technology, knowledge, or methods.",
+   "vi": "tiên tiến, hiện đại",
+   "example": "The hospital uses advanced equipment to detect diseases early.",
+   "exampleVi": "Bệnh viện sử dụng thiết bị tiên tiến để phát hiện bệnh sớm."
+  },
+  {
+   "word": "advantage",
+   "topic": "General",
+   "def": "Something that gives you a better chance of success than others.",
+   "vi": "lợi thế, ưu thế",
+   "example": "Speaking several languages gives you an advantage when applying for international jobs.",
+   "exampleVi": "Biết nói nhiều thứ tiếng mang lại cho bạn lợi thế khi ứng tuyển vào các vị trí làm việc trong môi trường quốc tế."
+  },
+  {
+   "word": "advent",
+   "topic": "History",
+   "def": "The arrival or beginning of something important or new.",
+   "vi": "sự ra đời, sự xuất hiện",
+   "example": "The advent of the internet transformed how people share information.",
+   "exampleVi": "Sự ra đời của Internet đã làm thay đổi cách mọi người chia sẻ thông tin."
+  },
+  {
+   "word": "adverse",
+   "topic": "General",
+   "def": "Having a harmful effect or making something more difficult.",
+   "vi": "bất lợi, có hại",
+   "example": "Adverse weather conditions forced the organisers to cancel the outdoor concert.",
+   "exampleVi": "Điều kiện thời tiết bất lợi buộc ban tổ chức phải hủy buổi hòa nhạc ngoài trời."
+  },
+  {
+   "word": "adversity",
+   "topic": "Society",
+   "def": "A difficult or unfortunate situation that causes suffering or hardship.",
+   "vi": "nghịch cảnh, hoàn cảnh khó khăn",
+   "example": "Despite facing considerable adversity, she managed to finish her degree.",
+   "exampleVi": "Dù gặp rất nhiều khó khăn, cô ấy vẫn hoàn thành được chương trình đại học."
+  },
+  {
+   "word": "advertising",
+   "topic": "Business",
+   "def": "The activity of promoting products or services to attract customers.",
+   "vi": "hoạt động quảng cáo, ngành quảng cáo",
+   "example": "The company spends a large part of its budget on online advertising.",
+   "exampleVi": "Công ty dành phần lớn ngân sách cho hoạt động quảng cáo trực tuyến."
+  },
+  {
+   "word": "advise",
+   "topic": "Communication",
+   "def": "To tell someone what you think they should do.",
+   "vi": "khuyên, tư vấn",
+   "example": "My teacher advised me to practise speaking English every day.",
+   "exampleVi": "Giáo viên khuyên tôi luyện nói tiếng Anh mỗi ngày."
+  },
+  {
+   "word": "advocate",
+   "topic": "Society",
+   "def": "To publicly support a particular idea, policy, or action.",
+   "vi": "ủng hộ, vận động cho",
+   "example": "Environmental groups advocate stricter limits on plastic waste.",
+   "exampleVi": "Các nhóm bảo vệ môi trường ủng hộ việc áp dụng các giới hạn nghiêm ngặt hơn đối với lượng rác thải nhựa."
+  },
+  {
+   "word": "affirm",
+   "topic": "Communication",
+   "def": "To state firmly that something is true or that you support it.",
+   "vi": "khẳng định, xác nhận",
+   "example": "The minister affirmed the government's commitment to protecting public health.",
+   "exampleVi": "Bộ trưởng khẳng định cam kết của chính phủ trong việc bảo vệ sức khỏe cộng đồng."
+  },
+  {
+   "word": "afflict",
+   "topic": "Health",
+   "def": "To cause serious suffering, pain, or difficulty to someone or something.",
+   "vi": "gây đau khổ cho, hành hạ, gây khốn đốn cho",
+   "example": "The disease mainly afflicts children living in areas without clean water.",
+   "exampleVi": "Căn bệnh này chủ yếu ảnh hưởng nghiêm trọng đến trẻ em sống ở những nơi thiếu nước sạch."
+  },
+  {
+   "word": "aged",
+   "topic": "General",
+   "def": "Having reached a particular age.",
+   "vi": "ở độ tuổi, tuổi",
+   "example": "The swimming course is open to children aged six to twelve.",
+   "exampleVi": "Khóa học bơi dành cho trẻ em từ sáu đến mười hai tuổi."
+  },
+  {
+   "word": "agency",
+   "topic": "Business",
+   "def": "A business that arranges particular services for individuals or other companies.",
+   "vi": "công ty dịch vụ, đại lý",
+   "example": "A recruitment agency helped me find a job in marketing.",
+   "exampleVi": "Một công ty tuyển dụng đã giúp tôi tìm được việc làm trong lĩnh vực tiếp thị."
+  },
+  {
+   "word": "agent",
+   "topic": "Business",
+   "def": "A person or business that acts on behalf of someone else.",
+   "vi": "người đại diện, đại lý",
+   "example": "The writer's agent negotiated a better deal with the publisher.",
+   "exampleVi": "Người đại diện của nhà văn đã thương lượng được một thỏa thuận có lợi hơn với nhà xuất bản."
+  },
+  {
+   "word": "aggregation",
+   "topic": "Technology",
+   "def": "The process of combining separate items or pieces of information into a single whole.",
+   "vi": "sự tổng hợp, sự tập hợp",
+   "example": "Data aggregation allows researchers to compare results from several hospitals.",
+   "exampleVi": "Việc tổng hợp dữ liệu giúp các nhà nghiên cứu so sánh kết quả từ nhiều bệnh viện."
+  },
+  {
+   "word": "aggressive",
+   "topic": "Psychology",
+   "def": "Behaving as though you are ready to argue, threaten, or attack.",
+   "vi": "hung hăng, hiếu chiến",
+   "example": "The dog became aggressive when strangers approached its puppies.",
+   "exampleVi": "Con chó trở nên hung dữ khi người lạ đến gần đàn con của nó."
+  },
+  {
+   "word": "agricultural",
+   "topic": "Environment",
+   "def": "Related to growing crops or raising animals on farms.",
+   "vi": "thuộc nông nghiệp, liên quan đến nông nghiệp",
+   "example": "Urban expansion has reduced the amount of agricultural land in this region.",
+   "exampleVi": "Quá trình mở rộng đô thị đã làm giảm diện tích đất nông nghiệp trong khu vực này."
+  },
+  {
+   "word": "agriculture",
+   "topic": "Environment",
+   "def": "The practice of growing crops and raising animals for food or other products.",
+   "vi": "nông nghiệp, nghề nông",
+   "example": "Many families in rural areas depend on agriculture for their income.",
+   "exampleVi": "Nhiều gia đình ở nông thôn sống dựa vào nguồn thu từ nông nghiệp."
+  },
+  {
+   "word": "aid",
+   "topic": "Society",
+   "def": "Help given to people in need through money, supplies, or services.",
+   "vi": "sự hỗ trợ, viện trợ, cứu trợ",
+   "example": "Several countries sent emergency aid to communities affected by the earthquake.",
+   "exampleVi": "Một số quốc gia đã gửi hàng cứu trợ khẩn cấp đến các cộng đồng bị ảnh hưởng bởi trận động đất."
+  },
+  {
+   "word": "aim",
+   "topic": "General",
+   "def": "Something that you want or plan to achieve.",
+   "vi": "mục tiêu, mục đích",
+   "example": "The main aim of the programme is to reduce food waste.",
+   "exampleVi": "Mục tiêu chính của chương trình là giảm lãng phí thực phẩm."
+  },
+  {
+   "word": "alarming",
+   "topic": "Emotions",
+   "def": "Causing people to feel worried or afraid that something bad may happen.",
+   "vi": "đáng báo động, đáng lo ngại",
+   "example": "The report revealed an alarming rise in air pollution levels.",
+   "exampleVi": "Báo cáo cho thấy mức độ ô nhiễm không khí đã tăng đến mức đáng báo động."
+  },
+  {
+   "word": "alcoholism",
+   "topic": "Health",
+   "def": "A condition in which someone depends on alcohol and struggles to control their drinking.",
+   "vi": "chứng nghiện rượu, tình trạng lệ thuộc vào rượu bia",
+   "example": "He joined a support group to help him recover from alcoholism.",
+   "exampleVi": "Anh ấy tham gia một nhóm hỗ trợ để giúp bản thân vượt qua chứng nghiện rượu."
+  },
+  {
+   "word": "alienate",
+   "topic": "Society",
+   "def": "To make someone feel unwelcome or less willing to support you.",
+   "vi": "khiến xa lánh, làm mất lòng, làm mất sự ủng hộ của",
+   "example": "The proposed cuts could alienate voters who depend on public services.",
+   "exampleVi": "Các đề xuất cắt giảm chi tiêu có thể khiến những cử tri phụ thuộc vào dịch vụ công quay lưng."
+  },
+  {
+   "word": "alienation",
+   "topic": "Psychology",
+   "def": "A feeling of being separated from other people or from society.",
+   "vi": "cảm giác xa cách, cảm giác lạc lõng",
+   "example": "Moving to a new country can create a sense of alienation.",
+   "exampleVi": "Chuyển đến sống ở một đất nước mới có thể khiến người ta cảm thấy lạc lõng."
+  },
+  {
+   "word": "allocate",
+   "topic": "Business",
+   "def": "To set aside money, time, or other resources for a particular purpose.",
+   "vi": "phân bổ, cấp, dành ra",
+   "example": "The council allocated more money to improving public transport.",
+   "exampleVi": "Hội đồng địa phương đã phân bổ thêm kinh phí để cải thiện giao thông công cộng."
+  },
+  {
+   "word": "allowance",
+   "topic": "Business",
+   "def": "An amount of money given regularly to cover particular expenses.",
+   "vi": "khoản phụ cấp, tiền trợ cấp, tiền tiêu vặt",
+   "example": "Employees receive a monthly allowance to cover their travel expenses.",
+   "exampleVi": "Nhân viên được nhận một khoản phụ cấp hằng tháng để trang trải chi phí đi lại."
+  },
+  {
+   "word": "allude",
+   "topic": "Communication",
+   "def": "To refer to something indirectly without mentioning it clearly.",
+   "vi": "ám chỉ, nói bóng gió về",
+   "example": "During the interview, she alluded to difficulties at her previous job.",
+   "exampleVi": "Trong buổi phỏng vấn, cô ấy đã nói bóng gió về những khó khăn ở công việc trước đây."
+  },
+  {
+   "word": "altitude",
+   "topic": "Travel",
+   "def": "The height of something above sea level or the ground.",
+   "vi": "độ cao",
+   "example": "The village lies at an altitude of nearly two thousand metres.",
+   "exampleVi": "Ngôi làng nằm ở độ cao gần hai nghìn mét so với mực nước biển."
+  },
+  {
+   "word": "aluminium",
+   "topic": "Science",
+   "def": "A lightweight, silver-coloured metal commonly used to make cans and aircraft.",
+   "vi": "nhôm",
+   "example": "The bicycle frame is made of aluminium to keep it light.",
+   "exampleVi": "Khung xe đạp được làm bằng nhôm để giảm trọng lượng của xe."
+  }
+ ]
+}

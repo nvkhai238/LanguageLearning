@@ -1,0 +1,949 @@
+{
+ "items": [
+  {
+   "word": "polish",
+   "image": false,
+   "collocations": [
+    "furniture polish"
+   ],
+   "family": [
+    "polished (adj.)",
+    "polisher (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "residence",
+   "image": true,
+   "collocations": [
+    "place of residence",
+    "proof of residence",
+    "permanent residence",
+    "take up residence"
+   ],
+   "family": [
+    "reside (v.)",
+    "resident (n.)",
+    "residential (adj.)"
+   ],
+   "synonyms": [
+    "home"
+   ]
+  },
+  {
+   "word": "concrete",
+   "image": false,
+   "collocations": [
+    "concrete evidence",
+    "concrete steps",
+    "concrete example"
+   ],
+   "family": [
+    "concretely (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "peak",
+   "image": false,
+   "collocations": [
+    "reach a peak",
+    "peak demand",
+    "peak season"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "institution",
+   "image": true,
+   "collocations": [
+    "educational institution",
+    "financial institution"
+   ],
+   "family": [
+    "institutional (adj.)",
+    "institutionalise (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "tunnel",
+   "image": true,
+   "collocations": [
+    "railway tunnel",
+    "dig a tunnel"
+   ],
+   "family": [
+    "tunnelling (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "underwear",
+   "image": true,
+   "collocations": [
+    "cotton underwear",
+    "thermal underwear",
+    "a change of underwear"
+   ],
+   "family": [],
+   "synonyms": [
+    "undergarments"
+   ]
+  },
+  {
+   "word": "accommodation",
+   "image": true,
+   "collocations": [
+    "student accommodation",
+    "affordable accommodation",
+    "temporary accommodation"
+   ],
+   "family": [
+    "accommodate (v.)"
+   ],
+   "synonyms": [
+    "lodging",
+    "housing"
+   ]
+  },
+  {
+   "word": "blade",
+   "image": true,
+   "collocations": [
+    "a sharp blade",
+    "a razor blade"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "cabinet",
+   "image": true,
+   "collocations": [
+    "kitchen cabinet",
+    "filing cabinet"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "convinced",
+   "image": true,
+   "collocations": [
+    "convinced that",
+    "convinced of",
+    "fully convinced",
+    "remain convinced"
+   ],
+   "family": [
+    "convince (v.)",
+    "convincing (adj.)",
+    "convincingly (adv.)",
+    "unconvinced (adj.)"
+   ],
+   "synonyms": [
+    "certain",
+    "sure"
+   ]
+  },
+  {
+   "word": "commerce",
+   "image": true,
+   "collocations": [
+    "international commerce",
+    "electronic commerce",
+    "chamber of commerce"
+   ],
+   "family": [
+    "commercial (adj.)",
+    "commercially (adv.)",
+    "commercialise (v.)"
+   ],
+   "synonyms": [
+    "trade",
+    "business"
+   ]
+  },
+  {
+   "word": "vital",
+   "image": true,
+   "collocations": [
+    "play a vital role",
+    "vital importance",
+    "vital organs",
+    "vital for survival"
+   ],
+   "family": [
+    "vitally (adv.)"
+   ],
+   "synonyms": [
+    "essential",
+    "crucial"
+   ]
+  },
+  {
+   "word": "flesh",
+   "image": true,
+   "collocations": [
+    "soft flesh"
+   ],
+   "family": [
+    "fleshy (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "carbon",
+   "image": true,
+   "collocations": [
+    "carbon dioxide",
+    "carbon emissions",
+    "carbon footprint",
+    "carbon neutral"
+   ],
+   "family": [
+    "carbonise (v.)",
+    "carbonisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "solo",
+   "image": false,
+   "collocations": [
+    "a solo performance",
+    "a solo career"
+   ],
+   "family": [
+    "soloist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "identification",
+   "image": false,
+   "collocations": [
+    "proof of identification"
+   ],
+   "family": [
+    "identify (v.)",
+    "identifiable (adj.)",
+    "identity (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "toll",
+   "image": true,
+   "collocations": [
+    "pay a toll"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "stroke",
+   "image": true,
+   "collocations": [
+    "have a stroke"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "pitch",
+   "image": true,
+   "collocations": [
+    "football pitch"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "investigate",
+   "image": true,
+   "collocations": [
+    "investigate a complaint",
+    "investigate the cause",
+    "investigate a link"
+   ],
+   "family": [
+    "investigation (n.)",
+    "investigator (n.)",
+    "investigative (adj.)"
+   ],
+   "synonyms": [
+    "examine",
+    "probe"
+   ]
+  },
+  {
+   "word": "publication",
+   "image": true,
+   "collocations": [
+    "publication date",
+    "publication of findings",
+    "academic publication"
+   ],
+   "family": [
+    "publish (v.)",
+    "publisher (n.)",
+    "published (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "exception",
+   "image": true,
+   "collocations": [
+    "an exception to the rule",
+    "with the exception of",
+    "make an exception"
+   ],
+   "family": [
+    "exceptional (adj.)",
+    "exceptionally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "cooperation",
+   "image": true,
+   "collocations": [
+    "international cooperation",
+    "close cooperation",
+    "in cooperation with",
+    "full cooperation"
+   ],
+   "family": [
+    "cooperate (v.)",
+    "cooperative (adj.)",
+    "cooperatively (adv.)"
+   ],
+   "synonyms": [
+    "collaboration",
+    "teamwork"
+   ]
+  },
+  {
+   "word": "somewhat",
+   "image": true,
+   "collocations": [
+    "somewhat different",
+    "somewhat limited",
+    "somewhat concerned"
+   ],
+   "family": [],
+   "synonyms": [
+    "rather",
+    "slightly"
+   ]
+  },
+  {
+   "word": "destiny",
+   "image": true,
+   "collocations": [
+    "shape your own destiny",
+    "fulfil your destiny",
+    "a sense of destiny"
+   ],
+   "family": [
+    "destined (adj.)"
+   ],
+   "synonyms": [
+    "fate"
+   ]
+  },
+  {
+   "word": "laundry",
+   "image": true,
+   "collocations": [
+    "do the laundry",
+    "dirty laundry",
+    "a laundry basket",
+    "laundry facilities"
+   ],
+   "family": [
+    "launder (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "mighty",
+   "image": true,
+   "collocations": [
+    "mighty river",
+    "mighty empire",
+    "mighty effort"
+   ],
+   "family": [
+    "might (n.)",
+    "mightily (adv.)"
+   ],
+   "synonyms": [
+    "powerful",
+    "strong"
+   ]
+  },
+  {
+   "word": "cherry",
+   "image": true,
+   "collocations": [
+    "cherry tree",
+    "ripe cherries"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "dynamic",
+   "image": false,
+   "collocations": [
+    "dynamic economy"
+   ],
+   "family": [
+    "dynamically (adv.)",
+    "dynamism (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "psychology",
+   "image": true,
+   "collocations": [
+    "clinical psychology",
+    "educational psychology",
+    "consumer psychology",
+    "study psychology"
+   ],
+   "family": [
+    "psychologist (n.)",
+    "psychological (adj.)",
+    "psychologically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "narrator",
+   "image": true,
+   "collocations": [
+    "first-person narrator",
+    "unreliable narrator",
+    "documentary narrator"
+   ],
+   "family": [
+    "narrate (v.)",
+    "narration (n.)",
+    "narrative (n.)"
+   ],
+   "synonyms": [
+    "storyteller"
+   ]
+  },
+  {
+   "word": "resume",
+   "image": true,
+   "collocations": [
+    "resume work",
+    "resume talks",
+    "resume normal service"
+   ],
+   "family": [
+    "resumption (n.)"
+   ],
+   "synonyms": [
+    "restart",
+    "continue"
+   ]
+  },
+  {
+   "word": "tribe",
+   "image": true,
+   "collocations": [
+    "a nomadic tribe",
+    "members of a tribe"
+   ],
+   "family": [
+    "tribal (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "charming",
+   "image": true,
+   "collocations": [
+    "charming smile",
+    "charming village",
+    "charming personality"
+   ],
+   "family": [
+    "charm (n.)",
+    "charm (v.)",
+    "charmed (adj.)"
+   ],
+   "synonyms": [
+    "delightful",
+    "lovely"
+   ]
+  },
+  {
+   "word": "welfare",
+   "image": true,
+   "collocations": [
+    "animal welfare",
+    "social welfare"
+   ],
+   "family": [],
+   "synonyms": [
+    "well-being"
+   ]
+  },
+  {
+   "word": "impressed",
+   "image": true,
+   "collocations": [
+    "impressed by",
+    "impressed with",
+    "deeply impressed"
+   ],
+   "family": [
+    "impress (v.)",
+    "impression (n.)",
+    "impressive (adj.)",
+    "impressively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "secondary",
+   "image": false,
+   "collocations": [
+    "of secondary importance",
+    "secondary to"
+   ],
+   "family": [
+    "secondarily (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "upgrade",
+   "image": false,
+   "collocations": [
+    "a system upgrade"
+   ],
+   "family": [
+    "upgradable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "worship",
+   "image": true,
+   "collocations": [
+    "place of worship",
+    "freedom of worship",
+    "religious worship"
+   ],
+   "family": [
+    "worshipper (n.)",
+    "worshipful (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "dental",
+   "image": true,
+   "collocations": [
+    "dental care",
+    "dental treatment",
+    "dental check-up",
+    "dental floss"
+   ],
+   "family": [
+    "dentist (n.)",
+    "dentistry (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "copper",
+   "image": true,
+   "collocations": [
+    "copper wire",
+    "copper pipe",
+    "copper mine"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "reform",
+   "image": false,
+   "collocations": [
+    "economic reform",
+    "introduce reforms",
+    "far-reaching reforms"
+   ],
+   "family": [
+    "reformer (n.)",
+    "reformist (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "recognition",
+   "image": false,
+   "collocations": [
+    "gain recognition",
+    "in recognition of",
+    "official recognition"
+   ],
+   "family": [
+    "recognise (v.)",
+    "recognised (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "fleet",
+   "image": true,
+   "collocations": [
+    "fishing fleet",
+    "naval fleet",
+    "bus fleet",
+    "a fleet of vehicles"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "fabric",
+   "image": true,
+   "collocations": [
+    "cotton fabric",
+    "synthetic fabric"
+   ],
+   "family": [],
+   "synonyms": [
+    "cloth",
+    "material"
+   ]
+  },
+  {
+   "word": "beam",
+   "image": false,
+   "collocations": [
+    "steel beam"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "freak",
+   "image": false,
+   "collocations": [
+    "freak out"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "functional",
+   "image": true,
+   "collocations": [
+    "functional design"
+   ],
+   "family": [
+    "function (n.)",
+    "function (v.)",
+    "functionally (adv.)",
+    "functionality (n.)"
+   ],
+   "synonyms": [
+    "practical",
+    "utilitarian"
+   ]
+  },
+  {
+   "word": "nightmare",
+   "image": true,
+   "collocations": [
+    "have a nightmare",
+    "recurring nightmare"
+   ],
+   "family": [
+    "nightmarish (adj.)"
+   ],
+   "synonyms": [
+    "bad dream"
+   ]
+  },
+  {
+   "word": "specialty",
+   "image": true,
+   "collocations": [
+    "medical specialty",
+    "area of specialty"
+   ],
+   "family": [
+    "special (adj.)",
+    "specialist (n.)",
+    "specialise (v.)",
+    "specialisation (n.)"
+   ],
+   "synonyms": [
+    "specialism"
+   ]
+  },
+  {
+   "word": "snap",
+   "image": true,
+   "collocations": [
+    "snap in half"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "mill",
+   "image": true,
+   "collocations": [
+    "flour mill"
+   ],
+   "family": [
+    "miller (n.)",
+    "milling (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "employer",
+   "image": true,
+   "collocations": [
+    "a major employer",
+    "a prospective employer",
+    "current employer"
+   ],
+   "family": [
+    "employ (v.)",
+    "employee (n.)",
+    "employment (n.)",
+    "unemployed (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "physician",
+   "image": true,
+   "collocations": [
+    "consult a physician",
+    "qualified physician",
+    "primary care physician"
+   ],
+   "family": [],
+   "synonyms": [
+    "doctor"
+   ]
+  },
+  {
+   "word": "heritage",
+   "image": true,
+   "collocations": [
+    "cultural heritage",
+    "preserve our heritage",
+    "heritage site",
+    "rich heritage"
+   ],
+   "family": [],
+   "synonyms": [
+    "legacy"
+   ]
+  },
+  {
+   "word": "parliament",
+   "image": true,
+   "collocations": [
+    "member of parliament",
+    "dissolve parliament"
+   ],
+   "family": [
+    "parliamentary (adj.)",
+    "parliamentarian (n.)"
+   ],
+   "synonyms": [
+    "legislature"
+   ]
+  },
+  {
+   "word": "component",
+   "image": true,
+   "collocations": [
+    "a key component",
+    "electronic components",
+    "component parts"
+   ],
+   "family": [],
+   "synonyms": [
+    "part",
+    "element"
+   ]
+  },
+  {
+   "word": "portion",
+   "image": true,
+   "collocations": [
+    "a large portion of",
+    "a substantial portion"
+   ],
+   "family": [],
+   "synonyms": [
+    "part",
+    "share"
+   ]
+  },
+  {
+   "word": "nerve",
+   "image": true,
+   "collocations": [
+    "nerve damage"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "substance",
+   "image": true,
+   "collocations": [
+    "harmful substances",
+    "chemical substance"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "rocket",
+   "image": true,
+   "collocations": [
+    "launch a rocket",
+    "rocket engine"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "fame",
+   "image": true,
+   "collocations": [
+    "achieve fame",
+    "rise to fame",
+    "international fame",
+    "lasting fame"
+   ],
+   "family": [
+    "famous (adj.)",
+    "famously (adv.)",
+    "famed (adj.)"
+   ],
+   "synonyms": [
+    "renown",
+    "celebrity"
+   ]
+  },
+  {
+   "word": "intellectual",
+   "image": true,
+   "collocations": [
+    "intellectual development",
+    "intellectual challenge",
+    "intellectual curiosity"
+   ],
+   "family": [
+    "intellect (n.)",
+    "intellectually (adv.)"
+   ],
+   "synonyms": [
+    "mental"
+   ]
+  },
+  {
+   "word": "reed",
+   "image": true,
+   "collocations": [
+    "reed bed"
+   ],
+   "family": [
+    "reedy (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "discipline",
+   "image": true,
+   "collocations": [
+    "self-discipline"
+   ],
+   "family": [
+    "disciplined (adj.)",
+    "self-discipline (n.)",
+    "undisciplined (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "lease",
+   "image": true,
+   "collocations": [
+    "sign a lease",
+    "renew a lease",
+    "a long-term lease"
+   ],
+   "family": [
+    "lessor (n.)",
+    "lessee (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "province",
+   "image": true,
+   "collocations": [
+    "a coastal province"
+   ],
+   "family": [
+    "provincial (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "administrative",
+   "image": true,
+   "collocations": [
+    "administrative staff",
+    "administrative costs",
+    "administrative tasks"
+   ],
+   "family": [
+    "administration (n.)",
+    "administrator (n.)",
+    "administer (v.)",
+    "administratively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "regardless",
+   "image": true,
+   "collocations": [
+    "carry on regardless"
+   ],
+   "family": [],
+   "synonyms": [
+    "anyway",
+    "nevertheless"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "illegal",
+   "topic": "Society",
+   "def": "Forbidden by law.",
+   "vi": "bất hợp pháp, trái pháp luật",
+   "example": "It is illegal to drive a car without a valid licence.",
+   "exampleVi": "Lái ô tô mà không có giấy phép lái xe hợp lệ là trái pháp luật."
+  },
+  {
+   "word": "illiteracy",
+   "topic": "Education",
+   "def": "The inability to read and write.",
+   "vi": "tình trạng mù chữ, nạn mù chữ",
+   "example": "Free evening classes have helped reduce adult illiteracy in rural areas.",
+   "exampleVi": "Các lớp học buổi tối miễn phí đã góp phần giảm tình trạng mù chữ ở người lớn tại vùng nông thôn."
+  },
+  {
+   "word": "illiterate",
+   "topic": "Education",
+   "def": "Unable to read or write.",
+   "vi": "mù chữ, không biết đọc biết viết",
+   "example": "Her grandfather was illiterate, so she often read his letters aloud to him.",
+   "exampleVi": "Ông cô không biết chữ nên cô thường đọc thư cho ông nghe."
+  },
+  {
+   "word": "illuminate",
+   "topic": "General",
+   "def": "To shine light on something so that people can see it.",
+   "vi": "chiếu sáng, soi sáng",
+   "example": "Small lamps illuminate the path through the garden at night.",
+   "exampleVi": "Những ngọn đèn nhỏ chiếu sáng lối đi qua khu vườn vào ban đêm."
+  },
+  {
+   "word": "illustrate",
+   "topic": "Communication",
+   "def": "To make an idea clearer by giving examples or evidence.",
+   "vi": "minh họa, làm sáng tỏ",
+   "example": "The teacher used a simple experiment to illustrate how gravity works.",
+   "exampleVi": "Giáo viên dùng một thí nghiệm đơn giản để minh họa cách trọng lực tác động lên các vật."
+  },
+  {
+   "word": "image",
+   "topic": "General",
+   "def": "A picture of a person, place, or thing.",
+   "vi": "hình ảnh, bức ảnh",
+   "example": "The satellite captured a clear image of the approaching storm.",
+   "exampleVi": "Vệ tinh đã chụp được hình ảnh rõ nét của cơn bão đang tiến đến."
+  },
+  {
+   "word": "imitate",
+   "topic": "Psychology",
+   "def": "To copy the way someone speaks, behaves, or does something.",
+   "vi": "bắt chước, làm theo",
+   "example": "Young children often imitate the way their parents speak on the phone.",
+   "exampleVi": "Trẻ nhỏ thường bắt chước cách bố mẹ nói chuyện điện thoại."
+  },
+  {
+   "word": "immerse",
+   "topic": "General",
+   "def": "To involve yourself or someone else deeply in an activity or experience.",
+   "vi": "đắm mình vào, làm cho say mê",
+   "example": "She moved to Madrid to immerse herself in Spanish language and culture.",
+   "exampleVi": "Cô chuyển đến Madrid để đắm mình trong ngôn ngữ và văn hóa Tây Ban Nha."
+  },
+  {
+   "word": "immigrate",
+   "topic": "Society",
+   "def": "To move to another country to live there permanently.",
+   "vi": "nhập cư, đến định cư",
+   "example": "My grandparents immigrated to Canada in search of better job opportunities.",
+   "exampleVi": "Ông bà tôi đến Canada định cư để tìm kiếm cơ hội việc làm tốt hơn."
+  },
+  {
+   "word": "immigration",
+   "topic": "Society",
+   "def": "The process of moving to another country to settle there.",
+   "vi": "sự nhập cư, việc nhập cư",
+   "example": "Immigration has contributed to the city's cultural diversity over the past century.",
+   "exampleVi": "Trong thế kỷ qua, việc nhập cư đã góp phần tạo nên sự đa dạng văn hóa của thành phố."
+  },
+  {
+   "word": "imminent",
+   "topic": "General",
+   "def": "Expected to happen very soon.",
+   "vi": "sắp xảy ra, cận kề",
+   "example": "The dark clouds suggested that a storm was imminent.",
+   "exampleVi": "Những đám mây đen báo hiệu một cơn bão sắp tới."
+  },
+  {
+   "word": "immune",
+   "topic": "Health",
+   "def": "Protected against a particular disease by the body's natural defences.",
+   "vi": "miễn dịch, có khả năng miễn dịch",
+   "example": "After recovering from measles, most people are immune to the disease for life.",
+   "exampleVi": "Sau khi khỏi bệnh sởi, hầu hết mọi người đều miễn dịch với bệnh này suốt đời."
+  },
+  {
+   "word": "impact",
+   "topic": "General",
+   "def": "A strong effect that someone or something has on another person or thing.",
+   "vi": "tác động, ảnh hưởng lớn",
+   "example": "The new railway has had a major impact on local tourism.",
+   "exampleVi": "Tuyến đường sắt mới đã có tác động lớn đến ngành du lịch địa phương."
+  },
+  {
+   "word": "impart",
+   "topic": "Education",
+   "def": "To pass knowledge, information, or skills on to someone.",
+   "vi": "truyền đạt, truyền dạy",
+   "example": "Experienced nurses impart practical knowledge to students during their hospital placements.",
+   "exampleVi": "Các điều dưỡng giàu kinh nghiệm truyền đạt kiến thức thực tế cho sinh viên trong thời gian thực tập tại bệnh viện."
+  },
+  {
+   "word": "impartial",
+   "topic": "Society",
+   "def": "Treating everyone fairly without supporting one side more than another.",
+   "vi": "công tâm, không thiên vị",
+   "example": "A judge must remain impartial throughout the trial, regardless of personal opinions.",
+   "exampleVi": "Thẩm phán phải giữ thái độ công tâm trong suốt phiên tòa, bất kể quan điểm cá nhân."
+  },
+  {
+   "word": "imperative",
+   "topic": "General",
+   "def": "Extremely important and requiring action.",
+   "vi": "hết sức cần thiết, cấp thiết",
+   "example": "It is imperative that everyone leave the building immediately after the alarm sounds.",
+   "exampleVi": "Khi chuông báo động vang lên, tất cả mọi người nhất thiết phải rời khỏi tòa nhà ngay lập tức."
+  },
+  {
+   "word": "implication",
+   "topic": "General",
+   "def": "A possible result of an action, decision, or situation.",
+   "vi": "hệ quả, tác động có thể xảy ra",
+   "example": "The council must consider the financial implications of building a new stadium.",
+   "exampleVi": "Hội đồng phải cân nhắc những hệ quả về tài chính của việc xây dựng một sân vận động mới."
+  },
+  {
+   "word": "implicit",
+   "topic": "Communication",
+   "def": "Understood or suggested without being expressed directly.",
+   "vi": "ngầm hiểu, hàm ẩn",
+   "example": "There was an implicit agreement that we would share the costs equally.",
+   "exampleVi": "Chúng tôi ngầm thỏa thuận với nhau rằng mọi chi phí sẽ được chia đều."
+  },
+  {
+   "word": "imply",
+   "topic": "Communication",
+   "def": "To suggest something without saying it directly.",
+   "vi": "ngụ ý, hàm ý",
+   "example": "His comments seemed to imply that the project would be cancelled.",
+   "exampleVi": "Những lời anh ấy nói dường như ngụ ý rằng dự án sẽ bị hủy."
+  },
+  {
+   "word": "importance",
+   "topic": "General",
+   "def": "The quality of having great value or making a big difference.",
+   "vi": "tầm quan trọng, ý nghĩa",
+   "example": "The coach stressed the importance of getting enough sleep before a match.",
+   "exampleVi": "Huấn luyện viên nhấn mạnh tầm quan trọng của việc ngủ đủ giấc trước trận đấu."
+  },
+  {
+   "word": "impose",
+   "topic": "Society",
+   "def": "To officially introduce a rule, tax, or punishment that people must accept.",
+   "vi": "áp đặt, áp dụng, ban hành",
+   "example": "The government plans to impose a new tax on sugary drinks.",
+   "exampleVi": "Chính phủ dự định áp dụng một loại thuế mới đối với đồ uống có đường."
+  },
+  {
+   "word": "impractical",
+   "topic": "General",
+   "def": "Unlikely to work well or be useful in a real situation.",
+   "vi": "không thực tế, khó khả thi",
+   "example": "Cycling to work is impractical when you live fifty kilometres from the office.",
+   "exampleVi": "Đi làm bằng xe đạp là điều không thực tế khi bạn sống cách văn phòng năm mươi kilômét."
+  },
+  {
+   "word": "inaccessible",
+   "topic": "Travel",
+   "def": "Difficult or impossible to reach or enter.",
+   "vi": "khó tiếp cận, không thể đến được",
+   "example": "Heavy snowfall left several mountain villages inaccessible by road.",
+   "exampleVi": "Tuyết rơi dày khiến người ta không thể đến một số ngôi làng miền núi bằng đường bộ."
+  },
+  {
+   "word": "inaccurate",
+   "topic": "General",
+   "def": "Not completely correct or exact.",
+   "vi": "không chính xác, sai lệch",
+   "example": "The map was inaccurate and showed the station on the wrong street.",
+   "exampleVi": "Bản đồ không chính xác, ghi sai tên con phố nơi có nhà ga."
+  },
+  {
+   "word": "inadequate",
+   "topic": "General",
+   "def": "Not enough or not good enough for a particular need.",
+   "vi": "không đủ, không đáp ứng yêu cầu",
+   "example": "The school's library is inadequate for its growing number of students.",
+   "exampleVi": "Thư viện của trường không đáp ứng được nhu cầu của số lượng học sinh ngày càng tăng."
+  },
+  {
+   "word": "incentive",
+   "topic": "Business",
+   "def": "Something that encourages someone to do something or work harder.",
+   "vi": "động lực, biện pháp khuyến khích",
+   "example": "The company offers a cash incentive to employees who cycle to work.",
+   "exampleVi": "Công ty thưởng tiền để khuyến khích nhân viên đạp xe đi làm."
+  },
+  {
+   "word": "incineration",
+   "topic": "Environment",
+   "def": "The process of burning waste at high temperatures until it becomes ash.",
+   "vi": "việc đốt chất thải, quá trình thiêu hủy",
+   "example": "Waste incineration reduces the amount of rubbish sent to landfills.",
+   "exampleVi": "Việc đốt chất thải giúp giảm lượng rác đưa đến các bãi chôn lấp."
+  },
+  {
+   "word": "incinerator",
+   "topic": "Environment",
+   "def": "A machine or structure used to burn waste at very high temperatures.",
+   "vi": "lò đốt chất thải, lò đốt rác",
+   "example": "The hospital uses a special incinerator to dispose of medical waste.",
+   "exampleVi": "Bệnh viện sử dụng lò đốt chuyên dụng để xử lý chất thải y tế."
+  },
+  {
+   "word": "incline",
+   "topic": "Psychology",
+   "def": "To tend towards a particular opinion or choice.",
+   "vi": "thiên về, nghiêng về",
+   "example": "I incline towards the view that public transport should be free.",
+   "exampleVi": "Tôi nghiêng về quan điểm cho rằng giao thông công cộng nên được miễn phí."
+  },
+  {
+   "word": "inclined",
+   "topic": "Psychology",
+   "def": "Likely or willing to think or behave in a particular way.",
+   "vi": "có xu hướng, có ý muốn",
+   "example": "People are more inclined to exercise when they have a workout partner.",
+   "exampleVi": "Mọi người thường có xu hướng tập thể dục nhiều hơn khi có bạn tập cùng."
+  },
+  {
+   "word": "incompatible",
+   "topic": "Technology",
+   "def": "Unable to work or exist together successfully.",
+   "vi": "không tương thích, không phù hợp với nhau",
+   "example": "The new software is incompatible with older versions of the operating system.",
+   "exampleVi": "Phần mềm mới không tương thích với các phiên bản cũ của hệ điều hành."
+  },
+  {
+   "word": "inconsistency",
+   "topic": "General",
+   "def": "A difference between facts, statements, or actions that should agree.",
+   "vi": "sự thiếu nhất quán, điểm mâu thuẫn",
+   "example": "The journalist noticed an inconsistency between the two witnesses' accounts.",
+   "exampleVi": "Nhà báo nhận thấy một điểm mâu thuẫn giữa lời kể của hai nhân chứng."
+  },
+  {
+   "word": "increasing",
+   "topic": "General",
+   "def": "Becoming greater in number, amount, size, or degree.",
+   "vi": "ngày càng tăng, gia tăng",
+   "example": "An increasing number of students are choosing to study abroad.",
+   "exampleVi": "Ngày càng có nhiều sinh viên lựa chọn đi du học."
+  },
+  {
+   "word": "increasingly",
+   "topic": "General",
+   "def": "More and more as time passes.",
+   "vi": "ngày càng, càng lúc càng",
+   "example": "Finding affordable housing is becoming increasingly difficult in large cities.",
+   "exampleVi": "Việc tìm nhà ở với giá phải chăng tại các thành phố lớn ngày càng khó khăn."
+  },
+  {
+   "word": "incur",
+   "topic": "Business",
+   "def": "To become responsible for costs or suffer something unpleasant because of your actions.",
+   "vi": "phải chịu, gánh chịu",
+   "example": "Customers who pay their bills late may incur additional charges.",
+   "exampleVi": "Khách hàng thanh toán hóa đơn trễ hạn có thể phải chịu thêm phí."
+  },
+  {
+   "word": "indeed",
+   "topic": "Communication",
+   "def": "Used to confirm something or emphasise that it is true.",
+   "vi": "quả thật, đúng là, thực sự",
+   "example": "The guide promised spectacular views, and the scenery was indeed breathtaking.",
+   "exampleVi": "Hướng dẫn viên nói rằng cảnh ở đây rất đẹp, và quả thật phong cảnh đẹp đến ngỡ ngàng."
+  },
+  {
+   "word": "independence",
+   "topic": "Society",
+   "def": "The ability to live or make decisions without depending on others.",
+   "vi": "sự tự lập, tính độc lập",
+   "example": "Getting her first job gave her a sense of financial independence.",
+   "exampleVi": "Công việc đầu tiên giúp cô cảm thấy mình đã tự chủ về tài chính."
+  },
+  {
+   "word": "independently",
+   "topic": "General",
+   "def": "Without needing help or support from other people.",
+   "vi": "một cách độc lập, tự mình",
+   "example": "By the end of the course, students can complete the tasks independently.",
+   "exampleVi": "Khi kết thúc khóa học, học viên có thể tự mình hoàn thành các nhiệm vụ."
+  },
+  {
+   "word": "indicate",
+   "topic": "General",
+   "def": "To show that something exists, is true, or is likely to happen.",
+   "vi": "cho thấy, báo hiệu",
+   "example": "Recent surveys indicate that more people are working from home.",
+   "exampleVi": "Các cuộc khảo sát gần đây cho thấy ngày càng có nhiều người làm việc tại nhà."
+  },
+  {
+   "word": "indication",
+   "topic": "General",
+   "def": "A sign that something exists or may happen.",
+   "vi": "dấu hiệu, tín hiệu",
+   "example": "A sudden drop in sales may be an indication of falling demand.",
+   "exampleVi": "Doanh số giảm đột ngột có thể là dấu hiệu cho thấy nhu cầu đang giảm."
+  },
+  {
+   "word": "indicative",
+   "topic": "General",
+   "def": "Showing that something exists or is likely to be true.",
+   "vi": "cho thấy, là dấu hiệu của",
+   "example": "High staff turnover can be indicative of poor working conditions.",
+   "exampleVi": "Tỷ lệ nhân viên nghỉ việc cao có thể là dấu hiệu cho thấy điều kiện làm việc kém."
+  },
+  {
+   "word": "indifference",
+   "topic": "Emotions",
+   "def": "A lack of interest, concern, or feeling about something.",
+   "vi": "sự thờ ơ, sự dửng dưng",
+   "example": "Residents were frustrated by the council's indifference to their complaints.",
+   "exampleVi": "Người dân bức xúc vì hội đồng địa phương thờ ơ trước những lời phàn nàn của họ."
+  },
+  {
+   "word": "indifferent",
+   "topic": "Emotions",
+   "def": "Showing little or no interest or concern.",
+   "vi": "thờ ơ, dửng dưng, lãnh đạm",
+   "example": "He seemed indifferent to the news that his team had lost.",
+   "exampleVi": "Anh ấy có vẻ dửng dưng trước tin đội mình thua trận."
+  },
+  {
+   "word": "indigenous",
+   "topic": "Environment",
+   "def": "Existing naturally in a particular place from the earliest times.",
+   "vi": "bản địa, bản xứ",
+   "example": "The garden contains several plant species indigenous to northern Vietnam.",
+   "exampleVi": "Khu vườn có một số loài thực vật bản địa của miền Bắc Việt Nam."
+  },
+  {
+   "word": "indirect",
+   "topic": "General",
+   "def": "Happening through another person, action, or stage.",
+   "vi": "gián tiếp",
+   "example": "Rising fuel prices have an indirect effect on the cost of food.",
+   "exampleVi": "Giá nhiên liệu tăng có tác động gián tiếp đến giá thực phẩm."
+  },
+  {
+   "word": "indirectly",
+   "topic": "General",
+   "def": "Through another person, action, or stage.",
+   "vi": "một cách gián tiếp, gián tiếp",
+   "example": "Tourism indirectly supports local farmers by increasing demand for fresh produce.",
+   "exampleVi": "Du lịch gián tiếp hỗ trợ nông dân địa phương thông qua việc làm tăng nhu cầu về nông sản tươi."
+  },
+  {
+   "word": "indispensable",
+   "topic": "General",
+   "def": "So necessary or useful that you cannot manage without it.",
+   "vi": "không thể thiếu, thiết yếu",
+   "example": "A reliable internet connection is indispensable for anyone who works remotely.",
+   "exampleVi": "Kết nối Internet ổn định là điều không thể thiếu đối với những người làm việc từ xa."
+  },
+  {
+   "word": "industrialize",
+   "topic": "Business",
+   "def": "To develop factories and industries in a country or region.",
+   "vi": "công nghiệp hóa",
+   "example": "The government invested in new factories to industrialize the region.",
+   "exampleVi": "Chính phủ đầu tư xây dựng các nhà máy mới để công nghiệp hóa khu vực này."
+  },
+  {
+   "word": "ineffective",
+   "topic": "General",
+   "def": "Failing to produce the result that is wanted.",
+   "vi": "không hiệu quả, không có tác dụng",
+   "example": "The new measures proved ineffective in reducing traffic congestion.",
+   "exampleVi": "Các biện pháp mới tỏ ra không hiệu quả trong việc giảm ùn tắc giao thông."
+  },
+  {
+   "word": "inefficiency",
+   "topic": "Work",
+   "def": "Failure to make good use of time, money, or other resources.",
+   "vi": "sự kém hiệu quả, tình trạng lãng phí nguồn lực",
+   "example": "Entering the same data twice is a major source of inefficiency.",
+   "exampleVi": "Việc nhập cùng một dữ liệu hai lần là nguyên nhân chính khiến công việc kém hiệu quả."
+  },
+  {
+   "word": "inertia",
+   "topic": "Psychology",
+   "def": "A tendency to avoid taking action or making changes.",
+   "vi": "sức ì, tâm lý ngại thay đổi",
+   "example": "Despite cheaper options, many customers stay with their bank out of inertia.",
+   "exampleVi": "Dù có những lựa chọn ít tốn kém hơn, nhiều khách hàng vẫn dùng ngân hàng cũ vì ngại thay đổi."
+  },
+  {
+   "word": "inevitable",
+   "topic": "General",
+   "def": "Certain to happen and impossible to prevent.",
+   "vi": "không thể tránh khỏi, tất yếu",
+   "example": "With only one road open, long traffic delays were inevitable.",
+   "exampleVi": "Khi chỉ còn một con đường lưu thông được, tình trạng ùn tắc kéo dài là điều không thể tránh khỏi."
+  },
+  {
+   "word": "inevitably",
+   "topic": "General",
+   "def": "In a way that is certain to happen and cannot be prevented.",
+   "vi": "tất yếu, chắc chắn, khó tránh khỏi",
+   "example": "As the population grows, demand for clean water will inevitably rise.",
+   "exampleVi": "Khi dân số tăng, nhu cầu về nước sạch tất yếu sẽ tăng theo."
+  },
+  {
+   "word": "infect",
+   "topic": "Health",
+   "def": "To cause disease by introducing harmful germs into a living thing.",
+   "vi": "lây bệnh cho, gây nhiễm bệnh cho",
+   "example": "People can infect others with the virus before they develop symptoms.",
+   "exampleVi": "Người mang vi-rút có thể lây bệnh cho người khác trước khi xuất hiện triệu chứng."
+  },
+  {
+   "word": "infectious",
+   "topic": "Health",
+   "def": "Able to spread from one person or living thing to another.",
+   "vi": "có khả năng lây nhiễm, dễ lây",
+   "example": "Measles is highly infectious and can spread quickly through a school.",
+   "exampleVi": "Bệnh sởi rất dễ lây và có thể lan nhanh trong trường học."
+  },
+  {
+   "word": "infer",
+   "topic": "Psychology",
+   "def": "To reach a conclusion from evidence or clues.",
+   "vi": "suy ra, suy luận",
+   "example": "From her tone of voice, I inferred that she was disappointed.",
+   "exampleVi": "Qua giọng nói của cô ấy, tôi suy ra rằng cô ấy đang thất vọng."
+  },
+  {
+   "word": "inference",
+   "topic": "Psychology",
+   "def": "A conclusion you reach by considering evidence or clues.",
+   "vi": "suy luận, kết luận rút ra",
+   "example": "The researchers drew an important inference from the survey results.",
+   "exampleVi": "Các nhà nghiên cứu đã rút ra một kết luận quan trọng từ kết quả khảo sát."
+  },
+  {
+   "word": "inferior",
+   "topic": "General",
+   "def": "Lower in quality, value, or ability than someone or something else.",
+   "vi": "kém hơn, thua kém",
+   "example": "The cheaper fabric was inferior in quality and faded after one wash.",
+   "exampleVi": "Loại vải rẻ tiền hơn có chất lượng kém hơn và phai màu chỉ sau một lần giặt."
+  },
+  {
+   "word": "infinite",
+   "topic": "Science",
+   "def": "Having no end or limit.",
+   "vi": "vô hạn, vô tận",
+   "example": "There are an infinite number of points on a straight line.",
+   "exampleVi": "Trên một đường thẳng có vô số điểm."
+  },
+  {
+   "word": "inflation",
+   "topic": "Business",
+   "def": "A general increase in prices that reduces what money can buy.",
+   "vi": "lạm phát",
+   "example": "High inflation means families can buy less with the same amount of money.",
+   "exampleVi": "Lạm phát cao khiến các gia đình mua được ít hàng hóa hơn với cùng một số tiền."
+  },
+  {
+   "word": "inflict",
+   "topic": "General",
+   "def": "To cause someone or something to suffer pain, injury, or damage.",
+   "vi": "gây ra, gây tổn hại cho",
+   "example": "Severe storms can inflict serious damage on homes near the coast.",
+   "exampleVi": "Những cơn bão lớn có thể gây thiệt hại nghiêm trọng cho nhà cửa ven biển."
+  },
+  {
+   "word": "influence",
+   "topic": "Society",
+   "def": "The power to affect how someone thinks, feels, or behaves.",
+   "vi": "sức ảnh hưởng, sự tác động",
+   "example": "Friends can have a strong influence on the choices teenagers make.",
+   "exampleVi": "Bạn bè có thể ảnh hưởng lớn đến những lựa chọn của thanh thiếu niên."
+  }
+ ]
+}

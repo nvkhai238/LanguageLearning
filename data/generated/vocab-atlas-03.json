@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "attitude",
+   "topic": "Psychology",
+   "def": "The way you think or feel about someone or something.",
+   "vi": "thái độ, cách nhìn nhận",
+   "example": "Her attitude towards exercise changed when she discovered how much she enjoyed swimming.",
+   "exampleVi": "Thái độ của cô ấy đối với việc tập thể dục đã thay đổi khi cô nhận ra mình thích bơi đến mức nào."
+  },
+  {
+   "word": "attract",
+   "topic": "General",
+   "def": "To make someone interested in something or want to go somewhere.",
+   "vi": "thu hút, lôi cuốn",
+   "example": "The new outdoor market attracts hundreds of visitors every weekend.",
+   "exampleVi": "Khu chợ ngoài trời mới thu hút hàng trăm du khách mỗi cuối tuần."
+  },
+  {
+   "word": "attraction",
+   "topic": "Travel",
+   "def": "A place or feature that people enjoy visiting or seeing.",
+   "vi": "điểm tham quan, điểm thu hút du khách",
+   "example": "The ancient castle is the most popular tourist attraction in the region.",
+   "exampleVi": "Lâu đài cổ là điểm tham quan nổi tiếng nhất trong vùng."
+  },
+  {
+   "word": "attributable",
+   "topic": "General",
+   "def": "Caused by a particular event, action, or situation.",
+   "vi": "có thể quy cho, do",
+   "example": "The decline in crop production was largely attributable to the prolonged drought.",
+   "exampleVi": "Sản lượng cây trồng sụt giảm chủ yếu là do hạn hán kéo dài."
+  },
+  {
+   "word": "attribute",
+   "topic": "General",
+   "def": "To believe that something happened because of a particular person or thing.",
+   "vi": "cho là do, quy cho",
+   "example": "Many students attribute their academic success to the support of their teachers.",
+   "exampleVi": "Nhiều học sinh cho rằng mình đạt thành tích tốt trong học tập là nhờ sự hỗ trợ của thầy cô."
+  },
+  {
+   "word": "attribution",
+   "topic": "Education",
+   "def": "The act of identifying the person or source that produced something.",
+   "vi": "việc ghi nguồn, việc ghi nhận tác giả",
+   "example": "The journal requires clear attribution for every photograph used in an article.",
+   "exampleVi": "Tạp chí yêu cầu ghi rõ nguồn của mọi bức ảnh được sử dụng trong bài viết."
+  },
+  {
+   "word": "auction",
+   "topic": "Business",
+   "def": "A public sale in which the person offering the most money buys the item.",
+   "vi": "cuộc đấu giá, phiên đấu giá",
+   "example": "The painting sold for twice its expected price at auction.",
+   "exampleVi": "Bức tranh được bán với giá gấp đôi dự kiến tại phiên đấu giá."
+  },
+  {
+   "word": "audience",
+   "topic": "Communication",
+   "def": "The people who watch or listen to a performance, speech, or programme.",
+   "vi": "khán giả, thính giả",
+   "example": "The audience stood up and cheered at the end of the concert.",
+   "exampleVi": "Khán giả đứng dậy reo hò khi buổi hòa nhạc kết thúc."
+  },
+  {
+   "word": "augment",
+   "topic": "General",
+   "def": "To increase the size, value, or amount of something by adding to it.",
+   "vi": "gia tăng, bổ sung, tăng cường",
+   "example": "Many farmers augment their income by renting rooms to tourists.",
+   "exampleVi": "Nhiều nông dân tăng thêm thu nhập bằng cách cho khách du lịch thuê phòng."
+  },
+  {
+   "word": "authentic",
+   "topic": "Culture",
+   "def": "Made or done in the traditional way of a particular place or culture.",
+   "vi": "đúng kiểu truyền thống, chuẩn gốc",
+   "example": "The restaurant serves authentic Vietnamese dishes made with fresh local ingredients.",
+   "exampleVi": "Nhà hàng phục vụ các món ăn Việt Nam đúng vị truyền thống, được chế biến từ nguyên liệu tươi ngon của địa phương."
+  },
+  {
+   "word": "authoritative",
+   "topic": "Education",
+   "def": "Reliable and accurate because it is based on expert knowledge.",
+   "vi": "có uy tín, đáng tin cậy",
+   "example": "The professor recommended an authoritative guide to modern English grammar.",
+   "exampleVi": "Giáo sư giới thiệu một cuốn sách hướng dẫn có uy tín về ngữ pháp tiếng Anh hiện đại."
+  },
+  {
+   "word": "authorize",
+   "topic": "Work",
+   "def": "To give someone official permission to do something.",
+   "vi": "cho phép, cấp phép, ủy quyền",
+   "example": "Only the department manager can authorize staff to work overtime.",
+   "exampleVi": "Chỉ trưởng phòng mới có quyền cho phép nhân viên làm thêm giờ."
+  },
+  {
+   "word": "automatic",
+   "topic": "Technology",
+   "def": "Working by itself without a person having to control it directly.",
+   "vi": "tự động",
+   "example": "The automatic doors open as soon as someone approaches the entrance.",
+   "exampleVi": "Cửa tự động mở ngay khi có người đến gần lối vào."
+  },
+  {
+   "word": "autonomy",
+   "topic": "Society",
+   "def": "The freedom or right to make your own decisions.",
+   "vi": "quyền tự chủ, quyền tự quyết",
+   "example": "Teachers want greater autonomy in choosing how to teach their students.",
+   "exampleVi": "Giáo viên muốn có nhiều quyền tự chủ hơn trong việc lựa chọn phương pháp giảng dạy."
+  },
+  {
+   "word": "auxiliary",
+   "topic": "Technology",
+   "def": "Providing extra help or support when the main system needs it.",
+   "vi": "phụ trợ, hỗ trợ, dự phòng",
+   "example": "The hospital has an auxiliary generator for use during power cuts.",
+   "exampleVi": "Bệnh viện có một máy phát điện dự phòng để sử dụng khi mất điện."
+  },
+  {
+   "word": "average",
+   "topic": "General",
+   "def": "Calculated by adding several numbers together and dividing the total by how many there are.",
+   "vi": "trung bình",
+   "example": "The average temperature in July is around thirty degrees Celsius.",
+   "exampleVi": "Nhiệt độ trung bình vào tháng Bảy là khoảng 30 độ C."
+  },
+  {
+   "word": "aviation",
+   "topic": "Travel",
+   "def": "The activity or industry of flying and operating aircraft.",
+   "vi": "ngành hàng không, hoạt động hàng không",
+   "example": "Advances in aviation have made long-distance travel faster and more affordable.",
+   "exampleVi": "Những tiến bộ trong ngành hàng không đã giúp việc đi lại đường dài nhanh hơn và ít tốn kém hơn."
+  },
+  {
+   "word": "background",
+   "topic": "Society",
+   "def": "The family, education, and past experiences that influence who someone is.",
+   "vi": "hoàn cảnh xuất thân, nền tảng",
+   "example": "Students from different cultural backgrounds often bring fresh ideas to class discussions.",
+   "exampleVi": "Sinh viên có nền tảng văn hóa khác nhau thường mang đến những ý tưởng mới cho các buổi thảo luận trên lớp."
+  },
+  {
+   "word": "bacterium",
+   "topic": "Science",
+   "def": "A very small living thing with one cell that can sometimes cause disease.",
+   "vi": "vi khuẩn",
+   "example": "Scientists identified a bacterium that can survive in extremely hot water.",
+   "exampleVi": "Các nhà khoa học đã xác định được một loại vi khuẩn có thể sống trong nước có nhiệt độ rất cao."
+  },
+  {
+   "word": "ban",
+   "topic": "Society",
+   "def": "To officially say that people must not do or use something.",
+   "vi": "cấm, nghiêm cấm",
+   "example": "The city has banned smoking in all public parks.",
+   "exampleVi": "Thành phố đã cấm hút thuốc tại tất cả các công viên công cộng."
+  },
+  {
+   "word": "bankrupt",
+   "topic": "Business",
+   "def": "Officially declared unable to pay the money you owe.",
+   "vi": "phá sản, vỡ nợ",
+   "example": "The company was declared bankrupt after failing to repay its loans.",
+   "exampleVi": "Công ty bị tuyên bố phá sản sau khi không thể trả các khoản vay."
+  },
+  {
+   "word": "barren",
+   "topic": "Environment",
+   "def": "Unable to support much plant life because of poor soil or harsh conditions.",
+   "vi": "cằn cỗi, khô cằn",
+   "example": "Years of drought left the farmland barren and covered in dust.",
+   "exampleVi": "Nhiều năm hạn hán khiến đất canh tác trở nên cằn cỗi và phủ đầy bụi."
+  },
+  {
+   "word": "base",
+   "topic": "General",
+   "def": "The lowest part of something that supports the rest of it.",
+   "vi": "đế, chân, phần đáy",
+   "example": "The lamp has a heavy metal base to keep it stable.",
+   "exampleVi": "Chiếc đèn có đế kim loại nặng để giữ cho đèn đứng vững."
+  },
+  {
+   "word": "battery",
+   "topic": "Technology",
+   "def": "A device that stores energy and provides electricity for equipment.",
+   "vi": "pin, ắc quy",
+   "example": "My phone battery usually lasts a full day on a single charge.",
+   "exampleVi": "Pin điện thoại của tôi thường dùng được cả ngày sau một lần sạc."
+  },
+  {
+   "word": "bear",
+   "topic": "Emotions",
+   "def": "To accept or deal with something painful, difficult, or unpleasant.",
+   "vi": "chịu đựng, chịu nổi",
+   "example": "I can hardly bear the noise from the construction site next door.",
+   "exampleVi": "Tôi gần như không chịu nổi tiếng ồn từ công trường bên cạnh."
+  },
+  {
+   "word": "beneficial",
+   "topic": "General",
+   "def": "Having a good or helpful effect on someone or something.",
+   "vi": "có lợi, hữu ích",
+   "example": "Regular physical activity is beneficial to both physical and mental health.",
+   "exampleVi": "Vận động thường xuyên có lợi cho cả sức khỏe thể chất lẫn tinh thần."
+  },
+  {
+   "word": "bias",
+   "topic": "Society",
+   "def": "An unfair preference for or against a particular person or group.",
+   "vi": "sự thiên vị, thành kiến",
+   "example": "Removing names from job applications may help reduce bias in hiring.",
+   "exampleVi": "Việc bỏ tên ứng viên khỏi hồ sơ xin việc có thể giúp giảm sự thiên vị trong tuyển dụng."
+  },
+  {
+   "word": "bibliography",
+   "topic": "Education",
+   "def": "A list of books, articles, and other sources used in a piece of writing.",
+   "vi": "danh mục tài liệu tham khảo, thư mục",
+   "example": "Include a bibliography at the end of your research paper.",
+   "exampleVi": "Hãy thêm danh mục tài liệu tham khảo vào cuối bài nghiên cứu."
+  },
+  {
+   "word": "bilingual",
+   "topic": "Communication",
+   "def": "Able to speak and understand two languages.",
+   "vi": "song ngữ, thông thạo hai ngôn ngữ",
+   "example": "Her children are bilingual and switch easily between English and Vietnamese.",
+   "exampleVi": "Các con của cô ấy thông thạo hai ngôn ngữ và dễ dàng chuyển đổi giữa tiếng Anh và tiếng Việt."
+  },
+  {
+   "word": "blame",
+   "topic": "Communication",
+   "def": "To believe or say that someone or something is responsible for a problem.",
+   "vi": "đổ lỗi cho, trách",
+   "example": "The airline blamed bad weather for the long flight delay.",
+   "exampleVi": "Hãng hàng không cho rằng thời tiết xấu là nguyên nhân khiến chuyến bay bị hoãn lâu."
+  },
+  {
+   "word": "bleak",
+   "topic": "General",
+   "def": "Offering very little hope that things will improve or succeed.",
+   "vi": "ảm đạm, u ám, ít triển vọng",
+   "example": "Job prospects look bleak for graduates in areas with high unemployment.",
+   "exampleVi": "Triển vọng việc làm của sinh viên mới tốt nghiệp khá ảm đạm ở những nơi có tỷ lệ thất nghiệp cao."
+  },
+  {
+   "word": "boundary",
+   "topic": "General",
+   "def": "A line that marks where one area ends and another begins.",
+   "vi": "ranh giới, đường phân cách",
+   "example": "A narrow river forms the boundary between the two villages.",
+   "exampleVi": "Một con sông nhỏ tạo thành ranh giới giữa hai ngôi làng."
+  },
+  {
+   "word": "brand",
+   "topic": "Business",
+   "def": "A name that identifies products made or sold by a particular company.",
+   "vi": "thương hiệu, nhãn hiệu",
+   "example": "Many shoppers choose a familiar brand when buying household products.",
+   "exampleVi": "Nhiều người mua sắm chọn thương hiệu quen thuộc khi mua đồ gia dụng."
+  },
+  {
+   "word": "breadth",
+   "topic": "General",
+   "def": "The range or variety of things that something includes or covers.",
+   "vi": "phạm vi, độ bao quát, bề rộng",
+   "example": "The breadth of her knowledge impressed everyone during the quiz.",
+   "exampleVi": "Vốn kiến thức sâu rộng của cô ấy khiến mọi người ấn tượng trong cuộc thi đố vui."
+  },
+  {
+   "word": "breakthrough",
+   "topic": "Science",
+   "def": "An important discovery or advance that helps solve a difficult problem.",
+   "vi": "bước đột phá, phát hiện đột phá",
+   "example": "Researchers have made a breakthrough in the search for cleaner fuels.",
+   "exampleVi": "Các nhà nghiên cứu đã đạt được bước đột phá trong quá trình tìm kiếm nhiên liệu sạch hơn."
+  },
+  {
+   "word": "breed",
+   "topic": "Animals",
+   "def": "To produce young animals through reproduction.",
+   "vi": "sinh sản, sinh con",
+   "example": "These birds breed on remote islands where few predators live.",
+   "exampleVi": "Những con chim này sinh sản trên các đảo xa xôi, nơi có ít động vật săn mồi."
+  },
+  {
+   "word": "breeding",
+   "topic": "Animals",
+   "def": "The process by which animals produce young.",
+   "vi": "sự sinh sản, quá trình sinh sản",
+   "example": "The beach is closed during the breeding season to protect nesting birds.",
+   "exampleVi": "Bãi biển đóng cửa vào mùa sinh sản để bảo vệ những con chim đang làm tổ."
+  },
+  {
+   "word": "broaden",
+   "topic": "Education",
+   "def": "To increase the range of someone's knowledge, experience, or choices.",
+   "vi": "mở rộng, làm phong phú thêm",
+   "example": "Reading books from different countries can broaden your understanding of other cultures.",
+   "exampleVi": "Đọc sách của nhiều quốc gia có thể giúp bạn mở rộng hiểu biết về các nền văn hóa khác."
+  },
+  {
+   "word": "brochure",
+   "topic": "Travel",
+   "def": "A small book with pictures and information about a place, product, or service.",
+   "vi": "tập sách giới thiệu, tờ gấp quảng cáo",
+   "example": "The hotel brochure includes a map and details of nearby attractions.",
+   "exampleVi": "Tập sách giới thiệu khách sạn có bản đồ và thông tin chi tiết về các điểm tham quan gần đó."
+  },
+  {
+   "word": "budget",
+   "topic": "Business",
+   "def": "The amount of money available to spend on a particular purpose.",
+   "vi": "ngân sách, kinh phí",
+   "example": "The school has a limited budget for new computers.",
+   "exampleVi": "Nhà trường có ngân sách hạn hẹp để mua máy tính mới."
+  },
+  {
+   "word": "bullying",
+   "topic": "Society",
+   "def": "Repeated behaviour intended to hurt, frighten, or control another person.",
+   "vi": "hành vi bắt nạt, nạn bắt nạt",
+   "example": "The school encourages students to report bullying to a trusted teacher.",
+   "exampleVi": "Nhà trường khuyến khích học sinh báo với thầy cô mà các em tin tưởng khi gặp hành vi bắt nạt."
+  },
+  {
+   "word": "bureaucracy",
+   "topic": "Society",
+   "def": "A system in which officials manage an organization or government according to fixed rules.",
+   "vi": "bộ máy hành chính, hệ thống hành chính",
+   "example": "The new government promised to reform the bureaucracy and simplify public services.",
+   "exampleVi": "Chính phủ mới cam kết cải cách bộ máy hành chính và đơn giản hóa thủ tục cung cấp dịch vụ công."
+  },
+  {
+   "word": "burgeon",
+   "topic": "General",
+   "def": "To grow or develop very quickly.",
+   "vi": "phát triển nhanh chóng, nở rộ",
+   "example": "Demand for electric bicycles has burgeoned as more cities build cycling lanes.",
+   "exampleVi": "Nhu cầu về xe đạp điện đã tăng nhanh khi ngày càng nhiều thành phố xây dựng làn đường dành cho xe đạp."
+  },
+  {
+   "word": "bury",
+   "topic": "General",
+   "def": "To put something in the ground and cover it with soil.",
+   "vi": "chôn, vùi",
+   "example": "The dog tried to bury a bone in the garden.",
+   "exampleVi": "Con chó cố chôn một khúc xương trong vườn."
+  },
+  {
+   "word": "calcium",
+   "topic": "Health",
+   "def": "A chemical element that the body needs to build strong bones and teeth.",
+   "vi": "canxi",
+   "example": "Milk and cheese are good sources of calcium for growing children.",
+   "exampleVi": "Sữa và phô mai là những nguồn cung cấp canxi tốt cho trẻ đang lớn."
+  },
+  {
+   "word": "calculation",
+   "topic": "General",
+   "def": "The process of using numbers to find an answer.",
+   "vi": "việc tính toán, phép tính",
+   "example": "A simple calculation showed that taking the train would cost less.",
+   "exampleVi": "Một phép tính đơn giản cho thấy đi tàu sẽ ít tốn kém hơn."
+  },
+  {
+   "word": "campus",
+   "topic": "Education",
+   "def": "The land and buildings that belong to a university or college.",
+   "vi": "khuôn viên trường đại học, khuôn viên trường cao đẳng",
+   "example": "Most first-year students live on campus near the main library.",
+   "exampleVi": "Hầu hết sinh viên năm nhất sống trong khuôn viên trường, gần thư viện chính."
+  },
+  {
+   "word": "canal",
+   "topic": "General",
+   "def": "A channel built by people to carry water or allow boats to travel.",
+   "vi": "kênh đào, kênh dẫn nước",
+   "example": "Farmers use water from the canal to irrigate their rice fields.",
+   "exampleVi": "Nông dân dùng nước từ kênh để tưới cho các ruộng lúa."
+  },
+  {
+   "word": "capitalism",
+   "topic": "Society",
+   "def": "An economic system in which individuals and companies own businesses and aim to make a profit.",
+   "vi": "chủ nghĩa tư bản",
+   "example": "Under capitalism, private companies compete to attract customers and earn profits.",
+   "exampleVi": "Trong nền kinh tế tư bản chủ nghĩa, các công ty tư nhân cạnh tranh để thu hút khách hàng và kiếm lợi nhuận."
+  },
+  {
+   "word": "captive",
+   "topic": "Animals",
+   "def": "Kept in a place and prevented from leaving freely.",
+   "vi": "bị giam giữ, bị nuôi nhốt",
+   "example": "Captive animals may struggle to find food when released into the wild.",
+   "exampleVi": "Động vật bị nuôi nhốt có thể gặp khó khăn khi tìm thức ăn sau khi được thả về tự nhiên."
+  },
+  {
+   "word": "carbohydrate",
+   "topic": "Health",
+   "def": "A substance such as sugar or starch that provides the body with energy.",
+   "vi": "chất bột đường, carbohydrate",
+   "example": "Starch is a carbohydrate found in potatoes, rice, and bread.",
+   "exampleVi": "Tinh bột là một loại chất bột đường có trong khoai tây, gạo và bánh mì."
+  },
+  {
+   "word": "carbohydrates",
+   "topic": "Health",
+   "def": "Nutrients such as sugars and starches that supply the body with energy.",
+   "vi": "các chất bột đường, các loại carbohydrate",
+   "example": "Athletes often eat foods rich in carbohydrates before a long race.",
+   "exampleVi": "Các vận động viên thường ăn thực phẩm giàu chất bột đường trước một cuộc đua đường dài."
+  },
+  {
+   "word": "cardboard",
+   "topic": "General",
+   "def": "Thick, stiff paper used to make boxes and other packaging.",
+   "vi": "bìa cứng, bìa các tông",
+   "example": "We used thick cardboard to protect the pictures during the move.",
+   "exampleVi": "Chúng tôi dùng bìa các tông dày để bảo vệ những bức tranh khi chuyển nhà."
+  },
+  {
+   "word": "cargo",
+   "topic": "Business",
+   "def": "Goods transported by ship, aircraft, train, or truck.",
+   "vi": "hàng hóa vận chuyển, hàng chuyên chở",
+   "example": "The ship arrived at the port carrying a cargo of fresh fruit.",
+   "exampleVi": "Con tàu cập cảng với một lô hàng trái cây tươi."
+  },
+  {
+   "word": "carve",
+   "topic": "Culture",
+   "def": "To make a shape or pattern by cutting pieces away from wood or stone.",
+   "vi": "chạm khắc, đẽo, tạc",
+   "example": "Local artists carve beautiful flower patterns into wooden doors.",
+   "exampleVi": "Các nghệ nhân địa phương chạm khắc những họa tiết hoa tuyệt đẹp lên cửa gỗ."
+  },
+  {
+   "word": "catalog",
+   "topic": "Business",
+   "def": "An organized list of items, often with pictures, prices, or descriptions.",
+   "vi": "danh mục, danh mục sản phẩm",
+   "example": "Customers can browse our online catalog to compare prices and features.",
+   "exampleVi": "Khách hàng có thể xem danh mục sản phẩm trực tuyến của chúng tôi để so sánh giá cả và tính năng."
+  },
+  {
+   "word": "catalogue",
+   "topic": "Education",
+   "def": "An organised list of items, often with details about each one.",
+   "vi": "danh mục, mục lục",
+   "example": "I searched the library catalogue for books about climate change.",
+   "exampleVi": "Tôi tra cứu mục lục thư viện để tìm sách về biến đổi khí hậu."
+  },
+  {
+   "word": "catalyst",
+   "topic": "General",
+   "def": "A person or thing that causes a change or makes it happen faster.",
+   "vi": "chất xúc tác, nhân tố thúc đẩy",
+   "example": "The student protests became a catalyst for major changes in education policy.",
+   "exampleVi": "Các cuộc biểu tình của sinh viên đã trở thành nhân tố thúc đẩy những thay đổi lớn trong chính sách giáo dục."
+  },
+  {
+   "word": "catastrophe",
+   "topic": "Environment",
+   "def": "A terrible event that causes great damage or suffering.",
+   "vi": "thảm họa, tai họa",
+   "example": "The oil spill was an environmental catastrophe that destroyed coastal habitats.",
+   "exampleVi": "Vụ tràn dầu là một thảm họa môi trường đã phá hủy các sinh cảnh ven biển."
+  },
+  {
+   "word": "cater",
+   "topic": "General",
+   "def": "To provide what a particular person or group needs or wants.",
+   "vi": "đáp ứng nhu cầu, phục vụ",
+   "example": "The evening classes cater for adults who work during the day.",
+   "exampleVi": "Các lớp học buổi tối đáp ứng nhu cầu của những người lớn đi làm ban ngày."
+  },
+  {
+   "word": "cattle",
+   "topic": "Animals",
+   "def": "Cows and bulls kept on farms for milk or meat.",
+   "vi": "bò, đàn bò",
+   "example": "The farmer keeps cattle on the hills above the village.",
+   "exampleVi": "Người nông dân nuôi bò trên những ngọn đồi phía trên làng."
+  },
+  {
+   "word": "caution",
+   "topic": "General",
+   "def": "Care taken to avoid danger, problems, or mistakes.",
+   "vi": "sự thận trọng, sự cẩn trọng",
+   "example": "Drivers should exercise caution when travelling on wet or icy roads.",
+   "exampleVi": "Người lái xe nên thận trọng khi đi trên đường ướt hoặc đóng băng."
+  }
+ ]
+}

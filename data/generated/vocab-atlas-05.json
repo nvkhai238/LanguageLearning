@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "competitor",
+   "topic": "Business",
+   "def": "A person or organisation trying to do better than others in the same activity.",
+   "vi": "đối thủ cạnh tranh, đối thủ",
+   "example": "Our main competitor offers similar products at much lower prices.",
+   "exampleVi": "Đối thủ cạnh tranh chính của chúng tôi bán các sản phẩm tương tự với giá thấp hơn nhiều."
+  },
+  {
+   "word": "compile",
+   "topic": "Education",
+   "def": "To collect information from different sources and arrange it in an organised way.",
+   "vi": "tổng hợp, biên soạn",
+   "example": "The students compiled a list of useful websites for their research project.",
+   "exampleVi": "Các sinh viên đã tổng hợp danh sách những trang web hữu ích cho đề tài nghiên cứu của mình."
+  },
+  {
+   "word": "complicate",
+   "topic": "General",
+   "def": "To make something more difficult to understand or deal with.",
+   "vi": "làm phức tạp, gây khó khăn thêm cho",
+   "example": "Changing the rules now would only complicate the application process.",
+   "exampleVi": "Việc thay đổi quy định lúc này chỉ khiến quá trình nộp hồ sơ thêm phức tạp."
+  },
+  {
+   "word": "complication",
+   "topic": "General",
+   "def": "An additional problem that makes a situation more difficult to manage.",
+   "vi": "vấn đề phát sinh, trở ngại",
+   "example": "A further complication arose when we discovered that our passports had expired.",
+   "exampleVi": "Một vấn đề nữa phát sinh khi chúng tôi phát hiện hộ chiếu của mình đã hết hạn."
+  },
+  {
+   "word": "composite",
+   "topic": "Science",
+   "def": "Made by combining several different parts or materials.",
+   "vi": "hỗn hợp, phức hợp",
+   "example": "The aircraft wings are made from a lightweight composite material containing carbon fibres.",
+   "exampleVi": "Cánh máy bay được làm từ một loại vật liệu composite nhẹ có chứa sợi carbon."
+  },
+  {
+   "word": "composition",
+   "topic": "Science",
+   "def": "The different parts or substances that make up something and their relative amounts.",
+   "vi": "thành phần, cấu tạo",
+   "example": "Scientists studied the chemical composition of soil samples from several farms.",
+   "exampleVi": "Các nhà khoa học đã nghiên cứu thành phần hóa học của các mẫu đất lấy từ một số trang trại."
+  },
+  {
+   "word": "compound",
+   "topic": "Science",
+   "def": "A substance formed when two or more different chemical elements join together chemically.",
+   "vi": "hợp chất",
+   "example": "Water is a compound made up of hydrogen and oxygen.",
+   "exampleVi": "Nước là một hợp chất được tạo thành từ hiđro và oxi."
+  },
+  {
+   "word": "comprehension",
+   "topic": "Education",
+   "def": "The ability to understand what you read, hear, or learn.",
+   "vi": "khả năng hiểu, sự lĩnh hội",
+   "example": "Reading short stories regularly can improve your vocabulary and reading comprehension.",
+   "exampleVi": "Thường xuyên đọc truyện ngắn có thể giúp bạn mở rộng vốn từ và cải thiện khả năng đọc hiểu."
+  },
+  {
+   "word": "compress",
+   "topic": "General",
+   "def": "To press something so that it takes up less space.",
+   "vi": "nén, ép chặt",
+   "example": "The machine compresses empty cans into small blocks for recycling.",
+   "exampleVi": "Chiếc máy nén các lon rỗng thành những khối nhỏ để tái chế."
+  },
+  {
+   "word": "compromise",
+   "topic": "Communication",
+   "def": "An agreement in which both sides give up part of what they want.",
+   "vi": "sự thỏa hiệp, giải pháp dung hòa",
+   "example": "We reached a compromise and agreed to split the cost equally.",
+   "exampleVi": "Chúng tôi đã tìm được giải pháp dung hòa và đồng ý chia đôi chi phí."
+  },
+  {
+   "word": "compulsory",
+   "topic": "Education",
+   "def": "Required by a rule or law, so you have no choice about doing it.",
+   "vi": "bắt buộc",
+   "example": "Swimming lessons are compulsory for all students at this school.",
+   "exampleVi": "Tất cả học sinh ở trường này đều bắt buộc phải học bơi."
+  },
+  {
+   "word": "computation",
+   "topic": "Technology",
+   "def": "The process of using mathematics or a computer to find an answer.",
+   "vi": "sự tính toán, quá trình tính toán",
+   "example": "The simulation required several hours of computation on a powerful computer.",
+   "exampleVi": "Quá trình mô phỏng đòi hỏi một máy tính cấu hình mạnh phải tính toán trong vài giờ."
+  },
+  {
+   "word": "compute",
+   "topic": "Technology",
+   "def": "To calculate a number or result, often using a computer.",
+   "vi": "tính toán, tính",
+   "example": "The software computes the average temperature for each month using daily measurements.",
+   "exampleVi": "Phần mềm tính nhiệt độ trung bình của từng tháng dựa trên số liệu đo hằng ngày."
+  },
+  {
+   "word": "conceal",
+   "topic": "General",
+   "def": "To hide something so that people cannot see it.",
+   "vi": "che giấu, che khuất",
+   "example": "She wore a long scarf to conceal the stain on her shirt.",
+   "exampleVi": "Cô ấy quàng một chiếc khăn dài để che vết bẩn trên áo."
+  },
+  {
+   "word": "concede",
+   "topic": "Communication",
+   "def": "To admit that something is true, especially when you would prefer to deny it.",
+   "vi": "thừa nhận, miễn cưỡng công nhận",
+   "example": "After reviewing the evidence, he conceded that his original theory was wrong.",
+   "exampleVi": "Sau khi xem xét các bằng chứng, ông thừa nhận giả thuyết ban đầu của mình đã sai."
+  },
+  {
+   "word": "conceivable",
+   "topic": "General",
+   "def": "Possible to imagine or believe, even if unlikely.",
+   "vi": "có thể hình dung được, có thể xảy ra",
+   "example": "It is conceivable that people will live on Mars one day.",
+   "exampleVi": "Hoàn toàn có thể hình dung một ngày nào đó con người sẽ sống trên sao Hỏa."
+  },
+  {
+   "word": "conceive",
+   "topic": "Psychology",
+   "def": "To form an idea in your mind or imagine something.",
+   "vi": "hình dung, nghĩ ra",
+   "example": "Few people could conceive of a world without the internet today.",
+   "exampleVi": "Ngày nay, ít ai có thể hình dung được một thế giới không có Internet."
+  },
+  {
+   "word": "concentrate",
+   "topic": "Psychology",
+   "def": "To give all your attention to one thing.",
+   "vi": "tập trung, chú tâm",
+   "example": "I find it hard to concentrate on my homework when the television is on.",
+   "exampleVi": "Tôi thấy khó tập trung làm bài tập khi tivi đang bật."
+  },
+  {
+   "word": "concentration",
+   "topic": "Psychology",
+   "def": "The ability to keep your attention on one activity for a period of time.",
+   "vi": "khả năng tập trung, sự tập trung",
+   "example": "Even a short phone call can break my concentration while I study.",
+   "exampleVi": "Ngay cả một cuộc điện thoại ngắn cũng có thể khiến tôi mất tập trung khi đang học."
+  },
+  {
+   "word": "conception",
+   "topic": "Psychology",
+   "def": "An idea or understanding of what something is like.",
+   "vi": "quan niệm, cách hiểu",
+   "example": "Different generations often have very different conceptions of success.",
+   "exampleVi": "Các thế hệ thường có những quan niệm rất khác nhau về thành công."
+  },
+  {
+   "word": "concern",
+   "topic": "Emotions",
+   "def": "A feeling of worry about something important to you.",
+   "vi": "sự lo lắng, mối lo ngại",
+   "example": "Parents expressed concern about the safety of the new school crossing.",
+   "exampleVi": "Các phụ huynh bày tỏ lo ngại về mức độ an toàn của lối sang đường mới gần trường."
+  },
+  {
+   "word": "concerted",
+   "topic": "Work",
+   "def": "Planned and done together by several people to achieve a common goal.",
+   "vi": "có sự phối hợp, có sự chung sức",
+   "example": "Local schools made a concerted effort to reduce plastic waste.",
+   "exampleVi": "Các trường học trong khu vực đã cùng chung sức giảm lượng rác thải nhựa."
+  },
+  {
+   "word": "concession",
+   "topic": "Business",
+   "def": "Something you agree to give or give up to help reach an agreement.",
+   "vi": "sự nhượng bộ, điều nhượng bộ",
+   "example": "The company made a major concession by agreeing to shorter working hours.",
+   "exampleVi": "Công ty đã có một nhượng bộ lớn khi đồng ý giảm giờ làm việc."
+  },
+  {
+   "word": "concise",
+   "topic": "Communication",
+   "def": "Giving information clearly in just a few words.",
+   "vi": "ngắn gọn, súc tích",
+   "example": "Keep your answers concise so everyone has time to speak.",
+   "exampleVi": "Hãy trả lời ngắn gọn để ai cũng có thời gian phát biểu."
+  },
+  {
+   "word": "conclusive",
+   "topic": "Science",
+   "def": "Proving something so clearly that there is no reasonable doubt.",
+   "vi": "mang tính quyết định, có sức thuyết phục cao",
+   "example": "The researchers found no conclusive evidence that the treatment was effective.",
+   "exampleVi": "Các nhà nghiên cứu chưa tìm thấy bằng chứng đủ sức khẳng định phương pháp điều trị này có hiệu quả."
+  },
+  {
+   "word": "concurrent",
+   "topic": "General",
+   "def": "Happening or existing at the same time as something else.",
+   "vi": "đồng thời, diễn ra cùng lúc",
+   "example": "The conference offered three concurrent workshops, so participants had to choose one.",
+   "exampleVi": "Hội nghị có ba buổi tập huấn diễn ra cùng lúc nên người tham dự phải chọn một buổi."
+  },
+  {
+   "word": "condemn",
+   "topic": "Society",
+   "def": "To express strong disapproval of someone or something.",
+   "vi": "lên án, kịch liệt phản đối",
+   "example": "Community leaders condemned the violence and called for peaceful talks.",
+   "exampleVi": "Các lãnh đạo cộng đồng lên án hành vi bạo lực và kêu gọi đối thoại hòa bình."
+  },
+  {
+   "word": "condition",
+   "topic": "General",
+   "def": "The physical state of a person or thing at a particular time.",
+   "vi": "tình trạng, trạng thái",
+   "example": "The bicycle is ten years old but still in excellent condition.",
+   "exampleVi": "Chiếc xe đạp đã dùng được mười năm nhưng vẫn còn rất tốt."
+  },
+  {
+   "word": "confident",
+   "topic": "Psychology",
+   "def": "Feeling sure that you can do something successfully.",
+   "vi": "tự tin, tin tưởng vào khả năng của mình",
+   "example": "After weeks of practice, she felt confident speaking in front of a large audience.",
+   "exampleVi": "Sau nhiều tuần luyện tập, cô ấy đã tự tin phát biểu trước đông người."
+  },
+  {
+   "word": "confidential",
+   "topic": "Communication",
+   "def": "Meant to be kept private and shared only with permission.",
+   "vi": "bảo mật, cần được giữ kín",
+   "example": "Employees must keep customers' personal information confidential at all times.",
+   "exampleVi": "Nhân viên phải luôn giữ kín thông tin cá nhân của khách hàng."
+  },
+  {
+   "word": "confine",
+   "topic": "General",
+   "def": "To keep something within particular limits or boundaries.",
+   "vi": "giới hạn, hạn chế",
+   "example": "Please confine your comments to the issues discussed in the report.",
+   "exampleVi": "Xin hãy giới hạn ý kiến của mình trong phạm vi những vấn đề được đề cập trong báo cáo."
+  },
+  {
+   "word": "confirmation",
+   "topic": "Communication",
+   "def": "A message or statement showing that an arrangement is definite.",
+   "vi": "sự xác nhận, thông báo xác nhận",
+   "example": "I received an email confirmation of my hotel booking this morning.",
+   "exampleVi": "Sáng nay tôi đã nhận được email xác nhận đặt phòng khách sạn."
+  },
+  {
+   "word": "confront",
+   "topic": "General",
+   "def": "To face a difficult problem and try to deal with it directly.",
+   "vi": "đối mặt với, đương đầu với",
+   "example": "The city must confront the growing problem of affordable housing shortages.",
+   "exampleVi": "Thành phố phải đối mặt với tình trạng thiếu nhà ở giá phải chăng ngày càng nghiêm trọng."
+  },
+  {
+   "word": "confuse",
+   "topic": "Communication",
+   "def": "To make someone unable to understand something or think clearly.",
+   "vi": "làm bối rối, khiến khó hiểu",
+   "example": "The two different sets of instructions confused several students.",
+   "exampleVi": "Hai bản hướng dẫn khác nhau khiến một số học sinh bối rối."
+  },
+  {
+   "word": "congested",
+   "topic": "Travel",
+   "def": "So crowded with vehicles or people that moving around is difficult.",
+   "vi": "đông nghẹt, ùn tắc",
+   "example": "The roads near the station become heavily congested during rush hour.",
+   "exampleVi": "Các tuyến đường gần nhà ga thường ùn tắc nghiêm trọng vào giờ cao điểm."
+  },
+  {
+   "word": "congestion",
+   "topic": "Travel",
+   "def": "A situation where too many vehicles or people make movement difficult.",
+   "vi": "tình trạng ùn tắc, sự tắc nghẽn",
+   "example": "Better public transport could help reduce traffic congestion in the city centre.",
+   "exampleVi": "Giao thông công cộng tốt hơn có thể giúp giảm ùn tắc giao thông ở trung tâm thành phố."
+  },
+  {
+   "word": "connection",
+   "topic": "General",
+   "def": "A relationship between two or more people, things, or ideas.",
+   "vi": "mối liên hệ, mối liên kết",
+   "example": "Researchers found a connection between poor sleep and lower exam scores.",
+   "exampleVi": "Các nhà nghiên cứu phát hiện mối liên hệ giữa chất lượng giấc ngủ kém và điểm thi thấp hơn."
+  },
+  {
+   "word": "conscious",
+   "topic": "Psychology",
+   "def": "Aware of something or noticing that it exists.",
+   "vi": "ý thức được, nhận thấy",
+   "example": "She became conscious of a strange noise coming from the kitchen.",
+   "exampleVi": "Cô ấy bắt đầu nhận thấy có tiếng động lạ phát ra từ nhà bếp."
+  },
+  {
+   "word": "consecutive",
+   "topic": "General",
+   "def": "Following one after another without a break.",
+   "vi": "liên tiếp, liên tục",
+   "example": "It rained for five consecutive days, causing floods in several villages.",
+   "exampleVi": "Trời mưa suốt năm ngày liên tiếp, gây ngập lụt ở một số ngôi làng."
+  },
+  {
+   "word": "consensus",
+   "topic": "Communication",
+   "def": "General agreement among the members of a group.",
+   "vi": "sự đồng thuận, sự nhất trí",
+   "example": "After hours of discussion, the committee reached a consensus on the new policy.",
+   "exampleVi": "Sau nhiều giờ thảo luận, ủy ban đã đạt được sự đồng thuận về chính sách mới."
+  },
+  {
+   "word": "consequence",
+   "topic": "General",
+   "def": "Something that happens as a result of an action or situation.",
+   "vi": "hệ quả, hậu quả",
+   "example": "One consequence of rising rents is that more families are leaving the city.",
+   "exampleVi": "Một hệ quả của việc giá thuê nhà tăng là ngày càng nhiều gia đình rời thành phố."
+  },
+  {
+   "word": "consequently",
+   "topic": "General",
+   "def": "As a result of something that has just been mentioned.",
+   "vi": "do đó, vì vậy, bởi thế",
+   "example": "The main road was closed for repairs, and consequently our journey took longer.",
+   "exampleVi": "Đường chính bị đóng để sửa chữa, vì vậy chuyến đi của chúng tôi mất nhiều thời gian hơn."
+  },
+  {
+   "word": "conservation",
+   "topic": "Environment",
+   "def": "The protection of wild animals, plants, and the places where they live.",
+   "vi": "sự bảo tồn, công tác bảo tồn thiên nhiên",
+   "example": "The charity supports wildlife conservation by protecting forests from illegal logging.",
+   "exampleVi": "Tổ chức từ thiện này góp phần bảo tồn động vật hoang dã bằng cách bảo vệ rừng khỏi nạn khai thác gỗ trái phép."
+  },
+  {
+   "word": "conservative",
+   "topic": "Society",
+   "def": "Preferring traditional ideas and ways of doing things and avoiding major changes.",
+   "vi": "bảo thủ, chuộng truyền thống",
+   "example": "His parents have conservative views about marriage and family life.",
+   "exampleVi": "Bố mẹ anh ấy có quan điểm bảo thủ về hôn nhân và đời sống gia đình."
+  },
+  {
+   "word": "consider",
+   "topic": "General",
+   "def": "To think carefully about something before making a decision.",
+   "vi": "cân nhắc, xem xét",
+   "example": "You should consider the cost of living before accepting a job abroad.",
+   "exampleVi": "Bạn nên cân nhắc chi phí sinh hoạt trước khi nhận việc ở nước ngoài."
+  },
+  {
+   "word": "considerable",
+   "topic": "General",
+   "def": "Large in size, amount, or degree.",
+   "vi": "đáng kể, lớn",
+   "example": "The storm caused considerable damage to homes along the coast.",
+   "exampleVi": "Cơn bão đã gây thiệt hại đáng kể cho nhà cửa dọc bờ biển."
+  },
+  {
+   "word": "considerably",
+   "topic": "General",
+   "def": "By a large amount or to a great degree.",
+   "vi": "đáng kể, rất nhiều",
+   "example": "Renting a flat outside the city centre is considerably cheaper.",
+   "exampleVi": "Thuê căn hộ ở ngoài khu vực trung tâm thành phố rẻ hơn đáng kể."
+  },
+  {
+   "word": "consist",
+   "topic": "General",
+   "def": "To be made up of particular parts or members.",
+   "vi": "bao gồm, gồm có",
+   "example": "The course consists of six online lessons and a final exam.",
+   "exampleVi": "Khóa học gồm sáu bài học trực tuyến và một bài thi cuối khóa."
+  },
+  {
+   "word": "consistency",
+   "topic": "General",
+   "def": "The quality of keeping behaviour, standards, or results similar over time.",
+   "vi": "sự nhất quán, tính ổn định",
+   "example": "The restaurant follows strict recipes to ensure consistency in the quality of its dishes.",
+   "exampleVi": "Nhà hàng tuân thủ nghiêm ngặt các công thức nấu ăn để đảm bảo chất lượng món ăn luôn ổn định."
+  },
+  {
+   "word": "consolidate",
+   "topic": "Education",
+   "def": "To make a skill, achievement, or position stronger and more secure.",
+   "vi": "củng cố, tăng cường",
+   "example": "Regular revision helps students consolidate their knowledge before the final exam.",
+   "exampleVi": "Việc ôn tập thường xuyên giúp sinh viên củng cố kiến thức trước kỳ thi cuối khóa."
+  },
+  {
+   "word": "conspicuous",
+   "topic": "General",
+   "def": "Easy to notice because of being unusual or different from everything around it.",
+   "vi": "nổi bật, dễ thấy, dễ gây chú ý",
+   "example": "His bright yellow jacket made him conspicuous in the crowd.",
+   "exampleVi": "Chiếc áo khoác màu vàng rực khiến anh ấy nổi bật giữa đám đông."
+  },
+  {
+   "word": "constitute",
+   "topic": "General",
+   "def": "To be the parts or members that together form a whole.",
+   "vi": "cấu thành, tạo thành, chiếm",
+   "example": "International students constitute nearly a third of the university's student population.",
+   "exampleVi": "Sinh viên quốc tế chiếm gần một phần ba tổng số sinh viên của trường đại học này."
+  },
+  {
+   "word": "construct",
+   "topic": "General",
+   "def": "To build something by putting different parts or materials together.",
+   "vi": "xây dựng, dựng lên",
+   "example": "Workers constructed a wooden bridge across the river in just two weeks.",
+   "exampleVi": "Các công nhân đã dựng một cây cầu gỗ bắc qua sông chỉ trong hai tuần."
+  },
+  {
+   "word": "construe",
+   "topic": "Communication",
+   "def": "To understand someone's words or actions in a particular way.",
+   "vi": "hiểu, diễn giải",
+   "example": "Some readers construed her remarks as criticism of the entire education system.",
+   "exampleVi": "Một số độc giả hiểu những nhận xét của bà là lời chỉ trích toàn bộ hệ thống giáo dục."
+  },
+  {
+   "word": "consume",
+   "topic": "Environment",
+   "def": "To use an amount of energy, time, or other resources.",
+   "vi": "tiêu thụ, tiêu tốn",
+   "example": "Modern washing machines consume less water than many older models.",
+   "exampleVi": "Máy giặt hiện đại tiêu thụ ít nước hơn nhiều mẫu máy đời cũ."
+  },
+  {
+   "word": "consumption",
+   "topic": "Environment",
+   "def": "The use of energy, resources, goods, or services.",
+   "vi": "sự tiêu thụ, mức tiêu thụ",
+   "example": "Switching to LED lights helped us reduce our electricity consumption.",
+   "exampleVi": "Việc chuyển sang dùng đèn LED giúp chúng tôi giảm lượng điện tiêu thụ."
+  },
+  {
+   "word": "contact",
+   "topic": "Communication",
+   "def": "Communication with another person by speaking, writing, or other means.",
+   "vi": "sự liên lạc, sự tiếp xúc",
+   "example": "We stayed in contact by email after she moved abroad.",
+   "exampleVi": "Chúng tôi vẫn giữ liên lạc qua email sau khi cô ấy chuyển ra nước ngoài."
+  },
+  {
+   "word": "container",
+   "topic": "General",
+   "def": "An object such as a box or bottle used to hold or store things.",
+   "vi": "vật đựng, đồ đựng, hộp đựng",
+   "example": "Store the leftover rice in a sealed container in the fridge.",
+   "exampleVi": "Hãy cho cơm thừa vào hộp đậy kín rồi cất trong tủ lạnh."
+  },
+  {
+   "word": "contaminate",
+   "topic": "Environment",
+   "def": "To make something dirty or unsafe by adding harmful substances.",
+   "vi": "làm ô nhiễm, làm nhiễm bẩn",
+   "example": "Chemicals from nearby factories can contaminate the water that villagers drink.",
+   "exampleVi": "Hóa chất từ các nhà máy gần đó có thể làm ô nhiễm nguồn nước uống của dân làng."
+  },
+  {
+   "word": "contemplate",
+   "topic": "Psychology",
+   "def": "To spend a long time thinking carefully about something.",
+   "vi": "suy ngẫm, cân nhắc kỹ",
+   "example": "She spent months contemplating a career change before applying to nursing school.",
+   "exampleVi": "Cô ấy đã dành nhiều tháng cân nhắc việc chuyển nghề trước khi nộp đơn vào trường điều dưỡng."
+  },
+  {
+   "word": "contend",
+   "topic": "Communication",
+   "def": "To argue that something is true, especially when others disagree.",
+   "vi": "cho rằng, lập luận rằng",
+   "example": "Some economists contend that higher wages can improve worker productivity.",
+   "exampleVi": "Một số nhà kinh tế học cho rằng mức lương cao hơn có thể giúp tăng năng suất lao động."
+  },
+  {
+   "word": "contents",
+   "topic": "General",
+   "def": "The things that are inside a box, bag, room, or other space.",
+   "vi": "những thứ bên trong, đồ đạc bên trong",
+   "example": "She emptied the contents of her bag onto the table.",
+   "exampleVi": "Cô ấy trút hết mọi thứ trong túi ra bàn."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+.le-chart { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem; min-width: 0; margin: 0; padding: 1rem; background: var(--sheet); border: 1px solid var(--line); border-radius: var(--radius);
+  --s1: light-dark(#257de0, #338ced); --s2: light-dark(#f47230, #e76624); --s3: light-dark(#00b894, #00a888); --s4: light-dark(#f2a600, #d28e05); --s5: light-dark(#ee7fac, #e24d8b); --s6: light-dark(#008a17, #0aac23); --s7: light-dark(#6a4ce2, #9887ef); }
+.le-chart figcaption { font-weight: 600; line-height: 1.4; }
+.le-chart figcaption small { display: block; font-size: 0.8125rem; font-weight: 400; color: var(--muted); }
+.le-chart svg { display: block; overflow: visible; }
+.le-chart .le-note { font-size: 0.8125rem; color: var(--muted); }
+.le-chart summary { min-height: 2.75rem; padding: 0.625rem 0; font-size: 0.875rem; font-weight: 600; color: var(--pen); }
+.le-chart .tablewrap { border-width: 1px 0 0; }
+.le-chart td, .le-chart th { padding-inline: 0.5rem; }
+.le-chart .le-panels { display: grid; gap: 1.5rem; }
+.le-chart .le-panels .le-chart { padding: 1rem 0 0; border-width: 1px 0 0; border-radius: 0; }
+.le-legend { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.8125rem; }
+.le-legend li { display: flex; align-items: center; gap: 0.5rem; }
+.le-legend svg { flex: none; }
+.le-legend b { margin-left: auto; padding-left: 0.75rem; font-variant-numeric: tabular-nums; }
+
+.le-axis { font: 400 12px var(--ui); fill: var(--muted); font-variant-numeric: tabular-nums; }
+.le-grid { stroke: var(--line); stroke-width: 1; }
+.le-base { stroke: var(--edge); stroke-width: 1; }
+.le-dot { stroke: var(--sheet); stroke-width: 2; }
+
+.le-bars { display: grid; gap: 0.75rem; }
+.le-bars > li { display: grid; gap: 0.25rem; font-size: 0.8125rem; }
+.le-bars > li > span { line-height: 1.35; }
+.le-barrow { display: grid; grid-template-columns: minmax(0, 1fr) 2.75rem; align-items: center; gap: 0.375rem; }
+.le-barrow b { font-weight: 500; font-variant-numeric: tabular-nums; }
+.le-bars svg { width: 100%; }
+.le-stack { display: flex; gap: 2px; }
+.le-stack > span { position: relative; display: grid; place-items: center; min-width: 0; height: 1.75rem; }
+.le-stack svg { position: absolute; inset: 0; height: 100%; }
+.le-stack b { position: relative; padding: 0 0.1875rem; font-size: 0.75rem; font-weight: 600; line-height: 1.4; background: var(--sheet); border-radius: 2px; }
+
+.le-pies { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1rem; }
+.le-pies h4 { margin: 0 0 0.5rem; font-size: 0.875rem; text-align: center; }
+.le-pies svg { width: min(100%, 14rem); margin: 0 auto; }
+.le-pies text { font: 600 9px var(--ui); fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+.le-pies circle, .le-pies path { stroke: var(--sheet); stroke-width: 1; }
+.le-pies .le-chip { fill: var(--sheet); stroke: none; }
+.le-pielegend { display: grid; gap: 0.25rem; font-size: 0.8125rem; }
+
+.le-steps { display: grid; counter-reset: step; }
+.le-steps li { position: relative; display: grid; grid-template-columns: 1.75rem 1fr; gap: 0.125rem 0.75rem; padding-bottom: 1rem; font-size: 0.9375rem; line-height: 1.45; }
+.le-steps li > b { grid-row: span 2; display: grid; place-items: center; align-self: start; width: 1.75rem; height: 1.75rem; font-size: 0.8125rem; border: 1px solid var(--edge); border-radius: 50%; background: var(--sheet); }
+.le-steps li:not(.le-end):not(:last-child)::before { content: ''; position: absolute; left: 0.875rem; top: 1.75rem; bottom: 0; border-left: 1px solid var(--edge); }
+.le-steps li > span { padding-top: 0.125rem; }
+.le-steps small { grid-column: 2; font-size: 0.8125rem; font-weight: 600; color: var(--muted); }
+
+.le-maps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.25rem; }
+.le-maps h4 { margin: 0 0 0.5rem; font-size: 0.875rem; }
+.le-maps svg { width: 100%; max-width: 26rem; background: var(--paper); border: 1px solid var(--line); }
+.le-maps svg text { font: 700 4.5px var(--ui); fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+.le-maps .rect, .le-maps .circle { fill: var(--sheet); stroke: var(--ink); stroke-width: 0.6; }
+.le-maps .tree { fill: var(--green-soft); stroke: var(--green); stroke-width: 0.6; stroke-dasharray: 1.5 1; }
+.le-maps .river { fill: var(--pen-soft); stroke: var(--pen); stroke-width: 0.6; }
+.le-maps .road { fill: var(--line); }
+.le-maps .le-center { stroke: var(--muted); stroke-width: 0.5; stroke-dasharray: 3 2; }
+.le-maps .le-chip { fill: var(--sheet); stroke: var(--edge); stroke-width: 0.3; }
+.le-maps ol { display: grid; gap: 0.125rem; margin-top: 0.5rem; font-size: 0.8125rem; }
+.le-maps ol b { display: inline-block; min-width: 1.5rem; }
+.le-maps ol small { color: var(--muted); font-size: inherit; }

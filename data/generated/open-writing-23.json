@@ -1,0 +1,154 @@
+{
+ "items": [
+  {
+   "id": "wp_t2od_01_opinion_child_food_advertising",
+   "title": "Food Advertising Aimed at Children",
+   "topic": "Health",
+   "outline": [
+    "Mở bài nêu rõ quan điểm đồng ý cấm quảng cáo thực phẩm nhiều đường, muối hoặc chất béo vào khung giờ đông trẻ em theo dõi, với điều kiện lệnh cấm áp dụng cả trên các nền tảng trực tuyến.",
+    "Thân bài 1 thừa nhận quảng cáo có thể chỉ khiến người mua đổi nhãn hàng mà không làm thay đổi tổng lượng tiêu thụ.",
+    "Phân tích thêm hai yếu tố mà lệnh cấm không tác động được là giá bán và vị trí trưng bày sản phẩm, chẳng hạn như bánh kẹo đặt cạnh quầy thanh toán.",
+    "Thân bài 2 giải thích vì sao trẻ em khó nhận ra mục đích thuyết phục của quảng cáo và việc xem quảng cáo thường xuyên có thể định hình quan niệm của trẻ về đồ ăn vặt thông thường.",
+    "Kết bài khẳng định cần mở rộng lệnh cấm sang các ứng dụng video ngắn mà trẻ thường dùng. Dùng thì hiện tại đơn để trình bày lập luận, tránh tự đặt số liệu về béo phì hoặc khái quát cho mọi trẻ em."
+   ],
+   "phrases": [
+    {
+     "en": "high in sugar and fat",
+     "vi": "chứa nhiều đường và chất béo"
+    },
+    {
+     "en": "shift demand from one brand to another",
+     "vi": "khiến người tiêu dùng chuyển từ nhãn hàng này sang nhãn hàng khác"
+    },
+    {
+     "en": "recognise the persuasive intent of advertising",
+     "vi": "nhận ra mục đích thuyết phục người xem của quảng cáo"
+    },
+    {
+     "en": "be exposed to food advertising",
+     "vi": "tiếp xúc với quảng cáo thực phẩm"
+    },
+    {
+     "en": "set the default for children's snack choices",
+     "vi": "định hình thói quen lựa chọn đồ ăn vặt của trẻ"
+    },
+    {
+     "en": "at the point of purchase",
+     "vi": "ngay tại thời điểm mua hàng"
+    },
+    {
+     "en": "a blunt instrument",
+     "vi": "một biện pháp thiếu linh hoạt"
+    },
+    {
+     "en": "on the platforms children actually use",
+     "vi": "trên những nền tảng mà trẻ em thực sự sử dụng"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_t2od_02_opinion_state_pension_age",
+   "title": "State Pension Age and Life Expectancy",
+   "topic": "Society",
+   "outline": [
+    "Mở bài đồng ý về nguyên tắc điều chỉnh tuổi hưởng lương hưu theo tuổi thọ trung bình, nhưng phản đối việc tự động áp dụng cùng một mức tăng cho mọi người lao động.",
+    "Thân bài 1 giải thích vì sao thời gian hưởng lương hưu kéo dài làm tăng gánh nặng đóng góp cho thế hệ trẻ, trong khi chính họ có thể phải đáp ứng những điều kiện khắt khe hơn khi về hưu.",
+    "Nêu lợi ích của việc ấn định trước cách điều chỉnh tuổi hưởng lương hưu để chính phủ không trì hoãn những quyết định khó khăn.",
+    "Thân bài 2 so sánh người làm nghề nặng nhọc với người làm việc văn phòng để chỉ ra sự chênh lệch về số năm họ còn đủ sức khỏe để làm việc. Nếu người lao động phải chuyển sang nhận trợ cấp ốm đau, nhà nước có thể chỉ chuyển chi phí từ khoản này sang khoản khác.",
+    "Kết bài đề xuất điều chỉnh tuổi hưởng lương hưu theo tuổi thọ trung bình nhưng cho phép người làm nghề nặng nhọc hưởng lương hưu sớm hơn. Dùng thì hiện tại hoàn thành khi nói về sự thay đổi tuổi thọ và tránh tự đặt số liệu."
+   ],
+   "phrases": [
+    {
+     "en": "in line with rising life expectancy",
+     "vi": "tương ứng với mức tăng của tuổi thọ trung bình"
+    },
+    {
+     "en": "claim a state pension",
+     "vi": "làm thủ tục nhận lương hưu do nhà nước chi trả"
+    },
+    {
+     "en": "healthy working years",
+     "vi": "những năm còn đủ sức khỏe để làm việc"
+    },
+    {
+     "en": "shift the cost onto younger workers",
+     "vi": "chuyển gánh nặng chi phí sang người lao động trẻ tuổi"
+    },
+    {
+     "en": "physically demanding trades",
+     "vi": "những nghề đòi hỏi nhiều sức lực"
+    },
+    {
+     "en": "be spread evenly across occupational groups",
+     "vi": "được phân bổ đồng đều giữa các nhóm nghề nghiệp"
+    },
+    {
+     "en": "carry the burden of pension payments",
+     "vi": "gánh vác chi phí chi trả lương hưu"
+    },
+    {
+     "en": "phased retirement",
+     "vi": "hình thức giảm dần thời gian làm việc trước khi nghỉ hưu hoàn toàn"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_t2od_03_opinion_graduate_tuition_costs",
+   "title": "Who Should Pay for University Degrees?",
+   "topic": "Education",
+   "outline": [
+    "Mở bài nêu quan điểm người tốt nghiệp nên trang trải phần lớn chi phí đại học thông qua cơ chế hoàn trả theo thu nhập, ngoại trừ trường hợp nhà nước là bên sử dụng lao động sau khi họ tốt nghiệp.",
+    "Thân bài 1 thừa nhận tổng mức học phí có thể khiến học sinh có hoàn cảnh khó khăn từ bỏ ý định nộp hồ sơ ngay cả khi chưa phải trả khoản nào.",
+    "Thân bài 2 phân tích vấn đề công bằng khi miễn học phí đại trà. Người chưa từng học đại học cũng phải đóng thuế để tài trợ cho những người có thể kiếm được nhiều tiền hơn nhờ bằng cấp.",
+    "Giải thích cách giảm rào cản tài chính bằng cách không thu học phí khi nhập học và chỉ yêu cầu hoàn trả khi thu nhập vượt một ngưỡng nhất định.",
+    "Lấy ví dụ về điều dưỡng viên và giáo viên làm việc trong khu vực công để giải thích vì sao nhà nước nên chi trả chi phí đào tạo cho những trường hợp này.",
+    "Kết bài nhắc lại nguyên tắc phân chia chi phí và trường hợp ngoại lệ. Dùng thì hiện tại đơn để lập luận, không tự đặt mức học phí hay tiền lương và tránh sa đà vào việc bàn về lợi ích của giáo dục đại học."
+   ],
+   "phrases": [
+    {
+     "en": "meet the cost of a university degree",
+     "vi": "trang trải chi phí học đại học"
+    },
+    {
+     "en": "income-contingent repayment",
+     "vi": "cơ chế hoàn trả dựa trên thu nhập"
+    },
+    {
+     "en": "be deterred from applying to university",
+     "vi": "chùn bước khi định nộp hồ sơ vào đại học"
+    },
+    {
+     "en": "a transfer from non-graduates to graduates",
+     "vi": "sự chuyển dịch nguồn lực từ người không có bằng đại học sang người có bằng đại học"
+    },
+    {
+     "en": "out-earn those without a degree",
+     "vi": "có thu nhập cao hơn những người không có bằng đại học"
+    },
+    {
+     "en": "at the point of entry",
+     "vi": "ngay khi nhập học"
+    },
+    {
+     "en": "be in short supply",
+     "vi": "đang trong tình trạng thiếu hụt"
+    },
+    {
+     "en": "recoup an investment",
+     "vi": "thu hồi khoản đầu tư"
+    },
+    {
+     "en": "a blanket subsidy",
+     "vi": "chính sách trợ cấp đại trà"
+    },
+    {
+     "en": "funded from general taxation",
+     "vi": "được tài trợ từ nguồn thu thuế chung"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Đoạn A cho biết địa danh vẫn được truyền từ thế hệ này sang thế hệ khác, ngay cả khi ngôn ngữ gốc đã biến mất. Vì vậy, chọn v. Việc người đời sau không hiểu nghĩa của tên gọi không có nghĩa là tên ấy không mô tả gì như tiêu đề ii.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Đoạn B nói rằng các địa danh mô tả địa hình hữu ích nhất vì người ta vẫn có thể đối chiếu tên gọi với đặc điểm thực tế, nên chọn i. Tiêu đề vi không phù hợp vì đầm lầy là một đặc điểm địa hình, còn chức năng đã mất của một nơi được bàn đến ở đoạn D.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Đoạn C cho biết những người có tên trong địa danh hầu như không được nhắc đến trong bất kỳ tài liệu nào khác, nên chọn iv. Khó khăn ở đây là thiếu thông tin về người từng sở hữu đất, còn vấn đề cách viết tên trong tiêu đề iii thuộc đoạn F.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Đoạn D mở đầu bằng câu \"A third class names a function the place has lost.\", nên chọn vi. Tên đường có thể cho biết nơi đó từng có trạm thu phí, nhưng không cho biết trạm tồn tại vào thời nào. Tiêu đề i không phù hợp vì trạm đã biến mất, không còn để kiểm chứng tại chỗ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Đoạn E cho biết người di cư có thể mang tên một vùng trũng có rừng đến đặt cho một đồng bằng không có cây. Tên gọi ấy không còn mô tả địa hình nơi mới, nên chọn ii. Tiêu đề viii sai vì các địa danh tập trung thành cụm cho thấy người di cư đến cùng một đợt, chứ không cho biết số người.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Đoạn E viết \"the name stops recording the landscape and starts recording the migration\", nên đáp án là \"the migration\". Từ \"people\" chỉ đối tượng mà địa danh cung cấp thông tin, còn câu hỏi yêu cầu nêu sự kiện mà địa danh ghi lại.",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Đoạn F nêu rõ \"The earliest recorded spelling is the evidence\", nên đáp án là \"the earliest recorded\". Cụm \"the modern spelling\" sai vì tác giả khuyên không bao giờ lấy cách viết hiện đại làm điểm xuất phát khi nghiên cứu địa danh.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Đoạn F viết \"everything after it is commentary\", nghĩa là tác giả gọi tất cả các cách viết xuất hiện sau cách viết được ghi nhận sớm nhất là \"commentary\". Cụm \"the modern spelling\" chỉ nói đến một trong những cách viết đó.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Đoạn G cho biết thời điểm đặt tên và thời điểm ghi lại cách viết sớm nhất còn lưu giữ được có thể cách nhau \"three centuries\". Cụm \"a thousand years\" ở đoạn A nói về khoảng thời gian một ngôn ngữ đã không còn được sử dụng tại địa phương.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Đoạn D viết \"the name usually outlives the thing by centuries\", nghĩa là tên gọi thường tồn tại thêm nhiều thế kỷ sau khi sự vật đã biến mất. Vì vậy, điền \"centuries\" ở dạng số nhiều, không phải \"a century\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 11,
+   "explanation": "Đoạn B giải thích rằng các đặc điểm địa hình vẫn còn đó để người ta kiểm chứng, đúng với cụm \"the features are still there to be checked\". Vì vậy, điền \"checked\". Từ \"secure\" mô tả mức độ đáng tin cậy của cách giải nghĩa địa danh.",
+   "keyProblem": ""
+  },
+  {
+   "n": 12,
+   "explanation": "Đoạn E dùng cụm \"a single wave of arrivals\" để nói rằng một cụm địa danh thường cho thấy người di cư đến trong cùng một đợt. Sau \"a single\" cần danh từ số ít \"wave\", còn \"arrivals\" là danh từ số nhiều đứng sau \"of\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 13,
+   "explanation": "Đoạn C viết \"The name preserves that an individual held the place and nothing more\", nên điền \"held\". Địa danh chỉ cho biết một cá nhân từng nắm giữ mảnh đất đó. Không thể chọn \"lived\" vì bài đọc nói rõ địa danh không cho biết người ấy có từng sống ở đó hay không.",
+   "keyProblem": ""
+  }
+ ]
+}

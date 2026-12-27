@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "ambiguous",
+   "topic": "Communication",
+   "def": "Having more than one possible meaning and therefore difficult to understand clearly.",
+   "vi": "mơ hồ, đa nghĩa",
+   "example": "The instructions were ambiguous, so several students completed the wrong exercise.",
+   "exampleVi": "Hướng dẫn quá mơ hồ nên một số học sinh đã làm nhầm bài tập."
+  },
+  {
+   "word": "ambitious",
+   "topic": "Psychology",
+   "def": "Having a strong desire to succeed or achieve something difficult.",
+   "vi": "có tham vọng, có chí tiến thủ",
+   "example": "My ambitious younger sister hopes to run her own company one day.",
+   "exampleVi": "Em gái tôi rất có chí tiến thủ và hy vọng một ngày nào đó sẽ điều hành công ty riêng."
+  },
+  {
+   "word": "ambivalent",
+   "topic": "Emotions",
+   "def": "Having two different and opposing feelings about the same person or thing.",
+   "vi": "có cảm xúc trái chiều, vừa thích vừa ngại",
+   "example": "She felt ambivalent about moving abroad because she would miss her family.",
+   "exampleVi": "Cô ấy vừa muốn vừa ngại chuyển ra nước ngoài vì sẽ nhớ gia đình."
+  },
+  {
+   "word": "amend",
+   "topic": "Society",
+   "def": "To change a document, rule, or plan to improve it or correct mistakes.",
+   "vi": "sửa đổi, chỉnh sửa",
+   "example": "The government plans to amend the law to protect young workers.",
+   "exampleVi": "Chính phủ dự định sửa đổi luật để bảo vệ người lao động trẻ."
+  },
+  {
+   "word": "amendment",
+   "topic": "Society",
+   "def": "A change made to a law, official document, or proposal.",
+   "vi": "sự sửa đổi, điều khoản sửa đổi",
+   "example": "The latest amendment to the law gives parents more paid leave.",
+   "exampleVi": "Điều khoản sửa đổi mới nhất của luật cho phép cha mẹ được nghỉ hưởng lương nhiều hơn."
+  },
+  {
+   "word": "amphibian",
+   "topic": "Animals",
+   "def": "An animal such as a frog that typically lives both in water and on land.",
+   "vi": "động vật lưỡng cư",
+   "example": "A frog is an amphibian that begins its life in water.",
+   "exampleVi": "Ếch là động vật lưỡng cư bắt đầu vòng đời dưới nước."
+  },
+  {
+   "word": "ample",
+   "topic": "General",
+   "def": "Enough or more than enough for a particular need or purpose.",
+   "vi": "dư dả, dồi dào, đầy đủ",
+   "example": "We arrived early and had ample time to explore the museum.",
+   "exampleVi": "Chúng tôi đến sớm nên có dư thời gian tham quan bảo tàng."
+  },
+  {
+   "word": "amplify",
+   "topic": "Technology",
+   "def": "To make a sound louder or an electrical signal stronger.",
+   "vi": "khuếch đại, làm to hơn",
+   "example": "The speakers amplify the teacher's voice so everyone can hear clearly.",
+   "exampleVi": "Loa khuếch đại giọng của giáo viên để mọi người đều nghe rõ."
+  },
+  {
+   "word": "analogous",
+   "topic": "General",
+   "def": "Similar in a particular way that makes a comparison useful.",
+   "vi": "tương tự, tương đồng",
+   "example": "The role of a coach is analogous to that of a teacher.",
+   "exampleVi": "Vai trò của huấn luyện viên tương tự như vai trò của giáo viên."
+  },
+  {
+   "word": "analogy",
+   "topic": "Communication",
+   "def": "A comparison that explains something by showing how it resembles something more familiar.",
+   "vi": "phép so sánh tương đồng, phép loại suy",
+   "example": "The teacher used an analogy between the heart and a pump to explain blood circulation.",
+   "exampleVi": "Giáo viên so sánh tim với máy bơm để giải thích quá trình tuần hoàn máu."
+  },
+  {
+   "word": "analyse",
+   "topic": "Science",
+   "def": "To examine something carefully to understand its parts, meaning, or causes.",
+   "vi": "phân tích",
+   "example": "Researchers analysed the survey results to identify common causes of stress.",
+   "exampleVi": "Các nhà nghiên cứu đã phân tích kết quả khảo sát để xác định những nguyên nhân phổ biến gây căng thẳng."
+  },
+  {
+   "word": "analytic",
+   "topic": "Psychology",
+   "def": "Using careful examination of individual details to understand something.",
+   "vi": "mang tính phân tích, có óc phân tích",
+   "example": "Her analytic approach helped the team identify the cause of the problem.",
+   "exampleVi": "Cách tiếp cận mang tính phân tích của cô ấy giúp cả nhóm xác định nguyên nhân của vấn đề."
+  },
+  {
+   "word": "analyze",
+   "topic": "Science",
+   "def": "To examine something closely to understand how it works or what it means.",
+   "vi": "phân tích",
+   "example": "Scientists analyze water samples to find out which pollutants are present.",
+   "exampleVi": "Các nhà khoa học phân tích mẫu nước để xác định những chất gây ô nhiễm có trong nước."
+  },
+  {
+   "word": "anatomy",
+   "topic": "Science",
+   "def": "The scientific study of the structure of living bodies and their parts.",
+   "vi": "giải phẫu học",
+   "example": "Medical students study anatomy to understand how muscles and bones fit together.",
+   "exampleVi": "Sinh viên y khoa học giải phẫu để hiểu cách các cơ và xương liên kết với nhau."
+  },
+  {
+   "word": "ancestor",
+   "topic": "History",
+   "def": "A person in your family who lived several generations before you.",
+   "vi": "tổ tiên, ông cha",
+   "example": "One of my ancestors moved to this village over two centuries ago.",
+   "exampleVi": "Một người trong dòng họ tôi đã chuyển đến ngôi làng này hơn hai thế kỷ trước."
+  },
+  {
+   "word": "antibiotics",
+   "topic": "Health",
+   "def": "Medicines that kill bacteria or stop them from growing to treat infections.",
+   "vi": "thuốc kháng sinh",
+   "example": "The doctor prescribed antibiotics to treat a bacterial infection in my throat.",
+   "exampleVi": "Bác sĩ kê thuốc kháng sinh để điều trị tình trạng nhiễm khuẩn ở họng của tôi."
+  },
+  {
+   "word": "anxiety",
+   "topic": "Emotions",
+   "def": "A feeling of worry or nervousness about something uncertain or potentially unpleasant.",
+   "vi": "sự lo âu, nỗi lo lắng",
+   "example": "Many students experience anxiety while waiting for their exam results.",
+   "exampleVi": "Nhiều học sinh cảm thấy lo âu trong lúc chờ kết quả thi."
+  },
+  {
+   "word": "anxious",
+   "topic": "Emotions",
+   "def": "Feeling worried or nervous about what might happen.",
+   "vi": "lo lắng, bất an",
+   "example": "I felt anxious about speaking in front of such a large audience.",
+   "exampleVi": "Tôi cảm thấy lo lắng khi phải phát biểu trước đông người như vậy."
+  },
+  {
+   "word": "apparent",
+   "topic": "General",
+   "def": "Easy to see, notice, or understand.",
+   "vi": "rõ ràng, dễ nhận thấy",
+   "example": "The benefits of regular exercise became apparent after just a few weeks.",
+   "exampleVi": "Lợi ích của việc tập thể dục thường xuyên đã thể hiện rõ chỉ sau vài tuần."
+  },
+  {
+   "word": "apparently",
+   "topic": "Communication",
+   "def": "According to what you have heard or seen, although you are not completely sure.",
+   "vi": "hình như, nghe nói, có vẻ như",
+   "example": "Apparently, the new library will open sometime next month.",
+   "exampleVi": "Nghe nói thư viện mới sẽ mở cửa vào một thời điểm nào đó trong tháng tới."
+  },
+  {
+   "word": "appealing",
+   "topic": "General",
+   "def": "Attractive or interesting in a way that makes people want something.",
+   "vi": "hấp dẫn, thu hút",
+   "example": "The idea of working from home is appealing to many parents.",
+   "exampleVi": "Ý tưởng làm việc tại nhà rất hấp dẫn đối với nhiều bậc cha mẹ."
+  },
+  {
+   "word": "applicant",
+   "topic": "Work",
+   "def": "A person who formally asks for a job, a place, or permission.",
+   "vi": "ứng viên, người nộp đơn",
+   "example": "Each applicant must submit a CV and two references before Friday.",
+   "exampleVi": "Mỗi ứng viên phải nộp CV và hai thư giới thiệu trước thứ Sáu."
+  },
+  {
+   "word": "apply",
+   "topic": "Work",
+   "def": "To make a formal request for a job, a place, or permission.",
+   "vi": "nộp đơn, ứng tuyển",
+   "example": "You can apply for the job through the company's website.",
+   "exampleVi": "Bạn có thể ứng tuyển vào vị trí này qua trang web của công ty."
+  },
+  {
+   "word": "appoint",
+   "topic": "Work",
+   "def": "To officially choose someone for a position or responsibility.",
+   "vi": "bổ nhiệm, chỉ định",
+   "example": "The board appointed an experienced engineer as the new project manager.",
+   "exampleVi": "Hội đồng quản trị đã bổ nhiệm một kỹ sư giàu kinh nghiệm làm quản lý dự án mới."
+  },
+  {
+   "word": "appraisal",
+   "topic": "Work",
+   "def": "A careful judgment of someone's performance or the quality or value of something.",
+   "vi": "sự đánh giá, buổi đánh giá",
+   "example": "During my annual appraisal, my manager praised my progress and suggested further training.",
+   "exampleVi": "Trong buổi đánh giá hằng năm, quản lý khen tôi có tiến bộ và đề xuất tôi tham gia đào tạo thêm."
+  },
+  {
+   "word": "appraise",
+   "topic": "Work",
+   "def": "To carefully judge the quality, condition, value, or performance of someone or something.",
+   "vi": "đánh giá, thẩm định",
+   "example": "Managers appraise each employee's performance at the end of the year.",
+   "exampleVi": "Các quản lý đánh giá kết quả làm việc của từng nhân viên vào cuối năm."
+  },
+  {
+   "word": "appreciably",
+   "topic": "General",
+   "def": "By an amount that is large enough to be noticed.",
+   "vi": "đáng kể, rõ rệt",
+   "example": "Our electricity bills fell appreciably after we installed solar panels.",
+   "exampleVi": "Tiền điện của gia đình tôi giảm đáng kể sau khi chúng tôi lắp các tấm pin mặt trời."
+  },
+  {
+   "word": "apprehension",
+   "topic": "Emotions",
+   "def": "A feeling of worry that something unpleasant may happen.",
+   "vi": "nỗi lo sợ, sự lo ngại",
+   "example": "She waited for the medical test results with growing apprehension.",
+   "exampleVi": "Cô ấy càng lúc càng lo sợ trong khi chờ kết quả xét nghiệm."
+  },
+  {
+   "word": "appropriate",
+   "topic": "General",
+   "def": "Suitable for a particular situation, person, or purpose.",
+   "vi": "phù hợp, thích hợp",
+   "example": "Jeans may be comfortable, but they are rarely appropriate for formal interviews.",
+   "exampleVi": "Quần bò có thể thoải mái nhưng hiếm khi phù hợp với những buổi phỏng vấn trang trọng."
+  },
+  {
+   "word": "approve",
+   "topic": "Society",
+   "def": "To officially accept something or give permission for it to happen.",
+   "vi": "phê duyệt, chấp thuận",
+   "example": "The local council approved plans to build a new public park.",
+   "exampleVi": "Hội đồng địa phương đã phê duyệt kế hoạch xây dựng một công viên công cộng mới."
+  },
+  {
+   "word": "approximate",
+   "topic": "General",
+   "def": "Close to the actual number, amount, or value without being exact.",
+   "vi": "gần đúng, ước chừng",
+   "example": "Can you tell me the approximate cost of repairing the roof?",
+   "exampleVi": "Bạn có thể cho tôi biết chi phí sửa mái nhà ước chừng là bao nhiêu không?"
+  },
+  {
+   "word": "approximation",
+   "topic": "Science",
+   "def": "An estimate that is close to the true number or value.",
+   "vi": "giá trị gần đúng, con số ước tính",
+   "example": "The figure of 3.14 is a useful approximation of pi.",
+   "exampleVi": "3,14 là một giá trị gần đúng của số pi thường được dùng trong tính toán."
+  },
+  {
+   "word": "arable",
+   "topic": "Environment",
+   "def": "Suitable for growing crops or already used for that purpose.",
+   "vi": "có thể canh tác, thích hợp để trồng trọt",
+   "example": "Rapid urban growth has reduced the amount of arable land near the city.",
+   "exampleVi": "Quá trình đô thị hóa nhanh chóng đã làm giảm diện tích đất canh tác gần thành phố."
+  },
+  {
+   "word": "arbitrary",
+   "topic": "General",
+   "def": "Based on personal choice or chance without a clear reason or consistent rule.",
+   "vi": "tùy tiện, tùy ý",
+   "example": "The age limit seemed arbitrary because nobody could explain why it was necessary.",
+   "exampleVi": "Quy định về giới hạn độ tuổi có vẻ tùy tiện vì không ai giải thích được tại sao cần có quy định này."
+  },
+  {
+   "word": "archaeologist",
+   "topic": "History",
+   "def": "A person who studies past societies by examining objects and remains they left behind.",
+   "vi": "nhà khảo cổ học",
+   "example": "An archaeologist discovered ancient pottery beneath the floor of an old house.",
+   "exampleVi": "Một nhà khảo cổ học đã phát hiện đồ gốm cổ bên dưới nền một ngôi nhà cũ."
+  },
+  {
+   "word": "archaeology",
+   "topic": "History",
+   "def": "The study of past societies through the objects, buildings, and other remains they left behind.",
+   "vi": "khảo cổ học",
+   "example": "She studied archaeology to learn how ancient communities lived and worked.",
+   "exampleVi": "Cô ấy học khảo cổ học để tìm hiểu cách các cộng đồng thời cổ đại sinh sống và lao động."
+  },
+  {
+   "word": "architect",
+   "topic": "Work",
+   "def": "A person whose job is to design buildings.",
+   "vi": "kiến trúc sư",
+   "example": "The architect designed a house with large windows facing the sea.",
+   "exampleVi": "Kiến trúc sư đã thiết kế một ngôi nhà có cửa sổ lớn hướng ra biển."
+  },
+  {
+   "word": "architecture",
+   "topic": "Culture",
+   "def": "The art and practice of designing buildings.",
+   "vi": "kiến trúc, ngành kiến trúc",
+   "example": "She studied architecture because she wanted to design environmentally friendly homes.",
+   "exampleVi": "Cô ấy học ngành kiến trúc vì muốn thiết kế những ngôi nhà thân thiện với môi trường."
+  },
+  {
+   "word": "arms",
+   "topic": "Society",
+   "def": "Weapons and equipment used for fighting, especially in wars.",
+   "vi": "vũ khí, quân trang quân dụng",
+   "example": "Several countries agreed to stop selling arms to the two groups at war.",
+   "exampleVi": "Một số quốc gia đã đồng ý ngừng bán vũ khí cho hai nhóm đang giao chiến."
+  },
+  {
+   "word": "arouse",
+   "topic": "Emotions",
+   "def": "To cause someone to experience a particular feeling, interest, or reaction.",
+   "vi": "khơi dậy, gợi lên, gây ra",
+   "example": "The strange footprints in the garden aroused the children's curiosity.",
+   "exampleVi": "Những dấu chân kỳ lạ trong vườn đã khơi dậy trí tò mò của bọn trẻ."
+  },
+  {
+   "word": "array",
+   "topic": "General",
+   "def": "A large and varied collection of things.",
+   "vi": "một loạt, nhiều loại",
+   "example": "The market offers a colourful array of fresh fruit and vegetables.",
+   "exampleVi": "Khu chợ bày bán đủ loại rau củ và trái cây tươi đầy màu sắc."
+  },
+  {
+   "word": "artery",
+   "topic": "Health",
+   "def": "A blood vessel that carries blood away from the heart.",
+   "vi": "động mạch",
+   "example": "A blocked artery can reduce the flow of blood to the brain.",
+   "exampleVi": "Động mạch bị tắc có thể làm giảm lượng máu lưu thông lên não."
+  },
+  {
+   "word": "articulate",
+   "topic": "Communication",
+   "def": "Able to express thoughts and ideas clearly and effectively.",
+   "vi": "diễn đạt lưu loát, ăn nói mạch lạc",
+   "example": "She is an articulate speaker who makes complex ideas easy to understand.",
+   "exampleVi": "Cô ấy là một diễn giả ăn nói mạch lạc, có thể trình bày những ý tưởng phức tạp một cách dễ hiểu."
+  },
+  {
+   "word": "artificial",
+   "topic": "General",
+   "def": "Made by people instead of occurring naturally.",
+   "vi": "nhân tạo, giả",
+   "example": "The football pitch has artificial grass that stays green throughout the year.",
+   "exampleVi": "Sân bóng được phủ cỏ nhân tạo nên xanh quanh năm."
+  },
+  {
+   "word": "arts",
+   "topic": "Culture",
+   "def": "Creative activities such as painting, music, dance, and theatre.",
+   "vi": "các loại hình nghệ thuật, nghệ thuật",
+   "example": "Our school encourages students to explore the arts through music and drama classes.",
+   "exampleVi": "Trường chúng tôi khuyến khích học sinh khám phá nghệ thuật qua các lớp âm nhạc và kịch."
+  },
+  {
+   "word": "ascribe",
+   "topic": "General",
+   "def": "To believe that something happened because of a particular cause.",
+   "vi": "cho là do, quy cho",
+   "example": "Researchers ascribe the decline in bird numbers to the loss of natural habitats.",
+   "exampleVi": "Các nhà nghiên cứu cho rằng số lượng chim giảm là do môi trường sống tự nhiên bị thu hẹp."
+  },
+  {
+   "word": "aspiration",
+   "topic": "Psychology",
+   "def": "A strong hope or desire to achieve something important in the future.",
+   "vi": "khát vọng, hoài bão, nguyện vọng",
+   "example": "Her greatest aspiration is to become the first doctor in her family.",
+   "exampleVi": "Khát vọng lớn nhất của cô ấy là trở thành bác sĩ đầu tiên trong gia đình."
+  },
+  {
+   "word": "aspire",
+   "topic": "Psychology",
+   "def": "To have a strong desire to achieve an important goal.",
+   "vi": "khao khát, mong muốn, phấn đấu",
+   "example": "Many young athletes aspire to represent their country at the Olympics.",
+   "exampleVi": "Nhiều vận động viên trẻ khao khát được đại diện cho đất nước mình tại Thế vận hội."
+  },
+  {
+   "word": "assemble",
+   "topic": "General",
+   "def": "To put separate parts together to make a complete object.",
+   "vi": "lắp ráp, lắp ghép",
+   "example": "It took us two hours to assemble the new bookshelf.",
+   "exampleVi": "Chúng tôi mất hai tiếng để lắp ráp chiếc giá sách mới."
+  },
+  {
+   "word": "assert",
+   "topic": "Communication",
+   "def": "To state firmly and confidently that something is true.",
+   "vi": "khẳng định, quả quyết",
+   "example": "The company asserted that all its products had passed the safety tests.",
+   "exampleVi": "Công ty khẳng định rằng tất cả sản phẩm của mình đều đã vượt qua các bài kiểm tra an toàn."
+  },
+  {
+   "word": "assessed",
+   "topic": "Education",
+   "def": "Examined something carefully to judge its quality, value, or importance.",
+   "vi": "đã đánh giá, đã thẩm định",
+   "example": "The teacher assessed our speaking skills through a series of short conversations.",
+   "exampleVi": "Giáo viên đã đánh giá kỹ năng nói của chúng tôi qua một loạt cuộc trò chuyện ngắn."
+  },
+  {
+   "word": "assign",
+   "topic": "Work",
+   "def": "To give someone a particular task, role, or responsibility.",
+   "vi": "giao, phân công, chỉ định",
+   "example": "The manager assigned each team member a different task for the event.",
+   "exampleVi": "Quản lý giao cho mỗi thành viên trong nhóm một nhiệm vụ khác nhau để chuẩn bị cho sự kiện."
+  },
+  {
+   "word": "assurance",
+   "topic": "Communication",
+   "def": "A promise or statement intended to remove someone's doubts or worries.",
+   "vi": "lời cam đoan, lời bảo đảm",
+   "example": "The director gave staff an assurance that their jobs were safe.",
+   "exampleVi": "Giám đốc cam đoan với nhân viên rằng họ sẽ không bị mất việc."
+  },
+  {
+   "word": "astronomer",
+   "topic": "Science",
+   "def": "A scientist who studies stars, planets, and other objects in space.",
+   "vi": "nhà thiên văn học",
+   "example": "An astronomer used a powerful telescope to observe a distant galaxy.",
+   "exampleVi": "Một nhà thiên văn học đã dùng kính thiên văn có độ phóng đại lớn để quan sát một thiên hà xa xôi."
+  },
+  {
+   "word": "astronomical",
+   "topic": "Business",
+   "def": "Extremely large, especially when referring to prices, costs, or amounts.",
+   "vi": "cao ngất ngưởng, khổng lồ",
+   "example": "The astronomical cost of housing has forced many families to leave the city.",
+   "exampleVi": "Chi phí nhà ở cao ngất ngưởng đã buộc nhiều gia đình phải rời thành phố."
+  },
+  {
+   "word": "astronomy",
+   "topic": "Science",
+   "def": "The scientific study of stars, planets, and other objects in space.",
+   "vi": "thiên văn học",
+   "example": "My interest in astronomy began when I first saw Saturn through a telescope.",
+   "exampleVi": "Tôi bắt đầu yêu thích thiên văn học khi lần đầu nhìn thấy Sao Thổ qua kính thiên văn."
+  },
+  {
+   "word": "asymmetric",
+   "topic": "General",
+   "def": "Having two sides or parts that differ in shape, size, or arrangement.",
+   "vi": "bất đối xứng, không đối xứng",
+   "example": "The dress has an asymmetric skirt that is longer on one side.",
+   "exampleVi": "Chiếc váy có phần chân váy bất đối xứng, một bên dài hơn bên kia."
+  },
+  {
+   "word": "athlete",
+   "topic": "General",
+   "def": "A person who trains and competes in sports that require physical skill.",
+   "vi": "vận động viên",
+   "example": "Each athlete trains for several hours a day before the competition.",
+   "exampleVi": "Mỗi vận động viên tập luyện vài tiếng mỗi ngày trước giải đấu."
+  },
+  {
+   "word": "atomic",
+   "topic": "Science",
+   "def": "Relating to atoms, the basic units of chemical elements.",
+   "vi": "thuộc về nguyên tử, ở cấp độ nguyên tử",
+   "example": "The students built models to understand the atomic structure of different elements.",
+   "exampleVi": "Học sinh làm mô hình để tìm hiểu cấu trúc nguyên tử của các nguyên tố khác nhau."
+  },
+  {
+   "word": "attach",
+   "topic": "General",
+   "def": "To join or fasten one thing to another.",
+   "vi": "gắn, đính, buộc",
+   "example": "Please attach a label with your name to your suitcase.",
+   "exampleVi": "Vui lòng gắn thẻ ghi tên bạn vào va li."
+  },
+  {
+   "word": "attain",
+   "topic": "General",
+   "def": "To reach a particular goal or level, usually through effort.",
+   "vi": "đạt được, đạt tới",
+   "example": "With regular practice, learners can attain a high level of fluency.",
+   "exampleVi": "Nếu luyện tập thường xuyên, người học có thể đạt đến trình độ giao tiếp rất lưu loát."
+  },
+  {
+   "word": "attempt",
+   "topic": "General",
+   "def": "An effort to do something, especially something difficult.",
+   "vi": "nỗ lực, lần thử, sự cố gắng",
+   "example": "She passed her driving test on her third attempt.",
+   "exampleVi": "Cô ấy đã đỗ kỳ thi sát hạch lái xe ở lần thi thứ ba."
+  }
+ ]
+}

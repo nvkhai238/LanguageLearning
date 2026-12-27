@@ -1,0 +1,1006 @@
+{
+ "items": [
+  {
+   "word": "fungus",
+   "image": true,
+   "collocations": [
+    "soil fungus",
+    "fungus growth",
+    "edible fungi"
+   ],
+   "family": [
+    "fungal (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "further",
+   "image": true,
+   "collocations": [
+    "discuss further"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "furthermore",
+   "image": true,
+   "collocations": [
+    "furthermore, it is important",
+    "furthermore, evidence suggests"
+   ],
+   "family": [],
+   "synonyms": [
+    "moreover",
+    "additionally"
+   ]
+  },
+  {
+   "word": "garment",
+   "image": true,
+   "collocations": [
+    "a woollen garment",
+    "the garment industry",
+    "garment workers"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "gather",
+   "image": true,
+   "collocations": [
+    "gather information",
+    "gather evidence"
+   ],
+   "family": [
+    "gathering (n.)",
+    "gatherer (n.)"
+   ],
+   "synonyms": [
+    "collect"
+   ]
+  },
+  {
+   "word": "gauge",
+   "image": true,
+   "collocations": [
+    "gauge public opinion",
+    "gauge the impact"
+   ],
+   "family": [],
+   "synonyms": [
+    "assess",
+    "estimate",
+    "measure"
+   ]
+  },
+  {
+   "word": "gender",
+   "image": true,
+   "collocations": [
+    "gender equality",
+    "gender roles",
+    "gender identity",
+    "gender gap"
+   ],
+   "family": [
+    "gendered (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "generalization",
+   "image": true,
+   "collocations": [
+    "make a generalization",
+    "sweeping generalization",
+    "broad generalization",
+    "hasty generalization"
+   ],
+   "family": [
+    "general (adj.)",
+    "generalize (v.)",
+    "generally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "generate",
+   "image": true,
+   "collocations": [
+    "generate electricity",
+    "generate income",
+    "generate interest",
+    "generate ideas"
+   ],
+   "family": [
+    "generation (n.)",
+    "generator (n.)",
+    "generative (adj.)"
+   ],
+   "synonyms": [
+    "produce",
+    "create"
+   ]
+  },
+  {
+   "word": "generation",
+   "image": true,
+   "collocations": [
+    "future generations",
+    "generation gap",
+    "younger generation"
+   ],
+   "family": [
+    "generational (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "generator",
+   "image": true,
+   "collocations": [
+    "a backup generator",
+    "a diesel generator"
+   ],
+   "family": [
+    "generate (v.)",
+    "generation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "generic",
+   "image": true,
+   "collocations": [
+    "generic term"
+   ],
+   "family": [
+    "generically (adv.)"
+   ],
+   "synonyms": [
+    "general"
+   ]
+  },
+  {
+   "word": "genus",
+   "image": true,
+   "collocations": [
+    "belong to a genus",
+    "the same genus",
+    "a new genus"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "grade",
+   "image": true,
+   "collocations": [
+    "get a good grade",
+    "grade assignments"
+   ],
+   "family": [
+    "grading (n.)",
+    "graded (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "gradual",
+   "image": true,
+   "collocations": [
+    "gradual improvement",
+    "gradual change"
+   ],
+   "family": [
+    "gradually (adv.)"
+   ],
+   "synonyms": [
+    "progressive"
+   ]
+  },
+  {
+   "word": "gradually",
+   "image": true,
+   "collocations": [
+    "gradually increase",
+    "gradually improve",
+    "gradually disappear"
+   ],
+   "family": [
+    "gradual (adj.)"
+   ],
+   "synonyms": [
+    "progressively"
+   ]
+  },
+  {
+   "word": "graduate",
+   "image": true,
+   "collocations": [
+    "university graduate",
+    "recent graduate"
+   ],
+   "family": [
+    "graduation (n.)",
+    "undergraduate (n.)",
+    "postgraduate (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "graphic",
+   "image": true,
+   "collocations": [
+    "graphic design",
+    "a graphic designer"
+   ],
+   "family": [
+    "graphically (adv.)",
+    "graphics (n.)"
+   ],
+   "synonyms": [
+    "visual"
+   ]
+  },
+  {
+   "word": "grasp",
+   "image": true,
+   "collocations": [
+    "grasp a concept"
+   ],
+   "family": [],
+   "synonyms": [
+    "understand",
+    "comprehend"
+   ]
+  },
+  {
+   "word": "graze",
+   "image": true,
+   "collocations": [
+    "graze on grass",
+    "graze cattle"
+   ],
+   "family": [
+    "grazing (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "greenhouse",
+   "image": true,
+   "collocations": [
+    "grow plants in a greenhouse"
+   ],
+   "family": [],
+   "synonyms": [
+    "glasshouse"
+   ]
+  },
+  {
+   "word": "guideline",
+   "image": true,
+   "collocations": [
+    "follow guidelines",
+    "issue guidelines",
+    "safety guidelines",
+    "clear guidelines"
+   ],
+   "family": [],
+   "synonyms": [
+    "guidance"
+   ]
+  },
+  {
+   "word": "habitat",
+   "image": true,
+   "collocations": [
+    "natural habitat",
+    "habitat loss",
+    "habitat destruction",
+    "protect habitats"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "hallmark",
+   "image": true,
+   "collocations": [
+    "a hallmark of quality",
+    "bear the hallmarks of",
+    "a distinctive hallmark"
+   ],
+   "family": [],
+   "synonyms": [
+    "characteristic",
+    "feature"
+   ]
+  },
+  {
+   "word": "halt",
+   "image": true,
+   "collocations": [
+    "halt production",
+    "halt the decline"
+   ],
+   "family": [],
+   "synonyms": [
+    "stop",
+    "cease"
+   ]
+  },
+  {
+   "word": "halve",
+   "image": true,
+   "collocations": [
+    "halve the cost",
+    "halve emissions"
+   ],
+   "family": [
+    "half (n)",
+    "halved (adj)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "handle",
+   "image": true,
+   "collocations": [
+    "handle complaints",
+    "handle pressure"
+   ],
+   "family": [
+    "handler (n.)",
+    "handling (n.)"
+   ],
+   "synonyms": [
+    "manage",
+    "deal with"
+   ]
+  },
+  {
+   "word": "handling",
+   "image": true,
+   "collocations": [
+    "handling of complaints"
+   ],
+   "family": [
+    "handle (v.)",
+    "handler (n.)"
+   ],
+   "synonyms": [
+    "management"
+   ]
+  },
+  {
+   "word": "hardship",
+   "image": true,
+   "collocations": [
+    "financial hardship",
+    "face hardship",
+    "endure hardship"
+   ],
+   "family": [
+    "hard (adj.)"
+   ],
+   "synonyms": [
+    "adversity",
+    "privation"
+   ]
+  },
+  {
+   "word": "harm",
+   "image": true,
+   "collocations": [
+    "cause harm",
+    "do more harm than good"
+   ],
+   "family": [
+    "harmful (adj.)",
+    "harmless (adj.)",
+    "harmlessly (adv.)"
+   ],
+   "synonyms": [
+    "damage"
+   ]
+  },
+  {
+   "word": "harmful",
+   "image": true,
+   "collocations": [
+    "harmful to health",
+    "harmful effects",
+    "harmful substances",
+    "potentially harmful"
+   ],
+   "family": [
+    "harm (n.)",
+    "harm (v.)",
+    "harmless (adj.)"
+   ],
+   "synonyms": [
+    "damaging",
+    "detrimental"
+   ]
+  },
+  {
+   "word": "harmonious",
+   "image": true,
+   "collocations": [
+    "harmonious relationship",
+    "harmonious society"
+   ],
+   "family": [
+    "harmony (n.)",
+    "harmoniously (adv.)",
+    "harmonise (v.)"
+   ],
+   "synonyms": [
+    "peaceful"
+   ]
+  },
+  {
+   "word": "harmony",
+   "image": true,
+   "collocations": [
+    "live in harmony",
+    "social harmony",
+    "in harmony with nature"
+   ],
+   "family": [
+    "harmonious (adj.)",
+    "harmoniously (adv.)",
+    "harmonise (v.)",
+    "harmonisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "harsh",
+   "image": true,
+   "collocations": [
+    "harsh criticism",
+    "harsh punishment"
+   ],
+   "family": [
+    "harshly (adv.)",
+    "harshness (n.)"
+   ],
+   "synonyms": [
+    "severe",
+    "stern"
+   ]
+  },
+  {
+   "word": "harvest",
+   "image": true,
+   "collocations": [
+    "a good harvest",
+    "harvest season"
+   ],
+   "family": [
+    "harvester (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "hasten",
+   "image": true,
+   "collocations": [
+    "hasten recovery",
+    "hasten the process"
+   ],
+   "family": [
+    "haste (n.)",
+    "hasty (adj.)",
+    "hastily (adv.)"
+   ],
+   "synonyms": [
+    "accelerate"
+   ]
+  },
+  {
+   "word": "hazard",
+   "image": true,
+   "collocations": [
+    "health hazard",
+    "fire hazard",
+    "pose a hazard"
+   ],
+   "family": [
+    "hazardous (adj.)"
+   ],
+   "synonyms": [
+    "danger",
+    "risk"
+   ]
+  },
+  {
+   "word": "heading",
+   "image": true,
+   "collocations": [
+    "a section heading",
+    "a main heading",
+    "under the heading"
+   ],
+   "family": [
+    "head (n.)",
+    "subheading (n.)"
+   ],
+   "synonyms": [
+    "title"
+   ]
+  },
+  {
+   "word": "heavily",
+   "image": true,
+   "collocations": [
+    "rain heavily",
+    "rely heavily on",
+    "invest heavily in"
+   ],
+   "family": [
+    "heavy (adj.)",
+    "heaviness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "hectare",
+   "image": true,
+   "collocations": [
+    "a hectare of land",
+    "per hectare",
+    "cover several hectares"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "heighten",
+   "image": true,
+   "collocations": [
+    "heighten awareness",
+    "heighten tension",
+    "heighten concern"
+   ],
+   "family": [
+    "height (n.)",
+    "high (adj.)",
+    "heightened (adj.)"
+   ],
+   "synonyms": [
+    "intensify",
+    "increase"
+   ]
+  },
+  {
+   "word": "hemisphere",
+   "image": true,
+   "collocations": [
+    "northern hemisphere",
+    "southern hemisphere"
+   ],
+   "family": [
+    "hemispheric (adj.)",
+    "hemispherical (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "hereditary",
+   "image": true,
+   "collocations": [
+    "hereditary disease",
+    "hereditary condition"
+   ],
+   "family": [
+    "heredity (n.)",
+    "inherit (v.)",
+    "inheritance (n.)"
+   ],
+   "synonyms": [
+    "inherited"
+   ]
+  },
+  {
+   "word": "hierarchy",
+   "image": true,
+   "collocations": [
+    "a rigid hierarchy",
+    "organisational hierarchy",
+    "a hierarchy of needs",
+    "the top of the hierarchy"
+   ],
+   "family": [
+    "hierarchical (adj.)",
+    "hierarchically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "highlight",
+   "image": true,
+   "collocations": [
+    "highlight a problem",
+    "highlight the importance of"
+   ],
+   "family": [],
+   "synonyms": [
+    "emphasise",
+    "underline"
+   ]
+  },
+  {
+   "word": "highway",
+   "image": true,
+   "collocations": [
+    "major highway",
+    "highway construction",
+    "highway maintenance"
+   ],
+   "family": [],
+   "synonyms": [
+    "main road"
+   ]
+  },
+  {
+   "word": "historic",
+   "image": true,
+   "collocations": [
+    "historic building",
+    "historic event",
+    "historic landmark",
+    "historic agreement"
+   ],
+   "family": [
+    "history (n.)",
+    "historical (adj.)",
+    "historically (adv.)",
+    "historian (n.)"
+   ],
+   "synonyms": [
+    "momentous"
+   ]
+  },
+  {
+   "word": "homogeneous",
+   "image": true,
+   "collocations": [
+    "homogeneous mixture",
+    "homogeneous group",
+    "relatively homogeneous"
+   ],
+   "family": [
+    "homogeneity (n.)",
+    "homogeneously (adv.)"
+   ],
+   "synonyms": [
+    "uniform"
+   ]
+  },
+  {
+   "word": "horizontal",
+   "image": true,
+   "collocations": [
+    "horizontal axis",
+    "horizontal line",
+    "horizontal position"
+   ],
+   "family": [
+    "horizontally (adv.)"
+   ],
+   "synonyms": [
+    "level"
+   ]
+  },
+  {
+   "word": "hub",
+   "image": true,
+   "collocations": [
+    "transport hub",
+    "commercial hub",
+    "hub of activity"
+   ],
+   "family": [],
+   "synonyms": [
+    "centre"
+   ]
+  },
+  {
+   "word": "humanitarian",
+   "image": true,
+   "collocations": [
+    "humanitarian aid",
+    "humanitarian crisis",
+    "humanitarian grounds"
+   ],
+   "family": [
+    "humanitarianism (n.)",
+    "humanity (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "humanities",
+   "image": true,
+   "collocations": [
+    "study the humanities",
+    "humanities subjects",
+    "arts and humanities"
+   ],
+   "family": [
+    "humanity (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "humidity",
+   "image": true,
+   "collocations": [
+    "high humidity",
+    "relative humidity",
+    "humidity levels",
+    "low humidity"
+   ],
+   "family": [
+    "humid (adj.)",
+    "humidify (v.)",
+    "humidifier (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "hunger",
+   "image": true,
+   "collocations": [
+    "satisfy your hunger",
+    "combat hunger"
+   ],
+   "family": [
+    "hungry (adj.)",
+    "hungrily (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "hurricane",
+   "image": true,
+   "collocations": [
+    "powerful hurricane",
+    "hurricane season",
+    "hurricane warning",
+    "hurricane damage"
+   ],
+   "family": [],
+   "synonyms": [
+    "tropical cyclone"
+   ]
+  },
+  {
+   "word": "hydroelectric",
+   "image": true,
+   "collocations": [
+    "hydroelectric power",
+    "hydroelectric dam",
+    "hydroelectric power station"
+   ],
+   "family": [
+    "hydroelectricity (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "hydrogen",
+   "image": true,
+   "collocations": [
+    "hydrogen fuel",
+    "hydrogen gas",
+    "hydrogen fuel cell"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "ideal",
+   "image": true,
+   "collocations": [
+    "ideal for",
+    "ideal conditions",
+    "an ideal solution"
+   ],
+   "family": [
+    "ideally (adv.)"
+   ],
+   "synonyms": [
+    "perfect",
+    "optimal"
+   ]
+  },
+  {
+   "word": "ideology",
+   "image": true,
+   "collocations": [
+    "political ideology",
+    "dominant ideology",
+    "share an ideology"
+   ],
+   "family": [
+    "ideological (adj.)",
+    "ideologically (adv.)",
+    "ideologue (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "idle",
+   "image": true,
+   "collocations": [
+    "stand idle",
+    "idle machinery"
+   ],
+   "family": [
+    "idleness (n.)",
+    "idly (adv.)"
+   ],
+   "synonyms": [
+    "inactive"
+   ]
+  },
+  {
+   "word": "ignite",
+   "image": true,
+   "collocations": [
+    "ignite a fire"
+   ],
+   "family": [
+    "ignition (n.)"
+   ],
+   "synonyms": [
+    "light",
+    "kindle"
+   ]
+  },
+  {
+   "word": "ignorance",
+   "image": true,
+   "collocations": [
+    "ignorance of",
+    "in ignorance of",
+    "admit ignorance"
+   ],
+   "family": [
+    "ignorant (adj.)",
+    "ignorantly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "illegal",
+   "image": true,
+   "collocations": [
+    "illegal activity",
+    "illegal trade",
+    "illegal fishing",
+    "make something illegal"
+   ],
+   "family": [
+    "legal (adj.)",
+    "illegally (adv.)",
+    "illegality (n.)"
+   ],
+   "synonyms": [
+    "unlawful"
+   ]
+  },
+  {
+   "word": "illiteracy",
+   "image": true,
+   "collocations": [
+    "adult illiteracy",
+    "illiteracy rate",
+    "combat illiteracy"
+   ],
+   "family": [
+    "illiterate (adj.)",
+    "literate (adj.)",
+    "literacy (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "illiterate",
+   "image": true,
+   "collocations": [
+    "illiterate adults"
+   ],
+   "family": [
+    "illiteracy (n.)",
+    "literate (adj.)",
+    "literacy (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "illuminate",
+   "image": true,
+   "collocations": [
+    "illuminate a room",
+    "brightly illuminated"
+   ],
+   "family": [
+    "illumination (n.)"
+   ],
+   "synonyms": [
+    "light up"
+   ]
+  },
+  {
+   "word": "illustrate",
+   "image": true,
+   "collocations": [
+    "illustrate a point",
+    "illustrate the importance of"
+   ],
+   "family": [
+    "illustration (n.)",
+    "illustrative (adj.)"
+   ],
+   "synonyms": [
+    "demonstrate",
+    "explain"
+   ]
+  },
+  {
+   "word": "image",
+   "image": true,
+   "collocations": [
+    "digital image",
+    "high-resolution image"
+   ],
+   "family": [
+    "imagery (n.)",
+    "imaging (n.)"
+   ],
+   "synonyms": [
+    "picture"
+   ]
+  },
+  {
+   "word": "imitate",
+   "image": true,
+   "collocations": [
+    "imitate behaviour",
+    "imitate a voice"
+   ],
+   "family": [
+    "imitation (n.)",
+    "imitative (adj.)",
+    "imitator (n.)"
+   ],
+   "synonyms": [
+    "copy",
+    "mimic"
+   ]
+  },
+  {
+   "word": "immerse",
+   "image": true,
+   "collocations": [
+    "immerse yourself in",
+    "fully immersed in"
+   ],
+   "family": [
+    "immersion (n.)",
+    "immersive (adj.)"
+   ],
+   "synonyms": [
+    "absorb"
+   ]
+  }
+ ]
+}

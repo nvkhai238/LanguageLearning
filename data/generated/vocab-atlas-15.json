@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "medical",
+   "topic": "Health",
+   "def": "Related to the treatment of illness or injury.",
+   "vi": "thuộc về y tế, thuộc về y học",
+   "example": "The injured passengers received medical attention immediately after the accident.",
+   "exampleVi": "Những hành khách bị thương được chăm sóc y tế ngay sau vụ tai nạn."
+  },
+  {
+   "word": "medieval",
+   "topic": "History",
+   "def": "Related to the period of European history between about 500 and 1500 AD.",
+   "vi": "thuộc thời Trung cổ",
+   "example": "Visitors can explore the narrow streets of this medieval town.",
+   "exampleVi": "Du khách có thể khám phá những con phố nhỏ hẹp của thị trấn có từ thời Trung cổ này."
+  },
+  {
+   "word": "melt",
+   "topic": "Science",
+   "def": "To become liquid because of heat or cause something to become liquid.",
+   "vi": "tan chảy, làm tan chảy",
+   "example": "The ice began to melt as the temperature rose.",
+   "exampleVi": "Băng bắt đầu tan khi nhiệt độ tăng lên."
+  },
+  {
+   "word": "mention",
+   "topic": "Communication",
+   "def": "To speak or write briefly about someone or something.",
+   "vi": "đề cập đến, nhắc đến",
+   "example": "She forgot to mention that the meeting had been cancelled.",
+   "exampleVi": "Cô ấy quên nhắc rằng cuộc họp đã bị hủy."
+  },
+  {
+   "word": "merge",
+   "topic": "Business",
+   "def": "To join together or combine things to form a single whole.",
+   "vi": "sáp nhập, hợp nhất",
+   "example": "The two banks decided to merge to reduce operating costs.",
+   "exampleVi": "Hai ngân hàng quyết định sáp nhập để giảm chi phí hoạt động."
+  },
+  {
+   "word": "metropolitan",
+   "topic": "Society",
+   "def": "Related to a large city and the areas surrounding it.",
+   "vi": "thuộc vùng đô thị lớn",
+   "example": "Housing costs have risen sharply across the entire metropolitan area.",
+   "exampleVi": "Chi phí nhà ở đã tăng mạnh trên khắp vùng đô thị."
+  },
+  {
+   "word": "microbe",
+   "topic": "Science",
+   "def": "A living thing so small that you need a microscope to see it.",
+   "vi": "vi sinh vật",
+   "example": "Some microbes help our bodies break down the food we eat.",
+   "exampleVi": "Một số vi sinh vật giúp cơ thể chúng ta phân giải thức ăn."
+  },
+  {
+   "word": "microscope",
+   "topic": "Science",
+   "def": "An instrument that makes very small objects look much larger.",
+   "vi": "kính hiển vi",
+   "example": "The students examined a drop of pond water under a microscope.",
+   "exampleVi": "Các học sinh quan sát một giọt nước ao dưới kính hiển vi."
+  },
+  {
+   "word": "midst",
+   "topic": "General",
+   "def": "The middle of a place, activity, or situation.",
+   "vi": "giữa, lúc đang diễn ra",
+   "example": "The power went out in the midst of our presentation.",
+   "exampleVi": "Điện bị cắt giữa lúc chúng tôi đang thuyết trình."
+  },
+  {
+   "word": "migrate",
+   "topic": "Animals",
+   "def": "To move from one region to another, often when the seasons change.",
+   "vi": "di cư, di trú",
+   "example": "Many birds migrate south in winter to find warmer weather.",
+   "exampleVi": "Nhiều loài chim di cư về phía nam vào mùa đông để tìm nơi ấm áp hơn."
+  },
+  {
+   "word": "migration",
+   "topic": "Society",
+   "def": "The movement of people from one place to another to live there.",
+   "vi": "sự di cư, sự di dân",
+   "example": "Migration from rural areas has increased the demand for urban housing.",
+   "exampleVi": "Tình trạng di cư từ nông thôn đã làm tăng nhu cầu nhà ở tại đô thị."
+  },
+  {
+   "word": "migratory",
+   "topic": "Animals",
+   "def": "Moving regularly between different regions, usually as the seasons change.",
+   "vi": "có tập tính di cư, di trú theo mùa",
+   "example": "These wetlands provide a resting place for thousands of migratory birds.",
+   "exampleVi": "Những vùng đất ngập nước này là nơi dừng chân của hàng nghìn con chim di cư."
+  },
+  {
+   "word": "mild",
+   "topic": "Health",
+   "def": "Not very strong or serious in its effects.",
+   "vi": "nhẹ, không nghiêm trọng",
+   "example": "She had a mild headache but managed to finish her work.",
+   "exampleVi": "Cô ấy hơi đau đầu nhưng vẫn hoàn thành được công việc."
+  },
+  {
+   "word": "milestone",
+   "topic": "General",
+   "def": "An important event or stage in the development of something.",
+   "vi": "cột mốc quan trọng, dấu mốc",
+   "example": "Graduating from university was a major milestone in her life.",
+   "exampleVi": "Tốt nghiệp đại học là một cột mốc quan trọng trong cuộc đời cô ấy."
+  },
+  {
+   "word": "military",
+   "topic": "Society",
+   "def": "Related to a country's armed forces or their activities.",
+   "vi": "thuộc quân đội, thuộc về quân sự",
+   "example": "The government plans to reduce military spending over the next decade.",
+   "exampleVi": "Chính phủ dự định cắt giảm chi tiêu quân sự trong thập kỷ tới."
+  },
+  {
+   "word": "mimic",
+   "topic": "Animals",
+   "def": "To copy the behaviour, sounds, or appearance of someone or something.",
+   "vi": "bắt chước, mô phỏng",
+   "example": "Some parrots can mimic human speech with surprising accuracy.",
+   "exampleVi": "Một số loài vẹt có thể bắt chước tiếng người chính xác đến bất ngờ."
+  },
+  {
+   "word": "mineral",
+   "topic": "Science",
+   "def": "A natural substance found in rocks, soil, water, or food.",
+   "vi": "khoáng chất, khoáng vật",
+   "example": "Calcium is an important mineral that helps keep our bones strong.",
+   "exampleVi": "Canxi là một khoáng chất quan trọng giúp xương chắc khỏe."
+  },
+  {
+   "word": "minimal",
+   "topic": "General",
+   "def": "Very small in amount, size, or degree.",
+   "vi": "rất ít, tối thiểu, không đáng kể",
+   "example": "The storm caused minimal damage to buildings in the town.",
+   "exampleVi": "Cơn bão chỉ gây thiệt hại không đáng kể cho các tòa nhà trong thị trấn."
+  },
+  {
+   "word": "ministry",
+   "topic": "Society",
+   "def": "A government department responsible for a particular area of public affairs.",
+   "vi": "bộ, cơ quan cấp bộ",
+   "example": "The education ministry has announced new funding for rural schools.",
+   "exampleVi": "Bộ Giáo dục đã công bố khoản kinh phí mới dành cho các trường học ở nông thôn."
+  },
+  {
+   "word": "mislead",
+   "topic": "Communication",
+   "def": "To make someone believe something that is incorrect.",
+   "vi": "gây hiểu lầm, đánh lừa",
+   "example": "Advertisements can mislead customers by hiding the true cost of a product.",
+   "exampleVi": "Quảng cáo có thể đánh lừa khách hàng bằng cách che giấu chi phí thực sự của sản phẩm."
+  },
+  {
+   "word": "misrepresent",
+   "topic": "Communication",
+   "def": "To describe someone or something in a way that gives a false impression.",
+   "vi": "trình bày sai lệch, xuyên tạc",
+   "example": "The headlines misrepresent the findings of the original study.",
+   "exampleVi": "Các tiêu đề báo phản ánh sai lệch kết quả của nghiên cứu gốc."
+  },
+  {
+   "word": "mitigate",
+   "topic": "Environment",
+   "def": "To make a harmful or unpleasant situation less serious.",
+   "vi": "giảm nhẹ, giảm thiểu",
+   "example": "Planting more trees can help mitigate the effects of extreme heat.",
+   "exampleVi": "Trồng thêm cây có thể giúp giảm nhẹ tác động của nắng nóng cực đoan."
+  },
+  {
+   "word": "mobilize",
+   "topic": "Society",
+   "def": "To organize people or resources so they are ready for a particular purpose.",
+   "vi": "huy động, tập hợp",
+   "example": "Local charities mobilized hundreds of volunteers to help flood victims.",
+   "exampleVi": "Các tổ chức từ thiện địa phương đã huy động hàng trăm tình nguyện viên giúp đỡ nạn nhân lũ lụt."
+  },
+  {
+   "word": "mode",
+   "topic": "Travel",
+   "def": "A particular way of doing something.",
+   "vi": "phương thức, cách thức",
+   "example": "Cycling is an affordable mode of transport for university students.",
+   "exampleVi": "Đi xe đạp là một hình thức đi lại phù hợp với túi tiền của sinh viên."
+  },
+  {
+   "word": "moderate",
+   "topic": "Health",
+   "def": "Average in amount or degree, neither very high nor very low.",
+   "vi": "vừa phải, trung bình",
+   "example": "A brisk walk is a good example of moderate exercise.",
+   "exampleVi": "Đi bộ nhanh là một ví dụ điển hình về vận động ở cường độ vừa phải."
+  },
+  {
+   "word": "modification",
+   "topic": "Technology",
+   "def": "A change made to improve something or make it suitable for a particular purpose.",
+   "vi": "sự điều chỉnh, sự cải tiến",
+   "example": "A simple modification to the engine reduced its fuel consumption.",
+   "exampleVi": "Một điều chỉnh nhỏ ở động cơ đã giúp giảm mức tiêu thụ nhiên liệu."
+  },
+  {
+   "word": "modified",
+   "topic": "Technology",
+   "def": "Changed in some way to work better or suit a particular purpose.",
+   "vi": "đã được điều chỉnh, đã được cải tiến",
+   "example": "The modified vehicle has a ramp for passengers who use wheelchairs.",
+   "exampleVi": "Chiếc xe đã được cải tạo có đường dốc dành cho hành khách sử dụng xe lăn."
+  },
+  {
+   "word": "modify",
+   "topic": "General",
+   "def": "To change something slightly to improve it or make it more suitable.",
+   "vi": "điều chỉnh, sửa đổi",
+   "example": "Teachers often modify their lessons to suit different learning needs.",
+   "exampleVi": "Giáo viên thường điều chỉnh bài giảng cho phù hợp với các nhu cầu học tập khác nhau."
+  },
+  {
+   "word": "module",
+   "topic": "Education",
+   "def": "A separate part of a course that focuses on a particular subject.",
+   "vi": "học phần, chuyên đề",
+   "example": "The final module of the course covers academic writing skills.",
+   "exampleVi": "Học phần cuối của khóa học tập trung vào kỹ năng viết học thuật."
+  },
+  {
+   "word": "moist",
+   "topic": "General",
+   "def": "Slightly wet but not completely covered or filled with water.",
+   "vi": "ẩm, hơi ướt",
+   "example": "Keep the soil moist until the seeds begin to grow.",
+   "exampleVi": "Hãy giữ cho đất ẩm đến khi hạt bắt đầu nảy mầm."
+  },
+  {
+   "word": "moisture",
+   "topic": "Environment",
+   "def": "A small amount of water in the air or in a substance.",
+   "vi": "độ ẩm, hơi ẩm",
+   "example": "A layer of leaves helps the soil retain moisture during summer.",
+   "exampleVi": "Một lớp lá phủ giúp đất giữ ẩm vào mùa hè."
+  },
+  {
+   "word": "monopoly",
+   "topic": "Business",
+   "def": "Complete control over the supply of a particular product or service in a market.",
+   "vi": "sự độc quyền, thế độc quyền",
+   "example": "One company held a monopoly on local telephone services for decades.",
+   "exampleVi": "Một công ty đã nắm thế độc quyền về dịch vụ điện thoại địa phương trong nhiều thập kỷ."
+  },
+  {
+   "word": "monumental",
+   "topic": "General",
+   "def": "Extremely large, impressive, or important.",
+   "vi": "to lớn, vô cùng quan trọng, phi thường",
+   "example": "Rebuilding the city after the earthquake was a monumental task.",
+   "exampleVi": "Việc xây dựng lại thành phố sau trận động đất là một nhiệm vụ vô cùng lớn lao."
+  },
+  {
+   "word": "morale",
+   "topic": "Work",
+   "def": "The level of confidence and enthusiasm among members of a group.",
+   "vi": "tinh thần, khí thế",
+   "example": "Frequent changes in management have lowered morale among employees.",
+   "exampleVi": "Việc thay đổi ban lãnh đạo thường xuyên đã khiến tinh thần nhân viên sa sút."
+  },
+  {
+   "word": "morality",
+   "topic": "Society",
+   "def": "A set of beliefs and principles about what is right and wrong.",
+   "vi": "đạo đức, quan niệm đạo đức",
+   "example": "Different cultures may have different views on morality and personal responsibility.",
+   "exampleVi": "Các nền văn hóa có thể có quan điểm khác nhau về đạo đức và trách nhiệm cá nhân."
+  },
+  {
+   "word": "moreover",
+   "topic": "Communication",
+   "def": "Used to introduce an additional fact that supports what you have just said.",
+   "vi": "hơn nữa, vả lại",
+   "example": "The new system is cheaper. Moreover, it requires less maintenance.",
+   "exampleVi": "Hệ thống mới có chi phí thấp hơn. Hơn nữa, hệ thống này cũng ít cần bảo trì hơn."
+  },
+  {
+   "word": "motivate",
+   "topic": "Psychology",
+   "def": "To make someone eager to do something or work towards a goal.",
+   "vi": "tạo động lực, thúc đẩy",
+   "example": "Positive feedback can motivate students to work harder at school.",
+   "exampleVi": "Những lời nhận xét tích cực có thể tạo động lực để học sinh học tập chăm chỉ hơn."
+  },
+  {
+   "word": "motivated",
+   "topic": "Psychology",
+   "def": "Eager and willing to make an effort to achieve a goal.",
+   "vi": "có động lực, đầy quyết tâm",
+   "example": "She stayed motivated by tracking her progress towards each goal.",
+   "exampleVi": "Cô ấy duy trì được động lực bằng cách theo dõi tiến độ thực hiện từng mục tiêu."
+  },
+  {
+   "word": "motivation",
+   "topic": "Psychology",
+   "def": "The desire and energy that encourage someone to take action.",
+   "vi": "động lực, sự thôi thúc",
+   "example": "Setting small goals helped me regain my motivation to study.",
+   "exampleVi": "Việc đặt ra những mục tiêu nhỏ đã giúp tôi lấy lại động lực học tập."
+  },
+  {
+   "word": "motive",
+   "topic": "Psychology",
+   "def": "A reason why someone does something.",
+   "vi": "động cơ, lý do",
+   "example": "Her main motive for changing jobs was to spend more time with family.",
+   "exampleVi": "Lý do chính khiến cô ấy đổi việc là để có thêm thời gian bên gia đình."
+  },
+  {
+   "word": "multiply",
+   "topic": "Education",
+   "def": "To calculate a total by adding the same number a certain number of times.",
+   "vi": "nhân, làm phép nhân",
+   "example": "If you multiply six by four, you get twenty-four.",
+   "exampleVi": "Nếu lấy sáu nhân với bốn, bạn sẽ được hai mươi tư."
+  },
+  {
+   "word": "multitude",
+   "topic": "General",
+   "def": "A very large number of people or things.",
+   "vi": "vô số, rất nhiều, một số lượng lớn",
+   "example": "The internet offers a multitude of resources for language learners.",
+   "exampleVi": "Internet cung cấp vô số tài liệu cho người học ngoại ngữ."
+  },
+  {
+   "word": "municipal",
+   "topic": "Society",
+   "def": "Related to a town or city and its local government.",
+   "vi": "thuộc thành phố, thuộc chính quyền đô thị",
+   "example": "The municipal council approved plans for a new public library.",
+   "exampleVi": "Hội đồng thành phố đã phê duyệt kế hoạch xây dựng một thư viện công cộng mới."
+  },
+  {
+   "word": "mutation",
+   "topic": "Science",
+   "def": "A change in the genetic material of a living thing.",
+   "vi": "đột biến, sự đột biến",
+   "example": "A genetic mutation can change the colour of an animal's fur.",
+   "exampleVi": "Một đột biến gen có thể làm thay đổi màu lông của động vật."
+  },
+  {
+   "word": "narrative",
+   "topic": "Culture",
+   "def": "An account of a series of connected events, either real or imaginary.",
+   "vi": "câu chuyện, lời kể, bài tường thuật",
+   "example": "The novel presents a moving narrative of a family's journey across Europe.",
+   "exampleVi": "Cuốn tiểu thuyết kể một câu chuyện cảm động về hành trình của một gia đình xuyên châu Âu."
+  },
+  {
+   "word": "nation",
+   "topic": "Society",
+   "def": "A country and the people who live in it.",
+   "vi": "quốc gia, đất nước",
+   "example": "The whole nation celebrated when the team won the championship.",
+   "exampleVi": "Cả nước ăn mừng khi đội tuyển giành chức vô địch."
+  },
+  {
+   "word": "national",
+   "topic": "Society",
+   "def": "Related to a whole country or all its people.",
+   "vi": "thuộc quốc gia, trên toàn quốc",
+   "example": "The government launched a national campaign to improve road safety.",
+   "exampleVi": "Chính phủ đã phát động một chiến dịch trên toàn quốc nhằm nâng cao an toàn giao thông đường bộ."
+  },
+  {
+   "word": "native",
+   "topic": "Communication",
+   "def": "Related to the language someone learned first or the place where they grew up.",
+   "vi": "bản xứ, bản địa",
+   "example": "She speaks English fluently, although Vietnamese is her native language.",
+   "exampleVi": "Cô ấy nói tiếng Anh lưu loát dù tiếng Việt là tiếng mẹ đẻ của mình."
+  },
+  {
+   "word": "necessity",
+   "topic": "General",
+   "def": "The fact that something is needed or must happen.",
+   "vi": "sự cần thiết, tính tất yếu",
+   "example": "The recent floods highlighted the necessity of improving the drainage system.",
+   "exampleVi": "Những trận lũ gần đây cho thấy sự cần thiết phải cải thiện hệ thống thoát nước."
+  },
+  {
+   "word": "negate",
+   "topic": "General",
+   "def": "To remove the effect or value of something.",
+   "vi": "làm mất tác dụng, triệt tiêu",
+   "example": "High delivery fees can negate the savings from shopping online.",
+   "exampleVi": "Phí giao hàng cao có thể làm mất hết khoản tiền tiết kiệm được khi mua sắm trực tuyến."
+  },
+  {
+   "word": "negative",
+   "topic": "General",
+   "def": "Having a harmful or undesirable effect on someone or something.",
+   "vi": "tiêu cực, bất lợi",
+   "example": "Lack of sleep can have a negative effect on your concentration.",
+   "exampleVi": "Thiếu ngủ có thể ảnh hưởng tiêu cực đến khả năng tập trung của bạn."
+  },
+  {
+   "word": "negligence",
+   "topic": "Work",
+   "def": "Failure to take proper care or carry out a responsibility.",
+   "vi": "sự tắc trách, sự bất cẩn, sự sơ suất",
+   "example": "The investigation revealed that the accident was caused by staff negligence.",
+   "exampleVi": "Cuộc điều tra cho thấy tai nạn xảy ra do sự tắc trách của nhân viên."
+  },
+  {
+   "word": "negotiate",
+   "topic": "Business",
+   "def": "To discuss something with others in order to reach an agreement.",
+   "vi": "đàm phán, thương lượng",
+   "example": "The workers hope to negotiate better pay and shorter working hours.",
+   "exampleVi": "Người lao động hy vọng có thể thương lượng để được tăng lương và giảm giờ làm."
+  },
+  {
+   "word": "negotiation",
+   "topic": "Business",
+   "def": "A discussion between people or groups who are trying to reach an agreement.",
+   "vi": "cuộc đàm phán, sự thương lượng",
+   "example": "After weeks of negotiation, both sides agreed on a fair price.",
+   "exampleVi": "Sau nhiều tuần thương lượng, hai bên đã thống nhất được một mức giá hợp lý."
+  },
+  {
+   "word": "nest",
+   "topic": "Animals",
+   "def": "A structure that animals build to lay eggs or raise their young.",
+   "vi": "tổ",
+   "example": "A pair of birds built a nest outside our kitchen window.",
+   "exampleVi": "Một đôi chim đã làm tổ bên ngoài cửa sổ phòng bếp nhà chúng tôi."
+  },
+  {
+   "word": "neutral",
+   "topic": "Society",
+   "def": "Not supporting either side in a disagreement or conflict.",
+   "vi": "trung lập, không thiên vị",
+   "example": "The mediator must remain neutral throughout the dispute between the two companies.",
+   "exampleVi": "Người hòa giải phải giữ thái độ trung lập trong suốt quá trình giải quyết tranh chấp giữa hai công ty."
+  },
+  {
+   "word": "neutralize",
+   "topic": "Science",
+   "def": "To prevent something from having an effect or make it harmless.",
+   "vi": "trung hòa, vô hiệu hóa",
+   "example": "Farmers sometimes add lime to neutralize excess acid in the soil.",
+   "exampleVi": "Đôi khi nông dân bón vôi để trung hòa lượng axit dư thừa trong đất."
+  },
+  {
+   "word": "nevertheless",
+   "topic": "Communication",
+   "def": "Despite what has just been said or described.",
+   "vi": "tuy nhiên, dù vậy, tuy thế",
+   "example": "The journey was exhausting. Nevertheless, we enjoyed every moment of it.",
+   "exampleVi": "Chuyến đi rất mệt. Dù vậy, chúng tôi vẫn tận hưởng từng khoảnh khắc."
+  },
+  {
+   "word": "nitrogen",
+   "topic": "Science",
+   "def": "A chemical element that forms about 78 percent of Earth's atmosphere.",
+   "vi": "nitơ",
+   "example": "Plants need nitrogen to grow and produce healthy green leaves.",
+   "exampleVi": "Thực vật cần nitơ để phát triển và tạo ra những chiếc lá xanh tốt."
+  },
+  {
+   "word": "norm",
+   "topic": "Society",
+   "def": "A usual situation or a standard of behaviour that most people accept.",
+   "vi": "chuẩn mực, thông lệ, điều bình thường",
+   "example": "Working from home has become the norm in many companies.",
+   "exampleVi": "Làm việc tại nhà đã trở thành thông lệ ở nhiều công ty."
+  },
+  {
+   "word": "noticeable",
+   "topic": "General",
+   "def": "Easy to see, hear, or recognize.",
+   "vi": "dễ nhận thấy, rõ rệt",
+   "example": "There was a noticeable improvement in her pronunciation after a month.",
+   "exampleVi": "Sau một tháng, khả năng phát âm của cô ấy đã cải thiện rõ rệt."
+  },
+  {
+   "word": "notorious",
+   "topic": "Society",
+   "def": "Well known for something bad or unpleasant.",
+   "vi": "khét tiếng, tai tiếng",
+   "example": "This stretch of road is notorious for frequent traffic accidents.",
+   "exampleVi": "Đoạn đường này khét tiếng vì thường xuyên xảy ra tai nạn giao thông."
+  }
+ ]
+}

@@ -1,0 +1,1017 @@
+{
+ "items": [
+  {
+   "word": "oscillate",
+   "image": true,
+   "collocations": [
+    "oscillate rapidly",
+    "oscillating fan"
+   ],
+   "family": [
+    "oscillation (n.)",
+    "oscillator (n.)",
+    "oscillatory (adj.)"
+   ],
+   "synonyms": [
+    "swing"
+   ]
+  },
+  {
+   "word": "outbreak",
+   "image": true,
+   "collocations": [
+    "a disease outbreak",
+    "the outbreak of war",
+    "contain an outbreak"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "outdated",
+   "image": true,
+   "collocations": [
+    "outdated equipment",
+    "outdated information",
+    "outdated attitudes"
+   ],
+   "family": [],
+   "synonyms": [
+    "obsolete",
+    "outmoded"
+   ]
+  },
+  {
+   "word": "outlaw",
+   "image": true,
+   "collocations": [
+    "outlaw a practice",
+    "outlaw discrimination"
+   ],
+   "family": [],
+   "synonyms": [
+    "ban",
+    "prohibit"
+   ]
+  },
+  {
+   "word": "outline",
+   "image": true,
+   "collocations": [
+    "essay outline",
+    "a brief outline",
+    "the outline of"
+   ],
+   "family": [],
+   "synonyms": [
+    "summary",
+    "overview"
+   ]
+  },
+  {
+   "word": "outskirts",
+   "image": true,
+   "collocations": [
+    "on the outskirts of",
+    "the outskirts of town",
+    "the northern outskirts"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "overlap",
+   "image": true,
+   "collocations": [
+    "overlap with"
+   ],
+   "family": [
+    "overlapping (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "overlapping",
+   "image": true,
+   "collocations": [
+    "overlapping responsibilities",
+    "overlapping interests",
+    "overlapping circles"
+   ],
+   "family": [
+    "overlap (v.)",
+    "overlap (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "overload",
+   "image": true,
+   "collocations": [
+    "overload a vehicle",
+    "overload someone with work",
+    "overload a circuit"
+   ],
+   "family": [
+    "load (v.)",
+    "overloaded (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "overlook",
+   "image": true,
+   "collocations": [
+    "overlook a detail",
+    "overlook the fact that",
+    "overlook a mistake"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "overseas",
+   "image": true,
+   "collocations": [
+    "study overseas",
+    "work overseas"
+   ],
+   "family": [],
+   "synonyms": [
+    "abroad"
+   ]
+  },
+  {
+   "word": "oversight",
+   "image": true,
+   "collocations": [
+    "an unfortunate oversight",
+    "by an oversight"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "overtake",
+   "image": true,
+   "collocations": [
+    "overtake a vehicle",
+    "overtake a rival"
+   ],
+   "family": [],
+   "synonyms": [
+    "pass"
+   ]
+  },
+  {
+   "word": "overtime",
+   "image": true,
+   "collocations": [
+    "work overtime",
+    "overtime pay",
+    "unpaid overtime",
+    "mandatory overtime"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "overview",
+   "image": true,
+   "collocations": [
+    "provide an overview",
+    "a brief overview",
+    "a general overview",
+    "an overview of"
+   ],
+   "family": [],
+   "synonyms": [
+    "summary",
+    "outline"
+   ]
+  },
+  {
+   "word": "overwhelm",
+   "image": true,
+   "collocations": [
+    "feel overwhelmed",
+    "be overwhelmed by emotion",
+    "overwhelm local services"
+   ],
+   "family": [
+    "overwhelming (adj.)",
+    "overwhelmed (adj.)",
+    "overwhelmingly (adv.)"
+   ],
+   "synonyms": [
+    "swamp"
+   ]
+  },
+  {
+   "word": "overwhelming",
+   "image": true,
+   "collocations": [
+    "overwhelming majority",
+    "overwhelming evidence",
+    "overwhelming support",
+    "overwhelming pressure"
+   ],
+   "family": [
+    "overwhelm (v.)",
+    "overwhelmingly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ownership",
+   "image": true,
+   "collocations": [
+    "private ownership",
+    "transfer ownership",
+    "home ownership"
+   ],
+   "family": [
+    "own (v.)",
+    "owner (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ozone",
+   "image": true,
+   "collocations": [
+    "ozone layer",
+    "ground-level ozone",
+    "ozone depletion",
+    "ozone levels"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "pace",
+   "image": true,
+   "collocations": [
+    "at your own pace",
+    "keep pace with",
+    "the pace of change"
+   ],
+   "family": [
+    "paced (adj.)",
+    "pacing (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "packaging",
+   "image": true,
+   "collocations": [
+    "recyclable packaging",
+    "excessive packaging",
+    "packaging materials"
+   ],
+   "family": [
+    "package (n.)",
+    "package (v.)",
+    "pack (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "panacea",
+   "image": true,
+   "collocations": [
+    "a panacea for",
+    "no panacea",
+    "a universal panacea"
+   ],
+   "family": [],
+   "synonyms": [
+    "cure-all"
+   ]
+  },
+  {
+   "word": "paradox",
+   "image": true,
+   "collocations": [
+    "apparent paradox",
+    "resolve a paradox",
+    "present a paradox"
+   ],
+   "family": [
+    "paradoxical (adj.)",
+    "paradoxically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "paraphrase",
+   "image": true,
+   "collocations": [
+    "paraphrase a passage",
+    "paraphrase in your own words"
+   ],
+   "family": [
+    "paraphrasing (n.)"
+   ],
+   "synonyms": [
+    "rephrase",
+    "restate"
+   ]
+  },
+  {
+   "word": "partially",
+   "image": true,
+   "collocations": [
+    "partially open",
+    "partially completed",
+    "partially responsible"
+   ],
+   "family": [
+    "partial (adj.)"
+   ],
+   "synonyms": [
+    "partly"
+   ]
+  },
+  {
+   "word": "participant",
+   "image": true,
+   "collocations": [
+    "active participant",
+    "participant in a study",
+    "study participants"
+   ],
+   "family": [
+    "participate (v.)",
+    "participation (n.)",
+    "participatory (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "partly",
+   "image": true,
+   "collocations": [
+    "partly because",
+    "partly due to",
+    "partly responsible",
+    "partly cloudy"
+   ],
+   "family": [
+    "part (n.)"
+   ],
+   "synonyms": [
+    "partially"
+   ]
+  },
+  {
+   "word": "patent",
+   "image": true,
+   "collocations": [
+    "apply for a patent",
+    "hold a patent",
+    "patent protection"
+   ],
+   "family": [
+    "patented (adj.)",
+    "patentable (adj.)",
+    "patentee (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "pedestrian",
+   "image": true,
+   "collocations": [
+    "pedestrian crossing",
+    "pedestrian safety",
+    "pedestrian zone",
+    "pedestrian access"
+   ],
+   "family": [
+    "pedestrianise (v.)",
+    "pedestrianisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "pending",
+   "image": true,
+   "collocations": [
+    "pending approval",
+    "a pending application"
+   ],
+   "family": [],
+   "synonyms": [
+    "undecided"
+   ]
+  },
+  {
+   "word": "penetration",
+   "image": true,
+   "collocations": [
+    "water penetration"
+   ],
+   "family": [
+    "penetrate (v.)",
+    "penetrating (adj.)",
+    "penetrable (adj.)",
+    "impenetrable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "perceptible",
+   "image": true,
+   "collocations": [
+    "barely perceptible",
+    "perceptible change",
+    "perceptible difference"
+   ],
+   "family": [
+    "perceive (v.)",
+    "perception (n.)",
+    "perceptibly (adv.)",
+    "imperceptible (adj.)"
+   ],
+   "synonyms": [
+    "noticeable",
+    "detectable"
+   ]
+  },
+  {
+   "word": "performance",
+   "image": true,
+   "collocations": [
+    "academic performance",
+    "job performance",
+    "performance of duties"
+   ],
+   "family": [
+    "perform (v.)",
+    "performer (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "periodic",
+   "image": true,
+   "collocations": [
+    "periodic checks",
+    "periodic review"
+   ],
+   "family": [
+    "period (n.)",
+    "periodically (adv.)",
+    "periodicity (n.)"
+   ],
+   "synonyms": [
+    "recurring"
+   ]
+  },
+  {
+   "word": "peripheral",
+   "image": true,
+   "collocations": [
+    "peripheral issue"
+   ],
+   "family": [
+    "periphery (n.)",
+    "peripherally (adv.)"
+   ],
+   "synonyms": [
+    "marginal",
+    "secondary"
+   ]
+  },
+  {
+   "word": "permeate",
+   "image": true,
+   "collocations": [
+    "permeate society",
+    "permeate every aspect of",
+    "permeate through"
+   ],
+   "family": [
+    "permeation (n.)",
+    "permeable (adj.)",
+    "impermeable (adj.)",
+    "permeability (n.)"
+   ],
+   "synonyms": [
+    "pervade"
+   ]
+  },
+  {
+   "word": "permissible",
+   "image": true,
+   "collocations": [
+    "permissible limits",
+    "legally permissible",
+    "permissible levels"
+   ],
+   "family": [
+    "permit (v.)",
+    "permission (n.)",
+    "permissibility (n.)",
+    "impermissible (adj.)"
+   ],
+   "synonyms": [
+    "allowable",
+    "allowed"
+   ]
+  },
+  {
+   "word": "permissive",
+   "image": true,
+   "collocations": [
+    "permissive parenting",
+    "permissive society",
+    "permissive attitude"
+   ],
+   "family": [
+    "permit (v.)",
+    "permission (n.)",
+    "permissiveness (n.)",
+    "permissible (adj.)"
+   ],
+   "synonyms": [
+    "lenient",
+    "indulgent"
+   ]
+  },
+  {
+   "word": "permitted",
+   "image": true,
+   "collocations": [
+    "be permitted to do something",
+    "not permitted",
+    "legally permitted"
+   ],
+   "family": [
+    "permit (v.)",
+    "permission (n.)",
+    "permissible (adj.)"
+   ],
+   "synonyms": [
+    "allowed"
+   ]
+  },
+  {
+   "word": "perpetual",
+   "image": true,
+   "collocations": [
+    "perpetual motion",
+    "perpetual change",
+    "perpetual conflict"
+   ],
+   "family": [
+    "perpetually (adv.)"
+   ],
+   "synonyms": [
+    "constant",
+    "ceaseless"
+   ]
+  },
+  {
+   "word": "persistence",
+   "image": true,
+   "collocations": [
+    "show persistence",
+    "persistence pays off"
+   ],
+   "family": [
+    "persist (v.)",
+    "persistent (adj.)",
+    "persistently (adv.)"
+   ],
+   "synonyms": [
+    "perseverance"
+   ]
+  },
+  {
+   "word": "persistent",
+   "image": true,
+   "collocations": [
+    "a persistent cough",
+    "a persistent problem",
+    "persistent shortages"
+   ],
+   "family": [
+    "persist (v.)",
+    "persistence (n.)",
+    "persistently (adv.)"
+   ],
+   "synonyms": [
+    "continuing"
+   ]
+  },
+  {
+   "word": "personality",
+   "image": true,
+   "collocations": [
+    "outgoing personality",
+    "personality traits",
+    "strong personality"
+   ],
+   "family": [
+    "person (n.)",
+    "personal (adj.)",
+    "personally (adv.)"
+   ],
+   "synonyms": [
+    "character"
+   ]
+  },
+  {
+   "word": "persuade",
+   "image": true,
+   "collocations": [
+    "persuade someone to do something",
+    "hard to persuade"
+   ],
+   "family": [
+    "persuasion (n.)",
+    "persuasive (adj.)",
+    "persuasively (adv.)"
+   ],
+   "synonyms": [
+    "convince"
+   ]
+  },
+  {
+   "word": "persuasion",
+   "image": true,
+   "collocations": [
+    "powers of persuasion",
+    "gentle persuasion"
+   ],
+   "family": [
+    "persuade (v.)",
+    "persuasive (adj.)",
+    "persuasively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "persuasive",
+   "image": true,
+   "collocations": [
+    "persuasive argument",
+    "persuasive evidence",
+    "persuasive speaker"
+   ],
+   "family": [
+    "persuade (v.)",
+    "persuasion (n.)",
+    "persuasively (adv.)"
+   ],
+   "synonyms": [
+    "convincing"
+   ]
+  },
+  {
+   "word": "pertain",
+   "image": true,
+   "collocations": [
+    "pertain to",
+    "matters pertaining to"
+   ],
+   "family": [],
+   "synonyms": [
+    "relate"
+   ]
+  },
+  {
+   "word": "pervade",
+   "image": true,
+   "collocations": [
+    "pervade society",
+    "pervade the atmosphere",
+    "a sense of unease pervades"
+   ],
+   "family": [
+    "pervasive (adj.)",
+    "pervasiveness (n.)"
+   ],
+   "synonyms": [
+    "permeate"
+   ]
+  },
+  {
+   "word": "pessimistic",
+   "image": true,
+   "collocations": [
+    "pessimistic about the future",
+    "a pessimistic outlook",
+    "a pessimistic forecast"
+   ],
+   "family": [
+    "pessimism (n.)",
+    "pessimist (n.)",
+    "pessimistically (adv.)"
+   ],
+   "synonyms": [
+    "negative",
+    "downbeat"
+   ]
+  },
+  {
+   "word": "pest",
+   "image": true,
+   "collocations": [
+    "pest control",
+    "crop pests",
+    "a garden pest"
+   ],
+   "family": [
+    "pesticide (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "pesticide",
+   "image": true,
+   "collocations": [
+    "pesticide use",
+    "pesticide residues",
+    "spray pesticides",
+    "reduce pesticide use"
+   ],
+   "family": [
+    "pest (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "pharmaceutical",
+   "image": true,
+   "collocations": [
+    "pharmaceutical industry",
+    "pharmaceutical company",
+    "pharmaceutical research"
+   ],
+   "family": [
+    "pharmacy (n.)",
+    "pharmacist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "physical",
+   "image": true,
+   "collocations": [
+    "physical activity",
+    "physical health"
+   ],
+   "family": [
+    "physically (adv.)",
+    "physicality (n.)"
+   ],
+   "synonyms": [
+    "bodily"
+   ]
+  },
+  {
+   "word": "pioneering",
+   "image": true,
+   "collocations": [
+    "pioneering research",
+    "pioneering work",
+    "pioneering approach"
+   ],
+   "family": [
+    "pioneer (n.)",
+    "pioneer (v.)"
+   ],
+   "synonyms": [
+    "groundbreaking",
+    "innovative",
+    "trailblazing"
+   ]
+  },
+  {
+   "word": "pipeline",
+   "image": true,
+   "collocations": [
+    "a gas pipeline",
+    "an oil pipeline"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "placement",
+   "image": true,
+   "collocations": [
+    "work placement"
+   ],
+   "family": [
+    "place (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "plantation",
+   "image": true,
+   "collocations": [
+    "tea plantation",
+    "coffee plantation",
+    "plantation workers"
+   ],
+   "family": [
+    "plant (v.)",
+    "planting (n.)",
+    "planter (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "plateau",
+   "image": true,
+   "collocations": [
+    "a high plateau"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "pledge",
+   "image": true,
+   "collocations": [
+    "make a pledge",
+    "honour a pledge"
+   ],
+   "family": [],
+   "synonyms": [
+    "promise",
+    "commitment"
+   ]
+  },
+  {
+   "word": "plentiful",
+   "image": true,
+   "collocations": [
+    "a plentiful supply",
+    "plentiful resources",
+    "plentiful food"
+   ],
+   "family": [
+    "plenty (pron.)",
+    "plentifully (adv.)"
+   ],
+   "synonyms": [
+    "abundant",
+    "ample"
+   ]
+  },
+  {
+   "word": "plummet",
+   "image": true,
+   "collocations": [
+    "prices plummet",
+    "temperatures plummet",
+    "plummet to a record low"
+   ],
+   "family": [],
+   "synonyms": [
+    "plunge",
+    "tumble"
+   ]
+  },
+  {
+   "word": "polar",
+   "image": true,
+   "collocations": [
+    "polar regions",
+    "polar ice caps",
+    "polar bear"
+   ],
+   "family": [
+    "pole (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "political",
+   "image": true,
+   "collocations": [
+    "political party",
+    "political stability",
+    "political debate",
+    "political system"
+   ],
+   "family": [
+    "politics (n.)",
+    "politician (n.)",
+    "politically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "poll",
+   "image": true,
+   "collocations": [
+    "opinion poll",
+    "conduct a poll",
+    "poll results"
+   ],
+   "family": [
+    "polling (n.)",
+    "pollster (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "pollutant",
+   "image": true,
+   "collocations": [
+    "air pollutant",
+    "harmful pollutants",
+    "industrial pollutants"
+   ],
+   "family": [
+    "pollute (v.)",
+    "pollution (n.)",
+    "polluted (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "pollute",
+   "image": true,
+   "collocations": [
+    "pollute the environment",
+    "pollute the air",
+    "heavily polluted"
+   ],
+   "family": [
+    "pollution (n.)",
+    "pollutant (n.)",
+    "polluter (n.)",
+    "polluted (adj.)"
+   ],
+   "synonyms": [
+    "contaminate"
+   ]
+  },
+  {
+   "word": "pollution",
+   "image": true,
+   "collocations": [
+    "air pollution",
+    "water pollution",
+    "noise pollution",
+    "reduce pollution"
+   ],
+   "family": [
+    "pollute (v.)",
+    "pollutant (n.)",
+    "polluted (adj.)"
+   ],
+   "synonyms": [
+    "contamination"
+   ]
+  },
+  {
+   "word": "polymer",
+   "image": true,
+   "collocations": [
+    "synthetic polymer",
+    "biodegradable polymer",
+    "polymer chain"
+   ],
+   "family": [
+    "polymeric (adj.)",
+    "polymerise (v.)",
+    "polymerisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "population",
+   "image": true,
+   "collocations": [
+    "population growth",
+    "ageing population",
+    "population density"
+   ],
+   "family": [
+    "populate (v.)",
+    "populated (adj.)",
+    "overpopulation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "portfolio",
+   "image": true,
+   "collocations": [
+    "a portfolio of work"
+   ],
+   "family": [],
+   "synonyms": []
+  }
+ ]
+}

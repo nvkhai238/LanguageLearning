@@ -1,0 +1,1027 @@
+{
+ "items": [
+  {
+   "word": "scope",
+   "image": true,
+   "collocations": [
+    "scope of the study",
+    "beyond the scope of",
+    "broaden the scope"
+   ],
+   "family": [],
+   "synonyms": [
+    "range",
+    "extent"
+   ]
+  },
+  {
+   "word": "sculpture",
+   "image": true,
+   "collocations": [
+    "a bronze sculpture",
+    "public sculpture",
+    "a sculpture garden",
+    "abstract sculpture"
+   ],
+   "family": [
+    "sculpt (v.)",
+    "sculptor (n.)",
+    "sculptural (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "section",
+   "image": true,
+   "collocations": [
+    "a section of",
+    "final section"
+   ],
+   "family": [
+    "sectional (adj.)"
+   ],
+   "synonyms": [
+    "part"
+   ]
+  },
+  {
+   "word": "seed",
+   "image": true,
+   "collocations": [
+    "sow seeds",
+    "plant a seed",
+    "sunflower seeds",
+    "seed bank"
+   ],
+   "family": [
+    "seedling (n.)",
+    "seedless (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "seek",
+   "image": true,
+   "collocations": [
+    "seek advice",
+    "seek employment",
+    "seek help"
+   ],
+   "family": [
+    "seeker (n.)"
+   ],
+   "synonyms": [
+    "look for",
+    "search for"
+   ]
+  },
+  {
+   "word": "seemingly",
+   "image": true,
+   "collocations": [
+    "seemingly impossible",
+    "seemingly endless",
+    "seemingly harmless"
+   ],
+   "family": [
+    "seem (v.)",
+    "seeming (adj.)"
+   ],
+   "synonyms": [
+    "apparently"
+   ]
+  },
+  {
+   "word": "segregate",
+   "image": true,
+   "collocations": [
+    "segregate by race",
+    "racially segregated schools"
+   ],
+   "family": [
+    "segregation (n.)",
+    "segregated (adj.)"
+   ],
+   "synonyms": [
+    "separate"
+   ]
+  },
+  {
+   "word": "seldom",
+   "image": true,
+   "collocations": [
+    "seldom seen",
+    "seldom used",
+    "seldom occur"
+   ],
+   "family": [],
+   "synonyms": [
+    "rarely",
+    "infrequently"
+   ]
+  },
+  {
+   "word": "semester",
+   "image": true,
+   "collocations": [
+    "first semester",
+    "fall semester",
+    "semester break",
+    "end of the semester"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "senior",
+   "image": true,
+   "collocations": [
+    "senior management",
+    "a senior position",
+    "senior to someone"
+   ],
+   "family": [
+    "seniority (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "separate",
+   "image": true,
+   "collocations": [
+    "separate rooms",
+    "separate from",
+    "separate accounts"
+   ],
+   "family": [
+    "separation (n.)",
+    "separately (adv.)",
+    "inseparable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "setting",
+   "image": true,
+   "collocations": [
+    "a rural setting",
+    "an educational setting"
+   ],
+   "family": [
+    "set (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "severely",
+   "image": true,
+   "collocations": [
+    "severely damaged",
+    "severely affected",
+    "severely limited"
+   ],
+   "family": [
+    "severe (adj.)",
+    "severity (n.)"
+   ],
+   "synonyms": [
+    "seriously"
+   ]
+  },
+  {
+   "word": "sewage",
+   "image": true,
+   "collocations": [
+    "raw sewage",
+    "sewage treatment",
+    "sewage disposal",
+    "sewage system"
+   ],
+   "family": [],
+   "synonyms": [
+    "wastewater"
+   ]
+  },
+  {
+   "word": "sewer",
+   "image": true,
+   "collocations": [
+    "sewer system",
+    "blocked sewer",
+    "sewer pipe"
+   ],
+   "family": [
+    "sewerage (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "sex",
+   "image": true,
+   "collocations": [
+    "biological sex",
+    "sex differences",
+    "determine the sex"
+   ],
+   "family": [
+    "sexual (adj.)",
+    "sexually (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "sexual",
+   "image": true,
+   "collocations": [
+    "sexual health",
+    "sexual attraction"
+   ],
+   "family": [
+    "sex (n.)",
+    "sexually (adv.)",
+    "sexuality (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "shallow",
+   "image": true,
+   "collocations": [
+    "shallow water",
+    "a shallow dish"
+   ],
+   "family": [
+    "shallowness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "shore",
+   "image": true,
+   "collocations": [
+    "on the shore",
+    "reach the shore"
+   ],
+   "family": [
+    "shoreline (n.)",
+    "offshore (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "shortage",
+   "image": true,
+   "collocations": [
+    "a shortage of",
+    "labour shortage",
+    "severe shortage",
+    "housing shortage"
+   ],
+   "family": [
+    "short (adj.)"
+   ],
+   "synonyms": [
+    "scarcity",
+    "lack"
+   ]
+  },
+  {
+   "word": "sibling",
+   "image": true,
+   "collocations": [
+    "older sibling",
+    "younger sibling",
+    "sibling rivalry"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "significance",
+   "image": true,
+   "collocations": [
+    "great significance",
+    "historical significance",
+    "the significance of",
+    "attach significance to"
+   ],
+   "family": [
+    "significant (adj.)",
+    "significantly (adv.)",
+    "insignificant (adj.)"
+   ],
+   "synonyms": [
+    "importance"
+   ]
+  },
+  {
+   "word": "significant",
+   "image": true,
+   "collocations": [
+    "a significant increase",
+    "a significant impact"
+   ],
+   "family": [
+    "significance (n.)",
+    "significantly (adv.)",
+    "insignificant (adj.)"
+   ],
+   "synonyms": [
+    "notable"
+   ]
+  },
+  {
+   "word": "signify",
+   "image": true,
+   "collocations": [
+    "signify a change",
+    "signify approval",
+    "signify that"
+   ],
+   "family": [
+    "significance (n.)",
+    "significant (adj.)",
+    "significantly (adv.)"
+   ],
+   "synonyms": [
+    "indicate",
+    "mean"
+   ]
+  },
+  {
+   "word": "similarity",
+   "image": true,
+   "collocations": [
+    "striking similarity",
+    "similarity between",
+    "bear a similarity to"
+   ],
+   "family": [
+    "similar (adj.)",
+    "similarly (adv.)",
+    "dissimilar (adj.)"
+   ],
+   "synonyms": [
+    "resemblance",
+    "likeness"
+   ]
+  },
+  {
+   "word": "similarly",
+   "image": true,
+   "collocations": [
+    "similarly affected",
+    "similarly priced",
+    "behave similarly"
+   ],
+   "family": [
+    "similar (adj.)",
+    "similarity (n.)",
+    "dissimilar (adj.)"
+   ],
+   "synonyms": [
+    "likewise"
+   ]
+  },
+  {
+   "word": "simplify",
+   "image": true,
+   "collocations": [
+    "simplify a process",
+    "simplify procedures",
+    "simplify an explanation"
+   ],
+   "family": [
+    "simple (adj.)",
+    "simply (adv.)",
+    "simplification (n.)",
+    "simplicity (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "simulate",
+   "image": true,
+   "collocations": [
+    "simulate conditions",
+    "simulate an emergency",
+    "simulate the effects of"
+   ],
+   "family": [
+    "simulation (n.)",
+    "simulator (n.)",
+    "simulated (adj.)"
+   ],
+   "synonyms": [
+    "imitate",
+    "replicate"
+   ]
+  },
+  {
+   "word": "simultaneous",
+   "image": true,
+   "collocations": [
+    "simultaneous events",
+    "simultaneous interpretation",
+    "simultaneous access"
+   ],
+   "family": [
+    "simultaneously (adv.)"
+   ],
+   "synonyms": [
+    "concurrent"
+   ]
+  },
+  {
+   "word": "site",
+   "image": true,
+   "collocations": [
+    "building site",
+    "historic site",
+    "on site"
+   ],
+   "family": [],
+   "synonyms": [
+    "location"
+   ]
+  },
+  {
+   "word": "situated",
+   "image": true,
+   "collocations": [
+    "conveniently situated",
+    "centrally situated",
+    "situated near"
+   ],
+   "family": [
+    "situate (v.)",
+    "situation (n.)"
+   ],
+   "synonyms": [
+    "located",
+    "positioned"
+   ]
+  },
+  {
+   "word": "skeleton",
+   "image": true,
+   "collocations": [
+    "human skeleton",
+    "dinosaur skeleton"
+   ],
+   "family": [
+    "skeletal (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "skull",
+   "image": true,
+   "collocations": [
+    "a skull fracture",
+    "the base of the skull",
+    "a human skull"
+   ],
+   "family": [],
+   "synonyms": [
+    "cranium"
+   ]
+  },
+  {
+   "word": "skyrocket",
+   "image": true,
+   "collocations": [
+    "prices skyrocket",
+    "demand skyrockets",
+    "skyrocketing costs"
+   ],
+   "family": [],
+   "synonyms": [
+    "soar",
+    "surge"
+   ]
+  },
+  {
+   "word": "slight",
+   "image": true,
+   "collocations": [
+    "a slight increase",
+    "a slight difference",
+    "a slight delay",
+    "a slight chance"
+   ],
+   "family": [
+    "slightly (adv.)"
+   ],
+   "synonyms": [
+    "minor",
+    "small"
+   ]
+  },
+  {
+   "word": "slogan",
+   "image": true,
+   "collocations": [
+    "catchy slogan",
+    "advertising slogan",
+    "campaign slogan",
+    "chant slogans"
+   ],
+   "family": [],
+   "synonyms": [
+    "catchphrase"
+   ]
+  },
+  {
+   "word": "slowdown",
+   "image": true,
+   "collocations": [
+    "an economic slowdown",
+    "a slowdown in growth",
+    "a sharp slowdown"
+   ],
+   "family": [
+    "slow (adj.)",
+    "slow (v.)",
+    "slowly (adv.)"
+   ],
+   "synonyms": [
+    "deceleration"
+   ]
+  },
+  {
+   "word": "sluggish",
+   "image": true,
+   "collocations": [
+    "feel sluggish",
+    "sluggish response"
+   ],
+   "family": [
+    "sluggishly (adv.)",
+    "sluggishness (n.)"
+   ],
+   "synonyms": [
+    "lethargic"
+   ]
+  },
+  {
+   "word": "smog",
+   "image": true,
+   "collocations": [
+    "thick smog",
+    "smog levels",
+    "photochemical smog"
+   ],
+   "family": [
+    "smoggy (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "soar",
+   "image": true,
+   "collocations": [
+    "soaring prices",
+    "soar to record levels"
+   ],
+   "family": [
+    "soaring (adj.)"
+   ],
+   "synonyms": [
+    "rocket",
+    "surge"
+   ]
+  },
+  {
+   "word": "society",
+   "image": true,
+   "collocations": [
+    "modern society",
+    "an ageing society",
+    "society as a whole"
+   ],
+   "family": [
+    "social (adj.)",
+    "socially (adv.)",
+    "societal (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "sole",
+   "image": true,
+   "collocations": [
+    "the sole reason",
+    "sole responsibility"
+   ],
+   "family": [
+    "solely (adv.)"
+   ],
+   "synonyms": [
+    "only"
+   ]
+  },
+  {
+   "word": "solely",
+   "image": true,
+   "collocations": [
+    "solely responsible",
+    "solely based on",
+    "rely solely on"
+   ],
+   "family": [
+    "sole (adj.)"
+   ],
+   "synonyms": [
+    "only",
+    "exclusively"
+   ]
+  },
+  {
+   "word": "solidarity",
+   "image": true,
+   "collocations": [
+    "show solidarity with",
+    "in solidarity with",
+    "social solidarity"
+   ],
+   "family": [],
+   "synonyms": [
+    "unity"
+   ]
+  },
+  {
+   "word": "solution",
+   "image": true,
+   "collocations": [
+    "a solution to a problem",
+    "find a solution",
+    "a practical solution"
+   ],
+   "family": [
+    "solve (v.)"
+   ],
+   "synonyms": [
+    "answer",
+    "remedy"
+   ]
+  },
+  {
+   "word": "sophistication",
+   "image": true,
+   "collocations": [
+    "technological sophistication",
+    "a high degree of sophistication"
+   ],
+   "family": [
+    "sophisticated (adj.)",
+    "unsophisticated (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "source",
+   "image": true,
+   "collocations": [
+    "a source of income",
+    "a reliable source"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "sovereignty",
+   "image": true,
+   "collocations": [
+    "national sovereignty",
+    "territorial sovereignty",
+    "respect sovereignty",
+    "exercise sovereignty"
+   ],
+   "family": [
+    "sovereign (adj.)",
+    "sovereign (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "span",
+   "image": true,
+   "collocations": [
+    "attention span",
+    "a short time span"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "specialised",
+   "image": true,
+   "collocations": [
+    "specialised equipment",
+    "specialised knowledge",
+    "specialised training",
+    "highly specialised"
+   ],
+   "family": [
+    "specialise (v.)",
+    "specialisation (n.)",
+    "specialist (n.)",
+    "special (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "specialize",
+   "image": true,
+   "collocations": [
+    "specialize in medicine",
+    "specialize in repairing cars"
+   ],
+   "family": [
+    "specialist (n.)",
+    "specialization (n.)",
+    "specialized (adj.)",
+    "specialism (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "specific",
+   "image": true,
+   "collocations": [
+    "specific needs",
+    "specific details",
+    "specific targets",
+    "specific to"
+   ],
+   "family": [
+    "specifically (adv.)",
+    "specify (v.)",
+    "specification (n.)",
+    "specificity (n.)"
+   ],
+   "synonyms": [
+    "particular"
+   ]
+  },
+  {
+   "word": "specify",
+   "image": true,
+   "collocations": [
+    "specify requirements",
+    "specify a date",
+    "specify conditions"
+   ],
+   "family": [
+    "specification (n.)",
+    "specific (adj.)",
+    "specifically (adv.)"
+   ],
+   "synonyms": [
+    "state"
+   ]
+  },
+  {
+   "word": "spectrum",
+   "image": true,
+   "collocations": [
+    "a broad spectrum of",
+    "across the spectrum",
+    "the political spectrum"
+   ],
+   "family": [],
+   "synonyms": [
+    "range"
+   ]
+  },
+  {
+   "word": "split",
+   "image": true,
+   "collocations": [
+    "split into groups",
+    "split the cost",
+    "split in two"
+   ],
+   "family": [],
+   "synonyms": [
+    "divide",
+    "separate"
+   ]
+  },
+  {
+   "word": "spread",
+   "image": true,
+   "collocations": [
+    "spread awareness",
+    "spread rapidly"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "spur",
+   "image": true,
+   "collocations": [
+    "spur economic growth",
+    "spur someone into action"
+   ],
+   "family": [],
+   "synonyms": [
+    "stimulate"
+   ]
+  },
+  {
+   "word": "stabilize",
+   "image": true,
+   "collocations": [
+    "stabilize prices",
+    "stabilize the economy",
+    "stabilize a patient's condition"
+   ],
+   "family": [
+    "stable (adj.)",
+    "stability (n.)",
+    "stabilization (n.)",
+    "unstable (adj.)"
+   ],
+   "synonyms": [
+    "steady"
+   ]
+  },
+  {
+   "word": "staff",
+   "image": true,
+   "collocations": [
+    "a member of staff",
+    "staff training",
+    "teaching staff",
+    "staff shortage"
+   ],
+   "family": [
+    "staffing (n.)",
+    "understaffed (adj.)"
+   ],
+   "synonyms": [
+    "personnel"
+   ]
+  },
+  {
+   "word": "stagnation",
+   "image": true,
+   "collocations": [
+    "economic stagnation",
+    "a period of stagnation",
+    "prolonged stagnation"
+   ],
+   "family": [
+    "stagnate (v.)",
+    "stagnant (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "standpoint",
+   "image": true,
+   "collocations": [
+    "from a practical standpoint",
+    "from an economic standpoint",
+    "from someone's standpoint"
+   ],
+   "family": [],
+   "synonyms": [
+    "perspective",
+    "viewpoint"
+   ]
+  },
+  {
+   "word": "starvation",
+   "image": true,
+   "collocations": [
+    "face starvation",
+    "die of starvation",
+    "mass starvation",
+    "on the brink of starvation"
+   ],
+   "family": [
+    "starve (v.)",
+    "starving (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "state",
+   "image": true,
+   "collocations": [
+    "in a good state",
+    "state of mind"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "statement",
+   "image": true,
+   "collocations": [
+    "make a statement",
+    "issue a statement",
+    "a witness statement"
+   ],
+   "family": [
+    "state (v.)",
+    "restate (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "static",
+   "image": true,
+   "collocations": [
+    "remain static",
+    "static image"
+   ],
+   "family": [
+    "statically (adv.)"
+   ],
+   "synonyms": [
+    "unchanging"
+   ]
+  },
+  {
+   "word": "stationary",
+   "image": true,
+   "collocations": [
+    "remain stationary",
+    "a stationary vehicle"
+   ],
+   "family": [],
+   "synonyms": [
+    "motionless",
+    "immobile"
+   ]
+  },
+  {
+   "word": "statistic",
+   "image": true,
+   "collocations": [
+    "revealing statistic",
+    "alarming statistic",
+    "official statistics",
+    "unemployment statistics"
+   ],
+   "family": [
+    "statistics (n.)",
+    "statistical (adj.)",
+    "statistically (adv.)",
+    "statistician (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "statistical",
+   "image": true,
+   "collocations": [
+    "statistical analysis",
+    "statistical data",
+    "statistical significance"
+   ],
+   "family": [
+    "statistics (n.)",
+    "statistic (n.)",
+    "statistically (adv.)",
+    "statistician (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "steadily",
+   "image": true,
+   "collocations": [
+    "rise steadily",
+    "decline steadily",
+    "grow steadily",
+    "work steadily"
+   ],
+   "family": [
+    "steady (adj.)",
+    "steady (v.)",
+    "steadiness (n.)"
+   ],
+   "synonyms": [
+    "consistently"
+   ]
+  },
+  {
+   "word": "steep",
+   "image": true,
+   "collocations": [
+    "steep slope"
+   ],
+   "family": [
+    "steeply (adv.)",
+    "steepness (n.)"
+   ],
+   "synonyms": []
+  }
+ ]
+}

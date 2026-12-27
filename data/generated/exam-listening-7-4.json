@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "n": 31,
+   "explanation": "Mỗi thị trấn chỉnh đồng hồ khi mặt trời lên cao nhất trên tháp nhà thờ. Người nói gọi cách tính giờ này là \"local solar time\", nên từ cần điền là \"solar\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 32,
+   "explanation": "Ban đầu người nói nhắc đến 11 phút nhưng sau đó đính chính rằng đó là mức chênh lệch của Merridge. Với Kellwood, người nói xác nhận \"Kellwood ran sixteen minutes behind\", nên đáp án là 16.",
+   "keyProblem": ""
+  },
+  {
+   "n": 33,
+   "explanation": "Người nói cho biết việc dùng giờ địa phương trở nên bất tiện ngay khi người ta cần \"print a timetable\". Mỗi nơi có một giờ trưa khác nhau nên rất khó ghi giờ tàu khởi hành một cách thống nhất. Đáp án là \"timetable\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 34,
+   "explanation": "Mỗi sáng, đài thiên văn gửi tín hiệu qua điện báo, theo lời người nói là \"down the telegraph\". Chính đường dây điện báo giúp các ga đồng bộ đồng hồ, nên đáp án là \"telegraph\", không phải \"railway\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 35,
+   "explanation": "Người nói nhấn mạnh \"it wasn't the driver who held it\" vì người lái tàu đã có quá nhiều việc phải làm. Câu tiếp theo xác nhận \"It was the guard\", nên điền \"guard\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 36,
+   "explanation": "Người nói cho biết trong phần lớn thập niên đầu, giờ đường sắt \"had no legal standing whatsoever\", nghĩa là chưa có giá trị pháp lý. Từ cần điền trước \"standing\" là \"legal\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 37,
+   "explanation": "Các thị trấn phản đối vì một công ty tư nhân lại có quyền quy định giờ cho chính quyền địa phương, như trong câu \"A private company was now telling a borough council what hour it was\". Người nói bác bỏ cách giải thích của báo chí rằng họ lưu luyến giờ mặt trời. Đáp án là \"private company\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 38,
+   "explanation": "Người nói mô tả đồng hồ công cộng được lắp \"two minute hands\", tức hai kim phút. Một kim chỉ giờ địa phương, kim kia chỉ giờ đường sắt. Sau \"two\", cần điền dạng số nhiều \"minute hands\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 39,
+   "explanation": "Người nói xác nhận \"The question was actually settled in the courts\" khi kể về vụ tranh chấp thời điểm bắt đầu một ngày lễ. Sau phán quyết của tòa án, việc quốc hội thông qua luật chỉ còn là thủ tục, nên đáp án là \"courts\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 40,
+   "explanation": "Người nói dùng \"did not\" để bác bỏ ý kiến cho rằng giờ chuẩn quốc gia được áp dụng vì phù hợp với con người. Sau đó, người nói khẳng định \"We adopted it because it suited trains\", nên đáp án là \"trains\".",
+   "keyProblem": ""
+  }
+ ]
+}

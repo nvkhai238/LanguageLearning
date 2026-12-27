@@ -1,12 +1,13 @@
 // Runs Codex over data/raw and stores one checked JSON file per job in data/generated.
 // Finished jobs are skipped, so the script can be stopped and rerun, or extended with new raw data.
-// Usage: node scripts/data/generate.mjs [job-id-prefix]
+// Usage: [ENGINE=claude] [CODEX_JOBS=6] node scripts/data/generate.mjs [job-id-prefix]
 import { spawn } from 'node:child_process'
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { listeningJob, readingJob, speakingJob, vocabJob, writingJob } from './prompts.mjs'
-import { LEVELS, LISTENING_MIX, READING_MIX, checkQuestions, checkSpeaking, checkWords, checkWriting } from './validate.mjs'
+import { explainSections, extrasInput, newWordCandidates, newWords, openSpeaking, openWriting, trendingTopics } from './open.mjs'
+import { explainJob, extrasJob, listeningJob, openSpeakingJob, openWritingJob, pickJob, readingJob, speakingJob, trendingJob, vocabJob, writingJob } from './prompts.mjs'
+import { LEVELS, LISTENING_MIX, READING_MIX, checkExplanations, checkExtras, checkOpenSpeaking, checkOpenWriting, checkPicks, checkQuestions, checkSpeaking, checkWords, checkWriting } from './validate.mjs'
 
 const CONCURRENCY = Number(process.env.CODEX_JOBS ?? 6)
 const ATTEMPTS = 3
@@ -47,6 +48,23 @@ function buildJobs() {
     jobs.push({ id: `${name}-${pad(i + 1)}`, ...job(plan), check: (r) => (r.items.length === plan.length ? r.items.flatMap(check) : ['wrong number of items']) }))
   plans('writing', WRITING, writingJob, checkWriting)
   plans('speaking', SPEAKING, speakingJob, checkSpeaking)
+
+  // Open sources. New words need the picks and extras need the cards, so a full run takes three passes; finished jobs are skipped.
+  for (const { id, exam, section } of explainSections()) {
+    const numbers = section.questions.map((q) => q.n)
+    jobs.push({ id, ...explainJob(exam, section), check: (r) => checkExplanations(r.items, numbers, `${section.text} ${JSON.stringify(section.questions).replaceAll('\\"', '"')}`) })
+  }
+  const batches = (name, all, size, job, check) => chunk(all, size).forEach((part, i) => jobs.push({ id: `${name}-${pad(i + 1)}`, ...job(part), check: (r) => check(r.items, part) }))
+  batches('open-writing', openWriting(), 3, openWritingJob, checkOpenWriting)
+  batches('open-speaking', openSpeaking(), 6, openSpeakingJob, checkOpenSpeaking)
+  plans('trending', trendingTopics(), trendingJob, checkSpeaking)
+  const raw = readJson('data/raw/vocab.json', [])
+  const known = new Set(raw.map((w) => w.word))
+  batches('pick', newWordCandidates(known), 200, pickJob, checkPicks)
+  const added = newWords(known)
+  batches('vocab-atlas', added, WORDS_PER_JOB, vocabJob, checkWords)
+  const cards = new Map(readdirSync(OUT).filter((f) => f.startsWith('vocab-') && f.endsWith('.json')).flatMap((f) => readJson(join(OUT, f)).items).map((c) => [c.word, c]))
+  if (added.length && added.every((w) => cards.has(w.word))) batches('extras', extrasInput(cards, [...raw, ...added]), 70, extrasJob, checkExtras)
   return jobs
 }
 
@@ -68,12 +86,33 @@ function codex(job, prompt) {
   })
 }
 
+/** The same job through the Claude command line, for when Codex has no credit left. Run without tools: raw text is data only. */
+function claude(job, prompt) {
+  return new Promise((resolve, reject) => {
+    const child = spawn('claude', ['-p', '--model', process.env.CLAUDE_MODEL ?? 'claude-opus-5-6', '--effort', job.effort, '--tools', '', '--safe-mode', '--no-session-persistence',
+      '--system-prompt', 'You write study material for Vietnamese learners of English. Return only the requested JSON.',
+      '--output-format', 'json', '--json-schema', JSON.stringify(job.schema)], { cwd: work, stdio: ['pipe', 'pipe', 'ignore'], timeout: 600_000 })
+    let out = ''
+    child.stdout.setEncoding('utf8').on('data', (d) => { out += d })
+    child.on('error', reject)
+    child.on('close', () => {
+      try {
+        const answer = JSON.parse(out)
+        answer.structured_output ? resolve(answer.structured_output) : reject(new Error(`claude: ${answer.result ?? answer.subtype}`))
+      } catch (e) { reject(e) }
+    })
+    child.stdin.end(prompt)
+  })
+}
+
+const engine = process.env.ENGINE === 'claude' ? claude : codex
+
 async function run(job) {
   let prompt = job.prompt
   let problem = ''
   for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
     try {
-      const result = await codex(job, prompt)
+      const result = await engine(job, prompt)
       const errors = job.check(result)
       if (!errors.length) {
         const file = join(OUT, `${job.id}.json`)

@@ -1,0 +1,187 @@
+{
+ "items": [
+  {
+   "id": "wp_a1_15_pie_news_sources_by_age",
+   "title": "Daily News Sources by Age",
+   "topic": "Society",
+   "outline": [
+    "Dùng thì quá khứ đơn vì cuộc khảo sát diễn ra vào năm 2024.",
+    "Trong phần tổng quan, nêu sự đảo ngược vị trí của mạng xã hội và truyền hình giữa nhóm trẻ nhất và nhóm lớn tuổi nhất. Tỷ lệ chọn bạn bè và gia đình làm nguồn tin chính ít thay đổi giữa các nhóm.",
+    "So sánh hai xu hướng trái ngược theo độ tuổi. Tỷ lệ chọn mạng xã hội lần lượt là 38%, 26% và 10%, còn tỷ lệ chọn truyền hình là 9%, 21% và 38%.",
+    "Nêu rằng các trang web và ứng dụng tin tức đạt tỷ lệ cao nhất ở nhóm 30–54 tuổi (27%), so với 24% ở nhóm trẻ nhất và 16% ở nhóm lớn tuổi nhất.",
+    "Nhóm phát thanh và báo in vào cùng một đoạn vì tỷ lệ chọn cả hai đều cao hơn ở các nhóm lớn tuổi hơn. Podcast có xu hướng ngược lại, từ 14% xuống 4%.",
+    "Mỗi người chỉ chọn một nguồn tin chính. Các tỷ lệ thể hiện số người lựa chọn từng nguồn, không phản ánh thời gian sử dụng."
+   ],
+   "phrases": [
+    {
+     "en": "name social media as their main source of news",
+     "vi": "chọn mạng xã hội làm nguồn tin chính"
+    },
+    {
+     "en": "rely on television for news",
+     "vi": "chủ yếu xem tin tức qua truyền hình"
+    },
+    {
+     "en": "trade places with television",
+     "vi": "đổi vị trí cho nhau với truyền hình"
+    },
+    {
+     "en": "peak in the middle age group",
+     "vi": "đạt tỷ lệ cao nhất ở nhóm tuổi ở giữa"
+    },
+    {
+     "en": "account for roughly a tenth",
+     "vi": "chiếm khoảng một phần mười"
+    },
+    {
+     "en": "hold a relatively steady share",
+     "vi": "duy trì tỷ lệ tương đối ổn định"
+    },
+    {
+     "en": "fall sharply with age",
+     "vi": "giảm mạnh khi độ tuổi tăng lên"
+    },
+    {
+     "en": "move in the opposite direction",
+     "vi": "có xu hướng ngược lại"
+    },
+    {
+     "en": "a gap of five percentage points",
+     "vi": "mức chênh lệch năm điểm phần trăm"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "among the over-55s",
+     "right": "among those aged 55 and over",
+     "reason": "The oldest group includes people aged exactly 55, whereas the over-55s excludes them."
+    }
+   ]
+  },
+  {
+   "id": "wp_a1_16_pie_overseas_student_origins",
+   "title": "Overseas Students by Region of Origin",
+   "topic": "Education",
+   "outline": [
+    "Dùng thì quá khứ đơn để mô tả số liệu năm 2024. Biểu đồ chỉ có một mốc thời gian nên tránh dùng các động từ chỉ sự tăng hoặc giảm.",
+    "Trong phần tổng quan, nêu rằng hai khu vực châu Á chiếm hơn một nửa tổng số du học sinh, hai khu vực châu Âu chiếm một phần tư, còn ba khu vực khác có tỷ lệ thấp và khá sát nhau.",
+    "Gộp Đông Á (31%) và Nam Á (22%) thành một nhóm với tổng tỷ lệ 53%. Nhấn mạnh rằng hai khu vực này lần lượt đứng thứ nhất và thứ hai.",
+    "So sánh Tây Âu (14%) với Đông Âu (11%) và nêu tổng tỷ lệ của hai khu vực là 25%.",
+    "Trình bày ba khu vực còn lại theo thứ tự từ cao xuống thấp, gồm châu Phi cận Sahara (9%), Mỹ Latinh (7%) và Bắc Mỹ (6%).",
+    "Dùng tỷ lệ phần trăm trên tổng số du học sinh. Không suy ra số lượng sinh viên cụ thể vì biểu đồ không cho biết tổng số người."
+   ],
+   "phrases": [
+    {
+     "en": "the single largest source of overseas students",
+     "vi": "khu vực có nhiều du học sinh nhất"
+    },
+    {
+     "en": "come from East Asia",
+     "vi": "đến từ Đông Á"
+    },
+    {
+     "en": "account for 53% between them",
+     "vi": "cộng lại chiếm 53%"
+    },
+    {
+     "en": "almost a third of all overseas students",
+     "vi": "gần một phần ba tổng số du học sinh"
+    },
+    {
+     "en": "just over a fifth of the total",
+     "vi": "hơn một phần năm tổng số một chút"
+    },
+    {
+     "en": "make up a quarter of the total",
+     "vi": "chiếm một phần tư tổng số"
+    },
+    {
+     "en": "trail the leader by nine percentage points",
+     "vi": "thấp hơn khu vực dẫn đầu chín điểm phần trăm"
+    },
+    {
+     "en": "be closely bunched between 6% and 9%",
+     "vi": "có tỷ lệ khá sát nhau, từ 6% đến 9%"
+    },
+    {
+     "en": "the smallest share of overseas students",
+     "vi": "tỷ lệ du học sinh thấp nhất"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "The number of students from North America increased to only 6%",
+     "right": "The proportion of students from North America was only 6%",
+     "reason": "The chart reports a percentage for a single year, so it shows neither an absolute number nor an increase over time."
+    }
+   ]
+  },
+  {
+   "id": "wp_a1_17_table_district_rent_commute",
+   "title": "Rent, Commuting and Car Ownership in Verdon",
+   "topic": "Society",
+   "outline": [
+    "Dùng thì quá khứ đơn vì bảng chỉ cung cấp số liệu năm 2024. So sánh các quận với nhau và tránh mô tả sự thay đổi theo thời gian.",
+    "Trong phần tổng quan, nêu rằng các quận có giá thuê cao thường có thời gian đi làm ngắn hơn và tỷ lệ hộ không có ô tô cao hơn. Hillcrest có giá thuê gần với nhóm đắt hơn nhưng thời gian đi làm gần với nhóm rẻ hơn.",
+    "So sánh Riverside và Old Town. Giá thuê lần lượt là 1.480 và 1.320 đô la Verdon mỗi tháng, thời gian đi làm là 24 và 19 phút, còn tỷ lệ hộ không có ô tô là 58% và 64%.",
+    "Gộp Northgate và Eastfield vì cả hai có giá thuê thấp, thời gian đi làm dài và tỷ lệ hộ không có ô tô thấp. Đối chiếu mức thuê 910 và 760 đô la Verdon với thời gian đi làm 41 và 47 phút.",
+    "Dùng số liệu của Hillcrest để làm rõ điểm khác biệt. Giá thuê là 1.180 đô la Verdon mỗi tháng, thời gian đi làm là 38 phút và 31% số hộ không có ô tô.",
+    "Mỗi câu nên tập trung vào một đơn vị đo. Giá thuê áp dụng cho căn hộ hai phòng ngủ, còn thời gian di chuyển chỉ tính một chiều đến trung tâm thành phố. Tránh suy diễn về khoảng cách hoặc quan hệ nhân quả."
+   ],
+   "phrases": [
+    {
+     "en": "pay rent of 1,480 Verdon dollars a month",
+     "vi": "trả tiền thuê nhà 1.480 đô la Verdon mỗi tháng"
+    },
+    {
+     "en": "a journey to work of 19 minutes",
+     "vi": "thời gian đi làm là 19 phút"
+    },
+    {
+     "en": "go without a car",
+     "vi": "không có ô tô để sử dụng"
+    },
+    {
+     "en": "the pattern breaks down in Hillcrest",
+     "vi": "quy luật này không còn thể hiện rõ ở Hillcrest"
+    },
+    {
+     "en": "pay nearly twice as much rent as Eastfield residents",
+     "vi": "trả tiền thuê nhà gần gấp đôi cư dân Eastfield"
+    },
+    {
+     "en": "levels of car ownership",
+     "vi": "mức độ sở hữu ô tô"
+    },
+    {
+     "en": "fit neither group",
+     "vi": "không hoàn toàn thuộc nhóm nào trong hai nhóm"
+    },
+    {
+     "en": "the average monthly rent for a two-bedroom flat",
+     "vi": "giá thuê trung bình mỗi tháng của một căn hộ hai phòng ngủ"
+    },
+    {
+     "en": "the share of households without a car",
+     "vi": "tỷ lệ hộ gia đình không có ô tô"
+    },
+    {
+     "en": "the shortest commute to the city centre",
+     "vi": "thời gian đi làm đến trung tâm thành phố ngắn nhất"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "the ones furthest from work",
+     "right": "the ones with the longest journeys to work in minutes",
+     "reason": "The table measures journey time in minutes and provides no information about physical distance."
+    },
+    {
+     "wrong": "only 19% of them managed without a car",
+     "right": "only 19% of households in Eastfield had no car",
+     "reason": "The figure of 19% refers to households rather than individual residents."
+    }
+   ]
+  }
+ ]
+}

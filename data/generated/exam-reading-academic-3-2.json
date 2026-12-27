@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 14,
+   "explanation": "Đoạn C gọi dải hẹp chạy ngang phía trên bảng là \"portion strip\", nơi ghi khẩu phần mà các số liệu bên dưới đề cập đến. \"portion\" chỉ khẩu phần, còn \"narrow band\" chỉ mô tả hình dạng của dải này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 15,
+   "explanation": "Đoạn C gọi vòng màu bao quanh con số trong mỗi ô, trừ ô đầu tiên, là \"colour ring\". \"nutrient cell\" là cả ô chứa con số, còn \"colour\" chỉ màu sắc của vòng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 16,
+   "explanation": "Đoạn C cho biết \"reference bar\" nằm dưới bốn ô và biểu thị từng số liệu dưới dạng phần trăm lượng tiêu thụ hằng ngày của người trưởng thành. \"portion strip\" nằm phía trên và cho biết khẩu phần, còn \"daily intake\" là cơ sở để tính phần trăm.",
+   "keyProblem": ""
+  },
+  {
+   "n": 17,
+   "explanation": "Đoạn C gọi dấu nhỏ ở góc dưới bên phải là \"corner mark\". Dấu này cho biết hệ thống nào đã quy định màu sắc trên nhãn. \"scheme\" là hệ thống đó, còn \"brand\" là thương hiệu xuất hiện trên dấu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 18,
+   "explanation": "Theo nghiên cứu tại cửa hàng trong đoạn A, người mua chỉ dành \"a few seconds\" cho mỗi sản phẩm đóng gói. Vài phút là thời gian cần để đọc bảng dinh dưỡng phía sau bao bì. Sau \"a few\" phải dùng danh từ số nhiều \"seconds\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 19,
+   "explanation": "Đoạn B gọi các hệ thống dùng màu sắc, điểm xếp loại hoặc số sao để đánh giá sản phẩm thay người mua là \"interpretive\". Các hệ thống \"reductive\" chỉ lặp lại một số số liệu và để người mua tự đánh giá.",
+   "keyProblem": ""
+  },
+  {
+   "n": 20,
+   "explanation": "Đoạn D dùng cụm \"actual purchasing\" khi nói về tác động nhỏ hơn của nhãn đối với hành vi mua hàng thực tế. Các nhà nghiên cứu theo dõi giỏ hàng để đo tác động này, còn việc xếp hạng sản phẩm theo hàm lượng đường diễn ra trong phòng thí nghiệm.",
+   "keyProblem": ""
+  },
+  {
+   "n": 21,
+   "explanation": "Đoạn E cho biết nhà sản xuất thay đổi thành phần sản phẩm để đáp lại dấu đỏ trên bao bì, nên đáp án là \"red mark\". \"threshold\" là ngưỡng mà họ muốn đưa chỉ số xuống dưới, còn \"commercial fact\" chỉ mô tả ý nghĩa của dấu đỏ đối với việc kinh doanh.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Đoạn D cho biết hành vi mua hàng thay đổi vài phần trăm ở những nhóm sản phẩm thường có dấu đỏ, còn ở những nhóm hiếm có dấu đỏ thì không đo được thay đổi nào. Vì vậy, B đúng. A đảo ngược kết quả, còn C lấy kết quả trong phòng thí nghiệm để suy ra nhãn chỉ có tác dụng với người nghỉ học sớm.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Đoạn E cho biết tác động lớn nhất của nhãn là thúc đẩy nhà sản xuất thay đổi thành phần sản phẩm, chẳng hạn như giảm lượng muối trong nước xốt. Vì vậy, C đúng. A nhầm nhiệm vụ so sánh sản phẩm trong phòng thí nghiệm với tác động chính của nhãn trên thực tế.",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Đoạn F cho biết người mua vẫn có thể ăn quá nhiều một sản phẩm được đánh dấu xanh. Dấu xanh không cho biết người đó thực sự ăn bao nhiêu, nên B đúng. A sai vì màu sắc phản ánh hàm lượng từng chất trên 100 gam, nên một dấu xanh chưa chắc đã nói lên hàm lượng muối.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Theo đoạn F, các số liệu trên nhãn được tính theo khẩu phần ghi trên bao bì. Nhà sản xuất có thể giảm khẩu phần ghi trên nhãn để các chỉ số trông tốt hơn mà vẫn giữ nguyên công thức, nên A đúng. B sai vì cách làm này vẫn hợp pháp ở hầu hết những nơi áp dụng hệ thống ghi nhãn này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Ở đoạn G, tác giả cho rằng ý kiến phản đối của Norland đáng được trả lời, nhưng vấn đề Norland nêu ra là ai phải chịu chi phí. Điều đó không chứng minh nhãn thiếu hiệu quả, nên D đúng. A sai vì tác giả không coi đây là lý do đủ để bác bỏ việc bắt buộc ghi nhãn.",
+   "keyProblem": ""
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "scale",
+   "topic": "General",
+   "def": "how large something is or how much it covers",
+   "vi": "quy mô, mức độ",
+   "example": "The government did not understand the scale of the housing problem until last year.",
+   "exampleVi": "Mãi đến năm ngoái chính phủ mới hiểu được quy mô của vấn đề nhà ở."
+  },
+  {
+   "word": "scant",
+   "topic": "General",
+   "def": "very little and not as much as is needed",
+   "vi": "ít ỏi, không đủ",
+   "example": "The report received scant attention from the media, so few people knew about it.",
+   "exampleVi": "Bản báo cáo nhận được rất ít sự chú ý của truyền thông nên ít người biết đến nó."
+  },
+  {
+   "word": "scarce",
+   "topic": "Environment",
+   "def": "existing only in small amounts, so there is not enough for everyone",
+   "vi": "khan hiếm",
+   "example": "Clean water becomes scarce in this region during the long dry season.",
+   "exampleVi": "Nước sạch trở nên khan hiếm ở vùng này trong mùa khô kéo dài."
+  },
+  {
+   "word": "scarcely",
+   "topic": "General",
+   "def": "only just, or almost not at all",
+   "vi": "hầu như không, chỉ vừa mới",
+   "example": "The music was so loud that we could scarcely hear each other.",
+   "exampleVi": "Nhạc to đến mức chúng tôi hầu như không nghe thấy nhau nói gì."
+  },
+  {
+   "word": "sceptical",
+   "topic": "Psychology",
+   "def": "having doubts that something is true or will work",
+   "vi": "hoài nghi, nghi ngờ",
+   "example": "Many doctors are sceptical about diets that promise fast results without exercise.",
+   "exampleVi": "Nhiều bác sĩ hoài nghi về những chế độ ăn hứa hẹn kết quả nhanh mà không cần tập luyện."
+  },
+  {
+   "word": "schedule",
+   "topic": "Work",
+   "def": "a plan that lists when events or tasks will take place",
+   "vi": "lịch trình, thời gian biểu",
+   "example": "My work schedule is full this week, so let's meet next Monday.",
+   "exampleVi": "Lịch làm việc của tôi tuần này đã kín, nên thứ Hai tuần sau mình gặp nhau nhé."
+  },
+  {
+   "word": "scholar",
+   "topic": "Education",
+   "def": "a person who has studied an academic subject deeply and knows a lot about it",
+   "vi": "học giả",
+   "example": "She is a respected scholar who has written ten books on Asian history.",
+   "exampleVi": "Bà là một học giả được kính trọng, đã viết mười cuốn sách về lịch sử châu Á."
+  },
+  {
+   "word": "scholarship",
+   "topic": "Education",
+   "def": "money given to a student to help pay for their education",
+   "vi": "học bổng",
+   "example": "He won a scholarship that covered all his university fees in Australia.",
+   "exampleVi": "Anh ấy giành được học bổng chi trả toàn bộ học phí đại học ở Úc."
+  },
+  {
+   "word": "schooling",
+   "topic": "Education",
+   "def": "the education a person gets as a child or teenager in class",
+   "vi": "việc học ở trường, sự học hành",
+   "example": "Her grandfather had only five years of schooling before he started working.",
+   "exampleVi": "Ông của cô ấy chỉ được học ở trường năm năm trước khi bắt đầu đi làm."
+  },
+  {
+   "word": "scientific",
+   "topic": "Science",
+   "def": "connected with science or based on careful testing and evidence",
+   "vi": "thuộc về khoa học, có tính khoa học",
+   "example": "There is strong scientific evidence that smoking causes lung cancer.",
+   "exampleVi": "Có bằng chứng khoa học vững chắc cho thấy hút thuốc gây ung thư phổi."
+  },
+  {
+   "word": "scope",
+   "topic": "General",
+   "def": "the range of things that a subject, activity or piece of work deals with",
+   "vi": "phạm vi",
+   "example": "Questions about tax are outside the scope of this short business course.",
+   "exampleVi": "Các câu hỏi về thuế nằm ngoài phạm vi của khóa học kinh doanh ngắn hạn này."
+  },
+  {
+   "word": "sculpture",
+   "topic": "Culture",
+   "def": "a work of art made by shaping stone, wood, metal or other materials",
+   "vi": "tác phẩm điêu khắc, bức tượng",
+   "example": "A large stone sculpture of a horse stands in front of the museum.",
+   "exampleVi": "Một tác phẩm điêu khắc hình con ngựa lớn bằng đá đứng trước bảo tàng."
+  },
+  {
+   "word": "section",
+   "topic": "General",
+   "def": "one of the separate parts that something is divided into",
+   "vi": "phần, khu vực",
+   "example": "The reading test has three parts, and the last section is the hardest.",
+   "exampleVi": "Bài thi đọc có ba phần, và phần cuối là khó nhất."
+  },
+  {
+   "word": "seed",
+   "topic": "Environment",
+   "def": "a small, hard part of a plant from which a new one grows",
+   "vi": "hạt giống, hạt",
+   "example": "The children planted a sunflower seed and watered it every morning.",
+   "exampleVi": "Bọn trẻ gieo một hạt hướng dương và tưới nước cho nó mỗi sáng."
+  },
+  {
+   "word": "seek",
+   "topic": "General",
+   "def": "to try to find or get something",
+   "vi": "tìm kiếm, tìm cách có được",
+   "example": "Many young people move to big cities to seek better jobs.",
+   "exampleVi": "Nhiều người trẻ chuyển đến các thành phố lớn để tìm kiếm việc làm tốt hơn."
+  },
+  {
+   "word": "seemingly",
+   "topic": "General",
+   "def": "appearing to be true, although this may not be the case",
+   "vi": "có vẻ như, dường như",
+   "example": "This seemingly simple question took the whole class an hour to answer.",
+   "exampleVi": "Câu hỏi có vẻ đơn giản này khiến cả lớp mất một tiếng mới trả lời được."
+  },
+  {
+   "word": "segregate",
+   "topic": "Society",
+   "def": "to separate groups of people because of race, sex, religion or other differences",
+   "vi": "phân biệt và tách riêng, chia tách",
+   "example": "In the past, some laws segregated black and white students into different schools.",
+   "exampleVi": "Trước đây, một số đạo luật tách học sinh da đen và da trắng vào các trường khác nhau."
+  },
+  {
+   "word": "seldom",
+   "topic": "General",
+   "def": "almost never; not often",
+   "vi": "hiếm khi, ít khi",
+   "example": "She seldom eats out because she prefers cooking at home with her family.",
+   "exampleVi": "Cô ấy hiếm khi ăn ngoài vì thích nấu ăn ở nhà cùng gia đình hơn."
+  },
+  {
+   "word": "semester",
+   "topic": "Education",
+   "def": "one of the two parts that a school or university year is divided into",
+   "vi": "học kỳ",
+   "example": "I am taking four courses this semester and will have exams in December.",
+   "exampleVi": "Học kỳ này tôi học bốn môn và sẽ thi vào tháng Mười Hai."
+  },
+  {
+   "word": "senior",
+   "topic": "Work",
+   "def": "having a high position or more experience in a company or organisation",
+   "vi": "cấp cao, thâm niên",
+   "example": "After ten years at the bank, she became a senior manager.",
+   "exampleVi": "Sau mười năm làm ở ngân hàng, cô ấy trở thành quản lý cấp cao."
+  },
+  {
+   "word": "separate",
+   "topic": "General",
+   "def": "not joined to or shared with something else; different",
+   "vi": "riêng biệt, tách rời",
+   "example": "The two brothers share a house but sleep in separate bedrooms.",
+   "exampleVi": "Hai anh em ở chung nhà nhưng ngủ ở hai phòng riêng biệt."
+  },
+  {
+   "word": "setting",
+   "topic": "General",
+   "def": "the place and surroundings where something happens",
+   "vi": "bối cảnh, khung cảnh",
+   "example": "The quiet garden was a perfect setting for their small wedding.",
+   "exampleVi": "Khu vườn yên tĩnh là khung cảnh hoàn hảo cho đám cưới nhỏ của họ."
+  },
+  {
+   "word": "severely",
+   "topic": "General",
+   "def": "in a very serious or extreme way",
+   "vi": "nghiêm trọng, nặng nề",
+   "example": "The storm severely damaged hundreds of houses along the coast.",
+   "exampleVi": "Cơn bão đã làm hư hại nghiêm trọng hàng trăm ngôi nhà dọc bờ biển."
+  },
+  {
+   "word": "sewage",
+   "topic": "Environment",
+   "def": "dirty water and human waste that flows away from buildings through pipes",
+   "vi": "nước thải",
+   "example": "Untreated sewage flows into the river and kills the fish.",
+   "exampleVi": "Nước thải chưa qua xử lý chảy ra sông và làm chết cá."
+  },
+  {
+   "word": "sewer",
+   "topic": "Environment",
+   "def": "a large underground pipe that carries dirty water and human waste away",
+   "vi": "cống ngầm, đường cống thoát nước thải",
+   "example": "Heavy rain blocked the old sewer, and dirty water flooded the street.",
+   "exampleVi": "Mưa lớn làm tắc đường cống ngầm cũ, và nước bẩn tràn ngập đường phố."
+  },
+  {
+   "word": "sex",
+   "topic": "Science",
+   "def": "the state of being male or female, based on physical features",
+   "vi": "giới tính",
+   "example": "The form asks for your name, age and sex.",
+   "exampleVi": "Mẫu đơn yêu cầu điền họ tên, tuổi và giới tính của bạn."
+  },
+  {
+   "word": "sexual",
+   "topic": "Health",
+   "def": "connected with physical attraction or intimate physical activity between people",
+   "vi": "thuộc về tình dục",
+   "example": "Schools should teach teenagers about sexual health and safe relationships.",
+   "exampleVi": "Trường học nên dạy thanh thiếu niên về sức khỏe tình dục và các mối quan hệ an toàn."
+  },
+  {
+   "word": "shallow",
+   "topic": "General",
+   "def": "with only a short distance from the top to the bottom",
+   "vi": "nông, cạn",
+   "example": "Young children can play safely in the shallow end of the pool.",
+   "exampleVi": "Trẻ nhỏ có thể chơi an toàn ở phía nông của hồ bơi."
+  },
+  {
+   "word": "shore",
+   "topic": "Travel",
+   "def": "the land along the edge of a sea, ocean or lake",
+   "vi": "bờ (biển, hồ)",
+   "example": "We walked along the shore and watched the boats on the lake.",
+   "exampleVi": "Chúng tôi đi dạo dọc bờ hồ và ngắm những chiếc thuyền trên mặt nước."
+  },
+  {
+   "word": "shortage",
+   "topic": "Society",
+   "def": "a situation in which there is less of something than people need",
+   "vi": "sự thiếu hụt, tình trạng thiếu",
+   "example": "A shortage of nurses means that patients often wait for hours.",
+   "exampleVi": "Tình trạng thiếu y tá khiến bệnh nhân thường phải chờ hàng giờ."
+  },
+  {
+   "word": "sibling",
+   "topic": "Society",
+   "def": "a brother or sister",
+   "vi": "anh chị em ruột",
+   "example": "I have one sibling, a younger brother who is still at school.",
+   "exampleVi": "Tôi có một người em ruột, là em trai vẫn còn đang đi học."
+  },
+  {
+   "word": "significance",
+   "topic": "General",
+   "def": "the importance or meaning of something, especially its effect on the future",
+   "vi": "tầm quan trọng, ý nghĩa",
+   "example": "Few people understood the significance of the discovery when it was first announced.",
+   "exampleVi": "Ít người hiểu được tầm quan trọng của khám phá này khi nó mới được công bố."
+  },
+  {
+   "word": "significant",
+   "topic": "General",
+   "def": "large or important enough to be noticed or have an effect",
+   "vi": "đáng kể, quan trọng",
+   "example": "There has been a significant increase in online shopping over the past decade.",
+   "exampleVi": "Mua sắm trực tuyến đã tăng đáng kể trong thập kỷ qua."
+  },
+  {
+   "word": "signify",
+   "topic": "Communication",
+   "def": "to be a sign of something or have a particular meaning",
+   "vi": "biểu thị, có nghĩa là",
+   "example": "In many cultures, white flowers signify peace and respect for the dead.",
+   "exampleVi": "Ở nhiều nền văn hóa, hoa trắng biểu thị sự bình yên và lòng kính trọng người đã khuất."
+  },
+  {
+   "word": "similarity",
+   "topic": "General",
+   "def": "a way in which two or more people or things are alike",
+   "vi": "sự giống nhau, điểm tương đồng",
+   "example": "There is a clear similarity between the two songs, especially in the chorus.",
+   "exampleVi": "Có sự giống nhau rõ rệt giữa hai bài hát, đặc biệt là ở phần điệp khúc."
+  },
+  {
+   "word": "similarly",
+   "topic": "General",
+   "def": "in almost the same way",
+   "vi": "tương tự, một cách tương tự",
+   "example": "Cars pollute the air in cities; similarly, factories release harmful gases.",
+   "exampleVi": "Ô tô gây ô nhiễm không khí ở thành phố; tương tự, các nhà máy thải ra khí độc hại."
+  },
+  {
+   "word": "simplify",
+   "topic": "Communication",
+   "def": "to make something easier to do or understand",
+   "vi": "đơn giản hóa",
+   "example": "The teacher simplified the text so that beginners could understand it.",
+   "exampleVi": "Giáo viên đã đơn giản hóa bài đọc để người mới học có thể hiểu được."
+  },
+  {
+   "word": "simulate",
+   "topic": "Technology",
+   "def": "to create conditions that are like real ones, for training, testing or study",
+   "vi": "mô phỏng, giả lập",
+   "example": "Pilots train on a computer system that simulates flying in bad weather.",
+   "exampleVi": "Phi công tập luyện trên một hệ thống máy tính mô phỏng việc bay trong thời tiết xấu."
+  },
+  {
+   "word": "simultaneous",
+   "topic": "General",
+   "def": "happening at exactly the same time as something else",
+   "vi": "đồng thời, cùng lúc",
+   "example": "The company announced the simultaneous launch of its new phone in twenty countries.",
+   "exampleVi": "Công ty thông báo ra mắt đồng thời mẫu điện thoại mới tại hai mươi quốc gia."
+  },
+  {
+   "word": "site",
+   "topic": "General",
+   "def": "a place where something is built, happens or existed in the past",
+   "vi": "địa điểm, khu đất, di chỉ",
+   "example": "Workers must wear hard hats when they enter the building site.",
+   "exampleVi": "Công nhân phải đội mũ bảo hộ khi vào công trường xây dựng."
+  },
+  {
+   "word": "situated",
+   "topic": "Travel",
+   "def": "in a particular place or position",
+   "vi": "nằm ở, tọa lạc",
+   "example": "The hotel is situated near the beach, only five minutes from the airport.",
+   "exampleVi": "Khách sạn nằm gần bãi biển, chỉ cách sân bay năm phút."
+  },
+  {
+   "word": "skeleton",
+   "topic": "Science",
+   "def": "all the bones that support the body of a person or animal",
+   "vi": "bộ xương",
+   "example": "The museum displays the complete skeleton of a dinosaur found in China.",
+   "exampleVi": "Bảo tàng trưng bày bộ xương hoàn chỉnh của một con khủng long được tìm thấy ở Trung Quốc."
+  },
+  {
+   "word": "skull",
+   "topic": "Health",
+   "def": "the bones of the head that surround and protect the brain",
+   "vi": "hộp sọ, xương sọ",
+   "example": "A good helmet protects your skull if you fall off your motorbike.",
+   "exampleVi": "Một chiếc mũ bảo hiểm tốt sẽ bảo vệ hộp sọ của bạn nếu bạn ngã xe máy."
+  },
+  {
+   "word": "skyrocket",
+   "topic": "Business",
+   "def": "to rise very quickly to a very high level",
+   "vi": "tăng vọt, tăng chóng mặt",
+   "example": "House prices skyrocketed after the new metro line opened in the area.",
+   "exampleVi": "Giá nhà tăng vọt sau khi tuyến tàu điện mới đi vào hoạt động trong khu vực."
+  },
+  {
+   "word": "slight",
+   "topic": "General",
+   "def": "small and not very important or serious",
+   "vi": "nhẹ, không đáng kể",
+   "example": "I have a slight headache, but I can still go to work.",
+   "exampleVi": "Tôi hơi đau đầu nhẹ, nhưng vẫn có thể đi làm."
+  },
+  {
+   "word": "slogan",
+   "topic": "Business",
+   "def": "a short phrase that is easy to remember, used in advertising or politics",
+   "vi": "khẩu hiệu",
+   "example": "The company's new slogan is short, funny and easy to remember.",
+   "exampleVi": "Khẩu hiệu mới của công ty ngắn gọn, hài hước và dễ nhớ."
+  },
+  {
+   "word": "slowdown",
+   "topic": "Business",
+   "def": "a drop in the speed of growth or activity",
+   "vi": "sự chậm lại, sự giảm tốc",
+   "example": "The economic slowdown forced many small companies to cut jobs.",
+   "exampleVi": "Sự giảm tốc của nền kinh tế buộc nhiều công ty nhỏ phải cắt giảm việc làm."
+  },
+  {
+   "word": "sluggish",
+   "topic": "Health",
+   "def": "moving or reacting more slowly than usual, often because of low energy",
+   "vi": "uể oải, chậm chạp, ì ạch",
+   "example": "I always feel sluggish after a heavy lunch and need some coffee.",
+   "exampleVi": "Tôi luôn thấy uể oải sau bữa trưa quá no và cần uống chút cà phê."
+  },
+  {
+   "word": "smog",
+   "topic": "Environment",
+   "def": "thick, dirty air caused by pollution, usually over a city",
+   "vi": "khói bụi mù mịt, sương khói ô nhiễm",
+   "example": "Thick smog covered the city, so many people wore masks outside.",
+   "exampleVi": "Sương khói ô nhiễm dày đặc bao phủ thành phố nên nhiều người đeo khẩu trang khi ra ngoài."
+  },
+  {
+   "word": "soar",
+   "topic": "Business",
+   "def": "to rise very quickly to a high level",
+   "vi": "tăng vọt, tăng mạnh",
+   "example": "Electricity use soars in summer when everyone turns on the air conditioning.",
+   "exampleVi": "Lượng điện tiêu thụ tăng vọt vào mùa hè khi mọi người đều bật điều hòa."
+  },
+  {
+   "word": "society",
+   "topic": "Society",
+   "def": "people in general who live together and share laws and customs",
+   "vi": "xã hội",
+   "example": "In a fair society, everyone should have access to good health care.",
+   "exampleVi": "Trong một xã hội công bằng, mọi người đều nên được tiếp cận dịch vụ y tế tốt."
+  },
+  {
+   "word": "sole",
+   "topic": "General",
+   "def": "being the only one",
+   "vi": "duy nhất",
+   "example": "She was the sole survivor of the crash; everyone else died.",
+   "exampleVi": "Cô ấy là người sống sót duy nhất trong vụ tai nạn; tất cả những người khác đều thiệt mạng."
+  },
+  {
+   "word": "solely",
+   "topic": "General",
+   "def": "only; not involving anyone or anything else",
+   "vi": "chỉ, duy nhất",
+   "example": "You should not choose a job based solely on the salary.",
+   "exampleVi": "Bạn không nên chọn việc chỉ dựa vào mức lương."
+  },
+  {
+   "word": "solidarity",
+   "topic": "Society",
+   "def": "support between members of a group who share the same aims or interests",
+   "vi": "tình đoàn kết, sự đoàn kết",
+   "example": "Teachers across the country went on strike to show solidarity with their colleagues.",
+   "exampleVi": "Giáo viên khắp cả nước đình công để thể hiện tình đoàn kết với đồng nghiệp."
+  },
+  {
+   "word": "solution",
+   "topic": "General",
+   "def": "a way of dealing with a problem or answering a question",
+   "vi": "giải pháp, lời giải",
+   "example": "Better public transport is one solution to the city's traffic problems.",
+   "exampleVi": "Cải thiện giao thông công cộng là một giải pháp cho vấn đề giao thông của thành phố."
+  },
+  {
+   "word": "sophistication",
+   "topic": "Technology",
+   "def": "the quality of being advanced, complex and carefully developed",
+   "vi": "sự tinh vi, sự phức tạp",
+   "example": "The sophistication of modern phones allows doctors to check patients' hearts remotely.",
+   "exampleVi": "Sự tinh vi của điện thoại hiện đại cho phép bác sĩ kiểm tra tim của bệnh nhân từ xa."
+  },
+  {
+   "word": "source",
+   "topic": "General",
+   "def": "the place, person or thing that something comes from",
+   "vi": "nguồn, nguồn gốc",
+   "example": "Fish is an excellent source of protein and is quick to cook.",
+   "exampleVi": "Cá là nguồn cung cấp protein tuyệt vời và nấu rất nhanh."
+  },
+  {
+   "word": "sovereignty",
+   "topic": "Society",
+   "def": "the power of a country to govern itself without outside control",
+   "vi": "chủ quyền",
+   "example": "The country defended its sovereignty and refused to accept foreign control.",
+   "exampleVi": "Đất nước này bảo vệ chủ quyền của mình và không chấp nhận sự kiểm soát của nước ngoài."
+  },
+  {
+   "word": "span",
+   "topic": "General",
+   "def": "the length of time that something lasts",
+   "vi": "khoảng thời gian",
+   "example": "Over a span of ten years, the small village became a busy town.",
+   "exampleVi": "Trong khoảng thời gian mười năm, ngôi làng nhỏ đã trở thành một thị trấn sầm uất."
+  },
+  {
+   "word": "specialised",
+   "topic": "Work",
+   "def": "made for a particular purpose, or needing expert knowledge of one area",
+   "vi": "chuyên dụng, chuyên môn, chuyên biệt",
+   "example": "Repairing these machines requires specialised tools and several years of training.",
+   "exampleVi": "Việc sửa chữa những chiếc máy này đòi hỏi dụng cụ chuyên dụng và vài năm đào tạo."
+  },
+  {
+   "word": "specialize",
+   "topic": "Work",
+   "def": "to spend most of your time on one subject, activity or type of work",
+   "vi": "chuyên về, chuyên sâu về",
+   "example": "After medical school, she decided to specialize in children's diseases.",
+   "exampleVi": "Sau khi học xong trường y, cô ấy quyết định chuyên sâu về các bệnh ở trẻ em."
+  },
+  {
+   "word": "specific",
+   "topic": "General",
+   "def": "relating to one particular thing and not to others",
+   "vi": "cụ thể, riêng biệt",
+   "example": "Each medicine is designed to treat a specific disease, not every illness.",
+   "exampleVi": "Mỗi loại thuốc được bào chế để điều trị một bệnh cụ thể, không phải mọi bệnh."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Alec đánh vần nhầm lúc đầu rồi tự sửa, nói rõ \"there's no E in it\". Lần thứ hai, anh đánh vần \"W. H. I. T. L. O. W. Whitlow.\", nên đáp án là Whitlow.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Alec đọc số điện thoại là \"oh one four seven two, double three oh, nine one five\". Trong đó, \"oh\" là số 0 và \"double three\" là hai số 3 liền nhau. Ruth cũng đọc lại đúng số 01472 330915.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Alec nói \"Just the two of us this time\" và cho biết các con sẽ ở lại với bà. Ruth xác nhận \"Two adults, then.\", nên điền 2.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Alec muốn đến ngày 14 tháng 4 nhưng tuần đó đã có người đặt. Ruth đề xuất tuần sau và Alec đồng ý khi nói \"The twenty-first is fine.\", nên điền 21.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Ruth khen Larkspur có tầm nhìn đẹp hơn nhưng căn này không cho phép mang chó vào. Vì muốn đưa chó đi cùng, Alec quyết định chọn Bramble khi nói \"Then it'll have to be Bramble.\"",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Tiền đặt cọc thông thường là 120 bảng, nhưng Alec đặt trước hơn 8 tuần nên được giảm xuống còn 90 bảng. Ruth nói rõ \"it comes down to ninety\", nên điền 90.",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Ruth hướng dẫn Alec lấy chìa khóa từ \"the key safe on the wall by the back door\" và sẽ nhắn mã mở hộp cho anh, nên chọn B. Ghé văn phòng (A) sẽ phải lái xe vòng thêm 20 phút. Người hàng xóm từng giữ chìa khóa dự phòng (C) đã chuyển đi.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Ruth nói \"If you bring a second one, though, it goes in the yard by the farmhouse\", nên chọn A. Cô yêu cầu khách không đỗ xe trên đường nhỏ (B) vì xe chở sữa sẽ không đi qua được. Chỗ trước nhà chỉ đủ cho một xe nên C sai.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Ruth nói \"that first basket comes with the cottage\", nghĩa là giá thuê đã bao gồm giỏ củi đầu tiên, nên chọn A. Một số khách tự mang củi theo nhưng đây không phải yêu cầu (B). Ruth cũng từ chối nhận đặt thêm củi qua văn phòng (C).",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Ruth yêu cầu mọi người \"strip the beds\", tức là tháo ga trải giường, nên chọn B. Khách không cần hút bụi (A) vì sáng đó sẽ có người đến dọn. Ruth dặn khách bỏ khăn vào cùng giỏ với ga giường và tuyệt đối không tự giặt khăn (C).",
+   "keyProblem": ""
+  }
+ ]
+}

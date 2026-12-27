@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 15,
+   "explanation": "Đoạn B yêu cầu nhân viên trao đổi trước với quản lý trực tiếp, tức \"line manager\", để thống nhất cách sắp xếp việc học cho phù hợp với giờ làm. Chỉ điền \"manager\" thì thiếu từ chỉ rõ cấp quản lý, còn \"head of department\" chỉ tham gia khi khóa học nằm ngoài kế hoạch.",
+   "keyProblem": ""
+  },
+  {
+   "n": 16,
+   "explanation": "Đoạn B cho biết bộ phận đào tạo và phát triển đối chiếu khóa học với kế hoạch kỹ năng hiện hành, tức \"skills plan\". \"request form\" là đơn mà bộ phận này nhận được, còn \"study agreement\" chỉ được ký sau khi đơn được duyệt.",
+   "keyProblem": ""
+  },
+  {
+   "n": 17,
+   "explanation": "Theo đoạn B, nếu khóa học nằm ngoài kế hoạch kỹ năng, đơn sẽ được chuyển đến \"head of department\" để xin thêm ý kiến thay vì bị từ chối ngay. Bộ phận đào tạo và phát triển là bên chuyển đơn đi, còn quản lý trực tiếp đã ký đơn ở bước trước.",
+   "keyProblem": ""
+  },
+  {
+   "n": 18,
+   "explanation": "Đoạn C viết \"A decision is normally given within three weeks\", nên điền \"three\". Con số \"five\" chỉ số ngày nghỉ học tối đa mỗi năm, còn \"twelve\" chỉ số tháng liên quan đến việc hoàn trả tiền hỗ trợ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 19,
+   "explanation": "Đoạn C cho biết nhân viên có thể nghỉ từng nửa ngày nếu muốn, nên đáp án là \"half-days\", có dấu gạch nối như trong bài. \"five days\" là tổng số ngày nghỉ tối đa mỗi năm và đã có trong câu hỏi.",
+   "keyProblem": ""
+  },
+  {
+   "n": 20,
+   "explanation": "Đoạn A nêu điều kiện đăng ký là đã làm việc đủ \"twelve months' service\", nên điền \"twelve\". Mốc sáu tháng liên quan đến việc hoàn trả toàn bộ tiền hỗ trợ, còn mốc 26 tuần áp dụng cho yêu cầu làm việc linh hoạt.",
+   "keyProblem": ""
+  },
+  {
+   "n": 21,
+   "explanation": "Đoạn A liệt kê khoản hỗ trợ thứ ba là \"one set of prescribed books\", tức một bộ sách bắt buộc của khóa học. Nếu chỉ điền \"books\", bạn sẽ bỏ mất từ giới hạn loại sách được hỗ trợ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Đoạn D nêu điều kiện để được công ty trả phí thi lại là đã tham dự ít nhất \"three quarters\" số buổi học. \"once\" chỉ số lần được hỗ trợ thi lại, còn \"half\" ở đoạn C chỉ phần tiền phải hoàn trả khi nghỉ việc.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Đáp án là FALSE vì đoạn E quy định mỗi nhân viên được gửi một yêu cầu chính thức trong mỗi khoảng 12 tháng. Khi hoàn cảnh thay đổi rõ rệt, yêu cầu thứ hai chỉ được xem xét nếu quản lý đồng ý, trái với ý \"without their manager's agreement\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Đáp án là TRUE vì đoạn F nói rõ nhân viên \"is not required to give a personal reason for the request\". Ba nội dung bắt buộc trong đơn gồm thay đổi mong muốn, ngày bắt đầu và ảnh hưởng dự kiến đến công việc của nhóm, không bao gồm lý do cá nhân.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Đáp án là TRUE vì ngay sau khi nêu thời hạn hai tháng, đoạn F cho biết công ty có thể gia hạn nếu nhân viên đồng ý bằng văn bản. Cụm \"Where more time is needed\" cho thấy thời hạn này có thể được kéo dài.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Đáp án là FALSE vì đoạn G quy định \"A refusal must name the ground relied on.\" Quản lý chỉ được từ chối vì một trong những lý do đã liệt kê và phải nêu rõ lý do đó.",
+   "keyProblem": ""
+  },
+  {
+   "n": 27,
+   "explanation": "Đáp án là NOT GIVEN vì đoạn H chỉ cho biết yêu cầu làm việc tại nhà được xử lý theo cùng quy trình với các yêu cầu khác và nhân viên không đương nhiên có quyền làm việc tại nhà. Bài đọc không nêu tỷ lệ yêu cầu được duyệt, nên không thể kết luận đa số được chấp thuận hay bị từ chối.",
+   "keyProblem": ""
+  }
+ ]
+}

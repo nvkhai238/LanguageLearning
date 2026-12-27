@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "n": 27,
+   "explanation": "Ở đoạn B, Verdon (B) nhận thấy khách không có gì làm thường ước tính thời gian chờ dài hơn thực tế khoảng một phần ba, còn khách được đưa tài liệu để đọc thì hầu như không ước tính quá mức. Kelsall (A) nghiên cứu tác động của việc giải thích lý do chậm trễ, chứ không phải việc giúp khách có gì đó để làm.",
+   "keyProblem": ""
+  },
+  {
+   "n": 28,
+   "explanation": "Cuối đoạn C, Marlow (E) kết luận rằng người cố giảm thời gian chờ trung bình đang tập trung vào sai chỉ số. Khách phàn nàn vì thời gian chờ giữa các khách chênh lệch nhiều. Tarrant (D) chỉ ghi nhận tổng thời gian chờ không đổi, không đánh giá việc dùng số trung bình.",
+   "keyProblem": ""
+  },
+  {
+   "n": 29,
+   "explanation": "Ở đoạn D, Kelsall (A) nhận thấy khách đánh giá tệ nhất những lần không được báo trước phải chờ bao lâu, bất kể thời gian chờ thực tế dài hay ngắn. Tarrant (D) cũng ghi nhận khách phàn nàn vì thiếu thông tin, nhưng không so sánh mức độ đánh giá như Kelsall.",
+   "keyProblem": ""
+  },
+  {
+   "n": 30,
+   "explanation": "Ở đoạn E, Renwick (C) nhận thấy khách cảm thấy một phút chờ trước khi được phục vụ dài bằng hai đến ba phút chờ sau khi quá trình phục vụ bắt đầu. Verdon (B) so sánh thời gian khách cảm nhận với thời gian thực tế, không so sánh hai giai đoạn của cùng một lần chờ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 31,
+   "explanation": "Đoạn A giải thích rằng khách phải bỏ thời gian để xếp hàng nhưng không ai hưởng lợi từ khoảng thời gian đó. Vì vậy, các nhà kinh tế coi đây là một tổn thất thuần túy, đúng với C. D nói về sự bình đẳng bị mất đi khi khách có thể trả tiền để được ưu tiên.",
+   "keyProblem": ""
+  },
+  {
+   "n": 32,
+   "explanation": "Theo đoạn C, khi tất cả cùng xếp một hàng, người đến sau không thể vượt lên trước. Vì thế, khách hài lòng hơn ngay cả khi hàng chung di chuyển chậm hơn, đúng với A. G nói về lời phàn nàn mới khi khách lấy số và không nhìn thấy hàng chờ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 33,
+   "explanation": "Đoạn E cho biết khi được mời ngồi, khách cảm thấy mình đã bắt đầu được phục vụ nên thời gian chờ tiếp theo có vẻ ngắn hơn. Vì vậy, nhiều nơi thực hiện ngay một thủ tục như phát phiếu hay chào hỏi dù việc này không có mục đích vận hành nào khác, đúng với F. A nói về cách bố trí hàng chờ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 34,
+   "explanation": "Theo đoạn F, khách lấy số không nhìn thấy hàng chờ nên không biết hàng có đang di chuyển hay không. Điều này khiến khách bắt đầu phàn nàn về cảm giác bất định, đúng với G. A không phù hợp vì tổng thời gian chờ vẫn giữ nguyên, dù mức độ hài lòng tăng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 35,
+   "explanation": "Ở đoạn G, tác giả cho rằng xếp hàng là một trong số ít tình huống mà người giàu và người nghèo vẫn bình đẳng khi sử dụng dịch vụ. Bán quyền ưu tiên làm mất đi sự bình đẳng đó, đúng với D. B sai vì bài đọc không so sánh tốc độ xếp hàng giữa các khu dân cư.",
+   "keyProblem": ""
+  },
+  {
+   "n": 36,
+   "explanation": "Đoạn D nói rõ dữ liệu của Kelsall không đủ để kết luận rằng khách tha thứ cho đơn vị gây chậm trễ. Khách chỉ cảm thấy thời gian chờ ngắn hơn khi được giải thích. Tác giả trực tiếp bác bỏ cách diễn giải trong câu hỏi nên đáp án là NO, không phải NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 37,
+   "explanation": "Đoạn F cho biết hệ thống lấy số khiến khách hài lòng hơn, tổng thời gian chờ không đổi và khách khó biết hàng có đang di chuyển hay không. Bài đọc không so sánh chi phí vận hành hệ thống lấy số với chi phí duy trì hàng chờ thông thường, nên đáp án là NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 38,
+   "explanation": "Ở đoạn G, tác giả nhận xét rằng lập luận dùng doanh thu từ làn ưu tiên để tăng khả năng phục vụ cho mọi người \"is testable and is rarely tested\". Điều này khớp với \"has seldom been checked\", nên đáp án là YES. Việc đã có một vài nghiên cứu vẫn phù hợp với nhận định rằng hiếm khi có người kiểm chứng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 39,
+   "explanation": "Đoạn H giải thích rằng các tổ chức thường ghi nhận thời gian chờ trung bình vì hệ thống tự động tính sẵn con số này. Tác giả cảnh báo rằng số trung bình có thể cải thiện dù những lần chờ lâu nhất ngày càng kéo dài, trong khi khách lại nhớ lần tệ nhất. Vì vậy, đáp án là NO.",
+   "keyProblem": ""
+  },
+  {
+   "n": 40,
+   "explanation": "Cuối đoạn H, tác giả cho rằng cần chủ động quyết định ai phải chờ, chờ bao lâu và theo thứ tự nào, thay vì cứ giữ cách sắp xếp ban đầu của hệ thống. Cụm \"should be made deliberately\" diễn đạt đúng ý \"a conscious choice\", nên đáp án là YES.",
+   "keyProblem": ""
+  }
+ ]
+}

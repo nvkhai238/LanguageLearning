@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "paradox",
+   "topic": "General",
+   "def": "a situation or statement that seems impossible because it contains two opposite facts, but may be true",
+   "vi": "nghịch lý",
+   "example": "It is a paradox that people with more free time often feel busier.",
+   "exampleVi": "Có một nghịch lý là những người có nhiều thời gian rảnh hơn lại thường thấy bận rộn hơn."
+  },
+  {
+   "word": "paraphrase",
+   "topic": "Communication",
+   "def": "to express what someone has said or written using different words",
+   "vi": "diễn đạt lại, viết lại bằng từ khác",
+   "example": "In your essay introduction, you should paraphrase the question instead of copying it.",
+   "exampleVi": "Trong phần mở bài, bạn nên diễn đạt lại câu hỏi thay vì chép nguyên văn."
+  },
+  {
+   "word": "partially",
+   "topic": "General",
+   "def": "to some degree, but not completely",
+   "vi": "một phần, không hoàn toàn",
+   "example": "The road was partially blocked by a fallen tree, so cars moved slowly.",
+   "exampleVi": "Con đường bị một cây đổ chắn mất một phần nên xe cộ di chuyển chậm."
+  },
+  {
+   "word": "participant",
+   "topic": "Science",
+   "def": "a person who takes part in an activity, event, or study",
+   "vi": "người tham gia",
+   "example": "Each participant in the study kept a sleep diary for two weeks.",
+   "exampleVi": "Mỗi người tham gia nghiên cứu đều ghi nhật ký giấc ngủ trong hai tuần."
+  },
+  {
+   "word": "partly",
+   "topic": "General",
+   "def": "to some degree, but not completely",
+   "vi": "một phần, phần nào",
+   "example": "The accident was partly my fault because I was not looking ahead.",
+   "exampleVi": "Vụ tai nạn một phần là lỗi của tôi vì tôi đã không nhìn về phía trước."
+  },
+  {
+   "word": "patent",
+   "topic": "Business",
+   "def": "an official right to be the only one to make or sell a new invention",
+   "vi": "bằng sáng chế",
+   "example": "The company holds a patent on its new battery, so rivals cannot copy it.",
+   "exampleVi": "Công ty nắm giữ bằng sáng chế cho loại pin mới nên các đối thủ không thể sao chép."
+  },
+  {
+   "word": "pedestrian",
+   "topic": "Travel",
+   "def": "a person who is walking, especially in an area where vehicles go",
+   "vi": "người đi bộ",
+   "example": "The driver stopped to let a pedestrian cross the busy street.",
+   "exampleVi": "Tài xế dừng lại để nhường một người đi bộ băng qua con phố đông đúc."
+  },
+  {
+   "word": "pending",
+   "topic": "Work",
+   "def": "waiting to be decided, completed, or dealt with",
+   "vi": "đang chờ xử lý, chưa giải quyết",
+   "example": "Her visa application is still pending, so she cannot book a flight yet.",
+   "exampleVi": "Đơn xin thị thực của cô ấy vẫn đang chờ xử lý nên cô ấy chưa thể đặt vé máy bay."
+  },
+  {
+   "word": "penetration",
+   "topic": "Science",
+   "def": "the process of entering or passing through something",
+   "vi": "sự thâm nhập, sự xuyên qua",
+   "example": "Thick curtains reduce the penetration of sunlight into the room during summer.",
+   "exampleVi": "Rèm dày làm giảm sự xuyên qua của ánh nắng vào phòng trong mùa hè."
+  },
+  {
+   "word": "perceptible",
+   "topic": "General",
+   "def": "able to be seen, heard, felt, or noticed",
+   "vi": "có thể nhận thấy, có thể cảm nhận được",
+   "example": "There was a perceptible change in his voice when he mentioned his father.",
+   "exampleVi": "Có thể nhận thấy giọng anh ấy thay đổi khi anh nhắc đến cha mình."
+  },
+  {
+   "word": "performance",
+   "topic": "Work",
+   "def": "how well a person, organisation, or machine does something",
+   "vi": "hiệu suất, thành tích, kết quả thực hiện",
+   "example": "The manager praised the team for its excellent performance this year.",
+   "exampleVi": "Người quản lý khen ngợi cả nhóm vì thành tích làm việc xuất sắc trong năm nay."
+  },
+  {
+   "word": "periodic",
+   "topic": "General",
+   "def": "happening again and again, often at regular times",
+   "vi": "định kỳ",
+   "example": "The lift needs periodic safety checks, usually once every three months.",
+   "exampleVi": "Thang máy cần được kiểm tra an toàn định kỳ, thường là ba tháng một lần."
+  },
+  {
+   "word": "peripheral",
+   "topic": "General",
+   "def": "less important than, or not central to, the main issue or activity",
+   "vi": "thứ yếu, bên lề",
+   "example": "Let us focus on the budget and leave the peripheral issues for later.",
+   "exampleVi": "Chúng ta hãy tập trung vào ngân sách và để những vấn đề thứ yếu lại sau."
+  },
+  {
+   "word": "permeate",
+   "topic": "Society",
+   "def": "to spread through every part of a place, group, or situation",
+   "vi": "lan tỏa khắp, thấm sâu vào",
+   "example": "Digital technology now permeates almost every aspect of our daily lives.",
+   "exampleVi": "Công nghệ số ngày nay len lỏi vào hầu hết mọi khía cạnh trong đời sống hằng ngày của chúng ta."
+  },
+  {
+   "word": "permissible",
+   "topic": "Society",
+   "def": "allowed by a rule, law, or accepted standard",
+   "vi": "được phép, có thể chấp nhận",
+   "example": "The noise from the factory was above the permissible level set by law.",
+   "exampleVi": "Tiếng ồn từ nhà máy vượt quá mức cho phép theo quy định của pháp luật."
+  },
+  {
+   "word": "permissive",
+   "topic": "Society",
+   "def": "giving people a lot of freedom and having few strict rules",
+   "vi": "dễ dãi, thoáng",
+   "example": "Permissive parents rarely set rules, so their children often stay up very late.",
+   "exampleVi": "Cha mẹ dễ dãi hiếm khi đặt ra quy tắc nên con cái họ thường thức rất khuya."
+  },
+  {
+   "word": "permitted",
+   "topic": "General",
+   "def": "allowed someone to do something, or allowed something to happen",
+   "vi": "đã cho phép, được cho phép",
+   "example": "The museum permitted visitors to take photos, but only without flash.",
+   "exampleVi": "Bảo tàng đã cho phép khách tham quan chụp ảnh, nhưng không được dùng đèn flash."
+  },
+  {
+   "word": "perpetual",
+   "topic": "General",
+   "def": "continuing all the time without stopping or changing",
+   "vi": "không ngừng, triền miên, vĩnh viễn",
+   "example": "People near the airport have to live with the perpetual noise of planes.",
+   "exampleVi": "Người dân gần sân bay phải sống chung với tiếng ồn không ngừng của máy bay."
+  },
+  {
+   "word": "persistence",
+   "topic": "Psychology",
+   "def": "the quality of continuing to try even when something is difficult or takes a long time",
+   "vi": "sự kiên trì, sự bền bỉ",
+   "example": "Her persistence paid off when she finally passed the exam on her fourth attempt.",
+   "exampleVi": "Sự kiên trì của cô ấy đã được đền đáp khi cuối cùng cô thi đỗ ở lần thứ tư."
+  },
+  {
+   "word": "persistent",
+   "topic": "Health",
+   "def": "continuing for a long time or happening again and again",
+   "vi": "dai dẳng, kéo dài",
+   "example": "He saw a doctor about a persistent cough that had lasted six weeks.",
+   "exampleVi": "Anh ấy đi khám bác sĩ vì cơn ho dai dẳng đã kéo dài sáu tuần."
+  },
+  {
+   "word": "personality",
+   "topic": "Psychology",
+   "def": "the qualities that make someone think, feel, and behave in their own way",
+   "vi": "tính cách, cá tính",
+   "example": "My sisters look alike, but each has a very different personality.",
+   "exampleVi": "Các chị em gái của tôi trông giống nhau, nhưng mỗi người có một tính cách rất khác."
+  },
+  {
+   "word": "persuade",
+   "topic": "Communication",
+   "def": "to make someone agree to do something by giving them good reasons",
+   "vi": "thuyết phục",
+   "example": "I tried to persuade my father to stop smoking for his health.",
+   "exampleVi": "Tôi đã cố thuyết phục bố bỏ thuốc lá vì sức khỏe của ông."
+  },
+  {
+   "word": "persuasion",
+   "topic": "Communication",
+   "def": "the act of getting someone to agree to or do something by giving reasons",
+   "vi": "sự thuyết phục",
+   "example": "After a lot of gentle persuasion, Grandma agreed to try a smartphone.",
+   "exampleVi": "Sau nhiều lần được thuyết phục nhẹ nhàng, bà đã đồng ý dùng thử điện thoại thông minh."
+  },
+  {
+   "word": "persuasive",
+   "topic": "Communication",
+   "def": "able to make people believe something or agree to do it",
+   "vi": "có sức thuyết phục, giàu sức thuyết phục",
+   "example": "She gave such a persuasive speech that most of the audience changed their minds.",
+   "exampleVi": "Cô ấy có một bài phát biểu giàu sức thuyết phục đến mức hầu hết khán giả đã đổi ý."
+  },
+  {
+   "word": "pertain",
+   "topic": "General",
+   "def": "to be connected with or apply to a particular subject, person, or situation",
+   "vi": "liên quan đến, thuộc về",
+   "example": "Please send us any documents that pertain to your insurance claim.",
+   "exampleVi": "Vui lòng gửi cho chúng tôi mọi giấy tờ liên quan đến yêu cầu bồi thường bảo hiểm của bạn."
+  },
+  {
+   "word": "pervade",
+   "topic": "Emotions",
+   "def": "to spread through and be noticeable in every part of a place or thing",
+   "vi": "bao trùm, lan khắp, tràn ngập",
+   "example": "A sense of fear pervaded the office after the job cuts were announced.",
+   "exampleVi": "Cảm giác lo sợ bao trùm văn phòng sau khi việc cắt giảm nhân sự được công bố."
+  },
+  {
+   "word": "pessimistic",
+   "topic": "Emotions",
+   "def": "expecting bad things to happen or seeing only the negative side",
+   "vi": "bi quan",
+   "example": "Many young people are pessimistic about ever being able to buy a home.",
+   "exampleVi": "Nhiều người trẻ bi quan về khả năng mua được nhà."
+  },
+  {
+   "word": "pest",
+   "topic": "Animals",
+   "def": "an insect or animal that damages crops, food, or property",
+   "vi": "loài gây hại, sâu bệnh, sâu hại",
+   "example": "This tiny insect is a serious pest that destroys rice crops every year.",
+   "exampleVi": "Loài côn trùng nhỏ bé này là loài gây hại nghiêm trọng, năm nào cũng phá hoại lúa."
+  },
+  {
+   "word": "pesticide",
+   "topic": "Environment",
+   "def": "a chemical used to kill insects or other creatures that damage crops",
+   "vi": "thuốc trừ sâu",
+   "example": "Wash the fruit carefully to remove any pesticide left on the skin.",
+   "exampleVi": "Hãy rửa trái cây thật kỹ để loại bỏ thuốc trừ sâu còn sót lại trên vỏ."
+  },
+  {
+   "word": "pharmaceutical",
+   "topic": "Health",
+   "def": "connected with making, developing, or selling medicines",
+   "vi": "thuộc dược phẩm, thuộc ngành dược",
+   "example": "Pharmaceutical companies spend billions of dollars developing and testing new drugs.",
+   "exampleVi": "Các công ty dược phẩm chi hàng tỷ đô la để phát triển và thử nghiệm thuốc mới."
+  },
+  {
+   "word": "physical",
+   "topic": "Health",
+   "def": "connected with the body, not the mind",
+   "vi": "thuộc thể chất, thuộc cơ thể",
+   "example": "Regular physical exercise keeps your heart healthy and helps you sleep better.",
+   "exampleVi": "Rèn luyện thể chất đều đặn giúp tim khỏe mạnh và giúp bạn ngủ ngon hơn."
+  },
+  {
+   "word": "pioneering",
+   "topic": "Science",
+   "def": "using or introducing new ideas or methods for the first time",
+   "vi": "tiên phong, đi đầu",
+   "example": "Her pioneering research led to the first successful treatment for the disease.",
+   "exampleVi": "Nghiên cứu tiên phong của bà đã dẫn đến phương pháp đầu tiên điều trị thành công căn bệnh này."
+  },
+  {
+   "word": "pipeline",
+   "topic": "Technology",
+   "def": "a long line of connected tubes that carries oil, gas, or water over long distances",
+   "vi": "đường ống dẫn",
+   "example": "The new pipeline carries natural gas from the coast to the capital.",
+   "exampleVi": "Đường ống dẫn mới vận chuyển khí đốt tự nhiên từ vùng ven biển đến thủ đô."
+  },
+  {
+   "word": "placement",
+   "topic": "Education",
+   "def": "a temporary job that gives a student practical experience as part of a course",
+   "vi": "kỳ thực tập, đợt thực tập",
+   "example": "During her nursing course, she did a three-month placement at a local hospital.",
+   "exampleVi": "Trong khóa học điều dưỡng, cô ấy đã có kỳ thực tập ba tháng tại một bệnh viện địa phương."
+  },
+  {
+   "word": "plantation",
+   "topic": "Environment",
+   "def": "a large farm where crops such as coffee, tea, or rubber are grown",
+   "vi": "đồn điền",
+   "example": "Hundreds of workers pick coffee beans on this plantation every harvest season.",
+   "exampleVi": "Hàng trăm công nhân hái cà phê ở đồn điền này vào mỗi mùa thu hoạch."
+  },
+  {
+   "word": "plateau",
+   "topic": "Environment",
+   "def": "a large area of flat land that is higher than the land around it",
+   "vi": "cao nguyên",
+   "example": "The village lies on a high plateau where the air is cool all year.",
+   "exampleVi": "Ngôi làng nằm trên một cao nguyên có không khí mát mẻ quanh năm."
+  },
+  {
+   "word": "pledge",
+   "topic": "Society",
+   "def": "a serious or formal promise to do or give something",
+   "vi": "lời cam kết, lời hứa",
+   "example": "The government made a pledge to cut carbon emissions by half before 2035.",
+   "exampleVi": "Chính phủ đã đưa ra lời cam kết cắt giảm một nửa lượng khí thải carbon trước năm 2035."
+  },
+  {
+   "word": "plentiful",
+   "topic": "General",
+   "def": "existing in large amounts, so there is more than enough",
+   "vi": "dồi dào, phong phú",
+   "example": "Fresh fruit is cheap and plentiful in the markets during summer.",
+   "exampleVi": "Trái cây tươi vừa rẻ vừa dồi dào ở các khu chợ vào mùa hè."
+  },
+  {
+   "word": "plummet",
+   "topic": "Business",
+   "def": "to fall very quickly and suddenly in amount, value, or level",
+   "vi": "giảm mạnh, lao dốc",
+   "example": "House prices plummeted after the factory closed and thousands of workers left.",
+   "exampleVi": "Giá nhà lao dốc sau khi nhà máy đóng cửa và hàng nghìn công nhân rời đi."
+  },
+  {
+   "word": "polar",
+   "topic": "Environment",
+   "def": "connected with the areas around the North Pole or South Pole",
+   "vi": "thuộc vùng cực, thuộc địa cực",
+   "example": "Rising temperatures are melting polar ice and pushing up sea levels.",
+   "exampleVi": "Nhiệt độ tăng đang làm tan băng ở vùng cực và khiến mực nước biển dâng cao."
+  },
+  {
+   "word": "political",
+   "topic": "Society",
+   "def": "connected with government, public power, or parties that compete in elections",
+   "vi": "thuộc chính trị",
+   "example": "The two main political parties disagree about how to reduce taxes.",
+   "exampleVi": "Hai đảng chính trị lớn bất đồng về cách giảm thuế."
+  },
+  {
+   "word": "poll",
+   "topic": "Society",
+   "def": "a survey in which many people are asked for their opinions",
+   "vi": "cuộc thăm dò ý kiến, cuộc khảo sát",
+   "example": "A recent poll shows that most residents support the new metro line.",
+   "exampleVi": "Một cuộc thăm dò ý kiến gần đây cho thấy phần lớn cư dân ủng hộ tuyến metro mới."
+  },
+  {
+   "word": "pollutant",
+   "topic": "Environment",
+   "def": "a substance that makes air, water, or soil dirty or harmful",
+   "vi": "chất gây ô nhiễm",
+   "example": "Smoke from old trucks is a major pollutant in many large cities.",
+   "exampleVi": "Khói từ xe tải cũ là một chất gây ô nhiễm chính ở nhiều thành phố lớn."
+  },
+  {
+   "word": "pollute",
+   "topic": "Environment",
+   "def": "to make air, water, or land dirty or harmful",
+   "vi": "gây ô nhiễm, làm ô nhiễm",
+   "example": "Factories that pollute the river should pay for cleaning it up.",
+   "exampleVi": "Những nhà máy gây ô nhiễm dòng sông nên trả chi phí làm sạch nó."
+  },
+  {
+   "word": "pollution",
+   "topic": "Environment",
+   "def": "damage to air, water, or land caused by harmful substances or waste",
+   "vi": "sự ô nhiễm, tình trạng ô nhiễm",
+   "example": "Air pollution is so bad today that many people are wearing masks.",
+   "exampleVi": "Hôm nay ô nhiễm không khí nặng đến mức nhiều người phải đeo khẩu trang."
+  },
+  {
+   "word": "polymer",
+   "topic": "Science",
+   "def": "a substance made of very large molecules built from many repeated smaller units",
+   "vi": "polyme, chất trùng hợp",
+   "example": "Plastic bags are made from a polymer that takes centuries to break down.",
+   "exampleVi": "Túi nhựa được làm từ một loại polyme phải mất hàng thế kỷ mới phân hủy."
+  },
+  {
+   "word": "population",
+   "topic": "Society",
+   "def": "all the people who live in an area, or the number of them",
+   "vi": "dân số",
+   "example": "The city's population has doubled to six million in just twenty years.",
+   "exampleVi": "Dân số thành phố đã tăng gấp đôi lên sáu triệu người chỉ trong hai mươi năm."
+  },
+  {
+   "word": "portfolio",
+   "topic": "Work",
+   "def": "a collection of someone's work that shows their skills and experience",
+   "vi": "hồ sơ năng lực, tập tác phẩm",
+   "example": "The designer brought a portfolio of her best work to the job interview.",
+   "exampleVi": "Nhà thiết kế mang theo tập tác phẩm gồm những sản phẩm đẹp nhất của mình đến buổi phỏng vấn."
+  },
+  {
+   "word": "position",
+   "topic": "General",
+   "def": "the place where something is, or the way a body is arranged",
+   "vi": "vị trí, tư thế",
+   "example": "From his position near the window, he could see the whole street.",
+   "exampleVi": "Từ vị trí gần cửa sổ, anh ấy có thể nhìn thấy cả con phố."
+  },
+  {
+   "word": "possess",
+   "topic": "General",
+   "def": "to have or own something, such as an object, skill, or quality",
+   "vi": "sở hữu, có",
+   "example": "Good teachers possess both deep knowledge and a great deal of patience.",
+   "exampleVi": "Giáo viên giỏi có cả kiến thức sâu rộng lẫn sự kiên nhẫn rất lớn."
+  },
+  {
+   "word": "postpone",
+   "topic": "General",
+   "def": "to move an event or action to a later time than planned",
+   "vi": "hoãn, dời lại",
+   "example": "They had to postpone the football match until Sunday because of heavy rain.",
+   "exampleVi": "Họ phải hoãn trận bóng đá đến Chủ nhật vì mưa to."
+  },
+  {
+   "word": "potent",
+   "topic": "Health",
+   "def": "having a very strong effect or influence",
+   "vi": "mạnh, có tác dụng mạnh, có hiệu lực mạnh",
+   "example": "This painkiller is so potent that patients should take only half a tablet.",
+   "exampleVi": "Thuốc giảm đau này có tác dụng mạnh đến mức bệnh nhân chỉ nên uống nửa viên."
+  },
+  {
+   "word": "pottery",
+   "topic": "Culture",
+   "def": "pots, dishes, and other objects made from clay and baked until hard",
+   "vi": "đồ gốm",
+   "example": "Tourists visit the village to buy handmade pottery such as bowls and vases.",
+   "exampleVi": "Du khách đến làng để mua đồ gốm thủ công như bát và bình hoa."
+  },
+  {
+   "word": "power",
+   "topic": "Society",
+   "def": "the ability or right to control people, events, or decisions",
+   "vi": "quyền lực, quyền",
+   "example": "Some people believe that large technology companies have too much power over us.",
+   "exampleVi": "Một số người cho rằng các công ty công nghệ lớn có quá nhiều quyền lực đối với chúng ta."
+  },
+  {
+   "word": "powerful",
+   "topic": "General",
+   "def": "having great strength or a very strong effect",
+   "vi": "mạnh mẽ, hùng mạnh",
+   "example": "A powerful storm destroyed dozens of houses along the coast last night.",
+   "exampleVi": "Một cơn bão mạnh đã phá hủy hàng chục ngôi nhà dọc bờ biển đêm qua."
+  },
+  {
+   "word": "practicable",
+   "topic": "General",
+   "def": "able to be done successfully in a particular situation",
+   "vi": "khả thi, có thể thực hiện được",
+   "example": "Building a tunnel here is not practicable because the ground is too soft.",
+   "exampleVi": "Xây đường hầm ở đây là không khả thi vì nền đất quá mềm."
+  },
+  {
+   "word": "pragmatic",
+   "topic": "General",
+   "def": "dealing with problems in a sensible way that works, rather than following fixed ideas",
+   "vi": "thực tế, thực dụng",
+   "example": "We took a pragmatic approach and repaired the old system instead of replacing it.",
+   "exampleVi": "Chúng tôi chọn cách tiếp cận thực tế là sửa hệ thống cũ thay vì thay mới."
+  },
+  {
+   "word": "precaution",
+   "topic": "Health",
+   "def": "something done in advance to prevent danger or problems",
+   "vi": "biện pháp phòng ngừa, sự đề phòng",
+   "example": "As a precaution, wear a helmet even when you cycle short distances.",
+   "exampleVi": "Để đề phòng, hãy đội mũ bảo hiểm ngay cả khi bạn đạp xe quãng đường ngắn."
+  },
+  {
+   "word": "precede",
+   "topic": "General",
+   "def": "to happen, come, or exist before something else",
+   "vi": "xảy ra trước, đi trước, đứng trước",
+   "example": "A short safety talk will precede the tour of the factory.",
+   "exampleVi": "Một buổi hướng dẫn an toàn ngắn sẽ diễn ra trước chuyến tham quan nhà máy."
+  },
+  {
+   "word": "precedence",
+   "topic": "General",
+   "def": "the right to be dealt with first because of being more important",
+   "vi": "sự ưu tiên, quyền ưu tiên",
+   "example": "In an emergency room, the most serious cases take precedence over minor injuries.",
+   "exampleVi": "Trong phòng cấp cứu, những ca nghiêm trọng nhất được ưu tiên hơn các chấn thương nhẹ."
+  },
+  {
+   "word": "preceding",
+   "topic": "General",
+   "def": "coming or happening immediately before something in time or order",
+   "vi": "trước đó, liền trước",
+   "example": "Sales in March were much higher than in the preceding two months.",
+   "exampleVi": "Doanh số tháng Ba cao hơn nhiều so với hai tháng trước đó."
+  },
+  {
+   "word": "precipitate",
+   "topic": "History",
+   "def": "to make something, usually bad, happen suddenly or sooner than expected",
+   "vi": "đẩy nhanh, thúc đẩy xảy ra sớm hơn",
+   "example": "The sudden collapse of a major bank precipitated a global financial crisis.",
+   "exampleVi": "Sự sụp đổ đột ngột của một ngân hàng lớn đã khiến khủng hoảng tài chính toàn cầu nhanh chóng nổ ra."
+  }
+ ]
+}

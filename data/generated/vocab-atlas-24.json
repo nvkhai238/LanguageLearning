@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "ultraviolet",
+   "topic": "Science",
+   "def": "describing invisible light from the sun that has shorter waves than violet light",
+   "vi": "tử ngoại, cực tím",
+   "example": "Sunscreen protects your skin from the harmful effects of ultraviolet radiation.",
+   "exampleVi": "Kem chống nắng bảo vệ da bạn khỏi tác hại của bức xạ tử ngoại."
+  },
+  {
+   "word": "unaffordable",
+   "topic": "Business",
+   "def": "costing more money than people are able to pay",
+   "vi": "quá đắt đỏ, không đủ tiền chi trả",
+   "example": "House prices in the capital have become unaffordable for most young couples.",
+   "exampleVi": "Giá nhà ở thủ đô đã trở nên quá sức chi trả đối với hầu hết các cặp vợ chồng trẻ."
+  },
+  {
+   "word": "unanimous",
+   "topic": "Society",
+   "def": "agreed on by every member of a group",
+   "vi": "nhất trí, đồng lòng",
+   "example": "The committee reached a unanimous decision, with all ten members supporting the plan.",
+   "exampleVi": "Ủy ban đã đi đến quyết định nhất trí, với cả mười thành viên đều ủng hộ kế hoạch."
+  },
+  {
+   "word": "uncertainty",
+   "topic": "Psychology",
+   "def": "the state of not knowing what is true or what will happen",
+   "vi": "sự không chắc chắn, sự bất định",
+   "example": "There is still a lot of uncertainty about whether the factory will close.",
+   "exampleVi": "Vẫn còn nhiều điều chưa chắc chắn về việc nhà máy có đóng cửa hay không."
+  },
+  {
+   "word": "uncover",
+   "topic": "General",
+   "def": "to find out something that was secret or hidden",
+   "vi": "khám phá ra, phát hiện, vạch trần",
+   "example": "Journalists worked for months to uncover the truth about the missing money.",
+   "exampleVi": "Các nhà báo đã làm việc nhiều tháng để phát hiện ra sự thật về số tiền bị mất."
+  },
+  {
+   "word": "underestimate",
+   "topic": "Psychology",
+   "def": "to think something is smaller, easier or less important than it really is",
+   "vi": "đánh giá thấp, xem nhẹ",
+   "example": "Many students underestimate how much time they need to prepare for the exam.",
+   "exampleVi": "Nhiều học sinh đánh giá thấp lượng thời gian cần thiết để chuẩn bị cho kỳ thi."
+  },
+  {
+   "word": "undergo",
+   "topic": "Health",
+   "def": "to experience a change, a medical treatment or a difficult process",
+   "vi": "trải qua, chịu",
+   "example": "My grandfather will undergo heart surgery at the city hospital next week.",
+   "exampleVi": "Ông tôi sẽ trải qua ca phẫu thuật tim tại bệnh viện thành phố vào tuần tới."
+  },
+  {
+   "word": "undergraduate",
+   "topic": "Education",
+   "def": "a university student who is studying for a first degree",
+   "vi": "sinh viên đại học",
+   "example": "As an undergraduate, she studied biology before starting her master's degree.",
+   "exampleVi": "Khi còn là sinh viên đại học, cô ấy học ngành sinh học trước khi học lên thạc sĩ."
+  },
+  {
+   "word": "underlying",
+   "topic": "General",
+   "def": "being the real cause or basis of something, but not easy to notice",
+   "vi": "cơ bản, sâu xa, tiềm ẩn",
+   "example": "Doctors treated the pain but could not find the underlying cause of it.",
+   "exampleVi": "Các bác sĩ đã điều trị cơn đau nhưng không tìm ra nguyên nhân sâu xa của nó."
+  },
+  {
+   "word": "undermine",
+   "topic": "Psychology",
+   "def": "to gradually make someone's confidence or authority, or something's effect, weaker",
+   "vi": "làm suy yếu, làm suy giảm",
+   "example": "Constant criticism from parents can undermine a child's confidence over time.",
+   "exampleVi": "Sự chỉ trích liên tục từ cha mẹ có thể dần làm suy giảm sự tự tin của trẻ."
+  },
+  {
+   "word": "undertake",
+   "topic": "Work",
+   "def": "to accept responsibility for a task and start doing it",
+   "vi": "đảm nhận, tiến hành",
+   "example": "Our team will undertake a two-year study of air pollution in Hanoi.",
+   "exampleVi": "Nhóm chúng tôi sẽ tiến hành một nghiên cứu kéo dài hai năm về ô nhiễm không khí ở Hà Nội."
+  },
+  {
+   "word": "undertaking",
+   "topic": "Work",
+   "def": "a large or important task or project that needs a lot of effort",
+   "vi": "công việc lớn, dự án lớn",
+   "example": "Building a metro system is a huge undertaking that requires years of planning.",
+   "exampleVi": "Xây dựng hệ thống tàu điện ngầm là một dự án lớn đòi hỏi nhiều năm lên kế hoạch."
+  },
+  {
+   "word": "undoubtedly",
+   "topic": "General",
+   "def": "used to say that something is certainly true",
+   "vi": "chắc chắn, không nghi ngờ gì",
+   "example": "The internet has undoubtedly changed the way people learn foreign languages.",
+   "exampleVi": "Không nghi ngờ gì, internet đã thay đổi cách mọi người học ngoại ngữ."
+  },
+  {
+   "word": "unemployed",
+   "topic": "Work",
+   "def": "not having a paid job but able to work",
+   "vi": "thất nghiệp",
+   "example": "He has been unemployed since the company closed, so he is applying for jobs.",
+   "exampleVi": "Anh ấy thất nghiệp từ khi công ty đóng cửa nên đang nộp đơn xin việc."
+  },
+  {
+   "word": "uniformly",
+   "topic": "General",
+   "def": "in the same way or to the same degree everywhere",
+   "vi": "đồng đều, đồng nhất",
+   "example": "Stir the paint well so that the colour spreads uniformly across the wall.",
+   "exampleVi": "Hãy khuấy sơn thật kỹ để màu trải đồng đều trên khắp bức tường."
+  },
+  {
+   "word": "unify",
+   "topic": "Society",
+   "def": "to join separate parts or groups together to make one",
+   "vi": "thống nhất, hợp nhất",
+   "example": "The new leader promised to unify the divided country and end the conflict.",
+   "exampleVi": "Nhà lãnh đạo mới hứa sẽ thống nhất đất nước bị chia rẽ và chấm dứt xung đột."
+  },
+  {
+   "word": "unit",
+   "topic": "General",
+   "def": "a single part of something larger",
+   "vi": "đơn vị, bộ phận",
+   "example": "The family is often described as the basic unit of society.",
+   "exampleVi": "Gia đình thường được coi là đơn vị cơ bản của xã hội."
+  },
+  {
+   "word": "universally",
+   "topic": "General",
+   "def": "by everyone, or in every place or situation",
+   "vi": "một cách phổ biến, trên toàn thế giới, bởi tất cả mọi người",
+   "example": "A smile is almost universally understood as a sign of friendliness.",
+   "exampleVi": "Nụ cười hầu như được tất cả mọi người hiểu là dấu hiệu của sự thân thiện."
+  },
+  {
+   "word": "unlikely",
+   "topic": "General",
+   "def": "probably not going to happen or be true",
+   "vi": "khó có khả năng, khó xảy ra",
+   "example": "It is unlikely to rain today because the sky is completely clear.",
+   "exampleVi": "Hôm nay khó có khả năng mưa vì bầu trời hoàn toàn quang đãng."
+  },
+  {
+   "word": "unprecedented",
+   "topic": "History",
+   "def": "never having happened or existed before",
+   "vi": "chưa từng có, chưa từng thấy",
+   "example": "The pandemic caused unprecedented changes to the way people work and travel.",
+   "exampleVi": "Đại dịch đã gây ra những thay đổi chưa từng có trong cách mọi người làm việc và đi lại."
+  },
+  {
+   "word": "unwarranted",
+   "topic": "General",
+   "def": "not reasonable or fair because there is no good reason for it",
+   "vi": "vô căn cứ, không chính đáng",
+   "example": "Tests showed the water was safe, so the public's fears were unwarranted.",
+   "exampleVi": "Các xét nghiệm cho thấy nước an toàn, nên nỗi lo sợ của người dân là vô căn cứ."
+  },
+  {
+   "word": "upbringing",
+   "topic": "Society",
+   "def": "the way a child is cared for and taught by parents",
+   "vi": "sự nuôi dạy, sự dạy dỗ",
+   "example": "She had a strict upbringing, and her parents never let her stay out late.",
+   "exampleVi": "Cô ấy được nuôi dạy nghiêm khắc, và bố mẹ không bao giờ cho cô đi chơi khuya."
+  },
+  {
+   "word": "uphold",
+   "topic": "Society",
+   "def": "to support and protect a law, principle or standard so that it continues",
+   "vi": "giữ vững, duy trì, bảo vệ",
+   "example": "Police officers have a duty to uphold the law and protect the public.",
+   "exampleVi": "Cảnh sát có nhiệm vụ bảo vệ pháp luật và bảo vệ người dân."
+  },
+  {
+   "word": "upkeep",
+   "topic": "Business",
+   "def": "the work or cost of keeping something in good condition",
+   "vi": "sự bảo dưỡng, chi phí bảo trì",
+   "example": "The upkeep of this old house costs the family thousands of dollars every year.",
+   "exampleVi": "Việc bảo dưỡng ngôi nhà cũ này tiêu tốn của gia đình hàng nghìn đô la mỗi năm."
+  },
+  {
+   "word": "urge",
+   "topic": "Communication",
+   "def": "to strongly advise or ask someone to do something",
+   "vi": "thúc giục, kêu gọi",
+   "example": "Health experts urge people to exercise regularly and eat less sugar.",
+   "exampleVi": "Các chuyên gia y tế kêu gọi mọi người tập thể dục thường xuyên và ăn ít đường hơn."
+  },
+  {
+   "word": "usage",
+   "topic": "General",
+   "def": "the way something is used, or how much of it is used",
+   "vi": "cách sử dụng, mức sử dụng",
+   "example": "Electricity usage rises sharply in summer when everyone turns on the air conditioning.",
+   "exampleVi": "Mức sử dụng điện tăng mạnh vào mùa hè khi mọi người đều bật điều hòa."
+  },
+  {
+   "word": "utilise",
+   "topic": "Technology",
+   "def": "to make effective use of something for a particular purpose",
+   "vi": "tận dụng, sử dụng",
+   "example": "Farmers can utilise solar power to pump water to their fields.",
+   "exampleVi": "Nông dân có thể tận dụng năng lượng mặt trời để bơm nước ra đồng ruộng."
+  },
+  {
+   "word": "utmost",
+   "topic": "General",
+   "def": "the greatest or highest possible",
+   "vi": "hết sức, tối đa, cực kỳ",
+   "example": "Patient safety is of the utmost importance in every hospital.",
+   "exampleVi": "An toàn của bệnh nhân là điều hết sức quan trọng ở mọi bệnh viện."
+  },
+  {
+   "word": "vaccinate",
+   "topic": "Health",
+   "def": "to give someone a substance, often by injection, that protects them against a disease",
+   "vi": "tiêm chủng, tiêm vắc-xin",
+   "example": "Nurses visited the village to vaccinate all the children against measles.",
+   "exampleVi": "Các y tá đã đến làng để tiêm vắc-xin phòng bệnh sởi cho tất cả trẻ em."
+  },
+  {
+   "word": "vaccination",
+   "topic": "Health",
+   "def": "the act of giving someone a substance that protects them against a disease",
+   "vi": "sự tiêm chủng, việc tiêm vắc-xin",
+   "example": "Vaccination has saved millions of lives by preventing the spread of serious diseases.",
+   "exampleVi": "Tiêm chủng đã cứu sống hàng triệu người nhờ ngăn chặn sự lây lan của các bệnh nguy hiểm."
+  },
+  {
+   "word": "vague",
+   "topic": "Communication",
+   "def": "not clear or not giving enough details",
+   "vi": "mơ hồ, không rõ ràng",
+   "example": "His directions were so vague that we got lost on the way.",
+   "exampleVi": "Lời chỉ đường của anh ấy mơ hồ đến mức chúng tôi bị lạc trên đường đi."
+  },
+  {
+   "word": "valley",
+   "topic": "Environment",
+   "def": "an area of low land between hills or mountains, often with a river",
+   "vi": "thung lũng",
+   "example": "From the top of the mountain, we could see a river running through the valley.",
+   "exampleVi": "Từ đỉnh núi, chúng tôi có thể nhìn thấy một con sông chảy qua thung lũng."
+  },
+  {
+   "word": "value",
+   "topic": "Business",
+   "def": "how much something is worth or how important it is",
+   "vi": "giá trị",
+   "example": "The value of the house has doubled since they bought it ten years ago.",
+   "exampleVi": "Giá trị của ngôi nhà đã tăng gấp đôi kể từ khi họ mua nó mười năm trước."
+  },
+  {
+   "word": "vapour",
+   "topic": "Science",
+   "def": "very small drops of liquid in the air, or a gas formed by heating a liquid",
+   "vi": "hơi, hơi nước",
+   "example": "When water boils, it turns into vapour and rises into the air.",
+   "exampleVi": "Khi nước sôi, nó chuyển thành hơi và bay lên không khí."
+  },
+  {
+   "word": "variable",
+   "topic": "General",
+   "def": "often changing, or likely to change",
+   "vi": "hay thay đổi, biến đổi, không ổn định",
+   "example": "The weather here is highly variable, so bring both a coat and sunglasses.",
+   "exampleVi": "Thời tiết ở đây rất hay thay đổi, vì vậy hãy mang theo cả áo khoác và kính râm."
+  },
+  {
+   "word": "variance",
+   "topic": "Science",
+   "def": "the amount by which two or more things are different",
+   "vi": "sự khác biệt, sự chênh lệch",
+   "example": "There was considerable variance in test scores between the city and rural schools.",
+   "exampleVi": "Có sự chênh lệch đáng kể về điểm thi giữa các trường ở thành phố và nông thôn."
+  },
+  {
+   "word": "variant",
+   "topic": "Science",
+   "def": "a form of something that is slightly different from other forms of it",
+   "vi": "biến thể, dạng khác",
+   "example": "Scientists have discovered a new variant of the virus that spreads more quickly.",
+   "exampleVi": "Các nhà khoa học đã phát hiện một biến thể mới của vi-rút lây lan nhanh hơn."
+  },
+  {
+   "word": "variation",
+   "topic": "General",
+   "def": "a change or difference in the amount, level or form of something",
+   "vi": "sự biến đổi, sự thay đổi, sự khác biệt",
+   "example": "The chart shows little variation in temperature between winter and summer.",
+   "exampleVi": "Biểu đồ cho thấy có ít sự khác biệt về nhiệt độ giữa mùa đông và mùa hè."
+  },
+  {
+   "word": "vary",
+   "topic": "General",
+   "def": "to be different or to change according to the situation",
+   "vi": "thay đổi, khác nhau",
+   "example": "Hotel prices vary depending on the season and the size of the room.",
+   "exampleVi": "Giá khách sạn thay đổi tùy theo mùa và diện tích phòng."
+  },
+  {
+   "word": "vegan",
+   "topic": "Health",
+   "def": "a person who does not eat or use anything that comes from animals",
+   "vi": "người ăn thuần chay",
+   "example": "As a vegan, she avoids eggs, milk and honey as well as meat.",
+   "exampleVi": "Là người ăn thuần chay, cô ấy tránh cả trứng, sữa và mật ong cũng như thịt."
+  },
+  {
+   "word": "vegetarian",
+   "topic": "Health",
+   "def": "a person who does not eat meat or fish",
+   "vi": "người ăn chay",
+   "example": "My sister is a vegetarian, so we ordered tofu and vegetables for her.",
+   "exampleVi": "Chị tôi là người ăn chay nên chúng tôi đã gọi đậu phụ và rau cho chị ấy."
+  },
+  {
+   "word": "velocity",
+   "topic": "Science",
+   "def": "the speed at which something moves in a particular direction",
+   "vi": "vận tốc",
+   "example": "The scientists measured the velocity of the rocket as it left the atmosphere.",
+   "exampleVi": "Các nhà khoa học đã đo vận tốc của tên lửa khi nó rời khỏi khí quyển."
+  },
+  {
+   "word": "verbal",
+   "topic": "Communication",
+   "def": "spoken, not written",
+   "vi": "bằng lời nói, bằng miệng",
+   "example": "They only had a verbal agreement, so there was no written proof of the deal.",
+   "exampleVi": "Họ chỉ có thỏa thuận bằng miệng nên không có bằng chứng văn bản nào về giao dịch."
+  },
+  {
+   "word": "verge",
+   "topic": "General",
+   "def": "the point when something is just about to happen",
+   "vi": "bờ vực, sắp sửa, ngưỡng",
+   "example": "The company was on the verge of bankruptcy when a new investor saved it.",
+   "exampleVi": "Công ty đang trên bờ vực phá sản thì một nhà đầu tư mới đã cứu nó."
+  },
+  {
+   "word": "verification",
+   "topic": "Technology",
+   "def": "the process of checking that something is true or correct",
+   "vi": "sự xác minh, sự xác thực",
+   "example": "The bank requires verification of your identity before you can open an account.",
+   "exampleVi": "Ngân hàng yêu cầu xác minh danh tính trước khi bạn có thể mở tài khoản."
+  },
+  {
+   "word": "verify",
+   "topic": "General",
+   "def": "to check or prove that something is true or correct",
+   "vi": "xác minh, kiểm chứng",
+   "example": "Always verify information from social media before you share it with others.",
+   "exampleVi": "Hãy luôn kiểm chứng thông tin trên mạng xã hội trước khi chia sẻ với người khác."
+  },
+  {
+   "word": "vernacular",
+   "topic": "Culture",
+   "def": "the everyday language that ordinary people speak in a particular area",
+   "vi": "tiếng địa phương, tiếng bản xứ, ngôn ngữ thường ngày",
+   "example": "The priest spoke in the local vernacular so that the villagers could understand him.",
+   "exampleVi": "Vị linh mục nói bằng tiếng địa phương để dân làng có thể hiểu ông."
+  },
+  {
+   "word": "vessel",
+   "topic": "Travel",
+   "def": "a ship or a large boat",
+   "vi": "tàu, thuyền lớn",
+   "example": "The fishing vessel returned to port just before the storm arrived.",
+   "exampleVi": "Chiếc tàu đánh cá đã trở về cảng ngay trước khi cơn bão ập đến."
+  },
+  {
+   "word": "viable",
+   "topic": "Business",
+   "def": "able to work well or succeed in practice",
+   "vi": "khả thi, có thể thành công",
+   "example": "Wind power is now a viable alternative to coal in many countries.",
+   "exampleVi": "Điện gió hiện là một giải pháp khả thi thay thế than đá ở nhiều quốc gia."
+  },
+  {
+   "word": "viewpoint",
+   "topic": "Communication",
+   "def": "a particular way of thinking about a subject",
+   "vi": "quan điểm, góc nhìn",
+   "example": "Try to consider the issue from your parents' viewpoint before you argue with them.",
+   "exampleVi": "Hãy thử xem xét vấn đề từ góc nhìn của bố mẹ trước khi bạn tranh cãi với họ."
+  },
+  {
+   "word": "violate",
+   "topic": "Society",
+   "def": "to break a law, rule or agreement",
+   "vi": "vi phạm",
+   "example": "Companies that violate environmental laws should pay heavy fines.",
+   "exampleVi": "Các công ty vi phạm luật môi trường nên phải nộp phạt nặng."
+  },
+  {
+   "word": "violation",
+   "topic": "Society",
+   "def": "an action that breaks a law, rule or agreement",
+   "vi": "sự vi phạm, hành vi vi phạm",
+   "example": "Using a phone while driving is a serious violation of traffic law.",
+   "exampleVi": "Sử dụng điện thoại khi lái xe là hành vi vi phạm nghiêm trọng luật giao thông."
+  },
+  {
+   "word": "violent",
+   "topic": "Society",
+   "def": "using physical force to hurt people or damage things",
+   "vi": "bạo lực, hung bạo",
+   "example": "The protest became violent when some people started throwing stones at the police.",
+   "exampleVi": "Cuộc biểu tình trở nên bạo lực khi một số người bắt đầu ném đá vào cảnh sát."
+  },
+  {
+   "word": "visible",
+   "topic": "General",
+   "def": "able to be seen",
+   "vi": "có thể nhìn thấy, hữu hình",
+   "example": "On a clear night, thousands of stars are visible from the beach.",
+   "exampleVi": "Vào đêm quang đãng, có thể nhìn thấy hàng nghìn ngôi sao từ bãi biển."
+  },
+  {
+   "word": "visualize",
+   "topic": "Psychology",
+   "def": "to form a picture of someone or something in your mind",
+   "vi": "hình dung, mường tượng",
+   "example": "Before a race, the swimmer closes her eyes and tries to visualize winning.",
+   "exampleVi": "Trước cuộc đua, nữ vận động viên bơi lội nhắm mắt và cố hình dung cảnh mình chiến thắng."
+  },
+  {
+   "word": "volatile",
+   "topic": "Business",
+   "def": "likely to change suddenly and in ways that are hard to predict",
+   "vi": "dễ biến động, bất ổn",
+   "example": "Oil prices are so volatile that they can rise or fall sharply overnight.",
+   "exampleVi": "Giá dầu dễ biến động đến mức có thể tăng hoặc giảm mạnh chỉ sau một đêm."
+  },
+  {
+   "word": "vote",
+   "topic": "Society",
+   "def": "to formally show your choice in an election or a group decision",
+   "vi": "bỏ phiếu, bầu, biểu quyết",
+   "example": "Citizens over eighteen can vote for a new president this November.",
+   "exampleVi": "Công dân trên mười tám tuổi có thể bỏ phiếu bầu tổng thống mới vào tháng Mười Một này."
+  },
+  {
+   "word": "vulnerability",
+   "topic": "Psychology",
+   "def": "the state of being easy to hurt, harm or attack",
+   "vi": "sự dễ bị tổn thương, tính dễ bị tổn hại",
+   "example": "The flood revealed the vulnerability of coastal towns to extreme weather.",
+   "exampleVi": "Trận lũ đã cho thấy sự dễ bị tổn thương của các thị trấn ven biển trước thời tiết cực đoan."
+  },
+  {
+   "word": "vulnerable",
+   "topic": "Society",
+   "def": "easily hurt, attacked or badly affected by something",
+   "vi": "dễ bị tổn thương, dễ bị tổn hại, yếu thế",
+   "example": "Elderly people are especially vulnerable to the flu during cold winters.",
+   "exampleVi": "Người cao tuổi đặc biệt dễ bị tổn hại bởi bệnh cúm trong những mùa đông lạnh giá."
+  },
+  {
+   "word": "warehouse",
+   "topic": "Business",
+   "def": "a large building for storing goods before they are sold or sent out",
+   "vi": "nhà kho, kho hàng",
+   "example": "Online orders are packed in a large warehouse and delivered the next day.",
+   "exampleVi": "Các đơn hàng trực tuyến được đóng gói tại một nhà kho lớn và giao vào ngày hôm sau."
+  },
+  {
+   "word": "warn",
+   "topic": "Communication",
+   "def": "to tell someone about a possible danger or problem",
+   "vi": "cảnh báo, báo trước",
+   "example": "The signs warn swimmers about strong waves near the rocks.",
+   "exampleVi": "Các biển báo cảnh báo người bơi về sóng mạnh gần các tảng đá."
+  },
+  {
+   "word": "wealth",
+   "topic": "Business",
+   "def": "a large amount of money, property and other valuable things that someone owns",
+   "vi": "sự giàu có, của cải, tài sản",
+   "example": "He built his wealth by investing in property and technology companies.",
+   "exampleVi": "Ông ấy gây dựng khối tài sản của mình nhờ đầu tư vào bất động sản và các công ty công nghệ."
+  }
+ ]
+}

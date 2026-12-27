@@ -1,0 +1,154 @@
+{
+ "items": [
+  {
+   "id": "wp_core_gt1_informal_thanks_and_invitation",
+   "title": "Thanking Ana and Inviting Her Over",
+   "topic": "Society",
+   "outline": [
+    "Mở thư bằng “Dear Ana,” và kết thư bằng “Take care,” rồi ký tên riêng để giữ giọng điệu thân mật.",
+    "Cảm ơn Ana đã cho ở nhờ hai tuần trong tháng Sáu. Dùng thì quá khứ để kể lại một kỷ niệm nhỏ và cho biết sự giúp đỡ của bạn ấy có ý nghĩa thế nào.",
+    "Kể về căn hộ mới phía trên tiệm bánh ở phố Ferrers, khung cửa sổ lớn và tiếng lò nướng hoạt động từ sáng sớm.",
+    "Dùng thì hiện tại đơn và hiện tại tiếp diễn để kể về đồng nghiệp, công việc ở studio và những điều mình vẫn đang làm quen.",
+    "Mời Ana đến chơi vào cuối tuần cuối cùng của tháng Mười, từ thứ Sáu đến Chủ nhật, để cùng đi chợ mùa thu hoạch.",
+    "Không cần ghi địa chỉ. Tránh lối viết quá trang trọng và chỉ nên dùng một dấu chấm than trong cả thư."
+   ],
+   "phrases": [
+    {
+     "en": "put me up for two weeks",
+     "vi": "cho mình ở nhờ hai tuần"
+    },
+    {
+     "en": "settle into a new job",
+     "vi": "dần quen với công việc mới"
+    },
+    {
+     "en": "make all the difference to me",
+     "vi": "giúp ích cho mình rất nhiều"
+    },
+    {
+     "en": "get my bearings in a new city",
+     "vi": "dần quen đường sá ở thành phố mới"
+    },
+    {
+     "en": "come and stay with me",
+     "vi": "đến chơi và ở lại nhà mình"
+    },
+    {
+     "en": "take over the whole street",
+     "vi": "chiếm trọn cả con phố"
+    },
+    {
+     "en": "let me know if you can make it",
+     "vi": "báo cho mình biết bạn có đến được không nhé"
+    },
+    {
+     "en": "live above a bakery",
+     "vi": "sống ở tầng trên của một tiệm bánh"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "Thanks a lot for letting me stay at your place for two weeks in June.",
+     "right": "Dear Ana,\n\nThanks a lot for letting me stay at your place for two weeks in June.",
+     "reason": "The task explicitly requires the letter to begin with the greeting “Dear Ana,”."
+    }
+   ]
+  },
+  {
+   "id": "wp_core_t2_opinion_car_free_city_centres",
+   "title": "Banning Private Cars from City Centres",
+   "topic": "Environment",
+   "outline": [
+    "Mở bài bằng vấn đề ô nhiễm không khí và ùn tắc. Nêu rõ rằng bạn ủng hộ mục tiêu giảm xe nhưng không đồng ý áp dụng lệnh cấm hoàn toàn ở mọi thành phố lớn.",
+    "Ở đoạn thân bài thứ nhất, giải thích vì sao cấm xe lâu dài có thể hiệu quả hơn việc chỉ hạn chế xe vào một số thời điểm.",
+    "So sánh việc tài xế chỉ đổi tuyến đường khi bị hạn chế với khả năng cải tạo lòng đường và chỗ đỗ xe thành không gian cho người đi bộ khi cấm xe lâu dài.",
+    "Ở đoạn thân bài thứ hai, nhắc lại điều kiện để bạn ủng hộ lệnh cấm. Lấy ví dụ người tan ca lúc 11 giờ đêm trong khi chuyến tàu cuối cùng rời bến lúc 10 giờ.",
+    "Kết luận rằng nơi nào đã có phương tiện công cộng đáp ứng nhu cầu thì có thể cấm xe, còn nơi khác cần phát triển mạng lưới này trước.",
+    "Dùng thì hiện tại đơn để lập luận, tránh tự đặt số liệu hoặc khẳng định rằng mọi người và mọi thành phố đều chịu tác động như nhau."
+   ],
+   "phrases": [
+    {
+     "en": "be under discussion",
+     "vi": "đang được bàn thảo"
+    },
+    {
+     "en": "free up space for pedestrians",
+     "vi": "dành thêm không gian cho người đi bộ"
+    },
+    {
+     "en": "have a knock-on effect on nearby streets",
+     "vi": "gây ảnh hưởng dây chuyền đến các tuyến phố lân cận"
+    },
+    {
+     "en": "be justified on the grounds of public health",
+     "vi": "có cơ sở chính đáng vì lý do sức khỏe cộng đồng"
+    },
+    {
+     "en": "a step change in public transport provision",
+     "vi": "bước cải thiện lớn trong việc cung cấp dịch vụ giao thông công cộng"
+    },
+    {
+     "en": "make provision for shift workers",
+     "vi": "có phương án đáp ứng nhu cầu của người làm việc theo ca"
+    },
+    {
+     "en": "be dependent on private cars",
+     "vi": "phụ thuộc vào ô tô cá nhân"
+    },
+    {
+     "en": "rule out a complete ban entirely",
+     "vi": "bác bỏ hẳn phương án cấm hoàn toàn"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_core_t2_discussion_online_university_courses",
+   "title": "Online and On-Campus University Teaching",
+   "topic": "Education",
+   "outline": [
+    "Giới thiệu cả hai quan điểm và nêu ý kiến ngay trong mở bài. Học trực tuyến giúp nhiều người có cơ hội học đại học hơn, nhưng các môn cần thực hành có người hướng dẫn vẫn phải có giờ học trực tiếp.",
+    "Ở đoạn thân bài thứ nhất, giải thích cách bài giảng ghi sẵn giúp sinh viên sắp xếp việc học theo ca làm hoặc thời gian chăm con.",
+    "Minh họa bằng trường hợp một nhân viên vận chuyển bệnh nhân trong bệnh viện muốn học lấy bằng quản lý nhưng phải làm việc vào giờ lên lớp.",
+    "Ở đoạn thân bài thứ hai, nhắc lại giới hạn của việc học trực tuyến. Giải thích vì sao giảng viên cần trực tiếp quan sát, sửa lỗi và đánh giá một số kỹ năng thực hành.",
+    "Lấy ví dụ sinh viên điều dưỡng được chỉnh tư thế cổ tay ngay khi tập đặt kim luồn tĩnh mạch.",
+    "Kết bài bằng cách phân biệt các môn chủ yếu cần đọc, thảo luận và viết với các môn cần thực hành dưới sự giám sát. Dùng thì hiện tại đơn để trình bày lập luận."
+   ],
+   "phrases": [
+    {
+     "en": "widen access to higher education",
+     "vi": "mở rộng cơ hội học đại học"
+    },
+    {
+     "en": "fit study around work commitments",
+     "vi": "sắp xếp việc học sao cho phù hợp với lịch làm việc"
+    },
+    {
+     "en": "teach a course at a distance",
+     "vi": "giảng dạy một khóa học từ xa"
+    },
+    {
+     "en": "practise under supervision",
+     "vi": "thực hành dưới sự giám sát của người hướng dẫn"
+    },
+    {
+     "en": "acquire a practical skill",
+     "vi": "học được một kỹ năng thực hành"
+    },
+    {
+     "en": "compete directly with paid work",
+     "vi": "chiếm mất thời gian dành cho công việc kiếm sống"
+    },
+    {
+     "en": "be in the same room as the instructor",
+     "vi": "có mặt trong cùng phòng với giảng viên"
+    },
+    {
+     "en": "be certified in a clinical skill",
+     "vi": "được chứng nhận thành thạo một kỹ năng lâm sàng"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

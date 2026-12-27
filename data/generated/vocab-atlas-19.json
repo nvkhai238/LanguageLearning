@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "qualification",
+   "topic": "Education",
+   "def": "an official award showing that you have successfully completed a course or training",
+   "vi": "bằng cấp, chứng chỉ",
+   "example": "She has a teaching qualification from a well-known university in Australia.",
+   "exampleVi": "Cô ấy có bằng sư phạm của một trường đại học nổi tiếng ở Úc."
+  },
+  {
+   "word": "qualify",
+   "topic": "Work",
+   "def": "to meet the requirements needed for something",
+   "vi": "đủ điều kiện, đủ tiêu chuẩn",
+   "example": "Students from low-income families may qualify for a full scholarship.",
+   "exampleVi": "Sinh viên từ các gia đình thu nhập thấp có thể đủ điều kiện nhận học bổng toàn phần."
+  },
+  {
+   "word": "quantify",
+   "topic": "Science",
+   "def": "to measure something or express its amount as a number",
+   "vi": "định lượng, đo lường",
+   "example": "It is difficult to quantify the effect of stress on workers' health.",
+   "exampleVi": "Rất khó định lượng tác động của căng thẳng đối với sức khỏe người lao động."
+  },
+  {
+   "word": "quantitative",
+   "topic": "Science",
+   "def": "relating to amounts that can be measured or counted",
+   "vi": "định lượng, thuộc về số lượng",
+   "example": "The researchers collected quantitative data, such as test scores and attendance figures.",
+   "exampleVi": "Các nhà nghiên cứu đã thu thập dữ liệu định lượng, chẳng hạn như điểm kiểm tra và số liệu chuyên cần."
+  },
+  {
+   "word": "quantity",
+   "topic": "General",
+   "def": "the amount or number of something",
+   "vi": "số lượng, lượng",
+   "example": "The restaurant throws away a large quantity of food every night.",
+   "exampleVi": "Nhà hàng này vứt bỏ một lượng lớn thức ăn mỗi tối."
+  },
+  {
+   "word": "quarterly",
+   "topic": "Business",
+   "def": "happening or produced once every three months",
+   "vi": "hằng quý, theo quý",
+   "example": "The company's quarterly report shows that sales rose between April and June.",
+   "exampleVi": "Báo cáo hằng quý của công ty cho thấy doanh số đã tăng từ tháng Tư đến tháng Sáu."
+  },
+  {
+   "word": "questionnaire",
+   "topic": "Communication",
+   "def": "a set of written questions used to collect information from people",
+   "vi": "bảng câu hỏi, phiếu khảo sát",
+   "example": "Over 200 customers completed a short questionnaire about the quality of our service.",
+   "exampleVi": "Hơn 200 khách hàng đã điền một bảng câu hỏi ngắn về chất lượng dịch vụ của chúng tôi."
+  },
+  {
+   "word": "quota",
+   "topic": "Business",
+   "def": "an officially fixed amount that is allowed or required",
+   "vi": "hạn ngạch, chỉ tiêu",
+   "example": "The government set a strict quota on the number of fish each boat can catch.",
+   "exampleVi": "Chính phủ đặt ra hạn ngạch nghiêm ngặt về số lượng cá mà mỗi tàu được đánh bắt."
+  },
+  {
+   "word": "rail",
+   "topic": "Travel",
+   "def": "the system of transport that uses trains",
+   "vi": "đường sắt",
+   "example": "Travelling by rail is often cheaper and more relaxing than flying.",
+   "exampleVi": "Đi lại bằng đường sắt thường rẻ hơn và thư thái hơn đi máy bay."
+  },
+  {
+   "word": "rainforest",
+   "topic": "Environment",
+   "def": "a thick forest in a region where it rains very heavily",
+   "vi": "rừng mưa, rừng mưa nhiệt đới",
+   "example": "Thousands of plant and animal species live in the Amazon rainforest.",
+   "exampleVi": "Hàng nghìn loài động thực vật sinh sống trong rừng mưa Amazon."
+  },
+  {
+   "word": "ramification",
+   "topic": "General",
+   "def": "an additional, often unexpected result of an action or decision",
+   "vi": "hệ quả, hệ lụy",
+   "example": "Leaders must consider every possible ramification before changing the tax law.",
+   "exampleVi": "Các nhà lãnh đạo phải cân nhắc mọi hệ quả có thể xảy ra trước khi thay đổi luật thuế."
+  },
+  {
+   "word": "rampant",
+   "topic": "Society",
+   "def": "spreading widely in a way that is harmful and hard to control",
+   "vi": "tràn lan, hoành hành",
+   "example": "Corruption was so rampant that people no longer trusted any public official.",
+   "exampleVi": "Tham nhũng tràn lan đến mức người dân không còn tin tưởng bất kỳ quan chức nào."
+  },
+  {
+   "word": "random",
+   "topic": "General",
+   "def": "chosen or happening without any fixed pattern or plan",
+   "vi": "ngẫu nhiên",
+   "example": "The computer picks a random number, so nobody can predict the winner.",
+   "exampleVi": "Máy tính chọn một con số ngẫu nhiên nên không ai có thể đoán trước người thắng cuộc."
+  },
+  {
+   "word": "range",
+   "topic": "General",
+   "def": "a variety of different things of the same general type",
+   "vi": "loạt, sự đa dạng",
+   "example": "The sports centre offers a wide range of activities, from yoga to climbing.",
+   "exampleVi": "Trung tâm thể thao cung cấp một loạt hoạt động đa dạng, từ yoga đến leo núi."
+  },
+  {
+   "word": "rapid",
+   "topic": "General",
+   "def": "happening or moving very quickly",
+   "vi": "nhanh chóng, nhanh",
+   "example": "The rapid growth of the city has caused serious traffic problems.",
+   "exampleVi": "Sự phát triển nhanh chóng của thành phố đã gây ra những vấn đề giao thông nghiêm trọng."
+  },
+  {
+   "word": "rapidly",
+   "topic": "General",
+   "def": "very quickly or within a short time",
+   "vi": "nhanh chóng, một cách nhanh chóng",
+   "example": "Technology is changing so rapidly that many older people struggle to keep up.",
+   "exampleVi": "Công nghệ thay đổi nhanh chóng đến mức nhiều người lớn tuổi khó theo kịp."
+  },
+  {
+   "word": "rarely",
+   "topic": "General",
+   "def": "not often; on very few occasions",
+   "vi": "hiếm khi, ít khi",
+   "example": "We rarely eat out because cooking at home is much cheaper.",
+   "exampleVi": "Chúng tôi hiếm khi ăn ngoài vì nấu ăn ở nhà rẻ hơn nhiều."
+  },
+  {
+   "word": "rate",
+   "topic": "Society",
+   "def": "how often something happens or how quickly it changes",
+   "vi": "tỷ lệ, tốc độ",
+   "example": "The unemployment rate fell from eight to five per cent last year.",
+   "exampleVi": "Tỷ lệ thất nghiệp đã giảm từ tám xuống năm phần trăm vào năm ngoái."
+  },
+  {
+   "word": "rating",
+   "topic": "Business",
+   "def": "a score that shows how good or popular something is",
+   "vi": "điểm đánh giá, xếp hạng",
+   "example": "We chose this hotel because it had a high rating on several travel websites.",
+   "exampleVi": "Chúng tôi chọn khách sạn này vì nó có điểm đánh giá cao trên nhiều trang web du lịch."
+  },
+  {
+   "word": "ratio",
+   "topic": "Science",
+   "def": "a comparison showing how much bigger one quantity is than another",
+   "vi": "tỷ số, tỷ lệ",
+   "example": "The ratio of students to teachers at this school is fifteen to one.",
+   "exampleVi": "Tỷ lệ học sinh trên giáo viên ở trường này là mười lăm trên một."
+  },
+  {
+   "word": "react",
+   "topic": "Emotions",
+   "def": "to behave or feel a certain way because of something that happens",
+   "vi": "phản ứng",
+   "example": "How did your parents react when you told them you were moving abroad?",
+   "exampleVi": "Bố mẹ bạn phản ứng thế nào khi bạn nói rằng mình sẽ chuyển ra nước ngoài?"
+  },
+  {
+   "word": "reactor",
+   "topic": "Technology",
+   "def": "a large device in which nuclear energy is produced in a controlled way",
+   "vi": "lò phản ứng, lò phản ứng hạt nhân",
+   "example": "Engineers shut down the nuclear reactor after detecting a fault in its cooling system.",
+   "exampleVi": "Các kỹ sư đã cho dừng lò phản ứng hạt nhân sau khi phát hiện lỗi trong hệ thống làm mát."
+  },
+  {
+   "word": "readily",
+   "topic": "General",
+   "def": "easily, quickly and without difficulty",
+   "vi": "dễ dàng, nhanh chóng",
+   "example": "Fresh fruit is readily available at local markets throughout the year.",
+   "exampleVi": "Trái cây tươi có thể dễ dàng mua được ở các chợ địa phương quanh năm."
+  },
+  {
+   "word": "realistic",
+   "topic": "General",
+   "def": "based on what is actually possible or likely",
+   "vi": "thực tế, có tính khả thi",
+   "example": "Set a realistic goal, such as learning ten new words a day.",
+   "exampleVi": "Hãy đặt ra một mục tiêu thực tế, chẳng hạn như học mười từ mới mỗi ngày."
+  },
+  {
+   "word": "realm",
+   "topic": "General",
+   "def": "an area of knowledge, activity or experience",
+   "vi": "lĩnh vực, phạm vi",
+   "example": "Her discoveries opened up new possibilities in the realm of medical science.",
+   "exampleVi": "Những khám phá của bà đã mở ra những khả năng mới trong lĩnh vực khoa học y tế."
+  },
+  {
+   "word": "reasonably",
+   "topic": "General",
+   "def": "to a fairly good or satisfactory degree",
+   "vi": "khá, tương đối",
+   "example": "He speaks Japanese reasonably well, although he still makes some mistakes.",
+   "exampleVi": "Anh ấy nói tiếng Nhật khá tốt, mặc dù vẫn còn mắc một số lỗi."
+  },
+  {
+   "word": "recession",
+   "topic": "Business",
+   "def": "a period when a country's economy shrinks and many businesses struggle",
+   "vi": "suy thoái kinh tế, thời kỳ suy thoái",
+   "example": "Many small shops closed and thousands lost their jobs during the recession.",
+   "exampleVi": "Nhiều cửa hàng nhỏ đã đóng cửa và hàng nghìn người mất việc trong thời kỳ suy thoái."
+  },
+  {
+   "word": "recipient",
+   "topic": "General",
+   "def": "a person or organisation that receives something",
+   "vi": "người nhận, bên nhận",
+   "example": "Each recipient of the award will be given a medal and some prize money.",
+   "exampleVi": "Mỗi người nhận giải thưởng sẽ được trao một huy chương và một khoản tiền thưởng."
+  },
+  {
+   "word": "reclaim",
+   "topic": "General",
+   "def": "to get back something that belongs or once belonged to you",
+   "vi": "lấy lại, đòi lại",
+   "example": "Passengers can reclaim their lost bags at the office near the main exit.",
+   "exampleVi": "Hành khách có thể nhận lại hành lý thất lạc tại văn phòng gần lối ra chính."
+  },
+  {
+   "word": "recognise",
+   "topic": "General",
+   "def": "to know who or what something is because you have seen it before",
+   "vi": "nhận ra",
+   "example": "I didn't recognise my old teacher because he had grown a beard.",
+   "exampleVi": "Tôi không nhận ra thầy giáo cũ của mình vì thầy đã để râu."
+  },
+  {
+   "word": "recognize",
+   "topic": "General",
+   "def": "to identify a person or thing that you already know",
+   "vi": "nhận ra",
+   "example": "She could recognize his voice immediately, even over a bad phone connection.",
+   "exampleVi": "Cô ấy có thể nhận ra giọng anh ngay lập tức, kể cả khi đường dây điện thoại kém."
+  },
+  {
+   "word": "recover",
+   "topic": "Health",
+   "def": "to become healthy or normal again after an illness or difficulty",
+   "vi": "hồi phục, bình phục",
+   "example": "It took him three weeks to recover from the flu and return to work.",
+   "exampleVi": "Anh ấy mất ba tuần để hồi phục sau trận cúm và đi làm trở lại."
+  },
+  {
+   "word": "recreational",
+   "topic": "Culture",
+   "def": "done for enjoyment and relaxation rather than for work",
+   "vi": "giải trí, tiêu khiển",
+   "example": "The park is popular for recreational activities such as cycling, fishing and picnics.",
+   "exampleVi": "Công viên này được ưa chuộng cho các hoạt động giải trí như đạp xe, câu cá và dã ngoại."
+  },
+  {
+   "word": "recruit",
+   "topic": "Work",
+   "def": "to find new people to work for a company or join a group",
+   "vi": "tuyển dụng, chiêu mộ",
+   "example": "The hospital plans to recruit fifty more nurses before the end of the year.",
+   "exampleVi": "Bệnh viện dự định tuyển dụng thêm năm mươi y tá trước cuối năm nay."
+  },
+  {
+   "word": "recruitment",
+   "topic": "Work",
+   "def": "the process of finding new people to join an organisation",
+   "vi": "sự tuyển dụng, công tác tuyển dụng",
+   "example": "The company uses social media for the recruitment of young, skilled workers.",
+   "exampleVi": "Công ty sử dụng mạng xã hội để phục vụ việc tuyển dụng lao động trẻ, có tay nghề."
+  },
+  {
+   "word": "rectify",
+   "topic": "General",
+   "def": "to correct something that is wrong or unsatisfactory",
+   "vi": "khắc phục, sửa chữa, chấn chỉnh",
+   "example": "The bank apologised and promised to rectify the error within two days.",
+   "exampleVi": "Ngân hàng đã xin lỗi và hứa sẽ khắc phục sai sót trong vòng hai ngày."
+  },
+  {
+   "word": "recur",
+   "topic": "General",
+   "def": "to happen again, especially several times or after a period",
+   "vi": "tái diễn, tái phát",
+   "example": "If the headaches recur after treatment, you should see your doctor again.",
+   "exampleVi": "Nếu các cơn đau đầu tái phát sau khi điều trị, bạn nên đi khám lại."
+  },
+  {
+   "word": "recurrence",
+   "topic": "Health",
+   "def": "the fact of an event, problem or illness happening again",
+   "vi": "sự tái phát, sự tái diễn",
+   "example": "Regular check-ups help doctors detect any recurrence of the cancer early.",
+   "exampleVi": "Khám sức khỏe định kỳ giúp bác sĩ sớm phát hiện sự tái phát của bệnh ung thư."
+  },
+  {
+   "word": "recycle",
+   "topic": "Environment",
+   "def": "to process used materials so that they can be used again",
+   "vi": "tái chế",
+   "example": "We recycle glass bottles and newspapers instead of throwing them in the bin.",
+   "exampleVi": "Chúng tôi tái chế chai thủy tinh và báo cũ thay vì vứt chúng vào thùng rác."
+  },
+  {
+   "word": "recycled",
+   "topic": "Environment",
+   "def": "made from waste materials that have been processed for use again",
+   "vi": "tái chế, được tái chế",
+   "example": "These notebooks are made from recycled paper, so fewer trees are cut down.",
+   "exampleVi": "Những cuốn vở này được làm từ giấy tái chế nên ít cây bị chặt hơn."
+  },
+  {
+   "word": "recycling",
+   "topic": "Environment",
+   "def": "the process of turning waste into materials that can be used again",
+   "vi": "việc tái chế, sự tái chế",
+   "example": "Plastic recycling reduces the amount of waste that ends up in the ocean.",
+   "exampleVi": "Việc tái chế nhựa làm giảm lượng rác thải trôi ra đại dương."
+  },
+  {
+   "word": "redistribute",
+   "topic": "Society",
+   "def": "to share something out again in a different, often fairer, way",
+   "vi": "phân phối lại, tái phân bổ",
+   "example": "Higher taxes on the rich can help redistribute wealth to poorer families.",
+   "exampleVi": "Đánh thuế cao hơn với người giàu có thể giúp phân phối lại của cải cho các gia đình nghèo hơn."
+  },
+  {
+   "word": "reduction",
+   "topic": "General",
+   "def": "a decrease in the amount, size or level of something",
+   "vi": "sự giảm, sự cắt giảm",
+   "example": "The new bus lanes led to a significant reduction in traffic and air pollution.",
+   "exampleVi": "Các làn xe buýt mới đã giúp giảm đáng kể lưu lượng giao thông và ô nhiễm không khí."
+  },
+  {
+   "word": "redundant",
+   "topic": "General",
+   "def": "not needed because it is no longer useful or repeats something",
+   "vi": "dư thừa, không cần thiết",
+   "example": "Remove any redundant words from your essay to make your argument clearer.",
+   "exampleVi": "Hãy bỏ những từ dư thừa trong bài luận để lập luận của bạn rõ ràng hơn."
+  },
+  {
+   "word": "reef",
+   "topic": "Environment",
+   "def": "a line of rock or coral just below or above the sea's surface",
+   "vi": "rạn san hô, đá ngầm",
+   "example": "Divers saw hundreds of colourful fish swimming around the coral reef.",
+   "exampleVi": "Các thợ lặn nhìn thấy hàng trăm con cá sặc sỡ bơi quanh rạn san hô."
+  },
+  {
+   "word": "refer",
+   "topic": "Communication",
+   "def": "to mention or be about a particular person or thing",
+   "vi": "đề cập đến, nói đến, ám chỉ",
+   "example": "The numbers in this table refer to the students who passed the exam.",
+   "exampleVi": "Các con số trong bảng này nói đến những sinh viên đã thi đỗ."
+  },
+  {
+   "word": "refine",
+   "topic": "General",
+   "def": "to improve something by making small, careful changes",
+   "vi": "cải tiến, hoàn thiện, trau chuốt",
+   "example": "The team continued to refine the app's design after receiving feedback from users.",
+   "exampleVi": "Nhóm tiếp tục hoàn thiện thiết kế của ứng dụng sau khi nhận được phản hồi từ người dùng."
+  },
+  {
+   "word": "refinement",
+   "topic": "Technology",
+   "def": "a small change that makes something better or more effective",
+   "vi": "sự cải tiến, điểm cải tiến",
+   "example": "The latest refinement to the engine makes the car quieter and more efficient.",
+   "exampleVi": "Cải tiến mới nhất ở động cơ giúp chiếc xe chạy êm hơn và tiết kiệm nhiên liệu hơn."
+  },
+  {
+   "word": "refrain",
+   "topic": "General",
+   "def": "to deliberately stop yourself from doing something",
+   "vi": "kiềm chế, tránh, không làm",
+   "example": "Please refrain from using your phone while the performance is in progress.",
+   "exampleVi": "Vui lòng không sử dụng điện thoại trong khi buổi biểu diễn đang diễn ra."
+  },
+  {
+   "word": "refuge",
+   "topic": "Society",
+   "def": "protection or shelter from danger, trouble or bad weather",
+   "vi": "sự trú ẩn, nơi trú ẩn, nơi lánh nạn",
+   "example": "Hundreds of families took refuge in a local school during the flood.",
+   "exampleVi": "Hàng trăm gia đình đã trú ẩn trong một trường học địa phương trong trận lũ."
+  },
+  {
+   "word": "refute",
+   "topic": "Communication",
+   "def": "to prove that a statement or argument is wrong",
+   "vi": "bác bỏ, phản bác",
+   "example": "The scientist used new evidence to refute the claim that the vaccine was dangerous.",
+   "exampleVi": "Nhà khoa học đã dùng bằng chứng mới để bác bỏ tuyên bố rằng vắc-xin này nguy hiểm."
+  },
+  {
+   "word": "regeneration",
+   "topic": "Society",
+   "def": "the process of making a declining area or system strong and active again",
+   "vi": "sự tái thiết, sự phục hồi, sự cải tạo",
+   "example": "The regeneration of the old port area brought new homes, shops and jobs.",
+   "exampleVi": "Việc tái thiết khu cảng cũ đã mang lại nhà ở, cửa hàng và việc làm mới."
+  },
+  {
+   "word": "regulate",
+   "topic": "Society",
+   "def": "to control an activity by means of rules or laws",
+   "vi": "quản lý, điều tiết",
+   "example": "Many governments want to regulate how companies collect and use personal data.",
+   "exampleVi": "Nhiều chính phủ muốn quản lý cách các công ty thu thập và sử dụng dữ liệu cá nhân."
+  },
+  {
+   "word": "regulation",
+   "topic": "Society",
+   "def": "an official rule that controls how something must be done",
+   "vi": "quy định, quy chế",
+   "example": "Under the new safety regulation, all builders must wear helmets on site.",
+   "exampleVi": "Theo quy định an toàn mới, tất cả thợ xây phải đội mũ bảo hộ tại công trường."
+  },
+  {
+   "word": "reinforcement",
+   "topic": "General",
+   "def": "the process of making something stronger or more effective",
+   "vi": "sự gia cố, sự củng cố, sự tăng cường",
+   "example": "The old bridge needs reinforcement before heavy trucks can cross it safely.",
+   "exampleVi": "Cây cầu cũ cần được gia cố trước khi xe tải nặng có thể đi qua an toàn."
+  },
+  {
+   "word": "reiterate",
+   "topic": "Communication",
+   "def": "to say something again to make it clear or emphasise it",
+   "vi": "nhắc lại, nhấn mạnh lại",
+   "example": "Let me reiterate that the deadline is Friday and cannot be extended.",
+   "exampleVi": "Tôi xin nhắc lại rằng hạn chót là thứ Sáu và không thể gia hạn."
+  },
+  {
+   "word": "reject",
+   "topic": "General",
+   "def": "to refuse to accept, approve or believe something",
+   "vi": "từ chối, bác bỏ",
+   "example": "The committee decided to reject the proposal because it was too expensive.",
+   "exampleVi": "Ủy ban đã quyết định bác bỏ đề xuất vì nó quá tốn kém."
+  },
+  {
+   "word": "rejection",
+   "topic": "Emotions",
+   "def": "the act of refusing to accept someone or something",
+   "vi": "sự từ chối, sự bác bỏ",
+   "example": "After his third job rejection, he asked a friend to check his CV.",
+   "exampleVi": "Sau lần thứ ba bị từ chối khi xin việc, anh ấy đã nhờ một người bạn xem lại CV."
+  },
+  {
+   "word": "relate",
+   "topic": "General",
+   "def": "to have or show a connection between things",
+   "vi": "liên quan, liên hệ",
+   "example": "The teacher asked us to relate the story to our own experiences.",
+   "exampleVi": "Giáo viên yêu cầu chúng tôi liên hệ câu chuyện với trải nghiệm của chính mình."
+  },
+  {
+   "word": "related",
+   "topic": "General",
+   "def": "connected with something in some way",
+   "vi": "có liên quan, liên quan",
+   "example": "Doctors are treating more health problems related to stress and lack of sleep.",
+   "exampleVi": "Các bác sĩ đang điều trị nhiều vấn đề sức khỏe liên quan đến căng thẳng và thiếu ngủ hơn."
+  },
+  {
+   "word": "relatively",
+   "topic": "General",
+   "def": "to a fairly large degree when compared with other things",
+   "vi": "tương đối, khá",
+   "example": "Houses in this town are relatively cheap compared with those in the capital.",
+   "exampleVi": "Nhà ở thị trấn này tương đối rẻ so với nhà ở thủ đô."
+  },
+  {
+   "word": "release",
+   "topic": "General",
+   "def": "to let a person, animal or substance go free or escape",
+   "vi": "thả, phóng thích, thải ra",
+   "example": "The rescue centre will release the turtles into the sea once they are healthy.",
+   "exampleVi": "Trung tâm cứu hộ sẽ thả những con rùa về biển khi chúng khỏe mạnh."
+  }
+ ]
+}

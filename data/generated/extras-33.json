@@ -1,0 +1,1053 @@
+{
+ "items": [
+  {
+   "word": "inspect",
+   "image": true,
+   "collocations": [
+    "inspect for damage",
+    "inspect the premises",
+    "inspect thoroughly"
+   ],
+   "family": [
+    "inspection (n.)",
+    "inspector (n.)"
+   ],
+   "synonyms": [
+    "examine",
+    "check"
+   ]
+  },
+  {
+   "word": "inspire",
+   "image": true,
+   "collocations": [
+    "inspire someone to act",
+    "be inspired by nature"
+   ],
+   "family": [
+    "inspiration (n.)",
+    "inspiring (adj.)",
+    "inspired (adj.)"
+   ],
+   "synonyms": [
+    "motivate",
+    "encourage"
+   ]
+  },
+  {
+   "word": "install",
+   "image": true,
+   "collocations": [
+    "install software",
+    "install solar panels",
+    "install an alarm"
+   ],
+   "family": [
+    "installation (n.)",
+    "installer (n.)",
+    "reinstall (v.)"
+   ],
+   "synonyms": [
+    "fit",
+    "set up"
+   ]
+  },
+  {
+   "word": "installation",
+   "image": true,
+   "collocations": [
+    "installation costs",
+    "software installation",
+    "electrical installation"
+   ],
+   "family": [
+    "install (v.)",
+    "installer (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "instinct",
+   "image": true,
+   "collocations": [
+    "survival instinct",
+    "by instinct",
+    "trust your instincts",
+    "an instinct for"
+   ],
+   "family": [
+    "instinctive (adj.)",
+    "instinctively (adv.)",
+    "instinctual (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "instructive",
+   "image": true,
+   "collocations": [
+    "an instructive example",
+    "an instructive experience",
+    "find something instructive"
+   ],
+   "family": [
+    "instruct (v.)",
+    "instruction (n.)",
+    "instructor (n.)"
+   ],
+   "synonyms": [
+    "educational",
+    "informative"
+   ]
+  },
+  {
+   "word": "instrumental",
+   "image": true,
+   "collocations": [
+    "be instrumental in"
+   ],
+   "family": [
+    "instrument (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "insufficient",
+   "image": true,
+   "collocations": [
+    "insufficient funds",
+    "insufficient evidence",
+    "insufficient to meet demand"
+   ],
+   "family": [
+    "insufficiently (adv.)",
+    "insufficiency (n.)",
+    "sufficient (adj.)",
+    "sufficiency (n.)"
+   ],
+   "synonyms": [
+    "inadequate"
+   ]
+  },
+  {
+   "word": "insulation",
+   "image": false,
+   "collocations": [
+    "thermal insulation",
+    "sound insulation",
+    "electrical insulation",
+    "insulation material"
+   ],
+   "family": [
+    "insulate (v.)",
+    "insulated (adj.)",
+    "insulator (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "intact",
+   "image": true,
+   "collocations": [
+    "remain intact",
+    "leave intact",
+    "fully intact"
+   ],
+   "family": [],
+   "synonyms": [
+    "undamaged",
+    "whole",
+    "unbroken"
+   ]
+  },
+  {
+   "word": "intangible",
+   "image": true,
+   "collocations": [
+    "intangible benefits",
+    "intangible assets",
+    "intangible cultural heritage"
+   ],
+   "family": [
+    "intangibility (n.)",
+    "intangibly (adv.)",
+    "tangible (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "integrate",
+   "image": true,
+   "collocations": [
+    "integrate A into B",
+    "integrate with"
+   ],
+   "family": [
+    "integration (n.)",
+    "integrated (adj.)"
+   ],
+   "synonyms": [
+    "incorporate"
+   ]
+  },
+  {
+   "word": "integrity",
+   "image": true,
+   "collocations": [
+    "personal integrity",
+    "professional integrity"
+   ],
+   "family": [],
+   "synonyms": [
+    "honesty",
+    "uprightness"
+   ]
+  },
+  {
+   "word": "intelligence",
+   "image": true,
+   "collocations": [
+    "artificial intelligence",
+    "emotional intelligence"
+   ],
+   "family": [
+    "intelligent (adj.)",
+    "intelligently (adv.)"
+   ],
+   "synonyms": [
+    "intellect"
+   ]
+  },
+  {
+   "word": "intelligent",
+   "image": true,
+   "collocations": [
+    "highly intelligent"
+   ],
+   "family": [
+    "intelligence (n.)",
+    "intelligently (adv.)"
+   ],
+   "synonyms": [
+    "clever",
+    "smart",
+    "bright"
+   ]
+  },
+  {
+   "word": "intensify",
+   "image": true,
+   "collocations": [
+    "intensify efforts",
+    "intensify pressure",
+    "competition intensifies"
+   ],
+   "family": [
+    "intense (adj.)",
+    "intensity (n.)",
+    "intensification (n.)",
+    "intensely (adv.)"
+   ],
+   "synonyms": [
+    "strengthen",
+    "heighten"
+   ]
+  },
+  {
+   "word": "intensive",
+   "image": true,
+   "collocations": [
+    "an intensive course"
+   ],
+   "family": [
+    "intense (adj.)",
+    "intensively (adv.)",
+    "intensity (n.)",
+    "intensify (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "intention",
+   "image": true,
+   "collocations": [
+    "have no intention of",
+    "with the intention of",
+    "announce an intention to",
+    "good intentions"
+   ],
+   "family": [
+    "intend (v.)",
+    "intentional (adj.)",
+    "intentionally (adv.)",
+    "unintentional (adj.)"
+   ],
+   "synonyms": [
+    "plan"
+   ]
+  },
+  {
+   "word": "interact",
+   "image": true,
+   "collocations": [
+    "interact with",
+    "interact socially",
+    "interact with each other"
+   ],
+   "family": [
+    "interaction (n.)",
+    "interactive (adj.)",
+    "interactively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "interface",
+   "image": true,
+   "collocations": [
+    "user interface",
+    "graphical interface",
+    "interface design"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "interference",
+   "image": true,
+   "collocations": [
+    "interference in domestic affairs",
+    "political interference"
+   ],
+   "family": [
+    "interfere (v.)",
+    "interfering (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "interim",
+   "image": true,
+   "collocations": [
+    "interim report",
+    "interim measures",
+    "interim manager"
+   ],
+   "family": [],
+   "synonyms": [
+    "temporary",
+    "provisional"
+   ]
+  },
+  {
+   "word": "intermediate",
+   "image": true,
+   "collocations": [
+    "intermediate level",
+    "an intermediate course"
+   ],
+   "family": [],
+   "synonyms": [
+    "mid-level"
+   ]
+  },
+  {
+   "word": "intermittent",
+   "image": true,
+   "collocations": [
+    "intermittent rain",
+    "intermittent supply",
+    "intermittent noise"
+   ],
+   "family": [
+    "intermittently (adv.)",
+    "intermittency (n.)"
+   ],
+   "synonyms": [
+    "sporadic"
+   ]
+  },
+  {
+   "word": "internship",
+   "image": true,
+   "collocations": [
+    "paid internship",
+    "summer internship",
+    "apply for an internship"
+   ],
+   "family": [
+    "intern (n.)",
+    "intern (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "interpret",
+   "image": true,
+   "collocations": [
+    "interpret data",
+    "interpret something as"
+   ],
+   "family": [
+    "interpretation (n.)",
+    "interpreter (n.)",
+    "misinterpret (v.)"
+   ],
+   "synonyms": [
+    "construe"
+   ]
+  },
+  {
+   "word": "interpreter",
+   "image": true,
+   "collocations": [
+    "a qualified interpreter",
+    "a conference interpreter",
+    "a sign language interpreter"
+   ],
+   "family": [
+    "interpret (v.)",
+    "interpretation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "intersection",
+   "image": true,
+   "collocations": [
+    "busy intersection",
+    "at the intersection"
+   ],
+   "family": [
+    "intersect (v.)",
+    "intersecting (adj.)"
+   ],
+   "synonyms": [
+    "junction"
+   ]
+  },
+  {
+   "word": "interval",
+   "image": true,
+   "collocations": [
+    "at regular intervals",
+    "a short interval",
+    "a time interval"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "intervene",
+   "image": true,
+   "collocations": [
+    "intervene in a dispute",
+    "intervene to prevent"
+   ],
+   "family": [
+    "intervention (n.)"
+   ],
+   "synonyms": [
+    "intercede",
+    "step in"
+   ]
+  },
+  {
+   "word": "introductory",
+   "image": true,
+   "collocations": [
+    "introductory course"
+   ],
+   "family": [
+    "introduce (v.)",
+    "introduction (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "invalid",
+   "image": true,
+   "collocations": [
+    "invalid ticket",
+    "declare something invalid"
+   ],
+   "family": [
+    "valid (adj.)",
+    "invalidate (v.)",
+    "invalidity (n.)",
+    "validation (n.)"
+   ],
+   "synonyms": [
+    "void"
+   ]
+  },
+  {
+   "word": "invalidate",
+   "image": true,
+   "collocations": [
+    "invalidate a warranty",
+    "invalidate a contract",
+    "invalidate the results"
+   ],
+   "family": [
+    "invalid (adj.)",
+    "invalidation (n.)",
+    "valid (adj.)",
+    "validate (v.)"
+   ],
+   "synonyms": [
+    "nullify",
+    "void"
+   ]
+  },
+  {
+   "word": "invaluable",
+   "image": true,
+   "collocations": [
+    "invaluable advice",
+    "an invaluable resource",
+    "prove invaluable"
+   ],
+   "family": [
+    "value (n.)",
+    "value (v.)",
+    "valuable (adj.)",
+    "valuation (n.)"
+   ],
+   "synonyms": [
+    "priceless"
+   ]
+  },
+  {
+   "word": "invariably",
+   "image": true,
+   "collocations": [
+    "almost invariably",
+    "invariably lead to"
+   ],
+   "family": [
+    "invariable (adj.)",
+    "variable (adj.)",
+    "variation (n.)"
+   ],
+   "synonyms": [
+    "always",
+    "consistently"
+   ]
+  },
+  {
+   "word": "invention",
+   "image": true,
+   "collocations": [
+    "a useful invention",
+    "the invention of",
+    "a recent invention"
+   ],
+   "family": [
+    "invent (v.)",
+    "inventor (n.)",
+    "inventive (adj.)",
+    "inventiveness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "inventory",
+   "image": true,
+   "collocations": [
+    "make an inventory"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "inverse",
+   "image": true,
+   "collocations": [
+    "inverse relationship",
+    "inverse proportion",
+    "inverse operation"
+   ],
+   "family": [
+    "inversely (adv.)",
+    "inversion (n.)",
+    "invert (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "invest",
+   "image": true,
+   "collocations": [
+    "invest in property",
+    "invest heavily in",
+    "invest wisely"
+   ],
+   "family": [
+    "investment (n.)",
+    "investor (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "involve",
+   "image": true,
+   "collocations": [
+    "involve doing something"
+   ],
+   "family": [
+    "involvement (n.)",
+    "involved (adj.)"
+   ],
+   "synonyms": [
+    "entail",
+    "include"
+   ]
+  },
+  {
+   "word": "irrespective",
+   "image": true,
+   "collocations": [
+    "irrespective of age",
+    "irrespective of income",
+    "irrespective of the outcome"
+   ],
+   "family": [],
+   "synonyms": [
+    "regardless"
+   ]
+  },
+  {
+   "word": "irrigate",
+   "image": true,
+   "collocations": [
+    "irrigate crops",
+    "irrigate farmland"
+   ],
+   "family": [
+    "irrigation (n.)",
+    "irrigated (adj.)"
+   ],
+   "synonyms": [
+    "water"
+   ]
+  },
+  {
+   "word": "irrigation",
+   "image": true,
+   "collocations": [
+    "irrigation system",
+    "drip irrigation",
+    "irrigation canal",
+    "irrigation water"
+   ],
+   "family": [
+    "irrigate (v.)",
+    "irrigated (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "isolation",
+   "image": true,
+   "collocations": [
+    "social isolation",
+    "in isolation",
+    "isolation ward",
+    "a sense of isolation"
+   ],
+   "family": [
+    "isolate (v.)",
+    "isolated (adj.)",
+    "isolating (adj.)"
+   ],
+   "synonyms": [
+    "separation"
+   ]
+  },
+  {
+   "word": "issue",
+   "image": true,
+   "collocations": [
+    "address an issue",
+    "a controversial issue"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "jeopardise",
+   "image": true,
+   "collocations": [
+    "jeopardise safety",
+    "jeopardise a career",
+    "jeopardise chances"
+   ],
+   "family": [
+    "jeopardy (n.)"
+   ],
+   "synonyms": [
+    "endanger",
+    "imperil"
+   ]
+  },
+  {
+   "word": "jeopardize",
+   "image": true,
+   "collocations": [
+    "jeopardize safety",
+    "jeopardize prospects",
+    "jeopardize a relationship"
+   ],
+   "family": [
+    "jeopardy (n.)"
+   ],
+   "synonyms": [
+    "endanger",
+    "imperil"
+   ]
+  },
+  {
+   "word": "journalist",
+   "image": true,
+   "collocations": [
+    "investigative journalist",
+    "freelance journalist",
+    "broadcast journalist"
+   ],
+   "family": [
+    "journalism (n.)",
+    "journalistic (adj.)"
+   ],
+   "synonyms": [
+    "reporter"
+   ]
+  },
+  {
+   "word": "judge",
+   "image": true,
+   "collocations": [
+    "judge by appearances",
+    "judge fairly"
+   ],
+   "family": [
+    "judgement (n.)",
+    "judgment (n.)",
+    "judgemental (adj.)"
+   ],
+   "synonyms": [
+    "assess",
+    "evaluate"
+   ]
+  },
+  {
+   "word": "judgement",
+   "image": true,
+   "collocations": [
+    "sound judgement",
+    "exercise judgement"
+   ],
+   "family": [
+    "judge (v.)",
+    "judgemental (adj.)"
+   ],
+   "synonyms": [
+    "discernment"
+   ]
+  },
+  {
+   "word": "judicial",
+   "image": true,
+   "collocations": [
+    "judicial system",
+    "judicial review",
+    "judicial independence"
+   ],
+   "family": [
+    "judicially (adv.)",
+    "judiciary (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "junction",
+   "image": true,
+   "collocations": [
+    "road junction",
+    "railway junction",
+    "busy junction"
+   ],
+   "family": [],
+   "synonyms": [
+    "intersection"
+   ]
+  },
+  {
+   "word": "justification",
+   "image": true,
+   "collocations": [
+    "justification for",
+    "provide justification",
+    "little justification",
+    "economic justification"
+   ],
+   "family": [
+    "justify (v.)",
+    "justifiable (adj.)",
+    "justifiably (adv.)",
+    "justified (adj.)"
+   ],
+   "synonyms": [
+    "grounds",
+    "rationale"
+   ]
+  },
+  {
+   "word": "labor",
+   "image": true,
+   "collocations": [
+    "manual labor"
+   ],
+   "family": [
+    "laborer (n.)",
+    "laborious (adj.)",
+    "laboriously (adv.)"
+   ],
+   "synonyms": [
+    "work",
+    "toil"
+   ]
+  },
+  {
+   "word": "laborious",
+   "image": true,
+   "collocations": [
+    "laborious process",
+    "laborious task",
+    "laborious work"
+   ],
+   "family": [
+    "laboriously (adv.)",
+    "labour (n.)",
+    "labour (v.)"
+   ],
+   "synonyms": [
+    "arduous",
+    "painstaking"
+   ]
+  },
+  {
+   "word": "lack",
+   "image": true,
+   "collocations": [
+    "a lack of resources",
+    "for lack of funding",
+    "a lack of sleep"
+   ],
+   "family": [
+    "lacking (adj.)"
+   ],
+   "synonyms": [
+    "shortage"
+   ]
+  },
+  {
+   "word": "lag",
+   "image": true,
+   "collocations": [
+    "lag behind"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "landfill",
+   "image": true,
+   "collocations": [
+    "landfill site",
+    "send waste to landfill",
+    "landfill capacity"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "landlord",
+   "image": true,
+   "collocations": [
+    "private landlord",
+    "landlord and tenant",
+    "ask the landlord"
+   ],
+   "family": [
+    "landlady (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "landscape",
+   "image": true,
+   "collocations": [
+    "rural landscape",
+    "natural landscape"
+   ],
+   "family": [
+    "landscaping (n.)",
+    "landscaper (n.)"
+   ],
+   "synonyms": [
+    "scenery"
+   ]
+  },
+  {
+   "word": "largely",
+   "image": true,
+   "collocations": [
+    "largely due to",
+    "depend largely on",
+    "remain largely unchanged",
+    "largely responsible for"
+   ],
+   "family": [
+    "large (adj.)"
+   ],
+   "synonyms": [
+    "mostly",
+    "mainly"
+   ]
+  },
+  {
+   "word": "lasting",
+   "image": true,
+   "collocations": [
+    "a lasting impression",
+    "lasting benefits",
+    "lasting peace",
+    "a lasting impact"
+   ],
+   "family": [
+    "last (v.)"
+   ],
+   "synonyms": [
+    "enduring",
+    "long-lasting"
+   ]
+  },
+  {
+   "word": "latitude",
+   "image": true,
+   "collocations": [
+    "high latitudes",
+    "low latitudes"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "layout",
+   "image": true,
+   "collocations": [
+    "page layout",
+    "room layout",
+    "an open-plan layout"
+   ],
+   "family": [
+    "lay out (v.)"
+   ],
+   "synonyms": [
+    "arrangement"
+   ]
+  },
+  {
+   "word": "lead",
+   "image": true,
+   "collocations": [
+    "lead a team"
+   ],
+   "family": [
+    "leader (n.)",
+    "leadership (n.)",
+    "leading (adj.)"
+   ],
+   "synonyms": [
+    "guide"
+   ]
+  },
+  {
+   "word": "lecturer",
+   "image": true,
+   "collocations": [
+    "university lecturer",
+    "senior lecturer",
+    "lecturer in economics",
+    "guest lecturer"
+   ],
+   "family": [
+    "lecture (n.)",
+    "lecture (v.)",
+    "lectureship (n.)"
+   ],
+   "synonyms": [
+    "instructor"
+   ]
+  },
+  {
+   "word": "leisure",
+   "image": true,
+   "collocations": [
+    "leisure time",
+    "leisure activities",
+    "leisure centre"
+   ],
+   "family": [
+    "leisurely (adj.)"
+   ],
+   "synonyms": [
+    "free time"
+   ]
+  },
+  {
+   "word": "lenient",
+   "image": true,
+   "collocations": [
+    "lenient with someone",
+    "a lenient sentence",
+    "lenient treatment"
+   ],
+   "family": [
+    "leniency (n.)",
+    "leniently (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "lens",
+   "image": true,
+   "collocations": [
+    "camera lens",
+    "contact lens",
+    "wide-angle lens"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "lethal",
+   "image": true,
+   "collocations": [
+    "lethal dose",
+    "lethal weapon",
+    "potentially lethal",
+    "lethal concentration"
+   ],
+   "family": [
+    "lethality (n.)",
+    "lethally (adv.)"
+   ],
+   "synonyms": [
+    "deadly",
+    "fatal"
+   ]
+  }
+ ]
+}

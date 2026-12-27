@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "delinquency",
+   "topic": "Society",
+   "def": "Illegal or unacceptable behaviour, especially among young people.",
+   "vi": "hành vi phạm pháp, hành vi sai trái",
+   "example": "Community sports programmes can help reduce juvenile delinquency in urban areas.",
+   "exampleVi": "Các chương trình thể thao cộng đồng có thể giúp giảm tình trạng phạm pháp ở trẻ vị thành niên tại các đô thị."
+  },
+  {
+   "word": "delinquent",
+   "topic": "Society",
+   "def": "Behaving in ways that break the law or accepted social rules, especially when young.",
+   "vi": "phạm pháp, có hành vi sai trái",
+   "example": "The school offers counselling to teenagers who show signs of delinquent behaviour.",
+   "exampleVi": "Trường cung cấp dịch vụ tư vấn cho những thanh thiếu niên có dấu hiệu vi phạm pháp luật."
+  },
+  {
+   "word": "demolish",
+   "topic": "Society",
+   "def": "To completely destroy a building or other structure.",
+   "vi": "phá dỡ, phá bỏ",
+   "example": "The council plans to demolish the old factory to build affordable housing.",
+   "exampleVi": "Hội đồng địa phương dự định phá dỡ nhà máy cũ để xây nhà ở giá rẻ."
+  },
+  {
+   "word": "demonstrate",
+   "topic": "General",
+   "def": "To show clearly that something is true or exists.",
+   "vi": "chứng minh, cho thấy rõ",
+   "example": "These results demonstrate that regular practice improves listening skills.",
+   "exampleVi": "Những kết quả này cho thấy rõ việc luyện tập thường xuyên giúp cải thiện kỹ năng nghe."
+  },
+  {
+   "word": "demonstration",
+   "topic": "Education",
+   "def": "An act of showing someone how something works or how to do something.",
+   "vi": "sự trình diễn, phần hướng dẫn thực hành",
+   "example": "The instructor gave a short demonstration of how to use the equipment.",
+   "exampleVi": "Giảng viên đã hướng dẫn nhanh cách sử dụng thiết bị bằng cách làm mẫu."
+  },
+  {
+   "word": "dense",
+   "topic": "Environment",
+   "def": "Containing many things growing or arranged very close together.",
+   "vi": "dày đặc, rậm rạp",
+   "example": "Very little sunlight reaches the ground in this dense forest.",
+   "exampleVi": "Trong khu rừng rậm rạp này, rất ít ánh nắng chiếu được xuống mặt đất."
+  },
+  {
+   "word": "dependence",
+   "topic": "General",
+   "def": "The need to rely on someone or something for support or survival.",
+   "vi": "sự phụ thuộc, sự lệ thuộc",
+   "example": "Better public transport could reduce our dependence on private cars.",
+   "exampleVi": "Giao thông công cộng tốt hơn có thể giúp chúng ta bớt phụ thuộc vào ô tô cá nhân."
+  },
+  {
+   "word": "dependent",
+   "topic": "General",
+   "def": "Needing someone or something for help, support, or survival.",
+   "vi": "phụ thuộc, lệ thuộc",
+   "example": "Many university students remain financially dependent on their parents.",
+   "exampleVi": "Nhiều sinh viên đại học vẫn phụ thuộc vào cha mẹ về tài chính."
+  },
+  {
+   "word": "deplete",
+   "topic": "Environment",
+   "def": "To greatly reduce the amount of something available.",
+   "vi": "làm cạn kiệt, làm suy giảm nghiêm trọng",
+   "example": "Excessive irrigation can deplete underground water supplies within a few years.",
+   "exampleVi": "Việc tưới tiêu quá mức có thể làm cạn kiệt nguồn nước ngầm chỉ trong vài năm."
+  },
+  {
+   "word": "depletion",
+   "topic": "Environment",
+   "def": "A reduction in the amount of a resource that remains available.",
+   "vi": "sự suy giảm, sự cạn kiệt",
+   "example": "Overfishing has led to the rapid depletion of local fish stocks.",
+   "exampleVi": "Việc đánh bắt quá mức đã khiến nguồn lợi cá ở địa phương nhanh chóng suy giảm."
+  },
+  {
+   "word": "depreciation",
+   "topic": "Business",
+   "def": "A decrease in the value of something over time.",
+   "vi": "sự mất giá, sự giảm giá trị",
+   "example": "Depreciation is often the biggest cost of owning a new car.",
+   "exampleVi": "Khoản hao hụt do xe mất giá thường là chi phí lớn nhất khi sở hữu ô tô mới."
+  },
+  {
+   "word": "depressed",
+   "topic": "Emotions",
+   "def": "Feeling very unhappy, often for a long period of time.",
+   "vi": "chán nản, buồn bã, trầm cảm",
+   "example": "She felt depressed for weeks after losing her job.",
+   "exampleVi": "Cô ấy cảm thấy chán nản suốt nhiều tuần sau khi mất việc."
+  },
+  {
+   "word": "deprive",
+   "topic": "Society",
+   "def": "To prevent someone from having something they need or value.",
+   "vi": "tước đi, khiến ai thiếu thốn",
+   "example": "Poverty can deprive children of the chance to attend school.",
+   "exampleVi": "Nghèo đói có thể tước đi cơ hội đến trường của trẻ em."
+  },
+  {
+   "word": "derive",
+   "topic": "General",
+   "def": "To obtain something from a particular source.",
+   "vi": "thu được, có được",
+   "example": "Many coastal communities derive most of their income from fishing.",
+   "exampleVi": "Nhiều cộng đồng ven biển có phần lớn thu nhập từ nghề đánh bắt cá."
+  },
+  {
+   "word": "descendant",
+   "topic": "History",
+   "def": "A person related by birth to someone from an earlier generation.",
+   "vi": "con cháu, hậu duệ",
+   "example": "Several descendants of the original settlers still live in the village.",
+   "exampleVi": "Một số hậu duệ của những người đầu tiên đến định cư vẫn sống trong làng."
+  },
+  {
+   "word": "desert",
+   "topic": "Environment",
+   "def": "A very dry area of land with little rain and few plants.",
+   "vi": "sa mạc, hoang mạc",
+   "example": "Some plants can survive in the desert with very little water.",
+   "exampleVi": "Một số loài thực vật có thể sống trong sa mạc với rất ít nước."
+  },
+  {
+   "word": "desertification",
+   "topic": "Environment",
+   "def": "The process by which productive land gradually becomes extremely dry and unable to support much plant life.",
+   "vi": "sự sa mạc hóa, quá trình hoang mạc hóa",
+   "example": "Planting trees can help slow desertification in areas with little rainfall.",
+   "exampleVi": "Trồng cây có thể giúp làm chậm quá trình sa mạc hóa ở những vùng ít mưa."
+  },
+  {
+   "word": "designate",
+   "topic": "Society",
+   "def": "To officially choose someone or something for a particular role or purpose.",
+   "vi": "chỉ định, quy định, dành riêng",
+   "example": "The city has designated this area as a pedestrian zone.",
+   "exampleVi": "Thành phố đã quy định khu vực này là phố đi bộ."
+  },
+  {
+   "word": "designation",
+   "topic": "Society",
+   "def": "The official act of choosing someone or something for a particular role or purpose.",
+   "vi": "việc chỉ định, việc công nhận chính thức",
+   "example": "The island's designation as a nature reserve helped protect rare birds.",
+   "exampleVi": "Việc hòn đảo được chính thức công nhận là khu bảo tồn thiên nhiên đã góp phần bảo vệ các loài chim quý hiếm."
+  },
+  {
+   "word": "desirable",
+   "topic": "General",
+   "def": "Worth having or doing because it brings benefits.",
+   "vi": "đáng mong muốn, nên có",
+   "example": "Previous teaching experience is desirable but is not essential for this position.",
+   "exampleVi": "Có kinh nghiệm giảng dạy là một lợi thế nhưng không phải là yêu cầu bắt buộc đối với vị trí này."
+  },
+  {
+   "word": "detection",
+   "topic": "Science",
+   "def": "The act of discovering something that is difficult to notice or find.",
+   "vi": "sự phát hiện, việc phát hiện",
+   "example": "Early detection of disease can make treatment more effective.",
+   "exampleVi": "Việc phát hiện bệnh sớm có thể giúp quá trình điều trị hiệu quả hơn."
+  },
+  {
+   "word": "deter",
+   "topic": "Society",
+   "def": "To make someone less likely to act by making the action seem difficult or risky.",
+   "vi": "ngăn cản, răn đe, khiến chùn bước",
+   "example": "Heavy fines may deter drivers from using their phones while driving.",
+   "exampleVi": "Mức phạt cao có thể khiến người lái xe không dám sử dụng điện thoại khi đang lái xe."
+  },
+  {
+   "word": "deterioration",
+   "topic": "General",
+   "def": "The process of becoming worse in quality or condition.",
+   "vi": "sự xuống cấp, sự suy giảm, tình trạng xấu đi",
+   "example": "Residents have noticed a gradual deterioration in local air quality.",
+   "exampleVi": "Người dân nhận thấy chất lượng không khí tại địa phương đang dần suy giảm."
+  },
+  {
+   "word": "determination",
+   "topic": "Psychology",
+   "def": "A strong intention to keep trying despite difficulties.",
+   "vi": "sự quyết tâm, ý chí kiên định",
+   "example": "Her determination helped her finish the race despite a painful injury.",
+   "exampleVi": "Sự quyết tâm đã giúp cô hoàn thành cuộc đua dù phải chịu đau vì chấn thương."
+  },
+  {
+   "word": "detriment",
+   "topic": "General",
+   "def": "Harm or damage caused to someone or something.",
+   "vi": "sự tổn hại, tác hại",
+   "example": "He worked long hours to the detriment of his health.",
+   "exampleVi": "Anh ấy làm việc quá nhiều giờ đến mức sức khỏe bị ảnh hưởng."
+  },
+  {
+   "word": "devaluation",
+   "topic": "Business",
+   "def": "An official reduction in the value of a country's currency compared with other currencies.",
+   "vi": "sự phá giá tiền tệ, việc phá giá đồng tiền",
+   "example": "The government's devaluation of the currency made imported goods more expensive.",
+   "exampleVi": "Việc chính phủ phá giá đồng nội tệ khiến hàng nhập khẩu trở nên đắt đỏ hơn."
+  },
+  {
+   "word": "devastate",
+   "topic": "Environment",
+   "def": "To cause extremely serious damage to a place or thing.",
+   "vi": "tàn phá, phá hủy nghiêm trọng",
+   "example": "The powerful storm devastated several fishing villages along the coast.",
+   "exampleVi": "Cơn bão mạnh đã tàn phá nhiều làng chài dọc bờ biển."
+  },
+  {
+   "word": "devastating",
+   "topic": "Environment",
+   "def": "Causing extremely serious damage or destruction.",
+   "vi": "có sức tàn phá lớn, gây thiệt hại nghiêm trọng",
+   "example": "The drought had a devastating effect on the region's rice harvest.",
+   "exampleVi": "Hạn hán đã gây thiệt hại nghiêm trọng cho vụ lúa của vùng."
+  },
+  {
+   "word": "deviate",
+   "topic": "General",
+   "def": "To move away from an expected route, plan, or standard.",
+   "vi": "đi chệch, đi lệch, làm khác đi",
+   "example": "The pilot had to deviate from the planned route to avoid a storm.",
+   "exampleVi": "Phi công phải bay chệch khỏi lộ trình dự kiến để tránh bão."
+  },
+  {
+   "word": "deviation",
+   "topic": "General",
+   "def": "A change from an expected route, plan, or way of behaving.",
+   "vi": "sự sai lệch, sự đi chệch hướng",
+   "example": "Any deviation from the agreed plan requires the manager's approval.",
+   "exampleVi": "Mọi thay đổi so với kế hoạch đã thống nhất đều cần được người quản lý phê duyệt."
+  },
+  {
+   "word": "devote",
+   "topic": "General",
+   "def": "To give time, effort, or resources to a particular person or activity.",
+   "vi": "dành, cống hiến",
+   "example": "She devotes two hours every evening to improving her English.",
+   "exampleVi": "Mỗi tối, cô ấy dành hai tiếng để nâng cao trình độ tiếng Anh."
+  },
+  {
+   "word": "diagnose",
+   "topic": "Health",
+   "def": "To identify an illness by examining symptoms and medical test results.",
+   "vi": "chẩn đoán",
+   "example": "Doctors diagnosed him with asthma after examining his breathing test results.",
+   "exampleVi": "Các bác sĩ chẩn đoán anh mắc bệnh hen suyễn sau khi xem kết quả đo chức năng hô hấp."
+  },
+  {
+   "word": "diagram",
+   "topic": "Education",
+   "def": "A simple drawing that shows how something works or how its parts are arranged.",
+   "vi": "sơ đồ, hình minh họa",
+   "example": "The diagram shows how water moves through the human body.",
+   "exampleVi": "Sơ đồ cho thấy nước di chuyển trong cơ thể người như thế nào."
+  },
+  {
+   "word": "dialect",
+   "topic": "Communication",
+   "def": "A form of a language used in a particular region or community.",
+   "vi": "phương ngữ, tiếng địa phương",
+   "example": "My grandparents speak a local dialect that I sometimes struggle to understand.",
+   "exampleVi": "Ông bà tôi nói tiếng địa phương mà đôi khi tôi nghe không hiểu."
+  },
+  {
+   "word": "dialogue",
+   "topic": "Communication",
+   "def": "A conversation or discussion in which people exchange ideas or opinions.",
+   "vi": "cuộc đối thoại, sự đối thoại",
+   "example": "The meeting encouraged open dialogue between teachers and parents.",
+   "exampleVi": "Cuộc họp khuyến khích giáo viên và phụ huynh đối thoại cởi mở với nhau."
+  },
+  {
+   "word": "diameter",
+   "topic": "Science",
+   "def": "A straight line through the centre of a circle connecting two points on its edge.",
+   "vi": "đường kính",
+   "example": "The round table has a diameter of one metre.",
+   "exampleVi": "Chiếc bàn tròn có đường kính một mét."
+  },
+  {
+   "word": "differ",
+   "topic": "General",
+   "def": "To be unlike someone or something in one or more ways.",
+   "vi": "khác, khác nhau",
+   "example": "The two courses differ in length and teaching methods.",
+   "exampleVi": "Hai khóa học khác nhau về thời lượng và phương pháp giảng dạy."
+  },
+  {
+   "word": "differentiate",
+   "topic": "General",
+   "def": "To recognise or explain how two or more things are different.",
+   "vi": "phân biệt, chỉ ra sự khác biệt",
+   "example": "Young children sometimes find it difficult to differentiate between fact and fiction.",
+   "exampleVi": "Trẻ nhỏ đôi khi khó phân biệt giữa sự thật và chuyện hư cấu."
+  },
+  {
+   "word": "digestion",
+   "topic": "Health",
+   "def": "The process of breaking down food so the body can absorb nutrients.",
+   "vi": "sự tiêu hóa, quá trình tiêu hóa",
+   "example": "Digestion begins in the mouth as we chew our food.",
+   "exampleVi": "Quá trình tiêu hóa bắt đầu trong miệng khi chúng ta nhai thức ăn."
+  },
+  {
+   "word": "dilute",
+   "topic": "Science",
+   "def": "To make a liquid less concentrated by adding water or another liquid.",
+   "vi": "pha loãng",
+   "example": "You need to dilute this concentrated juice with water before drinking it.",
+   "exampleVi": "Bạn cần pha loãng nước ép cô đặc này với nước trước khi uống."
+  },
+  {
+   "word": "dimensional",
+   "topic": "Science",
+   "def": "Relating to measurements of size or the directions in which space extends.",
+   "vi": "thuộc về kích thước, thuộc về chiều không gian",
+   "example": "Engineers check the dimensional accuracy of each part before assembly.",
+   "exampleVi": "Các kỹ sư kiểm tra độ chính xác về kích thước của từng bộ phận trước khi lắp ráp."
+  },
+  {
+   "word": "diplomacy",
+   "topic": "Society",
+   "def": "The management of relations between countries through discussion and negotiation.",
+   "vi": "ngoại giao, hoạt động ngoại giao",
+   "example": "Both countries agreed to resolve the border dispute through diplomacy.",
+   "exampleVi": "Hai nước nhất trí giải quyết tranh chấp biên giới bằng con đường ngoại giao."
+  },
+  {
+   "word": "diplomatic",
+   "topic": "Society",
+   "def": "Relating to official relations between countries.",
+   "vi": "thuộc về ngoại giao, mang tính ngoại giao",
+   "example": "The two countries established diplomatic relations after years of negotiations.",
+   "exampleVi": "Hai nước đã thiết lập quan hệ ngoại giao sau nhiều năm đàm phán."
+  },
+  {
+   "word": "direct",
+   "topic": "General",
+   "def": "Happening without another person, thing, or step coming between.",
+   "vi": "trực tiếp, thẳng",
+   "example": "This app allows patients to have direct contact with their doctors.",
+   "exampleVi": "Ứng dụng này cho phép bệnh nhân liên hệ trực tiếp với bác sĩ của mình."
+  },
+  {
+   "word": "disabled",
+   "topic": "Society",
+   "def": "Having a condition that limits everyday activities or participation in society.",
+   "vi": "khuyết tật",
+   "example": "The university provides extra support for disabled students during exams.",
+   "exampleVi": "Trường đại học hỗ trợ thêm cho sinh viên khuyết tật trong các kỳ thi."
+  },
+  {
+   "word": "disadvantage",
+   "topic": "General",
+   "def": "Something that makes success more difficult or makes a situation less favourable.",
+   "vi": "bất lợi, nhược điểm",
+   "example": "One disadvantage of working from home is the lack of social contact.",
+   "exampleVi": "Một nhược điểm của việc làm tại nhà là ít có cơ hội giao tiếp với người khác."
+  },
+  {
+   "word": "discern",
+   "topic": "General",
+   "def": "To notice or recognise something that is difficult to see, hear, or understand.",
+   "vi": "nhận ra, nhận biết, phân biệt được",
+   "example": "Through the thick fog, we could barely discern the outline of a ship.",
+   "exampleVi": "Trong màn sương mù dày đặc, chúng tôi chỉ loáng thoáng nhìn thấy bóng một con tàu."
+  },
+  {
+   "word": "disclose",
+   "topic": "Communication",
+   "def": "To make private or previously unknown information known to others.",
+   "vi": "tiết lộ, công bố",
+   "example": "The company refused to disclose how much it paid for the land.",
+   "exampleVi": "Công ty từ chối tiết lộ số tiền đã trả để mua khu đất."
+  },
+  {
+   "word": "discourage",
+   "topic": "General",
+   "def": "To make someone less willing or less likely to do something.",
+   "vi": "khiến nản lòng, làm giảm ý muốn, ngăn cản",
+   "example": "High tuition fees can discourage students from applying to university.",
+   "exampleVi": "Học phí cao có thể khiến học sinh ngần ngại nộp hồ sơ vào đại học."
+  },
+  {
+   "word": "discrepancy",
+   "topic": "General",
+   "def": "A difference between two things that should be the same.",
+   "vi": "sự chênh lệch, sự không khớp, sự sai khác",
+   "example": "We found a discrepancy between the invoice and the amount we paid.",
+   "exampleVi": "Chúng tôi phát hiện số tiền trên hóa đơn không khớp với số tiền đã thanh toán."
+  },
+  {
+   "word": "discrete",
+   "topic": "General",
+   "def": "Separate from other things and clearly identifiable as an individual unit.",
+   "vi": "riêng biệt, tách biệt, rời rạc",
+   "example": "The researchers divided the learning process into three discrete stages.",
+   "exampleVi": "Các nhà nghiên cứu chia quá trình học tập thành ba giai đoạn riêng biệt."
+  },
+  {
+   "word": "discriminate",
+   "topic": "Society",
+   "def": "To treat people unfairly because of their identity or personal characteristics.",
+   "vi": "phân biệt đối xử",
+   "example": "Employers should never discriminate against applicants because of their age.",
+   "exampleVi": "Nhà tuyển dụng không bao giờ nên phân biệt đối xử với ứng viên vì tuổi tác của họ."
+  },
+  {
+   "word": "discrimination",
+   "topic": "Society",
+   "def": "Unfair treatment of people because of their identity or personal characteristics.",
+   "vi": "sự phân biệt đối xử, sự kỳ thị",
+   "example": "Many workers still face discrimination because of their ethnic background.",
+   "exampleVi": "Nhiều người lao động vẫn bị phân biệt đối xử vì nguồn gốc dân tộc của mình."
+  },
+  {
+   "word": "dismiss",
+   "topic": "General",
+   "def": "To decide that an idea or concern is not worth considering.",
+   "vi": "bác bỏ, gạt đi, xem nhẹ",
+   "example": "The manager dismissed our concerns without reading the report.",
+   "exampleVi": "Người quản lý gạt đi những lo ngại của chúng tôi mà chưa đọc báo cáo."
+  },
+  {
+   "word": "displace",
+   "topic": "Society",
+   "def": "To force people to leave their homes or usual surroundings.",
+   "vi": "buộc phải rời bỏ nhà cửa, khiến phải di dời",
+   "example": "Severe flooding displaced thousands of families across the region.",
+   "exampleVi": "Lũ lụt nghiêm trọng khiến hàng nghìn gia đình trên khắp vùng phải rời bỏ nhà cửa."
+  },
+  {
+   "word": "displacement",
+   "topic": "Society",
+   "def": "The forced movement of people away from their homes.",
+   "vi": "sự di dời bắt buộc, tình trạng phải rời bỏ nhà cửa",
+   "example": "The conflict led to the displacement of thousands of civilians.",
+   "exampleVi": "Cuộc xung đột khiến hàng nghìn dân thường phải rời bỏ nhà cửa."
+  },
+  {
+   "word": "display",
+   "topic": "General",
+   "def": "To put something in a place where people can see it.",
+   "vi": "trưng bày, treo, hiển thị",
+   "example": "The library displays students' artwork near the main entrance.",
+   "exampleVi": "Thư viện trưng bày các tác phẩm mỹ thuật của học sinh gần lối vào chính."
+  },
+  {
+   "word": "disposable",
+   "topic": "Environment",
+   "def": "Designed to be thrown away after use.",
+   "vi": "dùng một lần, dùng xong rồi bỏ",
+   "example": "The café has replaced disposable cups with reusable ones.",
+   "exampleVi": "Quán cà phê đã thay cốc dùng một lần bằng cốc có thể tái sử dụng."
+  },
+  {
+   "word": "dispose",
+   "topic": "Environment",
+   "def": "To get rid of something you no longer need or want, usually followed by 'of'.",
+   "vi": "loại bỏ, vứt bỏ, xử lý",
+   "example": "Residents can dispose of old batteries safely at the recycling centre.",
+   "exampleVi": "Người dân có thể đem pin cũ đến trung tâm tái chế để xử lý an toàn."
+  },
+  {
+   "word": "disprove",
+   "topic": "Science",
+   "def": "To show using evidence that a statement or idea is false.",
+   "vi": "bác bỏ, chứng minh là sai",
+   "example": "New evidence disproved the theory that the two species were closely related.",
+   "exampleVi": "Bằng chứng mới đã bác bỏ giả thuyết cho rằng hai loài này có quan hệ họ hàng gần gũi."
+  },
+  {
+   "word": "disregard",
+   "topic": "General",
+   "def": "To ignore something or treat it as unimportant.",
+   "vi": "phớt lờ, bỏ qua, coi thường",
+   "example": "Some visitors disregarded the warning signs and entered the dangerous area.",
+   "exampleVi": "Một số du khách phớt lờ các biển cảnh báo và đi vào khu vực nguy hiểm."
+  },
+  {
+   "word": "disrupt",
+   "topic": "General",
+   "def": "To prevent an activity or system from continuing in its usual way.",
+   "vi": "làm gián đoạn, gây xáo trộn",
+   "example": "Heavy snow disrupted train services across the country yesterday.",
+   "exampleVi": "Tuyết rơi dày đã làm gián đoạn hoạt động vận tải đường sắt trên cả nước hôm qua."
+  }
+ ]
+}

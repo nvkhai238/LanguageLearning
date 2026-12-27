@@ -1,0 +1,1070 @@
+{
+ "items": [
+  {
+   "word": "proximity",
+   "image": true,
+   "collocations": [
+    "proximity to",
+    "in close proximity to",
+    "geographical proximity"
+   ],
+   "family": [
+    "proximate (adj.)"
+   ],
+   "synonyms": [
+    "nearness",
+    "closeness"
+   ]
+  },
+  {
+   "word": "prudent",
+   "image": true,
+   "collocations": [
+    "prudent decision",
+    "prudent financial management",
+    "prudent to do something"
+   ],
+   "family": [
+    "prudence (n.)",
+    "prudently (adv.)",
+    "imprudent (adj.)"
+   ],
+   "synonyms": [
+    "sensible"
+   ]
+  },
+  {
+   "word": "psychologist",
+   "image": true,
+   "collocations": [
+    "clinical psychologist",
+    "educational psychologist",
+    "consult a psychologist"
+   ],
+   "family": [
+    "psychology (n.)",
+    "psychological (adj.)",
+    "psychologically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "publish",
+   "image": true,
+   "collocations": [
+    "publish a book",
+    "publish an article",
+    "publish findings",
+    "publish online"
+   ],
+   "family": [
+    "publisher (n.)",
+    "publication (n.)",
+    "published (adj.)",
+    "unpublished (adj.)"
+   ],
+   "synonyms": [
+    "release"
+   ]
+  },
+  {
+   "word": "purely",
+   "image": true,
+   "collocations": [
+    "purely by chance",
+    "purely for pleasure",
+    "purely personal",
+    "purely theoretical"
+   ],
+   "family": [
+    "pure (adj.)",
+    "purity (n.)",
+    "purify (v.)"
+   ],
+   "synonyms": [
+    "solely",
+    "exclusively",
+    "entirely"
+   ]
+  },
+  {
+   "word": "purpose",
+   "image": true,
+   "collocations": [
+    "main purpose",
+    "serve a purpose"
+   ],
+   "family": [
+    "purposeful (adj.)",
+    "purposeless (adj.)",
+    "purposely (adv.)"
+   ],
+   "synonyms": [
+    "aim",
+    "objective"
+   ]
+  },
+  {
+   "word": "qualification",
+   "image": true,
+   "collocations": [
+    "academic qualifications",
+    "professional qualification",
+    "entry qualifications"
+   ],
+   "family": [
+    "qualify (v.)",
+    "qualified (adj.)",
+    "unqualified (adj.)",
+    "qualifying (adj.)"
+   ],
+   "synonyms": [
+    "credential"
+   ]
+  },
+  {
+   "word": "qualify",
+   "image": true,
+   "collocations": [
+    "qualify for assistance",
+    "qualify as a teacher"
+   ],
+   "family": [
+    "qualification (n.)",
+    "qualified (adj.)",
+    "unqualified (adj.)",
+    "disqualify (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "quantify",
+   "image": true,
+   "collocations": [
+    "quantify the impact",
+    "quantify the benefits",
+    "difficult to quantify"
+   ],
+   "family": [
+    "quantity (n.)",
+    "quantification (n.)",
+    "quantifiable (adj.)",
+    "quantitative (adj.)"
+   ],
+   "synonyms": [
+    "measure"
+   ]
+  },
+  {
+   "word": "quantitative",
+   "image": true,
+   "collocations": [
+    "quantitative research",
+    "quantitative analysis",
+    "quantitative data"
+   ],
+   "family": [
+    "quantity (n.)",
+    "quantify (v.)",
+    "quantification (n.)",
+    "quantitatively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "quantity",
+   "image": true,
+   "collocations": [
+    "a large quantity of",
+    "in small quantities",
+    "quality over quantity"
+   ],
+   "family": [
+    "quantify (v.)",
+    "quantitative (adj.)"
+   ],
+   "synonyms": [
+    "amount"
+   ]
+  },
+  {
+   "word": "quarterly",
+   "image": true,
+   "collocations": [
+    "quarterly report",
+    "quarterly meeting"
+   ],
+   "family": [
+    "quarter (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "questionnaire",
+   "image": true,
+   "collocations": [
+    "complete a questionnaire",
+    "design a questionnaire",
+    "distribute a questionnaire",
+    "questionnaire responses"
+   ],
+   "family": [
+    "question (n.)",
+    "question (v.)",
+    "questioner (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "quota",
+   "image": true,
+   "collocations": [
+    "an import quota",
+    "a fishing quota",
+    "meet a quota",
+    "impose a quota"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "rail",
+   "image": false,
+   "collocations": [
+    "travel by rail",
+    "rail network"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "rainforest",
+   "image": true,
+   "collocations": [
+    "tropical rainforest",
+    "rainforest canopy",
+    "rainforest conservation",
+    "rainforest destruction"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "ramification",
+   "image": true,
+   "collocations": [
+    "have ramifications for",
+    "far-reaching ramifications",
+    "legal ramifications"
+   ],
+   "family": [
+    "ramify (v.)"
+   ],
+   "synonyms": [
+    "consequence",
+    "repercussion"
+   ]
+  },
+  {
+   "word": "rampant",
+   "image": true,
+   "collocations": [
+    "rampant corruption",
+    "run rampant",
+    "rampant inflation"
+   ],
+   "family": [
+    "rampantly (adv.)"
+   ],
+   "synonyms": [
+    "uncontrolled",
+    "unchecked"
+   ]
+  },
+  {
+   "word": "random",
+   "image": true,
+   "collocations": [
+    "random sample",
+    "random selection",
+    "at random"
+   ],
+   "family": [
+    "randomly (adv)",
+    "randomness (n)",
+    "randomise (v)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "range",
+   "image": true,
+   "collocations": [
+    "a wide range of"
+   ],
+   "family": [
+    "wide-ranging (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "rapid",
+   "image": true,
+   "collocations": [
+    "rapid growth",
+    "rapid change",
+    "rapid recovery"
+   ],
+   "family": [
+    "rapidly (adv.)",
+    "rapidity (n.)"
+   ],
+   "synonyms": [
+    "fast",
+    "swift",
+    "quick"
+   ]
+  },
+  {
+   "word": "rapidly",
+   "image": true,
+   "collocations": [
+    "grow rapidly",
+    "change rapidly",
+    "spread rapidly"
+   ],
+   "family": [
+    "rapid (adj.)",
+    "rapidity (n.)"
+   ],
+   "synonyms": [
+    "quickly",
+    "swiftly"
+   ]
+  },
+  {
+   "word": "rarely",
+   "image": true,
+   "collocations": [
+    "rarely seen",
+    "rarely used"
+   ],
+   "family": [
+    "rare (adj.)",
+    "rarity (n.)"
+   ],
+   "synonyms": [
+    "seldom",
+    "infrequently"
+   ]
+  },
+  {
+   "word": "rate",
+   "image": true,
+   "collocations": [
+    "unemployment rate"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "rating",
+   "image": true,
+   "collocations": [
+    "a high rating",
+    "an energy rating"
+   ],
+   "family": [
+    "rate (v.)",
+    "rated (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ratio",
+   "image": true,
+   "collocations": [
+    "the ratio of A to B",
+    "student-teacher ratio",
+    "a high ratio"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "react",
+   "image": true,
+   "collocations": [
+    "react to news",
+    "react quickly"
+   ],
+   "family": [
+    "reaction (n.)",
+    "reactive (adj.)"
+   ],
+   "synonyms": [
+    "respond"
+   ]
+  },
+  {
+   "word": "reactor",
+   "image": true,
+   "collocations": [
+    "nuclear reactor",
+    "reactor core"
+   ],
+   "family": [
+    "react (v.)",
+    "reaction (n.)",
+    "reactive (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "readily",
+   "image": true,
+   "collocations": [
+    "readily available",
+    "readily accessible"
+   ],
+   "family": [
+    "ready (adj.)",
+    "readiness (n.)"
+   ],
+   "synonyms": [
+    "easily"
+   ]
+  },
+  {
+   "word": "realistic",
+   "image": true,
+   "collocations": [
+    "realistic expectations",
+    "set realistic goals"
+   ],
+   "family": [
+    "realism (n.)",
+    "realist (n.)",
+    "realistically (adv.)",
+    "unrealistic (adj.)"
+   ],
+   "synonyms": [
+    "practical"
+   ]
+  },
+  {
+   "word": "realm",
+   "image": true,
+   "collocations": [
+    "the realm of science",
+    "within the realm of possibility",
+    "beyond the realm of"
+   ],
+   "family": [],
+   "synonyms": [
+    "domain",
+    "sphere"
+   ]
+  },
+  {
+   "word": "reasonably",
+   "image": true,
+   "collocations": [
+    "reasonably good"
+   ],
+   "family": [
+    "reasonable (adj.)",
+    "reason (n.)",
+    "unreasonable (adj.)"
+   ],
+   "synonyms": [
+    "fairly"
+   ]
+  },
+  {
+   "word": "recession",
+   "image": true,
+   "collocations": [
+    "economic recession",
+    "deep recession",
+    "enter a recession"
+   ],
+   "family": [
+    "recede (v.)",
+    "recessionary (adj.)"
+   ],
+   "synonyms": [
+    "downturn",
+    "slump"
+   ]
+  },
+  {
+   "word": "recipient",
+   "image": true,
+   "collocations": [
+    "the intended recipient",
+    "scholarship recipient",
+    "aid recipient",
+    "recipient of an award"
+   ],
+   "family": [
+    "receive (v.)",
+    "receipt (n.)"
+   ],
+   "synonyms": [
+    "receiver"
+   ]
+  },
+  {
+   "word": "reclaim",
+   "image": true,
+   "collocations": [
+    "reclaim lost property"
+   ],
+   "family": [
+    "reclamation (n.)",
+    "reclaimed (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "recognise",
+   "image": true,
+   "collocations": [
+    "recognise a face"
+   ],
+   "family": [
+    "recognition (n.)",
+    "recognisable (adj.)",
+    "unrecognisable (adj.)"
+   ],
+   "synonyms": [
+    "identify"
+   ]
+  },
+  {
+   "word": "recognize",
+   "image": true,
+   "collocations": [
+    "recognize a face"
+   ],
+   "family": [
+    "recognition (n.)",
+    "recognizable (adj.)",
+    "unrecognizable (adj.)"
+   ],
+   "synonyms": [
+    "identify"
+   ]
+  },
+  {
+   "word": "recover",
+   "image": true,
+   "collocations": [
+    "recover from an illness",
+    "fully recover"
+   ],
+   "family": [
+    "recovery (n.)"
+   ],
+   "synonyms": [
+    "recuperate"
+   ]
+  },
+  {
+   "word": "recreational",
+   "image": true,
+   "collocations": [
+    "recreational activities",
+    "recreational facilities",
+    "recreational use"
+   ],
+   "family": [
+    "recreation (n.)",
+    "recreationally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "recruit",
+   "image": true,
+   "collocations": [
+    "recruit staff",
+    "recruit volunteers"
+   ],
+   "family": [
+    "recruitment (n.)",
+    "recruiter (n.)"
+   ],
+   "synonyms": [
+    "hire"
+   ]
+  },
+  {
+   "word": "recruitment",
+   "image": true,
+   "collocations": [
+    "recruitment process",
+    "recruitment agency",
+    "recruitment campaign",
+    "staff recruitment"
+   ],
+   "family": [
+    "recruit (v.)",
+    "recruit (n.)",
+    "recruiter (n.)"
+   ],
+   "synonyms": [
+    "hiring"
+   ]
+  },
+  {
+   "word": "rectify",
+   "image": true,
+   "collocations": [
+    "rectify an error",
+    "rectify a problem",
+    "rectify the situation"
+   ],
+   "family": [
+    "rectification (n.)"
+   ],
+   "synonyms": [
+    "correct",
+    "remedy",
+    "put right"
+   ]
+  },
+  {
+   "word": "recur",
+   "image": true,
+   "collocations": [
+    "a recurring problem",
+    "a recurring theme",
+    "symptoms recur"
+   ],
+   "family": [
+    "recurrence (n.)",
+    "recurrent (adj.)",
+    "recurring (adj.)"
+   ],
+   "synonyms": [
+    "reappear"
+   ]
+  },
+  {
+   "word": "recurrence",
+   "image": true,
+   "collocations": [
+    "prevent a recurrence",
+    "risk of recurrence",
+    "recurrence of symptoms"
+   ],
+   "family": [
+    "recur (v.)",
+    "recurrent (adj.)",
+    "recurring (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "recycle",
+   "image": true,
+   "collocations": [
+    "recycle household waste",
+    "recycled paper",
+    "recycle plastic bottles"
+   ],
+   "family": [
+    "recycling (n.)",
+    "recyclable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "recycled",
+   "image": true,
+   "collocations": [
+    "recycled paper",
+    "recycled plastic",
+    "recycled materials"
+   ],
+   "family": [
+    "recycle (v.)",
+    "recycling (n.)",
+    "recyclable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "recycling",
+   "image": true,
+   "collocations": [
+    "recycling centre",
+    "recycling bin",
+    "recycling scheme",
+    "household recycling"
+   ],
+   "family": [
+    "recycle (v.)",
+    "recycled (adj.)",
+    "recyclable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "redistribute",
+   "image": true,
+   "collocations": [
+    "redistribute wealth",
+    "redistribute income",
+    "redistribute resources"
+   ],
+   "family": [
+    "distribute (v.)",
+    "distribution (n.)",
+    "redistribution (n.)",
+    "redistributive (adj.)"
+   ],
+   "synonyms": [
+    "reallocate"
+   ]
+  },
+  {
+   "word": "reduction",
+   "image": true,
+   "collocations": [
+    "a reduction in costs",
+    "a significant reduction",
+    "emission reductions",
+    "price reduction"
+   ],
+   "family": [
+    "reduce (v.)",
+    "reduced (adj.)",
+    "reducible (adj.)"
+   ],
+   "synonyms": [
+    "decrease",
+    "decline"
+   ]
+  },
+  {
+   "word": "redundant",
+   "image": true,
+   "collocations": [
+    "redundant information",
+    "become redundant"
+   ],
+   "family": [
+    "redundancy (n.)"
+   ],
+   "synonyms": [
+    "unnecessary",
+    "superfluous"
+   ]
+  },
+  {
+   "word": "reef",
+   "image": true,
+   "collocations": [
+    "coral reef",
+    "barrier reef",
+    "reef ecosystem"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "refer",
+   "image": true,
+   "collocations": [
+    "refer to something as"
+   ],
+   "family": [
+    "reference (n)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "refine",
+   "image": true,
+   "collocations": [
+    "refine a technique",
+    "refine a proposal"
+   ],
+   "family": [
+    "refinement (n.)",
+    "refined (adj.)"
+   ],
+   "synonyms": [
+    "improve"
+   ]
+  },
+  {
+   "word": "refinement",
+   "image": true,
+   "collocations": [
+    "further refinement",
+    "a refinement to the design"
+   ],
+   "family": [
+    "refine (v.)",
+    "refined (adj.)"
+   ],
+   "synonyms": [
+    "improvement"
+   ]
+  },
+  {
+   "word": "refrain",
+   "image": true,
+   "collocations": [
+    "refrain from doing something",
+    "refrain from comment"
+   ],
+   "family": [],
+   "synonyms": [
+    "abstain",
+    "desist"
+   ]
+  },
+  {
+   "word": "refuge",
+   "image": true,
+   "collocations": [
+    "take refuge",
+    "seek refuge",
+    "a refuge from"
+   ],
+   "family": [
+    "refugee (n.)"
+   ],
+   "synonyms": [
+    "shelter",
+    "sanctuary"
+   ]
+  },
+  {
+   "word": "refute",
+   "image": true,
+   "collocations": [
+    "refute a claim",
+    "refute an argument",
+    "refute an allegation"
+   ],
+   "family": [
+    "refutation (n.)",
+    "refutable (adj.)"
+   ],
+   "synonyms": [
+    "disprove",
+    "rebut"
+   ]
+  },
+  {
+   "word": "regeneration",
+   "image": true,
+   "collocations": [
+    "urban regeneration",
+    "economic regeneration"
+   ],
+   "family": [
+    "regenerate (v.)",
+    "regenerative (adj.)"
+   ],
+   "synonyms": [
+    "renewal",
+    "revival"
+   ]
+  },
+  {
+   "word": "regulate",
+   "image": true,
+   "collocations": [
+    "regulate an industry",
+    "regulate emissions",
+    "strictly regulated"
+   ],
+   "family": [
+    "regulation (n.)",
+    "regulator (n.)",
+    "regulatory (adj.)",
+    "deregulate (v.)"
+   ],
+   "synonyms": [
+    "control",
+    "govern"
+   ]
+  },
+  {
+   "word": "regulation",
+   "image": true,
+   "collocations": [
+    "safety regulations",
+    "comply with regulations"
+   ],
+   "family": [
+    "regulate (v.)",
+    "regulatory (adj.)",
+    "regulator (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "reinforcement",
+   "image": true,
+   "collocations": [
+    "structural reinforcement"
+   ],
+   "family": [
+    "reinforce (v.)",
+    "reinforced (adj.)"
+   ],
+   "synonyms": [
+    "strengthening"
+   ]
+  },
+  {
+   "word": "reiterate",
+   "image": true,
+   "collocations": [
+    "reiterate a point",
+    "reiterate a commitment",
+    "reiterate that"
+   ],
+   "family": [
+    "reiteration (n.)"
+   ],
+   "synonyms": [
+    "repeat",
+    "restate"
+   ]
+  },
+  {
+   "word": "reject",
+   "image": true,
+   "collocations": [
+    "reject a proposal",
+    "reject an application",
+    "reject a claim"
+   ],
+   "family": [
+    "rejection (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "rejection",
+   "image": true,
+   "collocations": [
+    "fear of rejection",
+    "rejection of a proposal",
+    "face rejection"
+   ],
+   "family": [
+    "reject (v.)",
+    "rejected (adj.)"
+   ],
+   "synonyms": [
+    "refusal"
+   ]
+  },
+  {
+   "word": "relate",
+   "image": true,
+   "collocations": [
+    "relate to",
+    "relate A to B"
+   ],
+   "family": [
+    "related (adj.)",
+    "relation (n.)",
+    "relationship (n.)",
+    "unrelated (adj.)"
+   ],
+   "synonyms": [
+    "connect"
+   ]
+  },
+  {
+   "word": "related",
+   "image": true,
+   "collocations": [
+    "related to",
+    "closely related",
+    "related issues"
+   ],
+   "family": [
+    "relate (v.)",
+    "relation (n.)",
+    "relationship (n.)",
+    "unrelated (adj.)"
+   ],
+   "synonyms": [
+    "connected",
+    "linked"
+   ]
+  },
+  {
+   "word": "relatively",
+   "image": true,
+   "collocations": [
+    "relatively low",
+    "relatively easy"
+   ],
+   "family": [
+    "relative (adj.)"
+   ],
+   "synonyms": [
+    "comparatively"
+   ]
+  },
+  {
+   "word": "release",
+   "image": true,
+   "collocations": [
+    "release a prisoner",
+    "release gases"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "relentless",
+   "image": true,
+   "collocations": [
+    "relentless pressure",
+    "relentless pursuit",
+    "relentless criticism"
+   ],
+   "family": [
+    "relent (v.)",
+    "relentlessly (adv.)",
+    "relentlessness (n.)"
+   ],
+   "synonyms": [
+    "unrelenting",
+    "unceasing"
+   ]
+  },
+  {
+   "word": "reliability",
+   "image": true,
+   "collocations": [
+    "improve reliability",
+    "long-term reliability",
+    "the reliability of data"
+   ],
+   "family": [
+    "reliable (adj.)",
+    "reliably (adv.)",
+    "unreliable (adj.)",
+    "rely (v.)"
+   ],
+   "synonyms": [
+    "dependability"
+   ]
+  }
+ ]
+}

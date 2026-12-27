@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Nick đánh vần họ của mình là \"D. O. U. S. T. Doust.\" Anh còn gợi ý rằng họ này giống từ \"dust\" nhưng có thêm chữ O sau chữ D.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Deb cần dãy số ngắn dưới mã vạch, còn dãy số dài phía trên là số vé. Nick đọc \"Four nine, double two, one six\", trong đó \"double two\" là hai chữ số 2 liên tiếp, nên đáp án là 492216.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Ban đầu Nick nói ngày 5, nhưng Deb cho biết hôm đó là thứ Hai. Nick xác nhận lại \"The twelfth\", nên ngày cần điền là 12.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Nick lên xe ở Coombe Vale và xuống ở Marrindale, nhưng xe còn chạy tiếp đến Danesford. Deb xác nhận \"So on the report this goes down as the Danesford service\", nên cần điền tên bến cuối là Danesford.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Nick nói \"I was in seat fourteen, the aisle one\", nghĩa là anh ngồi ghế số 14 cạnh lối đi. Giá để đồ phía trên ghế là nơi anh đặt ba lô.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Nick nói nhầm là áo khoác rồi sửa ngay thành \"not a jacket, a jumper\". Deb cũng xác nhận trong ba lô có \"A green jumper and a charger\", nên từ cần điền là \"jumper\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Deb cho biết đồ thất lạc được ghi nhận và lưu giữ trong \"twenty-eight days\". Sau thời hạn này, công ty sẽ chuyển đồ đến cửa hàng từ thiện, nên đáp án là \"28 days\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Phòng vé ở bến xe là nơi nhận đồ trước đây. Deb nói \"Since March it's been the depot out on Fenwick Road\", nghĩa là từ tháng Ba, khách phải đến nhận đồ tại gara xe của công ty, tức \"depot\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Deb dặn rõ \"Bring your licence. Not the ticket.\" Nick cần xuất trình bằng lái xe vì Deb cần đối chiếu ảnh và tên với thông tin đã khai, còn vé thì ai cũng có thể in được.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Nếu tài xế đã giao nộp ba lô, Nick sẽ nhận được tin nhắn tối nay. Nếu đến thứ Sáu vẫn chưa có ba lô, công ty cũng sẽ báo qua tin nhắn, nên đáp án là \"text\" hoặc \"text message\".",
+   "keyProblem": ""
+  }
+ ]
+}

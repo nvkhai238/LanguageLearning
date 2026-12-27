@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Đoạn A cho biết khu cắm trại chỉ mở cửa từ ngày 1 tháng 4 đến ngày 31 tháng 10, nên đóng cửa trong những tháng còn lại. Đoạn B chỉ giới hạn ngày phục vụ bữa tối, còn đoạn C đưa ra hai mức giá theo mùa.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Đoạn B cho biết khách ở từ bốn đêm trở lên được giảm 10 bảng mỗi đêm. Đoạn D giảm giá cho hội viên, còn đoạn C chỉ nêu giá thuê theo tuần, không đề cập đến việc giảm giá khi ở lâu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Đoạn B cho biết nhà khách không có thang máy và tất cả các phòng đều ở trên tầng trệt, nên khách phải đi cầu thang bộ. Đoạn A chỉ nhắc đến đoạn đường dốc khi đi bộ vào thị trấn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Đoạn E ghi rõ \"Cash and cheques only\", nghĩa là nơi này chỉ nhận tiền mặt và séc. Nơi đây cũng không có máy thanh toán thẻ, còn đoạn D và F đều không đề cập đến phương thức thanh toán.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Đoạn F cảnh báo \"the rooms at the front can be noisy\" vì quán bar bên dưới mở đến nửa đêm và có chơi nhạc vào thứ Năm. Đoạn B chỉ nói nhà khách nằm phía trên chợ cá, không cảnh báo về tiếng ồn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Đoạn H ghi \"One day, 9 pounds adult and 4.50 pounds child\", nên giá thẻ một ngày cho người lớn là 9 bảng, còn 4.50 bảng là giá cho trẻ em. Chỉ điền \"9\" vì sau ô trống đã có \"pounds\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Đoạn I quy định \"It must be shown to the driver each time it is used\", nên điền \"driver\". Quy định này áp dụng cho mọi loại thẻ, kể cả thẻ ba ngày. Văn phòng du lịch và bến xe chỉ là những nơi bán thẻ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Đoạn I cho biết thẻ có hiệu lực từ chuyến đi đầu tiên, nên điền \"first journey\". Cụm \"rather than\" cho thấy ngày mua thẻ không phải là ngày bắt đầu tính hiệu lực. Không viết thêm \"made\" vì từ này đã có sau ô trống.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Đoạn H ghi \"covering two adults and up to three children\", nên số trẻ em tối đa là \"three\". Số hai là số người lớn, còn số năm là mốc tuổi để xác định trẻ nào được đi miễn phí.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Đoạn J ghi \"Last admission is forty-five minutes before closing.\", nên đáp án là \"forty-five minutes\". Câu hỏi yêu cầu khoảng thời gian trước khi đóng cửa, còn 17.00 là giờ đóng cửa bảo tàng và \"half an hour\" là khoảng thời gian quán cà phê đóng cửa sớm hơn bảo tàng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 11,
+   "explanation": "Đoạn J nêu điều kiện để dùng lại vé là \"provided you sign it on your first visit\", nghĩa là khách phải ký vào vé ngay lần đầu đến bảo tàng. Vì vậy, đáp án là \"sign it\". Thời hạn một năm chỉ cho biết vé có giá trị trong bao lâu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 12,
+   "explanation": "Đoạn K cho phép chụp ảnh không dùng đèn flash ở mọi nơi, ngoại trừ \"chart room\" vì các bản đồ cổ ở đó nhạy cảm với ánh sáng. Thông tin về \"lifeboat gallery\" chỉ nói đến cách lên phòng trưng bày bằng cầu thang bộ hoặc thang máy.",
+   "keyProblem": ""
+  },
+  {
+   "n": 13,
+   "explanation": "Đoạn K cho biết khách cần một đồng xu một bảng để sử dụng tủ và sẽ nhận lại đồng xu sau đó, nên đáp án là \"pound coin\". Cụm \"a returnable pound coin\" có bốn từ, vượt quá giới hạn ba từ. Cụm \"small rucksack\" chỉ dùng để so sánh kích thước hành lý.",
+   "keyProblem": ""
+  },
+  {
+   "n": 14,
+   "explanation": "Đoạn L ghi \"each tour takes no more than fifteen people\", nghĩa là mỗi chuyến tham quan có tối đa 15 người, nên điền \"fifteen\". 11.30 là giờ khởi hành, còn \"an hour\" là thời lượng của chuyến tham quan.",
+   "keyProblem": ""
+  }
+ ]
+}

@@ -1,18 +1,23 @@
 import { Component, Suspense, useEffect, type ReactNode } from 'react'
-import { Link, NavLink, Outlet, useLocation } from 'react-router'
+import { Link, Outlet, useLocation } from 'react-router'
 import { forgetFailures } from '../lib/data.ts'
+import { streak } from '../lib/srs.ts'
+import { useProgress } from '../lib/store.ts'
+import { Icon } from './Icon.tsx'
 
+/** Address, label, the other addresses that belong to the section, and the icon. */
 const NAV = [
-  ['/', 'Hôm nay'],
-  ['/vocab', 'Từ vựng'],
-  ['/practice/reading', 'Reading'],
-  ['/practice/listening', 'Listening'],
-  ['/practice/writing', 'Writing'],
-  ['/practice/speaking', 'Speaking'],
-  ['/tutor', 'AI Tutor'],
+  ['/', 'Hôm nay', [], 'home'],
+  ['/vocab', 'Từ vựng', ['/study'], 'vocab'],
+  ['/practice', 'Luyện tập', ['/lesson'], 'practice'],
+  ['/exams', 'Thi thử', [], 'exams'],
+  ['/tutor', 'AI Tutor', [], 'tutor'],
+  ['/progress', 'Tiến độ', ['/mistakes'], 'progress'],
 ] as const
 
-class ErrorBoundary extends Component<{ children: ReactNode }, { error: Error | null }> {
+const within = (pathname: string, section: string) => pathname === section || (section !== '/' && pathname.startsWith(`${section}/`))
+
+export class ErrorBoundary extends Component<{ children: ReactNode }, { error: Error | null }> {
   state = { error: null as Error | null }
   static getDerivedStateFromError(error: Error) { return { error } }
   render() {
@@ -29,17 +34,28 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { error: Error | 
 
 export function Layout() {
   const { pathname } = useLocation()
+  const run = streak(useProgress().days)
+  const focus = pathname === '/study'
   // Braces matter: newer Chrome returns a promise here, which React would call as a cleanup function.
   useEffect(() => { window.scrollTo(0, 0) }, [pathname])
   return (
-    <>
+    <div className={focus ? 'shell focus' : pathname.startsWith('/lesson/') ? 'shell rail' : 'shell'}>
       <a className="skip" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus() }}>Tới nội dung chính</a>
-      <header className="topbar">
-        <Link to="/" className="brand">Vở Anh</Link>
+      {!focus && <header className="side">
+        <Link to="/" className="brand"><img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" /><span>Wordhaven</span></Link>
         <nav aria-label="Chính">
-          {NAV.map(([to, label]) => <NavLink key={to} to={to} end={to === '/'}>{label}</NavLink>)}
+          {NAV.map(([to, label, children, icon]) => {
+            const active = [to, ...children].some((section) => within(pathname, section))
+            return (
+              <Link key={to} to={to} className={active ? 'active' : undefined} aria-current={pathname === to ? 'page' : active ? 'true' : undefined}>
+                <Icon name={icon} />
+                <span>{label}</span>
+              </Link>
+            )
+          })}
         </nav>
-      </header>
+        {run > 0 && <p className="sidestats"><Link to="/progress"><Icon name="flame" size={20} />Chuỗi {run} ngày</Link></p>}
+      </header>}
       <main id="main" tabIndex={-1}>
         <ErrorBoundary key={pathname}>
           <Suspense fallback={<div className="page skeleton" role="status" aria-label="Đang tải"><i /><i /><i /></div>}>
@@ -47,11 +63,19 @@ export function Layout() {
           </Suspense>
         </ErrorBoundary>
       </main>
-      <footer className="sources">
-        <p>
-          Từ vựng: The CEFR-J Wordlist Version 1.5 (Yukio Tono, Tokyo University of Foreign Studies), <a href="https://github.com/openlanguageprofiles/olp-en-cefrj">Octanove Vocabulary Profile C1/C2</a> và <a href="https://kaikki.org/dictionary/">Wiktionary qua kaikki.org</a>, hai nguồn sau theo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, đã biên soạn lại. Audio phát âm: Wikimedia Commons. Nguồn của từng bài đọc, bài nghe ghi ở cuối bài.
-        </p>
-      </footer>
-    </>
+      {!focus && <footer className="sources">
+        <p>Wordhaven là trang tự học, không liên kết với các đơn vị tổ chức kỳ thi IELTS (British Council, IDP, Cambridge).</p>
+        <details>
+          <summary>Nguồn dữ liệu và giấy phép</summary>
+          <ul>
+            <li>Từ vựng: The CEFR-J Wordlist Version 1.5 (Yukio Tono, Tokyo University of Foreign Studies); <a href="https://github.com/openlanguageprofiles/olp-en-cefrj">Octanove Vocabulary Profile C1/C2</a> và <a href="https://kaikki.org/dictionary/">Wiktionary qua kaikki.org</a>, theo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, đã biên soạn lại.</li>
+            <li>Kết hợp từ, họ từ, hình minh họa và một phần từ mới cùng âm thanh: <a href="https://github.com/designfuchen/word-atlas">Word Atlas contributors</a>, theo <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, đã chỉnh sửa.</li>
+            <li>Đề thi thử và một phần bài luyện: <a href="https://github.com/Luxshan2000/ielts-prep">IELTS Prep / BandReady</a>, nội dung theo CC0.</li>
+            <li>Âm thanh: phát âm từ Wikimedia Commons; giọng đọc trong đề nghe tạo bằng Kokoro.</li>
+            <li>Nguồn của từng bài đọc, bài nghe ghi ở cuối bài.</li>
+          </ul>
+        </details>
+      </footer>}
+    </div>
   )
 }

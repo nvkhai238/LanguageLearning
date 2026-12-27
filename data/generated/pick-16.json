@@ -1,0 +1,804 @@
+{
+ "items": [
+  {
+   "word": "serenity",
+   "score": 4
+  },
+  {
+   "word": "construe",
+   "score": 7
+  },
+  {
+   "word": "transcend",
+   "score": 8
+  },
+  {
+   "word": "pry",
+   "score": 3
+  },
+  {
+   "word": "offhand",
+   "score": 3
+  },
+  {
+   "word": "potluck",
+   "score": 2
+  },
+  {
+   "word": "exemplify",
+   "score": 9
+  },
+  {
+   "word": "chamber",
+   "score": 6
+  },
+  {
+   "word": "cellular",
+   "score": 7
+  },
+  {
+   "word": "extravagant",
+   "score": 6
+  },
+  {
+   "word": "hepatitis",
+   "score": 4
+  },
+  {
+   "word": "discreet",
+   "score": 5
+  },
+  {
+   "word": "microfilm",
+   "score": 2
+  },
+  {
+   "word": "sober",
+   "score": 4
+  },
+  {
+   "word": "representation",
+   "score": 9
+  },
+  {
+   "word": "evict",
+   "score": 6
+  },
+  {
+   "word": "permanence",
+   "score": 5
+  },
+  {
+   "word": "preset",
+   "score": 3
+  },
+  {
+   "word": "protectionism",
+   "score": 7
+  },
+  {
+   "word": "obtainable",
+   "score": 3
+  },
+  {
+   "word": "psychiatry",
+   "score": 5
+  },
+  {
+   "word": "nomad",
+   "score": 6
+  },
+  {
+   "word": "practicable",
+   "score": 7
+  },
+  {
+   "word": "degenerate",
+   "score": 6
+  },
+  {
+   "word": "detriment",
+   "score": 9
+  },
+  {
+   "word": "malpractice",
+   "score": 5
+  },
+  {
+   "word": "volley",
+   "score": 3
+  },
+  {
+   "word": "conclusive",
+   "score": 9
+  },
+  {
+   "word": "inertia",
+   "score": 7
+  },
+  {
+   "word": "confer",
+   "score": 6
+  },
+  {
+   "word": "dwell",
+   "score": 5
+  },
+  {
+   "word": "hateful",
+   "score": 2
+  },
+  {
+   "word": "aerosol",
+   "score": 5
+  },
+  {
+   "word": "frantic",
+   "score": 4
+  },
+  {
+   "word": "ware",
+   "score": 3
+  },
+  {
+   "word": "rigorous",
+   "score": 9
+  },
+  {
+   "word": "unwarranted",
+   "score": 8
+  },
+  {
+   "word": "renowned",
+   "score": 8
+  },
+  {
+   "word": "condemn",
+   "score": 7
+  },
+  {
+   "word": "shipowner",
+   "score": 2
+  },
+  {
+   "word": "firearm",
+   "score": 5
+  },
+  {
+   "word": "remuneration",
+   "score": 7
+  },
+  {
+   "word": "zinc",
+   "score": 5
+  },
+  {
+   "word": "attain",
+   "score": 9
+  },
+  {
+   "word": "dew",
+   "score": 4
+  },
+  {
+   "word": "suppress",
+   "score": 8
+  },
+  {
+   "word": "dumping",
+   "score": 6
+  },
+  {
+   "word": "pulp",
+   "score": 5
+  },
+  {
+   "word": "liberate",
+   "score": 6
+  },
+  {
+   "word": "morale",
+   "score": 7
+  },
+  {
+   "word": "schooling",
+   "score": 7
+  },
+  {
+   "word": "inaccessible",
+   "score": 7
+  },
+  {
+   "word": "imminent",
+   "score": 8
+  },
+  {
+   "word": "payable",
+   "score": 4
+  },
+  {
+   "word": "grove",
+   "score": 4
+  },
+  {
+   "word": "diligent",
+   "score": 6
+  },
+  {
+   "word": "propagate",
+   "score": 7
+  },
+  {
+   "word": "quantitative",
+   "score": 9
+  },
+  {
+   "word": "wordy",
+   "score": 3
+  },
+  {
+   "word": "fluff",
+   "score": 2
+  },
+  {
+   "word": "stern",
+   "score": 4
+  },
+  {
+   "word": "reactor",
+   "score": 7
+  },
+  {
+   "word": "massacre",
+   "score": 5
+  },
+  {
+   "word": "disciplinary",
+   "score": 6
+  },
+  {
+   "word": "plantation",
+   "score": 7
+  },
+  {
+   "word": "screech",
+   "score": 3
+  },
+  {
+   "word": "mimic",
+   "score": 8
+  },
+  {
+   "word": "mechanics",
+   "score": 6
+  },
+  {
+   "word": "tradesman",
+   "score": 3
+  },
+  {
+   "word": "heroic",
+   "score": 4
+  },
+  {
+   "word": "utilise",
+   "score": 8
+  },
+  {
+   "word": "deplete",
+   "score": 9
+  },
+  {
+   "word": "flare",
+   "score": 5
+  },
+  {
+   "word": "proprietor",
+   "score": 5
+  },
+  {
+   "word": "malnutrition",
+   "score": 8
+  },
+  {
+   "word": "infirmary",
+   "score": 3
+  },
+  {
+   "word": "kindle",
+   "score": 3
+  },
+  {
+   "word": "regretfully",
+   "score": 2
+  },
+  {
+   "word": "sterling",
+   "score": 4
+  },
+  {
+   "word": "operational",
+   "score": 8
+  },
+  {
+   "word": "allocate",
+   "score": 9
+  },
+  {
+   "word": "rave",
+   "score": 2
+  },
+  {
+   "word": "plagiarize",
+   "score": 6
+  },
+  {
+   "word": "originate",
+   "score": 9
+  },
+  {
+   "word": "noted",
+   "score": 5
+  },
+  {
+   "word": "contradiction",
+   "score": 9
+  },
+  {
+   "word": "prototype",
+   "score": 8
+  },
+  {
+   "word": "sinful",
+   "score": 3
+  },
+  {
+   "word": "granular",
+   "score": 5
+  },
+  {
+   "word": "distil",
+   "score": 6
+  },
+  {
+   "word": "sturdy",
+   "score": 5
+  },
+  {
+   "word": "discretion",
+   "score": 6
+  },
+  {
+   "word": "adjacent",
+   "score": 9
+  },
+  {
+   "word": "wither",
+   "score": 5
+  },
+  {
+   "word": "dazzling",
+   "score": 4
+  },
+  {
+   "word": "utterance",
+   "score": 6
+  },
+  {
+   "word": "occurrence",
+   "score": 9
+  },
+  {
+   "word": "oceanography",
+   "score": 5
+  },
+  {
+   "word": "gauge",
+   "score": 9
+  },
+  {
+   "word": "signify",
+   "score": 9
+  },
+  {
+   "word": "permeate",
+   "score": 8
+  },
+  {
+   "word": "paranoia",
+   "score": 4
+  },
+  {
+   "word": "conqueror",
+   "score": 4
+  },
+  {
+   "word": "cape",
+   "score": 4
+  },
+  {
+   "word": "tinge",
+   "score": 3
+  },
+  {
+   "word": "endurance",
+   "score": 7
+  },
+  {
+   "word": "undermine",
+   "score": 9
+  },
+  {
+   "word": "tentacle",
+   "score": 5
+  },
+  {
+   "word": "uniformly",
+   "score": 7
+  },
+  {
+   "word": "reproduction",
+   "score": 8
+  },
+  {
+   "word": "deem",
+   "score": 9
+  },
+  {
+   "word": "fellowship",
+   "score": 6
+  },
+  {
+   "word": "mourning",
+   "score": 4
+  },
+  {
+   "word": "acceleration",
+   "score": 8
+  },
+  {
+   "word": "deviate",
+   "score": 8
+  },
+  {
+   "word": "courteous",
+   "score": 5
+  },
+  {
+   "word": "duet",
+   "score": 3
+  },
+  {
+   "word": "extraction",
+   "score": 8
+  },
+  {
+   "word": "mishandle",
+   "score": 4
+  },
+  {
+   "word": "waken",
+   "score": 2
+  },
+  {
+   "word": "reel",
+   "score": 3
+  },
+  {
+   "word": "manor",
+   "score": 4
+  },
+  {
+   "word": "conceivable",
+   "score": 8
+  },
+  {
+   "word": "defendant",
+   "score": 6
+  },
+  {
+   "word": "irrigate",
+   "score": 8
+  },
+  {
+   "word": "proximity",
+   "score": 9
+  },
+  {
+   "word": "analogy",
+   "score": 9
+  },
+  {
+   "word": "aerodynamics",
+   "score": 6
+  },
+  {
+   "word": "recurrence",
+   "score": 7
+  },
+  {
+   "word": "oasis",
+   "score": 5
+  },
+  {
+   "word": "defraud",
+   "score": 5
+  },
+  {
+   "word": "turnover",
+   "score": 8
+  },
+  {
+   "word": "embroidery",
+   "score": 4
+  },
+  {
+   "word": "attributable",
+   "score": 9
+  },
+  {
+   "word": "vain",
+   "score": 5
+  },
+  {
+   "word": "affirm",
+   "score": 7
+  },
+  {
+   "word": "lag",
+   "score": 8
+  },
+  {
+   "word": "captive",
+   "score": 7
+  },
+  {
+   "word": "manipulate",
+   "score": 8
+  },
+  {
+   "word": "aero",
+   "score": 2
+  },
+  {
+   "word": "computerization",
+   "score": 5
+  },
+  {
+   "word": "verify",
+   "score": 9
+  },
+  {
+   "word": "enumerate",
+   "score": 6
+  },
+  {
+   "word": "intimidate",
+   "score": 6
+  },
+  {
+   "word": "deafen",
+   "score": 2
+  },
+  {
+   "word": "analogue",
+   "score": 6
+  },
+  {
+   "word": "franchise",
+   "score": 6
+  },
+  {
+   "word": "mechanically",
+   "score": 4
+  },
+  {
+   "word": "innovate",
+   "score": 8
+  },
+  {
+   "word": "stimulation",
+   "score": 8
+  },
+  {
+   "word": "premature",
+   "score": 8
+  },
+  {
+   "word": "cavern",
+   "score": 4
+  },
+  {
+   "word": "partition",
+   "score": 5
+  },
+  {
+   "word": "feudalism",
+   "score": 4
+  },
+  {
+   "word": "corrode",
+   "score": 6
+  },
+  {
+   "word": "chant",
+   "score": 4
+  },
+  {
+   "word": "municipal",
+   "score": 8
+  },
+  {
+   "word": "dungeon",
+   "score": 2
+  },
+  {
+   "word": "compress",
+   "score": 7
+  },
+  {
+   "word": "ascribe",
+   "score": 8
+  },
+  {
+   "word": "bout",
+   "score": 5
+  },
+  {
+   "word": "renaissance",
+   "score": 6
+  },
+  {
+   "word": "hereditary",
+   "score": 7
+  },
+  {
+   "word": "epoch",
+   "score": 6
+  },
+  {
+   "word": "imperialist",
+   "score": 4
+  },
+  {
+   "word": "sly",
+   "score": 3
+  },
+  {
+   "word": "ascent",
+   "score": 6
+  },
+  {
+   "word": "youthful",
+   "score": 3
+  },
+  {
+   "word": "cosmopolitan",
+   "score": 7
+  },
+  {
+   "word": "quicken",
+   "score": 3
+  },
+  {
+   "word": "republican",
+   "score": 5
+  },
+  {
+   "word": "contrive",
+   "score": 4
+  },
+  {
+   "word": "furnace",
+   "score": 6
+  },
+  {
+   "word": "approximation",
+   "score": 7
+  },
+  {
+   "word": "thereafter",
+   "score": 8
+  },
+  {
+   "word": "alloy",
+   "score": 6
+  },
+  {
+   "word": "estuary",
+   "score": 7
+  },
+  {
+   "word": "preface",
+   "score": 5
+  },
+  {
+   "word": "defective",
+   "score": 7
+  },
+  {
+   "word": "decipher",
+   "score": 7
+  },
+  {
+   "word": "authoritative",
+   "score": 8
+  },
+  {
+   "word": "universally",
+   "score": 8
+  },
+  {
+   "word": "reticent",
+   "score": 5
+  },
+  {
+   "word": "firmness",
+   "score": 3
+  },
+  {
+   "word": "exasperate",
+   "score": 4
+  },
+  {
+   "word": "designation",
+   "score": 7
+  },
+  {
+   "word": "vessel",
+   "score": 7
+  },
+  {
+   "word": "humanities",
+   "score": 8
+  },
+  {
+   "word": "clothe",
+   "score": 2
+  },
+  {
+   "word": "ordeal",
+   "score": 5
+  },
+  {
+   "word": "underlying",
+   "score": 9
+  },
+  {
+   "word": "deformation",
+   "score": 6
+  },
+  {
+   "word": "domain",
+   "score": 9
+  },
+  {
+   "word": "pneumonia",
+   "score": 5
+  },
+  {
+   "word": "swirl",
+   "score": 4
+  },
+  {
+   "word": "elicit",
+   "score": 9
+  },
+  {
+   "word": "mast",
+   "score": 4
+  },
+  {
+   "word": "shapeless",
+   "score": 2
+  },
+  {
+   "word": "appreciably",
+   "score": 8
+  },
+  {
+   "word": "dangle",
+   "score": 3
+  }
+ ]
+}

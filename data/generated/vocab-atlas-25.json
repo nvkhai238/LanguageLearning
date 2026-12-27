@@ -1,0 +1,100 @@
+{
+ "items": [
+  {
+   "word": "weigh",
+   "topic": "General",
+   "def": "to measure how heavy someone or something is",
+   "vi": "cân, cân trọng lượng",
+   "example": "Please weigh your suitcase at home before you leave for the airport.",
+   "exampleVi": "Hãy cân vali ở nhà trước khi bạn ra sân bay."
+  },
+  {
+   "word": "whale",
+   "topic": "Animals",
+   "def": "a very large sea mammal that breathes air through a hole on its head",
+   "vi": "cá voi",
+   "example": "We watched a huge whale come to the surface to breathe near our boat.",
+   "exampleVi": "Chúng tôi ngắm một con cá voi khổng lồ nổi lên mặt nước để thở gần thuyền của mình."
+  },
+  {
+   "word": "whereby",
+   "topic": "General",
+   "def": "by which; according to which a particular system, method or agreement works",
+   "vi": "theo đó, nhờ đó",
+   "example": "The company introduced a system whereby employees can choose their own working hours.",
+   "exampleVi": "Công ty đã áp dụng một hệ thống mà theo đó nhân viên có thể tự chọn giờ làm việc."
+  },
+  {
+   "word": "widely",
+   "topic": "General",
+   "def": "in many places or by many people",
+   "vi": "rộng rãi, phổ biến",
+   "example": "English is widely spoken in hotels and restaurants across the city.",
+   "exampleVi": "Tiếng Anh được sử dụng rộng rãi trong các khách sạn và nhà hàng khắp thành phố."
+  },
+  {
+   "word": "wildlife",
+   "topic": "Environment",
+   "def": "animals and other living things in their natural surroundings",
+   "vi": "động vật hoang dã, sinh vật hoang dã",
+   "example": "Plastic waste in rivers and oceans is harming local wildlife.",
+   "exampleVi": "Rác thải nhựa ở sông và đại dương đang gây hại cho động vật hoang dã tại địa phương."
+  },
+  {
+   "word": "willingness",
+   "topic": "Psychology",
+   "def": "the quality of being ready and happy to do something without being forced",
+   "vi": "sự sẵn lòng, sự sẵn sàng",
+   "example": "Her willingness to learn new skills impressed the manager during the interview.",
+   "exampleVi": "Sự sẵn sàng học hỏi kỹ năng mới của cô ấy đã gây ấn tượng với người quản lý trong buổi phỏng vấn."
+  },
+  {
+   "word": "withstand",
+   "topic": "Science",
+   "def": "to remain strong and undamaged under pressure, force or difficult conditions",
+   "vi": "chịu được, chống chịu được",
+   "example": "The new bridge is designed to withstand strong winds and powerful earthquakes.",
+   "exampleVi": "Cây cầu mới được thiết kế để chịu được gió lớn và những trận động đất mạnh."
+  },
+  {
+   "word": "workload",
+   "topic": "Work",
+   "def": "the amount of work someone must complete in a particular period",
+   "vi": "khối lượng công việc",
+   "example": "Many teachers feel stressed because their workload has increased this year.",
+   "exampleVi": "Nhiều giáo viên cảm thấy căng thẳng vì khối lượng công việc của họ đã tăng lên trong năm nay."
+  },
+  {
+   "word": "workplace",
+   "topic": "Work",
+   "def": "a place, such as an office or factory, where people do their jobs",
+   "vi": "nơi làm việc, chỗ làm",
+   "example": "A friendly workplace helps employees feel happier and do their jobs better.",
+   "exampleVi": "Một nơi làm việc thân thiện giúp nhân viên cảm thấy vui vẻ hơn và làm việc tốt hơn."
+  },
+  {
+   "word": "worldwide",
+   "topic": "General",
+   "def": "existing or happening in all parts of the earth",
+   "vi": "toàn cầu, trên toàn thế giới",
+   "example": "Climate change is a worldwide problem that affects people in every country.",
+   "exampleVi": "Biến đổi khí hậu là một vấn đề toàn cầu ảnh hưởng đến người dân ở mọi quốc gia."
+  },
+  {
+   "word": "youth",
+   "topic": "Society",
+   "def": "the period of life when someone is young",
+   "vi": "tuổi trẻ, thời trẻ",
+   "example": "In his youth, my grandfather played football for the local team.",
+   "exampleVi": "Thời trẻ, ông tôi từng chơi bóng đá cho đội địa phương."
+  },
+  {
+   "word": "zone",
+   "topic": "General",
+   "def": "an area with a particular purpose, feature or condition",
+   "vi": "khu vực, vùng",
+   "example": "Cars must slow down when they enter the school zone in the morning.",
+   "exampleVi": "Ô tô phải giảm tốc độ khi đi vào khu vực trường học vào buổi sáng."
+  }
+ ]
+}

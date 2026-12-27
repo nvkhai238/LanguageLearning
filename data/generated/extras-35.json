@@ -1,0 +1,1101 @@
+{
+ "items": [
+  {
+   "word": "monumental",
+   "image": true,
+   "collocations": [
+    "monumental task",
+    "monumental achievement"
+   ],
+   "family": [
+    "monument (n.)",
+    "monumentally (adv.)"
+   ],
+   "synonyms": [
+    "enormous",
+    "immense"
+   ]
+  },
+  {
+   "word": "morale",
+   "image": true,
+   "collocations": [
+    "boost morale",
+    "low morale",
+    "staff morale"
+   ],
+   "family": [],
+   "synonyms": [
+    "spirits"
+   ]
+  },
+  {
+   "word": "morality",
+   "image": true,
+   "collocations": [
+    "public morality",
+    "personal morality",
+    "the morality of an action"
+   ],
+   "family": [
+    "moral (adj.)",
+    "morally (adv.)",
+    "immoral (adj.)",
+    "immorality (n.)"
+   ],
+   "synonyms": [
+    "ethics"
+   ]
+  },
+  {
+   "word": "moreover",
+   "image": true,
+   "collocations": [
+    "moreover, it is important to",
+    "moreover, there is evidence that"
+   ],
+   "family": [],
+   "synonyms": [
+    "furthermore",
+    "besides",
+    "additionally"
+   ]
+  },
+  {
+   "word": "motivate",
+   "image": true,
+   "collocations": [
+    "motivate someone to do something",
+    "highly motivated",
+    "be motivated by"
+   ],
+   "family": [
+    "motivation (n.)",
+    "motivated (adj.)",
+    "motivating (adj.)",
+    "motivational (adj.)"
+   ],
+   "synonyms": [
+    "inspire",
+    "encourage"
+   ]
+  },
+  {
+   "word": "motivated",
+   "image": true,
+   "collocations": [
+    "highly motivated",
+    "stay motivated"
+   ],
+   "family": [
+    "motivate (v.)",
+    "motivation (n.)",
+    "motivational (adj.)"
+   ],
+   "synonyms": [
+    "driven"
+   ]
+  },
+  {
+   "word": "motivation",
+   "image": true,
+   "collocations": [
+    "lack of motivation",
+    "intrinsic motivation",
+    "motivation to learn"
+   ],
+   "family": [
+    "motivate (v.)",
+    "motivated (adj.)",
+    "motivational (adj.)",
+    "motive (n.)"
+   ],
+   "synonyms": [
+    "drive"
+   ]
+  },
+  {
+   "word": "motive",
+   "image": true,
+   "collocations": [
+    "motive for doing something",
+    "underlying motive",
+    "profit motive"
+   ],
+   "family": [
+    "motivate (v.)",
+    "motivation (n.)",
+    "motivated (adj.)"
+   ],
+   "synonyms": [
+    "reason"
+   ]
+  },
+  {
+   "word": "multiply",
+   "image": true,
+   "collocations": [
+    "multiply by"
+   ],
+   "family": [
+    "multiplication (n.)",
+    "multiplier (n.)",
+    "multiple (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "multitude",
+   "image": true,
+   "collocations": [
+    "a multitude of factors",
+    "a multitude of options",
+    "a vast multitude"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "municipal",
+   "image": true,
+   "collocations": [
+    "municipal government",
+    "municipal services",
+    "municipal waste"
+   ],
+   "family": [
+    "municipality (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "mutation",
+   "image": true,
+   "collocations": [
+    "genetic mutation",
+    "spontaneous mutation",
+    "mutation rate"
+   ],
+   "family": [
+    "mutate (v.)",
+    "mutant (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "narrative",
+   "image": true,
+   "collocations": [
+    "personal narrative",
+    "narrative structure"
+   ],
+   "family": [
+    "narrate (v.)",
+    "narration (n.)",
+    "narrator (n.)"
+   ],
+   "synonyms": [
+    "account",
+    "story"
+   ]
+  },
+  {
+   "word": "nation",
+   "image": true,
+   "collocations": [
+    "developing nation",
+    "the entire nation",
+    "host nation",
+    "nation building"
+   ],
+   "family": [
+    "national (adj.)",
+    "nationality (n.)",
+    "nationalism (n.)",
+    "nationally (adv.)"
+   ],
+   "synonyms": [
+    "country"
+   ]
+  },
+  {
+   "word": "national",
+   "image": true,
+   "collocations": [
+    "national identity",
+    "national park",
+    "national government"
+   ],
+   "family": [
+    "nation (n.)",
+    "nationality (n.)",
+    "nationally (adv.)",
+    "international (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "native",
+   "image": true,
+   "collocations": [
+    "native language",
+    "native speaker"
+   ],
+   "family": [
+    "non-native (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "necessity",
+   "image": true,
+   "collocations": [
+    "a necessity for",
+    "out of necessity"
+   ],
+   "family": [
+    "necessary (adj.)",
+    "necessarily (adv.)",
+    "unnecessary (adj.)",
+    "necessitate (v.)"
+   ],
+   "synonyms": [
+    "need"
+   ]
+  },
+  {
+   "word": "negate",
+   "image": true,
+   "collocations": [
+    "negate the benefits",
+    "negate the effects"
+   ],
+   "family": [
+    "negation (n.)"
+   ],
+   "synonyms": [
+    "cancel out",
+    "nullify"
+   ]
+  },
+  {
+   "word": "negative",
+   "image": false,
+   "collocations": [
+    "negative impact"
+   ],
+   "family": [
+    "negatively (adv.)",
+    "negativity (n.)",
+    "negate (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "negligence",
+   "image": true,
+   "collocations": [
+    "professional negligence",
+    "medical negligence",
+    "gross negligence",
+    "negligence claims"
+   ],
+   "family": [
+    "negligent (adj.)",
+    "negligently (adv.)"
+   ],
+   "synonyms": [
+    "carelessness",
+    "neglect"
+   ]
+  },
+  {
+   "word": "negotiate",
+   "image": true,
+   "collocations": [
+    "negotiate an agreement",
+    "negotiate with employers"
+   ],
+   "family": [
+    "negotiation (n.)",
+    "negotiator (n.)",
+    "negotiable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "negotiation",
+   "image": true,
+   "collocations": [
+    "enter into negotiations",
+    "negotiation skills",
+    "under negotiation",
+    "peace negotiations"
+   ],
+   "family": [
+    "negotiate (v.)",
+    "negotiator (n.)",
+    "negotiable (adj.)"
+   ],
+   "synonyms": [
+    "talks",
+    "discussions"
+   ]
+  },
+  {
+   "word": "nest",
+   "image": true,
+   "collocations": [
+    "build a nest",
+    "a bird's nest",
+    "nesting site",
+    "nesting season"
+   ],
+   "family": [
+    "nestling (n.)",
+    "nesting (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "neutral",
+   "image": true,
+   "collocations": [
+    "remain neutral",
+    "a neutral observer"
+   ],
+   "family": [
+    "neutrality (n.)",
+    "neutrally (adv.)"
+   ],
+   "synonyms": [
+    "impartial",
+    "unbiased"
+   ]
+  },
+  {
+   "word": "neutralize",
+   "image": true,
+   "collocations": [
+    "neutralize an acid",
+    "neutralize a threat",
+    "neutralize the effects",
+    "neutralize odours"
+   ],
+   "family": [
+    "neutral (adj.)",
+    "neutralization (n.)",
+    "neutrality (n.)"
+   ],
+   "synonyms": [
+    "counteract",
+    "cancel out"
+   ]
+  },
+  {
+   "word": "nevertheless",
+   "image": true,
+   "collocations": [
+    "but nevertheless",
+    "nevertheless remain"
+   ],
+   "family": [],
+   "synonyms": [
+    "nonetheless",
+    "however"
+   ]
+  },
+  {
+   "word": "nitrogen",
+   "image": true,
+   "collocations": [
+    "liquid nitrogen",
+    "nitrogen gas",
+    "nitrogen cycle",
+    "nitrogen fixation"
+   ],
+   "family": [
+    "nitrogenous (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "norm",
+   "image": true,
+   "collocations": [
+    "the norm",
+    "social norms",
+    "cultural norms",
+    "become the norm"
+   ],
+   "family": [
+    "normal (adj.)",
+    "normally (adv.)",
+    "normality (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "noticeable",
+   "image": true,
+   "collocations": [
+    "a noticeable difference",
+    "a noticeable improvement",
+    "a noticeable increase"
+   ],
+   "family": [
+    "notice (v.)",
+    "notice (n.)",
+    "noticeably (adv.)",
+    "unnoticeable (adj.)"
+   ],
+   "synonyms": [
+    "obvious",
+    "apparent",
+    "perceptible"
+   ]
+  },
+  {
+   "word": "notorious",
+   "image": true,
+   "collocations": [
+    "notorious for",
+    "notorious as",
+    "a notorious reputation"
+   ],
+   "family": [
+    "notoriously (adv.)",
+    "notoriety (n.)"
+   ],
+   "synonyms": [
+    "infamous"
+   ]
+  },
+  {
+   "word": "novelty",
+   "image": true,
+   "collocations": [
+    "novelty value",
+    "the novelty wears off"
+   ],
+   "family": [
+    "novel (adj.)"
+   ],
+   "synonyms": [
+    "newness"
+   ]
+  },
+  {
+   "word": "novice",
+   "image": true,
+   "collocations": [
+    "a complete novice",
+    "a novice driver",
+    "a novice at"
+   ],
+   "family": [],
+   "synonyms": [
+    "beginner",
+    "newcomer"
+   ]
+  },
+  {
+   "word": "noxious",
+   "image": true,
+   "collocations": [
+    "noxious fumes",
+    "noxious gases",
+    "noxious substances"
+   ],
+   "family": [
+    "noxiousness (n.)"
+   ],
+   "synonyms": [
+    "harmful",
+    "toxic",
+    "poisonous"
+   ]
+  },
+  {
+   "word": "nuance",
+   "image": true,
+   "collocations": [
+    "subtle nuance",
+    "nuances of meaning",
+    "capture the nuances"
+   ],
+   "family": [
+    "nuanced (adj.)"
+   ],
+   "synonyms": [
+    "subtlety"
+   ]
+  },
+  {
+   "word": "nucleus",
+   "image": true,
+   "collocations": [
+    "cell nucleus"
+   ],
+   "family": [
+    "nuclear (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "numerical",
+   "image": true,
+   "collocations": [
+    "numerical data",
+    "numerical order",
+    "numerical value",
+    "numerical analysis"
+   ],
+   "family": [
+    "numerically (adv.)",
+    "numeric (adj.)",
+    "number (n.)"
+   ],
+   "synonyms": [
+    "numeric"
+   ]
+  },
+  {
+   "word": "numerous",
+   "image": true,
+   "collocations": [
+    "numerous studies",
+    "numerous occasions",
+    "numerous benefits"
+   ],
+   "family": [
+    "number (n.)",
+    "numerical (adj.)"
+   ],
+   "synonyms": [
+    "many",
+    "countless"
+   ]
+  },
+  {
+   "word": "nutrition",
+   "image": true,
+   "collocations": [
+    "good nutrition",
+    "adequate nutrition",
+    "nutrition education"
+   ],
+   "family": [
+    "nutritional (adj.)",
+    "nutritious (adj.)",
+    "nutritionist (n.)",
+    "nutrient (n.)"
+   ],
+   "synonyms": [
+    "nourishment"
+   ]
+  },
+  {
+   "word": "obese",
+   "image": true,
+   "collocations": [
+    "clinically obese",
+    "become obese",
+    "obese patients"
+   ],
+   "family": [
+    "obesity (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "obesity",
+   "image": true,
+   "collocations": [
+    "childhood obesity",
+    "obesity prevention",
+    "obesity rates"
+   ],
+   "family": [
+    "obese (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "objection",
+   "image": true,
+   "collocations": [
+    "raise an objection",
+    "have no objection to",
+    "a strong objection"
+   ],
+   "family": [
+    "object (v.)",
+    "objector (n.)",
+    "objectionable (adj.)"
+   ],
+   "synonyms": [
+    "opposition"
+   ]
+  },
+  {
+   "word": "obligate",
+   "image": true,
+   "collocations": [
+    "obligate someone to do something",
+    "legally obligated"
+   ],
+   "family": [
+    "obligation (n.)",
+    "obligatory (adj.)",
+    "obligated (adj.)",
+    "oblige (v.)"
+   ],
+   "synonyms": [
+    "bind",
+    "compel"
+   ]
+  },
+  {
+   "word": "observation",
+   "image": true,
+   "collocations": [
+    "close observation",
+    "under observation",
+    "direct observation"
+   ],
+   "family": [
+    "observe (v.)",
+    "observer (n.)",
+    "observant (adj.)",
+    "observational (adj.)"
+   ],
+   "synonyms": [
+    "monitoring"
+   ]
+  },
+  {
+   "word": "observe",
+   "image": true,
+   "collocations": [
+    "observe closely"
+   ],
+   "family": [
+    "observation (n.)",
+    "observer (n.)",
+    "observant (adj.)",
+    "observable (adj.)"
+   ],
+   "synonyms": [
+    "watch"
+   ]
+  },
+  {
+   "word": "occasional",
+   "image": true,
+   "collocations": [
+    "occasional visits",
+    "occasional problems",
+    "an occasional user"
+   ],
+   "family": [
+    "occasion (n.)",
+    "occasionally (adv.)"
+   ],
+   "synonyms": [
+    "infrequent"
+   ]
+  },
+  {
+   "word": "occupation",
+   "image": true,
+   "collocations": [
+    "current occupation"
+   ],
+   "family": [
+    "occupational (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "occupy",
+   "image": true,
+   "collocations": [
+    "occupy space"
+   ],
+   "family": [
+    "occupation (n.)",
+    "occupied (adj.)",
+    "occupant (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "occurrence",
+   "image": true,
+   "collocations": [
+    "a common occurrence",
+    "a rare occurrence",
+    "a frequent occurrence"
+   ],
+   "family": [
+    "occur (v.)"
+   ],
+   "synonyms": [
+    "event"
+   ]
+  },
+  {
+   "word": "offence",
+   "image": true,
+   "collocations": [
+    "commit an offence",
+    "a criminal offence"
+   ],
+   "family": [
+    "offend (v.)",
+    "offender (n.)"
+   ],
+   "synonyms": [
+    "violation"
+   ]
+  },
+  {
+   "word": "offensive",
+   "image": true,
+   "collocations": [
+    "offensive language",
+    "find something offensive"
+   ],
+   "family": [
+    "offend (v.)",
+    "offence (n.)",
+    "offensively (adv.)"
+   ],
+   "synonyms": [
+    "insulting",
+    "objectionable"
+   ]
+  },
+  {
+   "word": "official",
+   "image": true,
+   "collocations": [
+    "official statement",
+    "official statistics",
+    "official language"
+   ],
+   "family": [
+    "officially (adv.)",
+    "unofficial (adj.)"
+   ],
+   "synonyms": [
+    "authorised"
+   ]
+  },
+  {
+   "word": "offset",
+   "image": true,
+   "collocations": [
+    "offset the cost",
+    "offset carbon emissions",
+    "offset the impact"
+   ],
+   "family": [],
+   "synonyms": [
+    "counterbalance",
+    "counteract"
+   ]
+  },
+  {
+   "word": "omit",
+   "image": true,
+   "collocations": [
+    "omit details",
+    "omit information",
+    "omit something from a report"
+   ],
+   "family": [
+    "omission (n.)"
+   ],
+   "synonyms": [
+    "leave out"
+   ]
+  },
+  {
+   "word": "ongoing",
+   "image": true,
+   "collocations": [
+    "ongoing research",
+    "an ongoing process",
+    "ongoing support",
+    "an ongoing investigation"
+   ],
+   "family": [],
+   "synonyms": [
+    "continuing"
+   ]
+  },
+  {
+   "word": "onset",
+   "image": true,
+   "collocations": [
+    "the onset of symptoms",
+    "the onset of winter",
+    "sudden onset",
+    "delay the onset"
+   ],
+   "family": [],
+   "synonyms": [
+    "beginning",
+    "start"
+   ]
+  },
+  {
+   "word": "operate",
+   "image": true,
+   "collocations": [
+    "operate machinery",
+    "operate efficiently"
+   ],
+   "family": [
+    "operation (n.)",
+    "operator (n.)",
+    "operational (adj.)"
+   ],
+   "synonyms": [
+    "run",
+    "control"
+   ]
+  },
+  {
+   "word": "operational",
+   "image": true,
+   "collocations": [
+    "fully operational",
+    "become operational"
+   ],
+   "family": [
+    "operate (v.)",
+    "operation (n.)",
+    "operator (n.)",
+    "operationally (adv.)"
+   ],
+   "synonyms": [
+    "functioning"
+   ]
+  },
+  {
+   "word": "opportunity",
+   "image": true,
+   "collocations": [
+    "an opportunity to learn",
+    "seize an opportunity",
+    "equal opportunities"
+   ],
+   "family": [],
+   "synonyms": [
+    "chance"
+   ]
+  },
+  {
+   "word": "oppose",
+   "image": true,
+   "collocations": [
+    "strongly oppose",
+    "oppose a proposal",
+    "oppose doing something"
+   ],
+   "family": [
+    "opposition (n.)",
+    "opponent (n.)",
+    "opposed (adj.)"
+   ],
+   "synonyms": [
+    "resist",
+    "object to"
+   ]
+  },
+  {
+   "word": "oppression",
+   "image": true,
+   "collocations": [
+    "political oppression",
+    "resist oppression",
+    "freedom from oppression"
+   ],
+   "family": [
+    "oppress (v.)",
+    "oppressive (adj.)",
+    "oppressed (adj.)",
+    "oppressor (n.)"
+   ],
+   "synonyms": [
+    "tyranny"
+   ]
+  },
+  {
+   "word": "optimal",
+   "image": true,
+   "collocations": [
+    "optimal conditions",
+    "optimal performance",
+    "optimal solution"
+   ],
+   "family": [
+    "optimally (adv.)",
+    "optimise (v.)",
+    "optimisation (n.)",
+    "optimum (adj.)"
+   ],
+   "synonyms": [
+    "ideal",
+    "best"
+   ]
+  },
+  {
+   "word": "optimism",
+   "image": true,
+   "collocations": [
+    "cautious optimism",
+    "optimism about the future",
+    "grounds for optimism"
+   ],
+   "family": [
+    "optimist (n.)",
+    "optimistic (adj.)",
+    "optimistically (adv.)"
+   ],
+   "synonyms": [
+    "hopefulness"
+   ]
+  },
+  {
+   "word": "optimistic",
+   "image": true,
+   "collocations": [
+    "optimistic about",
+    "cautiously optimistic",
+    "optimistic outlook"
+   ],
+   "family": [
+    "optimism (n.)",
+    "optimist (n.)",
+    "optimistically (adv.)"
+   ],
+   "synonyms": [
+    "hopeful",
+    "positive"
+   ]
+  },
+  {
+   "word": "optimum",
+   "image": true,
+   "collocations": [
+    "optimum conditions",
+    "optimum temperature",
+    "optimum performance"
+   ],
+   "family": [
+    "optimal (adj.)",
+    "optimise (v.)",
+    "optimisation (n.)"
+   ],
+   "synonyms": [
+    "ideal",
+    "optimal"
+   ]
+  },
+  {
+   "word": "orbit",
+   "image": true,
+   "collocations": [
+    "in orbit",
+    "enter orbit",
+    "a stable orbit"
+   ],
+   "family": [
+    "orbital (adj.)",
+    "orbiter (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "organ",
+   "image": true,
+   "collocations": [
+    "internal organs",
+    "organ donation",
+    "organ transplant"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "organization",
+   "image": true,
+   "collocations": [
+    "a non-profit organization",
+    "an international organization"
+   ],
+   "family": [
+    "organize (v.)",
+    "organizer (n.)",
+    "organizational (adj.)",
+    "organized (adj.)"
+   ],
+   "synonyms": [
+    "institution",
+    "association"
+   ]
+  },
+  {
+   "word": "orientation",
+   "image": true,
+   "collocations": [
+    "orientation programme",
+    "orientation session"
+   ],
+   "family": [
+    "orient (v.)",
+    "orientate (v.)",
+    "oriented (adj.)"
+   ],
+   "synonyms": [
+    "induction"
+   ]
+  },
+  {
+   "word": "original",
+   "image": true,
+   "collocations": [
+    "original plan",
+    "original design",
+    "original version"
+   ],
+   "family": [
+    "originally (adv.)",
+    "originality (n.)",
+    "origin (n.)",
+    "originate (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "originate",
+   "image": true,
+   "collocations": [
+    "originate in",
+    "originate from",
+    "originate with"
+   ],
+   "family": [
+    "origin (n.)",
+    "original (adj.)",
+    "originally (adv.)",
+    "originator (n.)"
+   ],
+   "synonyms": []
+  }
+ ]
+}

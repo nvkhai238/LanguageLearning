@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "sympathetic",
+   "topic": "Emotions",
+   "def": "showing that you understand and care about someone's problems",
+   "vi": "thông cảm, đồng cảm",
+   "example": "My manager was very sympathetic when I told her about my father's illness.",
+   "exampleVi": "Quản lý của tôi rất thông cảm khi tôi kể với chị ấy về bệnh tình của bố tôi."
+  },
+  {
+   "word": "symptom",
+   "topic": "Health",
+   "def": "a change in your body or mind that shows you may have an illness",
+   "vi": "triệu chứng",
+   "example": "A high fever is a common symptom of flu.",
+   "exampleVi": "Sốt cao là một triệu chứng thường gặp của bệnh cúm."
+  },
+  {
+   "word": "syndrome",
+   "topic": "Health",
+   "def": "a set of medical signs that usually appear together and show a particular condition",
+   "vi": "hội chứng",
+   "example": "The syndrome causes tiredness, joint pain and poor sleep in many patients.",
+   "exampleVi": "Hội chứng này gây mệt mỏi, đau khớp và ngủ kém ở nhiều bệnh nhân."
+  },
+  {
+   "word": "systematic",
+   "topic": "Science",
+   "def": "done in a careful, organised way according to a plan",
+   "vi": "có hệ thống, có phương pháp",
+   "example": "The researchers took a systematic approach, checking every result in the same order.",
+   "exampleVi": "Các nhà nghiên cứu áp dụng cách tiếp cận có hệ thống, kiểm tra mọi kết quả theo cùng một trình tự."
+  },
+  {
+   "word": "taboo",
+   "topic": "Culture",
+   "def": "a social or religious custom that stops people from doing or talking about something",
+   "vi": "điều cấm kỵ, điều kiêng kỵ",
+   "example": "In some cultures, there is a strong taboo against talking openly about death.",
+   "exampleVi": "Ở một số nền văn hóa, nói công khai về cái chết là một điều cấm kỵ nghiêm ngặt."
+  },
+  {
+   "word": "tactics",
+   "topic": "Business",
+   "def": "the particular methods someone uses to achieve a goal or gain an advantage",
+   "vi": "chiến thuật, sách lược",
+   "example": "Supermarkets use clever tactics to persuade customers to buy more than they need.",
+   "exampleVi": "Các siêu thị dùng những chiến thuật khôn khéo để thuyết phục khách hàng mua nhiều hơn mức họ cần."
+  },
+  {
+   "word": "target",
+   "topic": "Work",
+   "def": "a result or level that you are trying to reach",
+   "vi": "mục tiêu, chỉ tiêu",
+   "example": "Our sales team reached its monthly target a week early.",
+   "exampleVi": "Đội bán hàng của chúng tôi đã đạt chỉ tiêu tháng sớm một tuần."
+  },
+  {
+   "word": "tariff",
+   "topic": "Business",
+   "def": "a tax that a government charges on goods coming into or leaving a country",
+   "vi": "thuế quan, thuế xuất nhập khẩu",
+   "example": "The government placed a new tariff on imported steel to protect local factories.",
+   "exampleVi": "Chính phủ đã áp một mức thuế quan mới lên thép nhập khẩu để bảo vệ các nhà máy trong nước."
+  },
+  {
+   "word": "tax",
+   "topic": "Society",
+   "def": "money that people and companies must pay to the government for public services",
+   "vi": "thuế, tiền thuế",
+   "example": "The government plans to raise the tax on sugary drinks next year.",
+   "exampleVi": "Chính phủ dự định tăng thuế đối với đồ uống có đường vào năm tới."
+  },
+  {
+   "word": "taxation",
+   "topic": "Society",
+   "def": "the system a government uses to collect money from people and companies",
+   "vi": "hệ thống thuế, sự đánh thuế",
+   "example": "Public hospitals and schools are mainly funded through taxation.",
+   "exampleVi": "Các bệnh viện và trường học công chủ yếu được cấp kinh phí từ việc đánh thuế."
+  },
+  {
+   "word": "taxpayer",
+   "topic": "Society",
+   "def": "a person or organisation that gives part of their income to the government",
+   "vi": "người nộp thuế, người đóng thuế",
+   "example": "Every taxpayer has the right to know how public money is spent.",
+   "exampleVi": "Mọi người nộp thuế đều có quyền biết tiền công được chi tiêu như thế nào."
+  },
+  {
+   "word": "technological",
+   "topic": "Technology",
+   "def": "connected with modern machines, computers and the practical use of science",
+   "vi": "thuộc về công nghệ",
+   "example": "Rapid technological change has transformed the way we work and communicate.",
+   "exampleVi": "Sự thay đổi công nghệ nhanh chóng đã làm biến đổi cách chúng ta làm việc và giao tiếp."
+  },
+  {
+   "word": "telecommunication",
+   "topic": "Technology",
+   "def": "the sending of messages over long distances by phone, radio, internet or satellite",
+   "vi": "viễn thông",
+   "example": "Modern telecommunication allows doctors to advise patients in remote villages.",
+   "exampleVi": "Viễn thông hiện đại cho phép bác sĩ tư vấn cho bệnh nhân ở những ngôi làng hẻo lánh."
+  },
+  {
+   "word": "temperate",
+   "topic": "Environment",
+   "def": "having mild weather that is never extremely hot or extremely cold",
+   "vi": "ôn đới, ôn hòa",
+   "example": "Apples grow well in temperate regions with mild summers and cool winters.",
+   "exampleVi": "Táo phát triển tốt ở các vùng ôn đới có mùa hè dịu và mùa đông mát mẻ."
+  },
+  {
+   "word": "temporal",
+   "topic": "Science",
+   "def": "relating to time or the order in which events happen",
+   "vi": "thuộc về thời gian",
+   "example": "The study examined temporal changes in air quality between 2000 and 2020.",
+   "exampleVi": "Nghiên cứu đã xem xét những thay đổi theo thời gian của chất lượng không khí từ năm 2000 đến năm 2020."
+  },
+  {
+   "word": "tenable",
+   "topic": "Communication",
+   "def": "reasonable enough to be successfully defended against criticism",
+   "vi": "có thể bảo vệ được, đứng vững được",
+   "example": "The theory is no longer tenable because new evidence clearly contradicts it.",
+   "exampleVi": "Lý thuyết này không còn đứng vững được nữa vì bằng chứng mới rõ ràng mâu thuẫn với nó."
+  },
+  {
+   "word": "tenant",
+   "topic": "Society",
+   "def": "a person who pays rent to live in or use a property",
+   "vi": "người thuê nhà, người thuê",
+   "example": "The new tenant pays the landlord rent on the first day of every month.",
+   "exampleVi": "Người thuê nhà mới trả tiền thuê cho chủ nhà vào ngày đầu tiên mỗi tháng."
+  },
+  {
+   "word": "tension",
+   "topic": "Society",
+   "def": "a feeling of distrust or anger between people or groups that may lead to conflict",
+   "vi": "sự căng thẳng, tình trạng căng thẳng",
+   "example": "The border dispute has increased tension between the two countries.",
+   "exampleVi": "Tranh chấp biên giới đã làm gia tăng căng thẳng giữa hai nước."
+  },
+  {
+   "word": "tentative",
+   "topic": "Work",
+   "def": "not certain or final, and likely to be changed later",
+   "vi": "tạm thời, chưa chắc chắn, dự kiến",
+   "example": "We have set a tentative date for the meeting, but it may change.",
+   "exampleVi": "Chúng tôi đã định một ngày dự kiến cho cuộc họp, nhưng có thể sẽ thay đổi."
+  },
+  {
+   "word": "terminate",
+   "topic": "Business",
+   "def": "to end something, such as a contract, or to come to an end",
+   "vi": "chấm dứt, kết thúc",
+   "example": "Either side can terminate the contract by giving thirty days' notice.",
+   "exampleVi": "Mỗi bên đều có thể chấm dứt hợp đồng bằng cách báo trước ba mươi ngày."
+  },
+  {
+   "word": "terrestrial",
+   "topic": "Animals",
+   "def": "living on or connected with land, not water",
+   "vi": "sống trên cạn, thuộc về đất liền",
+   "example": "Elephants are the largest terrestrial animals, while blue whales rule the oceans.",
+   "exampleVi": "Voi là loài động vật trên cạn lớn nhất, còn cá voi xanh thống trị đại dương."
+  },
+  {
+   "word": "tertiary",
+   "topic": "Education",
+   "def": "relating to study at a college or university after secondary school",
+   "vi": "(giáo dục) đại học, sau trung học",
+   "example": "More young people are entering tertiary education after they finish high school.",
+   "exampleVi": "Ngày càng nhiều người trẻ theo học bậc đại học, cao đẳng sau khi tốt nghiệp trung học phổ thông."
+  },
+  {
+   "word": "textile",
+   "topic": "Business",
+   "def": "any type of cloth made by weaving or knitting",
+   "vi": "vải dệt, hàng dệt",
+   "example": "Silk is a delicate textile that should be washed by hand.",
+   "exampleVi": "Lụa là một loại vải dệt mỏng manh nên được giặt bằng tay."
+  },
+  {
+   "word": "textual",
+   "topic": "Education",
+   "def": "relating to written words or the way a document is written",
+   "vi": "thuộc về văn bản",
+   "example": "Students must support their interpretation of the novel with textual evidence.",
+   "exampleVi": "Sinh viên phải chứng minh cách diễn giải cuốn tiểu thuyết của mình bằng dẫn chứng từ văn bản."
+  },
+  {
+   "word": "thereafter",
+   "topic": "General",
+   "def": "following the time or event that has just been mentioned",
+   "vi": "sau đó, từ đó về sau",
+   "example": "She moved to London in 2015 and started her own company shortly thereafter.",
+   "exampleVi": "Cô ấy chuyển đến London vào năm 2015 và mở công ty riêng không lâu sau đó."
+  },
+  {
+   "word": "therefore",
+   "topic": "Communication",
+   "def": "for the reason that has just been mentioned; as a result",
+   "vi": "vì vậy, do đó, vì thế",
+   "example": "The road was flooded, and therefore we had to take another route.",
+   "exampleVi": "Con đường bị ngập, vì vậy chúng tôi phải đi đường khác."
+  },
+  {
+   "word": "thermal",
+   "topic": "Science",
+   "def": "connected with or caused by heat",
+   "vi": "thuộc về nhiệt, nhiệt",
+   "example": "Thick walls reduce thermal loss and keep the house warm in winter.",
+   "exampleVi": "Tường dày làm giảm thất thoát nhiệt và giữ cho ngôi nhà ấm áp vào mùa đông."
+  },
+  {
+   "word": "threatened",
+   "topic": "Animals",
+   "def": "in danger of being harmed, lost or dying out",
+   "vi": "bị đe dọa, có nguy cơ tuyệt chủng",
+   "example": "The national park protects threatened species such as tigers and rhinos.",
+   "exampleVi": "Vườn quốc gia bảo vệ các loài bị đe dọa như hổ và tê giác."
+  },
+  {
+   "word": "threshold",
+   "topic": "Science",
+   "def": "the level at which something begins to happen or change",
+   "vi": "ngưỡng, mức giới hạn",
+   "example": "People whose income falls below a certain threshold do not pay tax.",
+   "exampleVi": "Những người có thu nhập dưới một ngưỡng nhất định không phải nộp thuế."
+  },
+  {
+   "word": "thrive",
+   "topic": "General",
+   "def": "to grow very well or become very successful",
+   "vi": "phát triển mạnh, thịnh vượng",
+   "example": "Small businesses thrive when local people choose to shop near home.",
+   "exampleVi": "Các doanh nghiệp nhỏ phát triển mạnh khi người dân địa phương chọn mua sắm gần nhà."
+  },
+  {
+   "word": "tide",
+   "topic": "Environment",
+   "def": "the regular rising and falling of the sea each day",
+   "vi": "thủy triều",
+   "example": "When the tide goes out, children look for crabs on the beach.",
+   "exampleVi": "Khi thủy triều rút, bọn trẻ tìm cua trên bãi biển."
+  },
+  {
+   "word": "timber",
+   "topic": "Environment",
+   "def": "wood that is prepared for building or making things",
+   "vi": "gỗ xây dựng, gỗ xẻ",
+   "example": "The house was built with timber from a sustainably managed forest.",
+   "exampleVi": "Ngôi nhà được xây bằng gỗ từ một khu rừng được quản lý bền vững."
+  },
+  {
+   "word": "tobacco",
+   "topic": "Health",
+   "def": "a plant whose dried leaves are used for making cigarettes and cigars",
+   "vi": "cây thuốc lá, thuốc lá",
+   "example": "Many farmers have stopped growing tobacco and now plant vegetables instead.",
+   "exampleVi": "Nhiều nông dân đã ngừng trồng cây thuốc lá và hiện chuyển sang trồng rau."
+  },
+  {
+   "word": "tolerate",
+   "topic": "Society",
+   "def": "to accept something you do not like without trying to stop it",
+   "vi": "chịu đựng, dung thứ, chấp nhận",
+   "example": "Our school does not tolerate bullying of any kind.",
+   "exampleVi": "Trường chúng tôi không dung thứ bất kỳ hình thức bắt nạt nào."
+  },
+  {
+   "word": "track",
+   "topic": "Travel",
+   "def": "a path or course used for walking, running or trains",
+   "vi": "đường mòn, đường chạy, đường ray",
+   "example": "We followed a narrow track through the forest to reach the lake.",
+   "exampleVi": "Chúng tôi đi theo một con đường mòn hẹp xuyên qua rừng để đến hồ."
+  },
+  {
+   "word": "tracking",
+   "topic": "Technology",
+   "def": "the process of following where something goes or how it changes over time",
+   "vi": "sự theo dõi, việc theo dõi",
+   "example": "Online tracking lets customers see exactly where their parcel is.",
+   "exampleVi": "Tính năng theo dõi trực tuyến cho phép khách hàng biết chính xác bưu kiện của mình đang ở đâu."
+  },
+  {
+   "word": "trade",
+   "topic": "Business",
+   "def": "the buying and selling of goods or services between people or countries",
+   "vi": "thương mại, sự buôn bán",
+   "example": "Trade between Vietnam and Japan has grown quickly in recent years.",
+   "exampleVi": "Thương mại giữa Việt Nam và Nhật Bản đã tăng trưởng nhanh trong những năm gần đây."
+  },
+  {
+   "word": "trademark",
+   "topic": "Business",
+   "def": "a name or symbol that legally belongs to one company and identifies its products",
+   "vi": "nhãn hiệu, thương hiệu đã đăng ký",
+   "example": "The company registered its logo as a trademark to stop others copying it.",
+   "exampleVi": "Công ty đã đăng ký logo làm nhãn hiệu để ngăn người khác sao chép."
+  },
+  {
+   "word": "tradition",
+   "topic": "Culture",
+   "def": "a custom or belief that a group has kept for many generations",
+   "vi": "truyền thống, phong tục",
+   "example": "Giving children lucky money at Tet is a popular Vietnamese tradition.",
+   "exampleVi": "Lì xì cho trẻ em vào dịp Tết là một truyền thống phổ biến của người Việt."
+  },
+  {
+   "word": "trait",
+   "topic": "Psychology",
+   "def": "a particular quality in a person's character or a feature of a living thing",
+   "vi": "đặc điểm, nét tính cách",
+   "example": "Patience is an important personality trait for anyone who works with children.",
+   "exampleVi": "Kiên nhẫn là một nét tính cách quan trọng đối với bất kỳ ai làm việc với trẻ em."
+  },
+  {
+   "word": "transaction",
+   "topic": "Business",
+   "def": "a single act of buying, selling or moving money",
+   "vi": "giao dịch",
+   "example": "The bank sends me a message after every transaction on my card.",
+   "exampleVi": "Ngân hàng gửi tin nhắn cho tôi sau mỗi giao dịch bằng thẻ của tôi."
+  },
+  {
+   "word": "transcend",
+   "topic": "Culture",
+   "def": "to go beyond the usual limits or differences of something",
+   "vi": "vượt qua, vượt lên trên",
+   "example": "Great music can transcend language barriers and bring people from different countries together.",
+   "exampleVi": "Âm nhạc tuyệt vời có thể vượt qua rào cản ngôn ngữ và gắn kết mọi người từ các quốc gia khác nhau."
+  },
+  {
+   "word": "transferable",
+   "topic": "Work",
+   "def": "able to be moved to, or used in, another place, job or situation",
+   "vi": "có thể chuyển giao, có thể chuyển nhượng",
+   "example": "Teamwork is a transferable skill that is useful in almost any job.",
+   "exampleVi": "Làm việc nhóm là một kỹ năng có thể chuyển giao, hữu ích trong hầu hết mọi công việc."
+  },
+  {
+   "word": "transformation",
+   "topic": "General",
+   "def": "a complete change in how something looks, works or is",
+   "vi": "sự biến đổi, sự chuyển mình",
+   "example": "The old factory's transformation into an art centre surprised everyone in town.",
+   "exampleVi": "Sự biến đổi của nhà máy cũ thành một trung tâm nghệ thuật đã khiến mọi người trong thị trấn ngạc nhiên."
+  },
+  {
+   "word": "translate",
+   "topic": "Communication",
+   "def": "to change words from one language into another",
+   "vi": "dịch, phiên dịch",
+   "example": "Could you translate this email from English into Vietnamese for me?",
+   "exampleVi": "Bạn có thể dịch email này từ tiếng Anh sang tiếng Việt giúp tôi không?"
+  },
+  {
+   "word": "transmit",
+   "topic": "Technology",
+   "def": "to send signals, information or energy from one place to another",
+   "vi": "truyền, phát, truyền tải",
+   "example": "Satellites transmit weather data to stations on the ground every few minutes.",
+   "exampleVi": "Các vệ tinh truyền dữ liệu thời tiết đến các trạm mặt đất vài phút một lần."
+  },
+  {
+   "word": "transparent",
+   "topic": "Science",
+   "def": "clear enough for you to see things on the other side",
+   "vi": "trong suốt",
+   "example": "The box has a transparent lid, so you can see what is inside.",
+   "exampleVi": "Chiếc hộp có nắp trong suốt nên bạn có thể nhìn thấy bên trong có gì."
+  },
+  {
+   "word": "transplant",
+   "topic": "Health",
+   "def": "to move an organ into another body, or a plant to another place",
+   "vi": "cấy ghép, ghép (tạng), trồng lại",
+   "example": "Surgeons worked all night to transplant a healthy kidney into the young patient.",
+   "exampleVi": "Các bác sĩ phẫu thuật đã làm việc suốt đêm để ghép một quả thận khỏe mạnh cho bệnh nhân trẻ."
+  },
+  {
+   "word": "treble",
+   "topic": "Business",
+   "def": "to become, or make something, three times as big",
+   "vi": "tăng gấp ba, làm tăng gấp ba",
+   "example": "The company hopes to treble its profits from two to six million dollars.",
+   "exampleVi": "Công ty hy vọng tăng lợi nhuận gấp ba, từ hai triệu lên sáu triệu đô la."
+  },
+  {
+   "word": "tremendous",
+   "topic": "General",
+   "def": "very great in amount, size, strength or degree",
+   "vi": "to lớn, khổng lồ, ghê gớm",
+   "example": "Building the bridge took a tremendous amount of time, money and effort.",
+   "exampleVi": "Việc xây cây cầu đã tốn một lượng thời gian, tiền bạc và công sức khổng lồ."
+  },
+  {
+   "word": "trend",
+   "topic": "Society",
+   "def": "a general direction in which a situation is changing or developing",
+   "vi": "xu hướng, chiều hướng",
+   "example": "There is a growing trend towards working from home in big cities.",
+   "exampleVi": "Xu hướng làm việc tại nhà đang ngày càng gia tăng ở các thành phố lớn."
+  },
+  {
+   "word": "triple",
+   "topic": "General",
+   "def": "having three parts, or being three times as much",
+   "vi": "gấp ba, ba phần",
+   "example": "Staff who work on public holidays receive triple pay, not just double.",
+   "exampleVi": "Nhân viên làm việc vào ngày lễ được trả lương gấp ba chứ không chỉ gấp đôi."
+  },
+  {
+   "word": "trivial",
+   "topic": "General",
+   "def": "not important or serious",
+   "vi": "không đáng kể, vặt vãnh, tầm thường",
+   "example": "They stopped speaking for weeks after a trivial argument about washing the dishes.",
+   "exampleVi": "Họ không nói chuyện với nhau suốt nhiều tuần sau một cuộc cãi vã vặt vãnh về chuyện rửa bát."
+  },
+  {
+   "word": "trust",
+   "topic": "Emotions",
+   "def": "the belief that someone or something is honest, safe or reliable",
+   "vi": "sự tin tưởng, lòng tin",
+   "example": "It takes years to build trust but only one lie to destroy it.",
+   "exampleVi": "Phải mất nhiều năm để xây dựng lòng tin nhưng chỉ cần một lời nói dối để phá hủy nó."
+  },
+  {
+   "word": "tube",
+   "topic": "Science",
+   "def": "a long, hollow object that liquids or gases can pass through",
+   "vi": "ống, ống dẫn",
+   "example": "The nurse put a thin tube in his arm to give him fluids.",
+   "exampleVi": "Y tá đặt một ống nhỏ vào cánh tay anh ấy để truyền dịch."
+  },
+  {
+   "word": "tumour",
+   "topic": "Health",
+   "def": "a mass of cells in the body that grows in an abnormal way",
+   "vi": "khối u, bướu",
+   "example": "Doctors removed the tumour before it could spread to other organs.",
+   "exampleVi": "Các bác sĩ đã cắt bỏ khối u trước khi nó có thể lan sang các cơ quan khác."
+  },
+  {
+   "word": "turbine",
+   "topic": "Technology",
+   "def": "a machine with blades turned by wind, water, steam or gas to produce power",
+   "vi": "tua-bin",
+   "example": "A single wind turbine can produce enough electricity for hundreds of homes.",
+   "exampleVi": "Chỉ một tua-bin gió có thể sản xuất đủ điện cho hàng trăm ngôi nhà."
+  },
+  {
+   "word": "turbulent",
+   "topic": "History",
+   "def": "full of conflict, confusion and sudden changes",
+   "vi": "đầy biến động, hỗn loạn, sóng gió",
+   "example": "The country went through a turbulent period of protests and sudden government changes.",
+   "exampleVi": "Đất nước đã trải qua một thời kỳ đầy biến động với các cuộc biểu tình và những thay đổi chính phủ đột ngột."
+  },
+  {
+   "word": "turnover",
+   "topic": "Business",
+   "def": "the total value of what a company sells in a particular period",
+   "vi": "doanh thu, doanh số",
+   "example": "The restaurant chain has an annual turnover of about five million dollars.",
+   "exampleVi": "Chuỗi nhà hàng này có doanh thu hằng năm khoảng năm triệu đô la."
+  },
+  {
+   "word": "tutor",
+   "topic": "Education",
+   "def": "a teacher who works with one student or a small group",
+   "vi": "gia sư, người dạy kèm",
+   "example": "Her parents hired a private tutor to help her with maths.",
+   "exampleVi": "Bố mẹ cô bé đã thuê một gia sư riêng để giúp cô bé học toán."
+  },
+  {
+   "word": "tutorial",
+   "topic": "Education",
+   "def": "a university lesson in which a teacher works with one student or a small group",
+   "vi": "buổi học nhóm nhỏ, buổi hướng dẫn",
+   "example": "In each weekly tutorial, five students discuss their essays with the lecturer.",
+   "exampleVi": "Trong mỗi buổi học nhóm nhỏ hằng tuần, năm sinh viên thảo luận bài luận của mình với giảng viên."
+  },
+  {
+   "word": "typically",
+   "topic": "General",
+   "def": "in most cases; usually",
+   "vi": "thường, thông thường",
+   "example": "The journey to work typically takes me about forty minutes by bus.",
+   "exampleVi": "Tôi thường mất khoảng bốn mươi phút đi xe buýt để đến chỗ làm."
+  }
+ ]
+}

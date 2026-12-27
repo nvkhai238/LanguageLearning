@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Greg đánh vần họ của mình là \"R. A. S. M. U. double S. E. N.\". Cụm \"double S\" nghĩa là có hai chữ S liên tiếp sau chữ U, nên đáp án là Rasmussen.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Greg đọc 71284 rồi tự sửa vì đó là mã báo giá. Anh đọc mã đơn hàng là \"Double four, one nine, oh three\", tức 441903, và Marisol cũng đọc lại đúng số này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Chuyến giao hàng ngày 15 đã kín chỗ. Marisol đề xuất chuyến tiếp theo vào \"the twenty-second of May\" và Greg đồng ý ngay, nên điền 22.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "8 giờ là giờ đội giao hàng bắt đầu làm việc. Vì buổi sáng họ phải giao hàng ở một tòa nhà khác, Marisol báo giờ giao cho Greg là \"from 1.30 onwards\", tức từ 1 giờ 30 chiều trở đi.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Greg dặn dùng \"the rear entrance, off the parking lot\", tức lối vào phía sau, nên điền rear. Anh nhấn mạnh phải tránh lối vào phía trước vì lối này thông thẳng ra đường lớn và không có chỗ dừng xe tải.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Tòa nhà không có quầy lễ tân nên Greg dặn \"Leave it with a neighbor if you have to\". Người hàng xóm ở căn hộ 4B luôn có nhà, nên đáp án là neighbor hoặc neighbour.",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Marisol nói \"every piece of it goes back out with them\", nghĩa là đội giao hàng sẽ mang toàn bộ bao bì đi, nên chọn A. Xếp bao bì ở hành lang (B) là cách cửa hàng trước đây Greg mua hàng từng làm. Bao bì được đưa về kho để tái chế, nên C cũng sai.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Marisol yêu cầu Greg \"Clear the hallway between your front door and the room it's going in\", tức dọn lối đi từ cửa căn hộ đến phòng đặt ghế, nên chọn B. Cô dặn anh đừng di chuyển xe (A) và cho biết chưa bao giờ cần tháo cửa (C) khi giao ghế hai chỗ ngồi.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Marisol gợi ý Greg \"call the thrift store over on Fenmore\" để họ đến nhận ghế miễn phí nếu ghế sạch, nên chọn B. Đội giao hàng không thể chở ghế cũ đi trong chuyến giao hàng (A). Cửa hàng đã bàn về dịch vụ thu gom suốt ba năm nhưng vẫn chưa triển khai (C).",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Marisol nói \"The balance is due before we load\" và \"you pay it online\", nên Greg phải thanh toán trực tuyến trước khi hàng được xếp lên xe (B). Đội giao hàng không thể nhận tiền (A), còn quầy tại cửa hàng không xử lý được khoản thanh toán cho đơn giao tận nhà (C).",
+   "keyProblem": ""
+  }
+ ]
+}

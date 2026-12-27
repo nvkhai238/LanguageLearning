@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "n": 27,
+   "explanation": "Đoạn C chỉ mô tả việc đo lường ngày càng chi tiết. Sang đoạn D, tác giả khẳng định \"Finer measurement is not the same as better measurement\" và chỉ ra rằng các chỉ số dùng để định giá không phân biệt được người đọc chăm chú với người bỏ quên trang đang mở. Vì vậy, đáp án là NO.",
+   "keyProblem": ""
+  },
+  {
+   "n": 28,
+   "explanation": "Ở đoạn E, tác giả nhận xét bằng chứng về các tác động này là \"unevenly evidenced\". Bằng chứng về tác động của việc bị gián đoạn là vững chắc nhất, còn bằng chứng về tổn hại lâu dài đến khả năng tập trung yếu hơn nhiều. Sự chênh lệch này cho thấy đáp án là YES.",
+   "keyProblem": ""
+  },
+  {
+   "n": 29,
+   "explanation": "Trong đoạn F, tác giả cho rằng lời khuyên cá nhân tự giảm thời gian dùng thiết bị là cách ít hữu ích nhất, vì một người khó lòng đối phó với hệ thống do hàng nghìn kỹ sư thiết kế. Đáp án là YES. Các quy định mà tác giả đề cập trước đó áp dụng cho nhà cung cấp dịch vụ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 30,
+   "explanation": "Ở đoạn G, tác giả cho rằng không có lý do gì phải hoài niệm về thời chỉ có ba kênh truyền hình. Cụm \"neither varied nor accountable\" cho thấy tác giả chê truyền hình thời đó vừa thiếu đa dạng vừa thiếu trách nhiệm giải trình, nên chọn NO.",
+   "keyProblem": ""
+  },
+  {
+   "n": 31,
+   "explanation": "Đoạn F cho biết mô hình thu phí thuê bao đã chứng tỏ tính khả thi với nhiều loại ấn phẩm hơn dự kiến. Tác giả không dự đoán liệu phí thuê bao có trở thành nguồn thu chính của các tổ chức truyền thông hay không, nên chọn NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 32,
+   "explanation": "Đoạn C viết \"Commercial radio, having no copies to count, invented the audience survey\", nên chọn B. Báo in ở A có thể đếm số bản phát hành, còn đài phát thanh phải nghĩ ra cách khảo sát để ước tính lượng thính giả.",
+   "keyProblem": ""
+  },
+  {
+   "n": 33,
+   "explanation": "Đoạn C cho biết số liệu phát hành của báo thế kỷ XIX được \"audited annually\", tức là được kiểm tra mỗi năm một lần, nên chọn A. Với đài phát thanh ở B, 15 phút là khoảng thời gian dùng để ước tính số hộ đang nghe, không phải chu kỳ kiểm tra số liệu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 34,
+   "explanation": "Theo đoạn C, các nhà xuất bản web thời kỳ đầu phát hiện họ có thể \"record how long a page stayed open\", nên chọn C. Đài phát thanh ở B chỉ ước tính số hộ nghe đài trong mỗi khoảng 15 phút, chứ không ghi lại từng hộ nghe bao lâu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 35,
+   "explanation": "Đoạn C cho biết trên bảng tin dùng thuật toán, \"each individual impression is now auctioned separately\". Mỗi lượt hiển thị được định giá qua một cuộc đấu giá diễn ra trong tích tắc, nên chọn D. Trang web thời kỳ đầu ở C chỉ ghi nhận lượt xem và thời gian mở trang.",
+   "keyProblem": ""
+  },
+  {
+   "n": 36,
+   "explanation": "Đoạn A dẫn nhận xét của Simon rằng \"a wealth of information\" tạo ra \"a poverty of attention\". Vì vậy, chọn A, \"scarce\", nghĩa là khan hiếm. D, \"abundant\", mô tả lượng thông tin dồi dào và đảo ngược ý của Simon nếu dùng cho sự chú ý.",
+   "keyProblem": ""
+  },
+  {
+   "n": 37,
+   "explanation": "Đoạn B nói rõ \"the party whose experience is being shaped is not the party paying the bill\". Nhà quảng cáo là bên trả tiền, còn khán giả là bên có trải nghiệm chịu tác động, nên chọn C, \"payer\". Đoạn này không đề cập đến cơ quan quản lý ở E.",
+   "keyProblem": ""
+  },
+  {
+   "n": 38,
+   "explanation": "Cụm \"a slow decline in the inventory it can offer\" ở đoạn B cho biết lượng không gian quảng cáo mà nền tảng có thể bán giảm dần, nên chọn G, \"decline\". B, \"delay\", có thể diễn tả sự chậm trễ trong việc phát hiện vấn đề, nhưng không diễn tả sự sụt giảm này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 39,
+   "explanation": "Đoạn F nêu rõ nguyên tắc \"defaults are the true regulation of behaviour\", nên đáp án là \"defaults\", tức các thiết lập mặc định. Tự động phát chỉ là một trong những tính năng phải được tắt theo mặc định.",
+   "keyProblem": ""
+  },
+  {
+   "n": 40,
+   "explanation": "Đầu đoạn G, tác giả viết rằng sự chú ý \"closer to infrastructure than to a private appetite\", nên đáp án là \"infrastructure\". Đường sá, nước và không khí sạch là những ví dụ tác giả dùng để giải thích phép so sánh này.",
+   "keyProblem": ""
+  }
+ ]
+}

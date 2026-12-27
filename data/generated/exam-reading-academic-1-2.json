@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 14,
+   "explanation": "Đoạn A nêu nguyên tắc lượng điện sản xuất phải luôn bằng nhu cầu tiêu thụ. Nguyên tắc này được duy trì suốt một thế kỷ, nên chọn vi. Đáp án ii sai vì công nghệ lưu trữ điện khi đó quá tốn kém để áp dụng rộng rãi, chứ chưa từng bị từ bỏ quá sớm.",
+   "keyProblem": ""
+  },
+  {
+   "n": 15,
+   "explanation": "Đoạn B giải thích rằng việc không thể điều khiển sản lượng điện gió và điện mặt trời theo nhu cầu dẫn đến tình trạng dư thừa điện, nên chọn ix. Đáp án ii sai vì thứ bị loại bỏ là lượng điện dư, còn các công nghệ này vẫn đang phát triển.",
+   "keyProblem": ""
+  },
+  {
+   "n": 16,
+   "explanation": "Đoạn C cho biết rất ít địa điểm đáp ứng đủ bốn điều kiện về độ chênh cao giữa hai hồ, khoảng cách giữa chúng, khả năng giữ nước của nền đất và khoảng cách tới đường dây truyền tải. Vì vậy, chọn iii. Đáp án v cũng nhắc đến địa điểm nhưng bài đọc không đề cập đến sự phản đối của người dân.",
+   "keyProblem": ""
+  },
+  {
+   "n": 17,
+   "explanation": "Đoạn D cho biết giá bộ pin giảm khoảng 85%, pin phản ứng trong vài mili giây nhưng thường chỉ xả điện được từ hai đến bốn giờ. Cả ba đặc điểm này đều khớp với vii. Đáp án x phù hợp với đoạn E, nơi tác giả giải thích vì sao việc kéo dài thời gian lưu trữ làm thay đổi các ưu tiên.",
+   "keyProblem": ""
+  },
+  {
+   "n": 18,
+   "explanation": "Đoạn E giải thích rằng khi cần lưu trữ điện trong nhiều ngày, chi phí vật liệu trở nên quan trọng hơn sự tinh tế của các phản ứng hóa học, nên chọn x. Đáp án viii dễ gây nhầm vì đoạn này có nói đến lưu trữ nhiệt, nhưng các giải pháp đều dành cho lưới điện, không đề cập đến hộ gia đình.",
+   "keyProblem": ""
+  },
+  {
+   "n": 19,
+   "explanation": "Đoạn F cho biết các quy định cũ được soạn cho bên phát điện và bên tiêu thụ điện, trong khi thiết bị lưu trữ có thể lần lượt đảm nhiệm cả hai vai trò. Vì vậy, chọn i. Đáp án v sai vì trở ngại nằm ở quy định về phân loại và trả tiền dịch vụ, còn bài đọc không nhắc đến sự phản đối của cộng đồng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 20,
+   "explanation": "Đoạn G chuyển từ câu hỏi hệ thống có thể cung cấp bao nhiêu megawatt sang câu hỏi có thể duy trì công suất đó trong bao nhiêu giờ, nên chọn iv. Đáp án x phù hợp với đoạn E về ưu tiên khi chọn vật liệu, còn đoạn G bàn về cách đánh giá toàn bộ hệ thống điện.",
+   "keyProblem": ""
+  },
+  {
+   "n": 21,
+   "explanation": "Đoạn C viết \"working life is measured in generations rather than years\", nghĩa là tuổi thọ của hệ thống thủy điện tích năng được tính bằng nhiều thế hệ. Cần điền đúng dạng số nhiều \"generations\". Cụm \"rather than years\" cho thấy tác giả loại trừ cách tính bằng năm.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Đoạn C viết \"Sites meeting all four conditions are rare\", nghĩa là rất khó tìm được địa điểm đáp ứng cả bốn điều kiện. Vì vậy, điền \"sites\". Từ \"conditions\" chỉ các điều kiện mà địa điểm phải đáp ứng, còn thứ khó tìm là địa điểm phù hợp.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Đoạn D viết \"A battery responds in milliseconds\", nên cần điền đúng dạng số nhiều \"milliseconds\". Từ \"seconds\" chỉ khoảng thời gian pin hỗ trợ lưới điện sau khi xảy ra sự cố, không phải thời gian pin cần để phản ứng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Đoạn E kết luận rằng khi cần lưu trữ điện trong nhiều ngày, chi phí vật liệu quan trọng hơn sự tinh tế về mặt hóa học. Cụm \"the cost of the material\" cho thấy cần điền \"material\" ở dạng số ít. Từ \"chemistry\" thuộc vế được đánh giá là ít quan trọng hơn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Đoạn D giải thích rằng các tế bào pin là bộ phận đắt tiền và muốn kéo dài thời gian xả điện thì phải bổ sung thêm tế bào pin, nên chọn B. Đáp án D dễ gây nhầm vì đoạn E có nhắc đến \"round-trip efficiency\", nhưng đó là đặc điểm của hệ thống lưu trữ nhiệt.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Đoạn F cho biết các quy định hiện hành phân biệt bên phát điện với bên tiêu thụ điện, trong khi thiết bị lưu trữ có thể lần lượt đóng cả hai vai trò, nên chọn A. Đáp án B sai vì tác giả giải thích rằng các quy định này ra đời trước khi có thiết bị lưu trữ và khẳng định \"These rules were not written maliciously.\"",
+   "keyProblem": ""
+  }
+ ]
+}

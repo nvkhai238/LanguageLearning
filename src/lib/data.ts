@@ -1,4 +1,4 @@
-import type { Lesson, LessonMeta, Word } from '../types.ts'
+import type { Exam, ExamMeta, Lesson, LessonMeta, Word } from '../types.ts'
 
 const cache = new Map<string, Promise<unknown>>()
 const failed = new Set<string>()
@@ -26,3 +26,5 @@ export function forgetFailures() {
 export const loadWords = () => load<Word[]>('vocab.json')
 export const loadLessons = () => load<LessonMeta[]>('lessons.json')
 export const loadLesson = (id: string) => load<Lesson>(`lessons/${encodeURIComponent(id)}.json`)
+export const loadExams = () => load<ExamMeta[]>('exams.json')
+export const loadExam = (id: string) => load<Exam>(`exams/${encodeURIComponent(id)}.json`)

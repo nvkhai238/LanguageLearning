@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { LEVELS, type Level, type Phrase, type Skill, type Word } from '../types.ts'
+import { coverOf } from '../lib/covers.ts'
 import { speak } from '../lib/speak.ts'
+import { Icon } from './Icon.tsx'
 
 export const SKILL_NAMES: Record<Skill, string> = { reading: 'Reading', listening: 'Listening', writing: 'Writing', speaking: 'Speaking' }
 export const POS_NAMES: Record<Word['pos'], string> = { noun: 'danh từ', verb: 'động từ', adjective: 'tính từ', adverb: 'trạng từ' }
@@ -14,6 +16,20 @@ export function LevelTag({ level }: { level: Level }) {
       {level}
     </span>
   )
+}
+
+/** A topic's picture. Decorative: the title next to it says what the item is. */
+export function Cover({ topic, id }: { topic: string; id?: string }) {
+  return <img className="cover" src={`${import.meta.env.BASE_URL}media/covers/${coverOf(topic, id)}.webp`} alt="" width="512" height="512" loading="lazy" decoding="async" />
+}
+
+export function SkillMark({ skill }: { skill: Skill }) {
+  return <span className="skillmark" data-skill={skill}><Icon name={skill} /></span>
+}
+
+/** Share between 0 and 1. The numbers are always written next to it. */
+export function Bar({ value }: { value: number }) {
+  return <span className="bar" aria-hidden="true"><i style={{ width: `${Math.min(1, value) * 100}%` }} /></span>
 }
 
 export function SpeakButton({ word }: { word: Word }) {

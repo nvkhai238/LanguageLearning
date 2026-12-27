@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Ellen đánh vần họ của mình là \"Q. U. E. double N. E. double L. Quennell.\" Bạn cần viết hai chữ N và hai chữ L để được Quennell. Wes cũng đánh vần lại đúng như vậy.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Ellen đọc số điện thoại là \"oh seven, double one, four, three six two, nine oh four\". Trong đó, \"oh\" là số 0 và \"double one\" là hai số 1 liên tiếp, nên đáp án là 07114 362904.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Wes đề xuất \"I'd put you down for the drum\" và Ellen đồng ý ngay, nên điền \"drum\". Máy \"belt\" chỉ phù hợp để chà sửa một phần nhỏ ở chân tường, còn dùng để chà cả sàn thì sẽ mất cả cuối tuần.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Ban đầu Ellen muốn lấy máy vào sáng thứ Bảy nhưng đổi ý vì hôm đó chồng cô dùng xe. Cô nói \"Friday afternoon would be much better\" và Wes xác nhận lại, nên điền \"Friday\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Mức đặt cọc 80 bảng chỉ áp dụng đến mùa xuân. Wes nói \"but we've dropped it to sixty now the machines are newer\", nghĩa là cửa hàng đã giảm tiền đặt cọc xuống còn 60 bảng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Wes khuyên thuê thêm máy chà mép vì máy chà sàn chính không chà được phần sàn sát chân tường. Ellen đồng ý khi nói \"Then I'd better have an edger as well\", nên điền \"edger\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Wes nói \"The drum sander's thirty-five pounds a day\" và xác nhận 35 là số cần ghi vào phiếu. Mức 50 bảng là giá cho cả hai ngày cuối tuần, trong khi câu hỏi yêu cầu giá mỗi ngày.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Wes nói \"It's in the yard round the back\", nghĩa là máy ở sân sau, nên điền \"yard\". Anh cũng dặn Ellen đến cổng sân vì máy không được để trong cửa hàng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Wes nói \"you only pay for the ones you use\", nên động từ cần điền là \"use\". Ellen có thể lấy 12 hoặc 20 tờ giấy nhám tùy ý vì những tờ còn nguyên bao bì khi trả lại sẽ không bị tính phí.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Wes cảnh báo \"Do not use it on plaster, though\" vì bụi thạch cao sẽ làm hỏng động cơ, nên điền \"plaster\". Sàn gỗ và lớp sơn cũ được nhắc đến trước đó đều là những bề mặt có thể dùng máy hút bụi.",
+   "keyProblem": ""
+  }
+ ]
+}

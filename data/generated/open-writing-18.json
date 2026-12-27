@@ -1,0 +1,169 @@
+{
+ "items": [
+  {
+   "id": "wp_gtl_04_formal_claim_faulty_laptop",
+   "title": "Replacement for a Faulty Laptop",
+   "topic": "Technology",
+   "outline": [
+    "Mở thư bằng “Dear Sir or Madam,” và kết thư bằng “Yours faithfully,” vì không biết tên người nhận.",
+    "Nêu mã đơn hàng HN-40912, chiếc máy tính xách tay 14 inch, ngày đặt hàng 6/3 và ngày nhận hàng 9/3.",
+    "Mô tả cụ thể lỗi xuất hiện ngay ngày nhận máy. Màn hình nhấp nháy rồi tối đen trong chốc lát mỗi khi di chuyển nắp máy, kể cả khi dùng pin lẫn khi cắm điện.",
+    "Dùng thì hiện tại hoàn thành để cho biết đã làm theo hướng dẫn trên trang hỗ trợ, sau đó liệt kê các cách đã thử nhưng không hiệu quả.",
+    "Đề nghị đổi máy mới thay vì sửa chữa và xin nhãn gửi trả hàng đã thanh toán trước phí vận chuyển. Nêu rõ cần nhận máy mới chậm nhất ngày 4/4 để kịp khai giảng khóa học buổi tối."
+   ],
+   "phrases": [
+    {
+     "en": "under order number HN-40912",
+     "vi": "theo mã đơn hàng HN-40912"
+    },
+    {
+     "en": "develop a fault",
+     "vi": "phát sinh lỗi"
+    },
+    {
+     "en": "intermittently rather than constantly",
+     "vi": "lúc có lúc không, chứ không xảy ra liên tục"
+    },
+    {
+     "en": "in accordance with your returns policy",
+     "vi": "theo chính sách trả hàng của quý công ty"
+    },
+    {
+     "en": "a replacement rather than a repair",
+     "vi": "đổi máy mới thay vì sửa máy cũ"
+    },
+    {
+     "en": "arrange collection of the faulty laptop",
+     "vi": "sắp xếp đến nhận lại chiếc máy tính bị lỗi"
+    },
+    {
+     "en": "to no effect",
+     "vi": "nhưng không có tác dụng"
+    },
+    {
+     "en": "be contactable on weekday afternoons",
+     "vi": "có thể liên lạc được vào các buổi chiều từ thứ Hai đến thứ Sáu"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "I am writing about a fourteen-inch laptop",
+     "right": "Dear Sir or Madam,\n\nI am writing about a fourteen-inch laptop",
+     "reason": "The task explicitly requires the letter to begin with “Dear Sir or Madam,”."
+    }
+   ]
+  },
+  {
+   "id": "wp_gtl_05_formal_complaint_broadband",
+   "title": "Repeated Home Broadband Outages",
+   "topic": "Technology",
+   "outline": [
+    "Mở thư bằng “Dear Sir or Madam,” và kết thư bằng “Yours faithfully,” vì người nhận là nhà cung cấp dịch vụ và không có tên cụ thể.",
+    "Dùng thì hiện tại hoàn thành với “since” để cho biết mạng bắt đầu chập chờn từ khi có người thi công đường dây trên phố vào ngày 14/1.",
+    "Nêu rõ mạng mất kết nối 3–4 lần mỗi tuần, thường vào giữa buổi sáng, mỗi lần kéo dài 20–40 phút. Hai lần kỹ thuật viên đến kiểm tra vẫn chưa giải quyết được vấn đề.",
+    "Giải thích rằng bạn làm công việc nghe và chép lại bản ghi âm tại nhà 3 ngày mỗi tuần, đã mất thu nhập của hai buổi chiều và hai lần phải tự trả tiền thuê chỗ làm việc.",
+    "Đề nghị kiểm tra đoạn đường dây bên ngoài phạm vi nhà ở, xác nhận ngày sửa chữa bằng văn bản và trừ vào hóa đơn phần cước tương ứng với những ngày mất mạng.",
+    "Giữ giọng văn bình tĩnh, tránh những lời chỉ trích gay gắt và đề nghị công ty phản hồi trong vòng 14 ngày."
+   ],
+   "phrases": [
+    {
+     "en": "drop out several times a week",
+     "vi": "mất kết nối vài lần mỗi tuần"
+    },
+    {
+     "en": "coincide with work on the lines",
+     "vi": "trùng với thời điểm thi công đường dây"
+    },
+    {
+     "en": "beyond the property boundary",
+     "vi": "bên ngoài ranh giới khu đất của ngôi nhà"
+    },
+    {
+     "en": "at my own expense",
+     "vi": "bằng tiền túi của tôi"
+    },
+    {
+     "en": "a credit to the account",
+     "vi": "một khoản tiền được ghi có vào tài khoản để trừ vào tiền cước"
+    },
+    {
+     "en": "escalate the fault to the technical team",
+     "vi": "chuyển sự cố lên bộ phận kỹ thuật để xử lý"
+    },
+    {
+     "en": "keep a log of the outages",
+     "vi": "ghi chép lại các lần mất mạng"
+    },
+    {
+     "en": "within fourteen days",
+     "vi": "trong vòng mười bốn ngày"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "I am writing about the broadband service",
+     "right": "Dear Sir or Madam,\n\nI am writing about the broadband service",
+     "reason": "The task explicitly requires the letter to begin with “Dear Sir or Madam,”."
+    }
+   ]
+  },
+  {
+   "id": "wp_gtl_06_formal_chasing_deposit_refund",
+   "title": "Overdue Catering Deposit Refund",
+   "topic": "Business",
+   "outline": [
+    "Mở thư bằng “Dear Ms Duarte,” và kết thư bằng “Yours sincerely,” vì đã biết tên người phụ trách kế toán. Giữ giọng văn kiên quyết nhưng lịch sự, tránh mỉa mai.",
+    "Nhắc lại thư ngày 6/5 gửi cách đây bảy tuần, trong đó bạn yêu cầu hoàn lại tiền đặt cọc cho đơn đặt tiệc mã C-2207.",
+    "Tóm tắt giao dịch bằng thì quá khứ đơn. Bạn đã đặt cọc 180 bảng vào ngày 3/3 cho tiệc trưa mừng nghỉ hưu dự kiến diễn ra ngày 12/5, nhưng công ty đã hủy tiệc vào tháng 4.",
+    "Nêu lời hứa qua điện thoại ngày 9/5 về việc hoàn tiền trong 10 ngày làm việc và hai cuộc gọi ngày 2/6 và 17/6. Dùng thì hiện tại hoàn thành để nhấn mạnh đến nay bạn vẫn chưa nhận được tiền hay văn bản xác nhận.",
+    "Yêu cầu hoàn đủ tiền chậm nhất ngày 15/7 và xác nhận bằng văn bản. Nêu rõ nếu quá hạn, bạn sẽ nhờ ngân hàng thu hồi khoản tiền."
+   ],
+   "phrases": [
+    {
+     "en": "further to my letter of 6 May",
+     "vi": "tiếp theo thư tôi gửi ngày 6 tháng 5"
+    },
+    {
+     "en": "have yet to receive a refund",
+     "vi": "vẫn chưa nhận được tiền hoàn lại"
+    },
+    {
+     "en": "a deposit paid against a booking",
+     "vi": "khoản tiền đặt cọc để giữ chỗ"
+    },
+    {
+     "en": "within ten working days",
+     "vi": "trong vòng mười ngày làm việc"
+    },
+    {
+     "en": "on both occasions",
+     "vi": "trong cả hai lần"
+    },
+    {
+     "en": "restate the position",
+     "vi": "trình bày lại tình hình hiện tại"
+    },
+    {
+     "en": "recover the payment through my bank",
+     "vi": "nhờ ngân hàng thu hồi khoản tiền đã thanh toán"
+    },
+    {
+     "en": "settle the matter",
+     "vi": "giải quyết dứt điểm sự việc"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "Further to my letter of 6 May, I am writing again about the deposit held against booking reference C-2207.",
+     "right": "Dear Ms Duarte,\n\nFurther to my letter of 6 May, in which I requested a refund of the deposit paid against booking reference C-2207, I am writing to follow up on that request.",
+     "reason": "The task requires the specified greeting and an explicit reminder of what the writer requested in the earlier letter."
+    },
+    {
+     "wrong": "for eleven weeks",
+     "right": "for just over sixteen weeks",
+     "reason": "Seven weeks after 6 May is 24 June, which is sixteen weeks and one day after the deposit was paid on 3 March."
+    }
+   ]
+  }
+ ]
+}

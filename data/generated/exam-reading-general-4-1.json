@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Mục C ghi rõ dịch vụ làm vườn chỉ hoạt động từ tháng 3 đến tháng 10, nên không phục vụ vào mùa đông. Mục E nhắc đến mùa hè vì khi đó có danh sách chờ, chứ không nói dịch vụ ngừng hoạt động vào mùa đông.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Mục E cho biết bảo hiểm chỉ chi trả cho tối đa bốn con chó cùng lúc, nên số lượng chó mỗi nhóm bị giới hạn. Ở mục D, sáu buổi là quy định đặt học theo gói, không liên quan đến bảo hiểm.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Theo mục D, nếu học viên báo hủy buổi học trước chưa đầy một ngày thì vẫn phải trả toàn bộ học phí buổi đó. Ở mục A, phí gọi thợ đến phụ thuộc vào khung giờ gọi, không phụ thuộc vào việc khách báo trước bao lâu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Mục B yêu cầu khách chứng minh mình sống tại địa chỉ đó trước khi thợ mở khóa. Mục C cũng có bước đến tận nơi trước khi làm việc, nhưng mục đích là khảo sát để báo giá.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Mục A cho biết khách được miễn phí gọi thợ đến từ 9 giờ sáng đến 5 giờ chiều các ngày trong tuần từ thứ Hai đến thứ Sáu. Mục B áp dụng mức phí mở cửa khẩn cấp £60 vào mọi giờ, kể cả Chủ nhật.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Đoạn G ghi rõ \"a two-year warranty on the frame\", nên điền \"two-year\". Thời hạn \"one-year\" áp dụng cho các bộ phận khác. Trước danh từ \"warranty\", cần giữ nguyên dạng tính từ có dấu gạch nối như trong bài.",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Đoạn G viết \"cannot be passed on if the bicycle is sold on\", nghĩa là khi xe được bán lại, quyền bảo hành không thể chuyển cho người mua sau. Cần điền đủ cụm \"sold on\" để diễn đạt ý bán lại.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Theo đoạn G, nếu không có hóa đơn, cửa hàng chỉ có thể tra cứu giao dịch khi xe đã được đăng ký ngay trong ngày mua. Vì vậy, điền \"registered\". Từ \"bought\" chỉ việc mua xe, còn câu hỏi yêu cầu bước phải làm thêm trong ngày đó.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Đoạn H cho biết khách được kiểm tra xe miễn phí sau sáu tuần, nhưng phải đặt lịch \"before the eighth week\" để được miễn phí. Câu hỏi hỏi hạn đặt lịch, nên điền số thứ tự \"eighth\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Đoạn H cho biết xe dùng để giao hàng hoặc cho người khác thuê đều không được bảo hành. Sau \"used for\", cụm phù hợp là \"delivery work\". Cụm \"hired out\" trong bài đi với \"to others\" và không thể đặt ngay sau \"used for\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 11,
+   "explanation": "Đoạn I ghi \"Route 2, Sandmouth to the hospital at Verdon\", nên điểm đến cần điền là \"hospital\". Cụm \"market circuit\" mô tả hành trình của Route 3.",
+   "keyProblem": ""
+  },
+  {
+   "n": 12,
+   "explanation": "Đoạn I cho biết Route 2 khởi hành lúc \"08.30\" vào thứ Ba và thứ Năm. Bạn cũng có thể viết 8.30. Giờ \"09.15\" thuộc Route 1, còn \"14.30\" là giờ Route 3 quay về.",
+   "keyProblem": ""
+  },
+  {
+   "n": 13,
+   "explanation": "Đoạn J cho biết người có thẻ đi xe chỉ được miễn phí trên Route 1 và Route 3. Vì Route 2 đi qua ranh giới hành chính của địa phương, người có thẻ phải trả nửa giá vé, tức \"half fare\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 14,
+   "explanation": "Đoạn I ghi \"Route 3, the market circuit, runs on Saturdays\", nên điền \"Saturdays\" và giữ nguyên dạng số nhiều như trong bài. Bài đọc cũng nói rõ không có tuyến xe nào hoạt động vào Chủ nhật.",
+   "keyProblem": ""
+  }
+ ]
+}

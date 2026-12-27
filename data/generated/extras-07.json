@@ -1,0 +1,980 @@
+{
+ "items": [
+  {
+   "word": "trace",
+   "image": false,
+   "collocations": [
+    "without a trace",
+    "traces of"
+   ],
+   "family": [
+    "traceable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "slip",
+   "image": false,
+   "collocations": [
+    "a slip of the tongue"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "format",
+   "image": true,
+   "collocations": [
+    "digital format",
+    "standard format"
+   ],
+   "family": [
+    "formatting (n.)",
+    "reformat (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "conflict",
+   "image": true,
+   "collocations": [
+    "resolve a conflict",
+    "conflict with"
+   ],
+   "family": [
+    "conflicting (adj.)"
+   ],
+   "synonyms": [
+    "disagreement",
+    "clash"
+   ]
+  },
+  {
+   "word": "prayer",
+   "image": true,
+   "collocations": [
+    "say a prayer",
+    "daily prayer",
+    "a prayer for peace"
+   ],
+   "family": [
+    "pray (v.)",
+    "prayerful (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "discovery",
+   "image": true,
+   "collocations": [
+    "make a discovery",
+    "scientific discovery",
+    "major discovery",
+    "accidental discovery"
+   ],
+   "family": [
+    "discover (v.)",
+    "discoverer (n.)"
+   ],
+   "synonyms": [
+    "finding"
+   ]
+  },
+  {
+   "word": "charity",
+   "image": true,
+   "collocations": [
+    "donate to charity",
+    "raise money for charity",
+    "charity event"
+   ],
+   "family": [
+    "charitable (adj.)",
+    "charitably (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "complicated",
+   "image": true,
+   "collocations": [
+    "complicated procedure",
+    "complicated relationship",
+    "highly complicated"
+   ],
+   "family": [
+    "complicate (v.)",
+    "complication (n.)",
+    "uncomplicated (adj.)"
+   ],
+   "synonyms": [
+    "complex",
+    "intricate"
+   ]
+  },
+  {
+   "word": "immediate",
+   "image": true,
+   "collocations": [
+    "immediate action",
+    "immediate response"
+   ],
+   "family": [
+    "immediately (adv.)",
+    "immediacy (n.)"
+   ],
+   "synonyms": [
+    "instant"
+   ]
+  },
+  {
+   "word": "electricity",
+   "image": true,
+   "collocations": [
+    "generate electricity",
+    "electricity supply",
+    "an electricity bill",
+    "save electricity"
+   ],
+   "family": [
+    "electric (adj.)",
+    "electrical (adj.)",
+    "electrician (n.)",
+    "electrify (v.)"
+   ],
+   "synonyms": [
+    "electric power"
+   ]
+  },
+  {
+   "word": "experiment",
+   "image": true,
+   "collocations": [
+    "conduct an experiment",
+    "a controlled experiment"
+   ],
+   "family": [
+    "experimental (adj.)",
+    "experimentally (adv.)",
+    "experimentation (n.)"
+   ],
+   "synonyms": [
+    "test",
+    "trial"
+   ]
+  },
+  {
+   "word": "muscle",
+   "image": true,
+   "collocations": [
+    "build muscle",
+    "pull a muscle",
+    "muscle strength"
+   ],
+   "family": [
+    "muscular (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "physics",
+   "image": true,
+   "collocations": [
+    "study physics",
+    "the laws of physics",
+    "nuclear physics"
+   ],
+   "family": [
+    "physicist (n.)",
+    "physical (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "advertise",
+   "image": true,
+   "collocations": [
+    "advertise a product",
+    "advertise online"
+   ],
+   "family": [
+    "advertisement (n.)",
+    "advertising (n.)",
+    "advertiser (n.)"
+   ],
+   "synonyms": [
+    "promote",
+    "publicise"
+   ]
+  },
+  {
+   "word": "stable",
+   "image": true,
+   "collocations": [
+    "a stable income",
+    "remain stable",
+    "a stable environment",
+    "in a stable condition"
+   ],
+   "family": [
+    "stability (n.)",
+    "stabilize (v.)",
+    "unstable (adj.)"
+   ],
+   "synonyms": [
+    "steady"
+   ]
+  },
+  {
+   "word": "clinic",
+   "image": true,
+   "collocations": [
+    "dental clinic",
+    "outpatient clinic",
+    "attend a clinic"
+   ],
+   "family": [
+    "clinical (adj.)",
+    "clinician (n.)",
+    "clinically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "champion",
+   "image": true,
+   "collocations": [
+    "world champion",
+    "defending champion"
+   ],
+   "family": [
+    "championship (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "philosophy",
+   "image": true,
+   "collocations": [
+    "study philosophy",
+    "moral philosophy",
+    "philosophy of education"
+   ],
+   "family": [
+    "philosopher (n.)",
+    "philosophical (adj.)",
+    "philosophically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "capture",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "captive (n.)",
+    "captivity (n.)",
+    "captor (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "suffer",
+   "image": true,
+   "collocations": [
+    "suffer from headaches",
+    "suffer badly"
+   ],
+   "family": [
+    "suffering (n.)",
+    "sufferer (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "pipe",
+   "image": true,
+   "collocations": [
+    "water pipe",
+    "a burst pipe"
+   ],
+   "family": [
+    "piping (n.)"
+   ],
+   "synonyms": [
+    "tube"
+   ]
+  },
+  {
+   "word": "filter",
+   "image": true,
+   "collocations": [
+    "air filter"
+   ],
+   "family": [
+    "filtration (n.)",
+    "filtered (adj.)",
+    "unfiltered (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "consumer",
+   "image": true,
+   "collocations": [
+    "consumer rights",
+    "consumer demand",
+    "consumer goods",
+    "consumer protection"
+   ],
+   "family": [
+    "consume (v.)",
+    "consumption (n.)",
+    "consumerism (n.)"
+   ],
+   "synonyms": [
+    "buyer",
+    "purchaser"
+   ]
+  },
+  {
+   "word": "depth",
+   "image": true,
+   "collocations": [
+    "water depth"
+   ],
+   "family": [
+    "deep (adj.)",
+    "deeply (adv.)",
+    "deepen (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "temporary",
+   "image": true,
+   "collocations": [
+    "temporary accommodation",
+    "temporary job",
+    "temporary solution",
+    "temporary closure"
+   ],
+   "family": [
+    "temporarily (adv.)"
+   ],
+   "synonyms": [
+    "short-term"
+   ]
+  },
+  {
+   "word": "superior",
+   "image": true,
+   "collocations": [
+    "superior quality",
+    "superior to"
+   ],
+   "family": [
+    "superiority (n.)"
+   ],
+   "synonyms": [
+    "better"
+   ]
+  },
+  {
+   "word": "horn",
+   "image": true,
+   "collocations": [
+    "a pair of horns"
+   ],
+   "family": [
+    "horned (adj.)",
+    "hornless (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "luxury",
+   "image": false,
+   "collocations": [
+    "afford the luxury of"
+   ],
+   "family": [
+    "luxurious (adj.)",
+    "luxuriously (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "cure",
+   "image": false,
+   "collocations": [
+    "a cure for"
+   ],
+   "family": [
+    "curable (adj.)",
+    "incurable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "classical",
+   "image": true,
+   "collocations": [
+    "classical music"
+   ],
+   "family": [
+    "classically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "angle",
+   "image": true,
+   "collocations": [
+    "a right angle",
+    "at an angle"
+   ],
+   "family": [
+    "angled (adj.)",
+    "angular (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "existence",
+   "image": true,
+   "collocations": [
+    "come into existence",
+    "in existence",
+    "the existence of"
+   ],
+   "family": [
+    "exist (v.)",
+    "existing (adj.)",
+    "existent (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "assist",
+   "image": true,
+   "collocations": [
+    "assist someone with something",
+    "assist in doing something",
+    "assist someone to do something"
+   ],
+   "family": [
+    "assistance (n.)",
+    "assistant (n.)"
+   ],
+   "synonyms": [
+    "help",
+    "aid"
+   ]
+  },
+  {
+   "word": "desperate",
+   "image": false,
+   "collocations": [
+    "desperate for help",
+    "desperate to escape"
+   ],
+   "family": [
+    "desperately (adv.)",
+    "desperation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "nowhere",
+   "image": true,
+   "collocations": [
+    "nowhere else"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "reputation",
+   "image": true,
+   "collocations": [
+    "build a reputation",
+    "damage someone's reputation",
+    "a reputation for quality"
+   ],
+   "family": [
+    "reputable (adj.)",
+    "reputed (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "exclusive",
+   "image": true,
+   "collocations": [
+    "exclusive access",
+    "exclusive rights",
+    "exclusive interview"
+   ],
+   "family": [
+    "exclude (v.)",
+    "exclusion (n.)",
+    "exclusively (adv.)",
+    "exclusivity (n.)"
+   ],
+   "synonyms": [
+    "restricted"
+   ]
+  },
+  {
+   "word": "membership",
+   "image": true,
+   "collocations": [
+    "membership fee",
+    "annual membership",
+    "renew your membership",
+    "union membership"
+   ],
+   "family": [
+    "member (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "laboratory",
+   "image": true,
+   "collocations": [
+    "laboratory equipment",
+    "laboratory tests",
+    "research laboratory"
+   ],
+   "family": [],
+   "synonyms": [
+    "lab"
+   ]
+  },
+  {
+   "word": "precious",
+   "image": true,
+   "collocations": [
+    "precious metals",
+    "precious stones",
+    "precious memories",
+    "precious resources"
+   ],
+   "family": [
+    "preciousness (n.)"
+   ],
+   "synonyms": [
+    "valuable",
+    "treasured"
+   ]
+  },
+  {
+   "word": "cotton",
+   "image": false,
+   "collocations": [
+    "organic cotton",
+    "cotton fabric",
+    "cotton industry"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "priest",
+   "image": true,
+   "collocations": [
+    "a parish priest",
+    "a Catholic priest",
+    "be ordained a priest"
+   ],
+   "family": [
+    "priesthood (n.)",
+    "priestly (adj.)"
+   ],
+   "synonyms": [
+    "cleric"
+   ]
+  },
+  {
+   "word": "satisfied",
+   "image": true,
+   "collocations": [
+    "satisfied with",
+    "fully satisfied"
+   ],
+   "family": [
+    "satisfy (v.)",
+    "satisfaction (n.)",
+    "satisfying (adj.)",
+    "satisfactory (adj.)"
+   ],
+   "synonyms": [
+    "pleased",
+    "content"
+   ]
+  },
+  {
+   "word": "barely",
+   "image": true,
+   "collocations": [
+    "barely visible",
+    "barely enough",
+    "barely survive",
+    "barely notice"
+   ],
+   "family": [],
+   "synonyms": [
+    "hardly",
+    "scarcely"
+   ]
+  },
+  {
+   "word": "bull",
+   "image": true,
+   "collocations": [
+    "a breeding bull"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "contain",
+   "image": true,
+   "collocations": [
+    "contain ingredients"
+   ],
+   "family": [
+    "container (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "absolute",
+   "image": true,
+   "collocations": [
+    "absolute silence",
+    "absolute certainty",
+    "absolute power",
+    "an absolute necessity"
+   ],
+   "family": [
+    "absolutely (adv.)"
+   ],
+   "synonyms": [
+    "complete",
+    "total"
+   ]
+  },
+  {
+   "word": "atmosphere",
+   "image": true,
+   "collocations": [
+    "relaxed atmosphere",
+    "create an atmosphere"
+   ],
+   "family": [
+    "atmospheric (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "recall",
+   "image": true,
+   "collocations": [
+    "recall a detail",
+    "recall doing something"
+   ],
+   "family": [],
+   "synonyms": [
+    "remember",
+    "recollect"
+   ]
+  },
+  {
+   "word": "majority",
+   "image": true,
+   "collocations": [
+    "the vast majority of",
+    "a clear majority"
+   ],
+   "family": [
+    "major (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ward",
+   "image": true,
+   "collocations": [
+    "hospital ward",
+    "maternity ward"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "drag",
+   "image": true,
+   "collocations": [
+    "drag a chair"
+   ],
+   "family": [],
+   "synonyms": [
+    "pull"
+   ]
+  },
+  {
+   "word": "monthly",
+   "image": true,
+   "collocations": [
+    "monthly payments",
+    "monthly income",
+    "monthly subscription"
+   ],
+   "family": [
+    "month (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "define",
+   "image": true,
+   "collocations": [
+    "define a term",
+    "clearly define",
+    "define as"
+   ],
+   "family": [
+    "definition (n.)",
+    "definable (adj.)",
+    "defining (adj.)",
+    "undefined (adj.)"
+   ],
+   "synonyms": [
+    "explain"
+   ]
+  },
+  {
+   "word": "boot",
+   "image": true,
+   "collocations": [
+    "a pair of boots",
+    "walking boots"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "lately",
+   "image": true,
+   "collocations": [
+    "until lately"
+   ],
+   "family": [
+    "late (adj.)"
+   ],
+   "synonyms": [
+    "recently"
+   ]
+  },
+  {
+   "word": "curious",
+   "image": true,
+   "collocations": [
+    "curious about",
+    "curious to know"
+   ],
+   "family": [
+    "curiosity (n.)",
+    "curiously (adv.)"
+   ],
+   "synonyms": [
+    "inquisitive"
+   ]
+  },
+  {
+   "word": "currency",
+   "image": true,
+   "collocations": [
+    "foreign currency",
+    "local currency",
+    "currency exchange"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "virtual",
+   "image": true,
+   "collocations": [
+    "virtual reality",
+    "virtual classroom",
+    "virtual tour"
+   ],
+   "family": [
+    "virtually (adv.)",
+    "virtualize (v.)",
+    "virtualization (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "clip",
+   "image": true,
+   "collocations": [
+    "paper clip"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "naturally",
+   "image": true,
+   "collocations": [
+    "occur naturally",
+    "dry naturally"
+   ],
+   "family": [
+    "natural (adj.)",
+    "nature (n.)",
+    "unnatural (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "robot",
+   "image": true,
+   "collocations": [
+    "industrial robot",
+    "robot arm",
+    "autonomous robot"
+   ],
+   "family": [
+    "robotic (adj.)",
+    "robotics (n.)",
+    "robotically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "darkness",
+   "image": true,
+   "collocations": [
+    "complete darkness",
+    "in the darkness",
+    "under cover of darkness"
+   ],
+   "family": [
+    "dark (adj.)",
+    "darken (v.)",
+    "darkly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "accurate",
+   "image": true,
+   "collocations": [
+    "accurate information",
+    "accurate measurements",
+    "highly accurate",
+    "an accurate prediction"
+   ],
+   "family": [
+    "accuracy (n.)",
+    "accurately (adv.)",
+    "inaccurate (adj.)",
+    "inaccuracy (n.)"
+   ],
+   "synonyms": [
+    "correct",
+    "precise"
+   ]
+  },
+  {
+   "word": "pump",
+   "image": true,
+   "collocations": [
+    "water pump",
+    "bicycle pump"
+   ],
+   "family": [
+    "pumping (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "household",
+   "image": true,
+   "collocations": [
+    "household income",
+    "household appliances",
+    "household chores",
+    "single-person household"
+   ],
+   "family": [
+    "householder (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "representative",
+   "image": true,
+   "collocations": [
+    "a sales representative",
+    "an elected representative"
+   ],
+   "family": [
+    "represent (v.)",
+    "representation (n.)"
+   ],
+   "synonyms": [
+    "delegate"
+   ]
+  },
+  {
+   "word": "plug",
+   "image": true,
+   "collocations": [
+    "pull out the plug"
+   ],
+   "family": [
+    "unplug (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "struggle",
+   "image": false,
+   "collocations": [
+    "struggle for survival",
+    "an uphill struggle"
+   ],
+   "family": [
+    "struggling (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "technique",
+   "image": true,
+   "collocations": [
+    "a technique for doing something",
+    "relaxation techniques",
+    "improve your technique",
+    "teaching techniques"
+   ],
+   "family": [
+    "technical (adj.)",
+    "technically (adv.)",
+    "technician (n.)"
+   ],
+   "synonyms": [
+    "method",
+    "approach"
+   ]
+  }
+ ]
+}

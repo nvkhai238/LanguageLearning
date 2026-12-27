@@ -1,0 +1,1065 @@
+{
+ "items": [
+  {
+   "word": "elastic",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "elasticity (n.)",
+    "inelastic (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "anthropology",
+   "image": true,
+   "collocations": [
+    "cultural anthropology",
+    "social anthropology",
+    "study anthropology"
+   ],
+   "family": [
+    "anthropologist (n.)",
+    "anthropological (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "climax",
+   "image": true,
+   "collocations": [
+    "reach a climax",
+    "a dramatic climax"
+   ],
+   "family": [
+    "climactic (adj.)",
+    "anticlimax (n.)"
+   ],
+   "synonyms": [
+    "peak",
+    "high point",
+    "culmination"
+   ]
+  },
+  {
+   "word": "convict",
+   "image": false,
+   "collocations": [
+    "convict someone of theft",
+    "a convicted offender"
+   ],
+   "family": [
+    "conviction (n)",
+    "convicted (adj)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "cynical",
+   "image": true,
+   "collocations": [
+    "cynical about",
+    "a cynical attitude"
+   ],
+   "family": [
+    "cynic (n.)",
+    "cynicism (n.)",
+    "cynically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "organizational",
+   "image": true,
+   "collocations": [
+    "organizational structure",
+    "organizational change",
+    "organizational culture"
+   ],
+   "family": [
+    "organization (n.)",
+    "organize (v.)",
+    "organizer (n.)",
+    "organizationally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "scrutiny",
+   "image": true,
+   "collocations": [
+    "under scrutiny",
+    "close scrutiny",
+    "public scrutiny",
+    "subject to scrutiny"
+   ],
+   "family": [
+    "scrutinise (v.)"
+   ],
+   "synonyms": [
+    "examination",
+    "inspection"
+   ]
+  },
+  {
+   "word": "retention",
+   "image": false,
+   "collocations": [
+    "knowledge retention"
+   ],
+   "family": [
+    "retain (v.)",
+    "retentive (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "specification",
+   "image": true,
+   "collocations": [
+    "technical specifications",
+    "meet specifications",
+    "design specification",
+    "to specification"
+   ],
+   "family": [
+    "specify (v.)",
+    "specific (adj.)",
+    "specifically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "posture",
+   "image": true,
+   "collocations": [
+    "good posture",
+    "improve your posture"
+   ],
+   "family": [
+    "postural (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "parasite",
+   "image": true,
+   "collocations": [
+    "intestinal parasite"
+   ],
+   "family": [
+    "parasitic (adj.)",
+    "parasitism (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "inherent",
+   "image": true,
+   "collocations": [
+    "inherent risks",
+    "inherent limitations",
+    "inherent in",
+    "inherent value"
+   ],
+   "family": [
+    "inherently (adv.)"
+   ],
+   "synonyms": [
+    "intrinsic",
+    "built-in"
+   ]
+  },
+  {
+   "word": "versatile",
+   "image": true,
+   "collocations": [
+    "a versatile tool",
+    "highly versatile"
+   ],
+   "family": [
+    "versatility (n.)"
+   ],
+   "synonyms": [
+    "adaptable",
+    "multifunctional"
+   ]
+  },
+  {
+   "word": "hostess",
+   "image": true,
+   "collocations": [
+    "a gracious hostess",
+    "the perfect hostess"
+   ],
+   "family": [
+    "host (n.)",
+    "host (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "aesthetic",
+   "image": true,
+   "collocations": [
+    "aesthetic appeal",
+    "aesthetic value",
+    "aesthetic considerations"
+   ],
+   "family": [
+    "aesthetics (n.)",
+    "aesthetically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "plunge",
+   "image": false,
+   "collocations": [
+    "plunge sharply"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "estimation",
+   "image": true,
+   "collocations": [
+    "cost estimation",
+    "rough estimation"
+   ],
+   "family": [
+    "estimate (v.)",
+    "estimate (n.)",
+    "estimated (adj.)"
+   ],
+   "synonyms": [
+    "approximation"
+   ]
+  },
+  {
+   "word": "pinnacle",
+   "image": true,
+   "collocations": [
+    "the pinnacle of success",
+    "reach the pinnacle"
+   ],
+   "family": [],
+   "synonyms": [
+    "peak",
+    "apex",
+    "zenith"
+   ]
+  },
+  {
+   "word": "provoke",
+   "image": true,
+   "collocations": [
+    "provoke debate",
+    "provoke a reaction",
+    "provoke criticism"
+   ],
+   "family": [
+    "provocation (n.)",
+    "provocative (adj.)",
+    "provocatively (adv.)"
+   ],
+   "synonyms": [
+    "trigger",
+    "arouse"
+   ]
+  },
+  {
+   "word": "candid",
+   "image": true,
+   "collocations": [
+    "a candid assessment",
+    "be candid about"
+   ],
+   "family": [
+    "candidly (adv.)",
+    "candour (n.)"
+   ],
+   "synonyms": [
+    "frank",
+    "forthright"
+   ]
+  },
+  {
+   "word": "notable",
+   "image": true,
+   "collocations": [
+    "a notable achievement",
+    "a notable exception",
+    "notable for"
+   ],
+   "family": [
+    "notably (adv.)"
+   ],
+   "synonyms": [
+    "remarkable",
+    "significant"
+   ]
+  },
+  {
+   "word": "intellect",
+   "image": true,
+   "collocations": [
+    "a sharp intellect",
+    "a formidable intellect",
+    "develop the intellect"
+   ],
+   "family": [
+    "intellectual (adj.)",
+    "intellectual (n.)",
+    "intellectually (adv.)"
+   ],
+   "synonyms": [
+    "intelligence"
+   ]
+  },
+  {
+   "word": "torment",
+   "image": false,
+   "collocations": [
+    "tormented by guilt"
+   ],
+   "family": [
+    "tormentor (n.)",
+    "tormented (adj.)"
+   ],
+   "synonyms": [
+    "torture"
+   ]
+  },
+  {
+   "word": "conform",
+   "image": false,
+   "collocations": [
+    "pressure to conform",
+    "conform to standards"
+   ],
+   "family": [
+    "conformity (n.)",
+    "conformist (n.)",
+    "nonconformist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "premise",
+   "image": true,
+   "collocations": [
+    "basic premise",
+    "on the premise that"
+   ],
+   "family": [],
+   "synonyms": [
+    "assumption"
+   ]
+  },
+  {
+   "word": "reap",
+   "image": true,
+   "collocations": [
+    "reap the benefits",
+    "reap the rewards"
+   ],
+   "family": [
+    "reaper (n.)"
+   ],
+   "synonyms": [
+    "gain"
+   ]
+  },
+  {
+   "word": "degradation",
+   "image": true,
+   "collocations": [
+    "environmental degradation",
+    "soil degradation"
+   ],
+   "family": [
+    "degrade (v.)",
+    "degradable (adj.)"
+   ],
+   "synonyms": [
+    "deterioration"
+   ]
+  },
+  {
+   "word": "plausible",
+   "image": true,
+   "collocations": [
+    "plausible explanation",
+    "plausible excuse"
+   ],
+   "family": [
+    "plausibility (n.)",
+    "plausibly (adv.)",
+    "implausible (adj.)"
+   ],
+   "synonyms": [
+    "believable",
+    "credible"
+   ]
+  },
+  {
+   "word": "pertinent",
+   "image": true,
+   "collocations": [
+    "pertinent question",
+    "pertinent information",
+    "pertinent to"
+   ],
+   "family": [
+    "pertinence (n.)",
+    "pertinently (adv.)"
+   ],
+   "synonyms": [
+    "relevant",
+    "apposite"
+   ]
+  },
+  {
+   "word": "discourse",
+   "image": true,
+   "collocations": [
+    "public discourse",
+    "political discourse",
+    "discourse analysis"
+   ],
+   "family": [
+    "discursive (adj.)"
+   ],
+   "synonyms": [
+    "discussion"
+   ]
+  },
+  {
+   "word": "hedgehog",
+   "image": true,
+   "collocations": [
+    "a hedgehog's spines",
+    "hedgehog habitat",
+    "a baby hedgehog"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "expire",
+   "image": true,
+   "collocations": [
+    "a passport expires",
+    "a contract expires",
+    "expire at midnight"
+   ],
+   "family": [
+    "expiry (n.)",
+    "expiration (n.)"
+   ],
+   "synonyms": [
+    "run out"
+   ]
+  },
+  {
+   "word": "tedious",
+   "image": true,
+   "collocations": [
+    "tedious task",
+    "tedious process",
+    "tedious paperwork"
+   ],
+   "family": [
+    "tedium (n.)",
+    "tediously (adv.)",
+    "tediousness (n.)"
+   ],
+   "synonyms": [
+    "boring",
+    "monotonous",
+    "wearisome"
+   ]
+  },
+  {
+   "word": "collaborate",
+   "image": true,
+   "collocations": [
+    "collaborate with colleagues",
+    "collaborate on a project",
+    "collaborate closely"
+   ],
+   "family": [
+    "collaboration (n.)",
+    "collaborative (adj.)",
+    "collaboratively (adv.)",
+    "collaborator (n.)"
+   ],
+   "synonyms": [
+    "cooperate"
+   ]
+  },
+  {
+   "word": "predecessor",
+   "image": true,
+   "collocations": [
+    "an immediate predecessor",
+    "a predecessor in office"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "knowledgeable",
+   "image": true,
+   "collocations": [
+    "knowledgeable about",
+    "knowledgeable staff",
+    "a knowledgeable guide"
+   ],
+   "family": [
+    "knowledge (n.)",
+    "know (v.)"
+   ],
+   "synonyms": [
+    "well-informed"
+   ]
+  },
+  {
+   "word": "victorious",
+   "image": true,
+   "collocations": [
+    "a victorious team",
+    "emerge victorious",
+    "a victorious campaign"
+   ],
+   "family": [
+    "victory (n.)",
+    "victor (n.)",
+    "victoriously (adv.)"
+   ],
+   "synonyms": [
+    "triumphant"
+   ]
+  },
+  {
+   "word": "ingenious",
+   "image": true,
+   "collocations": [
+    "an ingenious solution",
+    "an ingenious device",
+    "an ingenious design"
+   ],
+   "family": [
+    "ingenuity (n.)",
+    "ingeniously (adv.)"
+   ],
+   "synonyms": [
+    "inventive",
+    "clever"
+   ]
+  },
+  {
+   "word": "flourish",
+   "image": false,
+   "collocations": [
+    "with a flourish"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "crave",
+   "image": true,
+   "collocations": [
+    "crave attention",
+    "crave approval",
+    "crave sweet foods"
+   ],
+   "family": [
+    "craving (n.)"
+   ],
+   "synonyms": [
+    "desire",
+    "long for",
+    "yearn for"
+   ]
+  },
+  {
+   "word": "synopsis",
+   "image": true,
+   "collocations": [
+    "a brief synopsis",
+    "a plot synopsis",
+    "a synopsis of the report"
+   ],
+   "family": [
+    "synoptic (adj.)"
+   ],
+   "synonyms": [
+    "summary",
+    "outline",
+    "overview"
+   ]
+  },
+  {
+   "word": "marginal",
+   "image": true,
+   "collocations": [
+    "marginal improvement",
+    "marginal difference"
+   ],
+   "family": [
+    "marginally (adv.)"
+   ],
+   "synonyms": [
+    "slight",
+    "minor"
+   ]
+  },
+  {
+   "word": "sarcastic",
+   "image": true,
+   "collocations": [
+    "a sarcastic remark",
+    "a sarcastic tone",
+    "a sarcastic comment"
+   ],
+   "family": [
+    "sarcasm (n.)",
+    "sarcastically (adv.)"
+   ],
+   "synonyms": [
+    "mocking",
+    "scornful"
+   ]
+  },
+  {
+   "word": "flatter",
+   "image": true,
+   "collocations": [
+    "flatter someone's ego"
+   ],
+   "family": [
+    "flattery (n.)",
+    "flattering (adj.)",
+    "flattered (adj.)",
+    "flatterer (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "faction",
+   "image": true,
+   "collocations": [
+    "rival factions",
+    "political faction",
+    "a faction within the party"
+   ],
+   "family": [
+    "factional (adj.)",
+    "factionalism (n.)"
+   ],
+   "synonyms": [
+    "camp",
+    "splinter group"
+   ]
+  },
+  {
+   "word": "fanatic",
+   "image": true,
+   "collocations": [
+    "fitness fanatic",
+    "football fanatic",
+    "religious fanatic"
+   ],
+   "family": [
+    "fanatical (adj.)",
+    "fanatically (adv.)",
+    "fanaticism (n.)"
+   ],
+   "synonyms": [
+    "enthusiast"
+   ]
+  },
+  {
+   "word": "forfeit",
+   "image": true,
+   "collocations": [
+    "forfeit a deposit",
+    "forfeit the right to",
+    "forfeit a match"
+   ],
+   "family": [
+    "forfeiture (n.)"
+   ],
+   "synonyms": [
+    "lose"
+   ]
+  },
+  {
+   "word": "conserve",
+   "image": true,
+   "collocations": [
+    "conserve energy",
+    "conserve water",
+    "conserve wildlife"
+   ],
+   "family": [
+    "conservation (n.)",
+    "conservationist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "subordinate",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "subordination (n.)"
+   ],
+   "synonyms": [
+    "junior"
+   ]
+  },
+  {
+   "word": "ordinarily",
+   "image": true,
+   "collocations": [
+    "would ordinarily",
+    "ordinarily available"
+   ],
+   "family": [
+    "ordinary (adj.)"
+   ],
+   "synonyms": [
+    "usually",
+    "normally"
+   ]
+  },
+  {
+   "word": "lapse",
+   "image": true,
+   "collocations": [
+    "a lapse in concentration",
+    "a lapse of judgment"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "commend",
+   "image": true,
+   "collocations": [
+    "commend someone for something",
+    "highly commended"
+   ],
+   "family": [
+    "commendation (n.)",
+    "commendable (adj.)",
+    "commendably (adv.)"
+   ],
+   "synonyms": [
+    "praise",
+    "applaud"
+   ]
+  },
+  {
+   "word": "latent",
+   "image": true,
+   "collocations": [
+    "latent talent",
+    "latent potential",
+    "latent infection",
+    "latent demand"
+   ],
+   "family": [
+    "latency (n.)"
+   ],
+   "synonyms": [
+    "dormant",
+    "hidden"
+   ]
+  },
+  {
+   "word": "speculate",
+   "image": true,
+   "collocations": [
+    "speculate about the cause",
+    "speculate that"
+   ],
+   "family": [
+    "speculation (n.)",
+    "speculative (adj.)"
+   ],
+   "synonyms": [
+    "conjecture"
+   ]
+  },
+  {
+   "word": "enormously",
+   "image": true,
+   "collocations": [
+    "enormously successful",
+    "benefit enormously",
+    "vary enormously"
+   ],
+   "family": [
+    "enormous (adj.)"
+   ],
+   "synonyms": [
+    "immensely",
+    "hugely",
+    "greatly"
+   ]
+  },
+  {
+   "word": "deceit",
+   "image": true,
+   "collocations": [
+    "deliberate deceit",
+    "an act of deceit",
+    "lies and deceit"
+   ],
+   "family": [
+    "deceive (v.)",
+    "deceitful (adj.)",
+    "deceitfully (adv.)",
+    "deception (n.)"
+   ],
+   "synonyms": [
+    "deception",
+    "dishonesty"
+   ]
+  },
+  {
+   "word": "embark",
+   "image": true,
+   "collocations": [
+    "embark on a project",
+    "embark on a career",
+    "embark on a journey"
+   ],
+   "family": [],
+   "synonyms": [
+    "begin",
+    "commence"
+   ]
+  },
+  {
+   "word": "agreeable",
+   "image": true,
+   "collocations": [
+    "agreeable weather",
+    "agreeable company"
+   ],
+   "family": [
+    "agree (v.)",
+    "agreement (n.)",
+    "agreeably (adv.)",
+    "disagreeable (adj.)"
+   ],
+   "synonyms": [
+    "pleasant"
+   ]
+  },
+  {
+   "word": "compel",
+   "image": true,
+   "collocations": [
+    "compel someone to act",
+    "feel compelled to",
+    "be compelled by circumstances"
+   ],
+   "family": [
+    "compelling (adj.)",
+    "compulsion (n.)",
+    "compulsory (adj.)"
+   ],
+   "synonyms": [
+    "force",
+    "oblige"
+   ]
+  },
+  {
+   "word": "constraint",
+   "image": true,
+   "collocations": [
+    "time constraints",
+    "financial constraints",
+    "a constraint on growth",
+    "within budget constraints"
+   ],
+   "family": [
+    "constrain (v.)",
+    "constrained (adj.)",
+    "unconstrained (adj.)"
+   ],
+   "synonyms": [
+    "restriction",
+    "limitation"
+   ]
+  },
+  {
+   "word": "calorie",
+   "image": true,
+   "collocations": [
+    "burn calories",
+    "calorie intake",
+    "low in calories",
+    "calorie content"
+   ],
+   "family": [
+    "caloric (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "temperament",
+   "image": true,
+   "collocations": [
+    "a calm temperament",
+    "an artistic temperament",
+    "by temperament"
+   ],
+   "family": [
+    "temperamental (adj.)",
+    "temperamentally (adv.)"
+   ],
+   "synonyms": [
+    "disposition",
+    "nature"
+   ]
+  },
+  {
+   "word": "mingle",
+   "image": false,
+   "collocations": [
+    "mingle with",
+    "mingle with guests",
+    "mingle freely"
+   ],
+   "family": [],
+   "synonyms": [
+    "mix",
+    "socialize"
+   ]
+  },
+  {
+   "word": "alleviate",
+   "image": true,
+   "collocations": [
+    "alleviate pain",
+    "alleviate poverty",
+    "alleviate pressure",
+    "alleviate symptoms"
+   ],
+   "family": [
+    "alleviation (n.)"
+   ],
+   "synonyms": [
+    "ease",
+    "relieve"
+   ]
+  },
+  {
+   "word": "ingenuity",
+   "image": true,
+   "collocations": [
+    "human ingenuity",
+    "show ingenuity",
+    "a feat of ingenuity"
+   ],
+   "family": [
+    "ingenious (adj.)",
+    "ingeniously (adv.)"
+   ],
+   "synonyms": [
+    "inventiveness",
+    "resourcefulness"
+   ]
+  },
+  {
+   "word": "resilient",
+   "image": true,
+   "collocations": [
+    "resilient communities",
+    "resilient economy",
+    "resilient to shocks"
+   ],
+   "family": [
+    "resilience (n.)",
+    "resiliently (adv.)"
+   ],
+   "synonyms": [
+    "tough",
+    "adaptable"
+   ]
+  },
+  {
+   "word": "exert",
+   "image": true,
+   "collocations": [
+    "exert pressure on",
+    "exert influence over"
+   ],
+   "family": [
+    "exertion (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "formality",
+   "image": true,
+   "collocations": [
+    "a mere formality",
+    "complete the formalities",
+    "legal formalities"
+   ],
+   "family": [
+    "formal (adj.)",
+    "formally (adv.)",
+    "informal (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "assertion",
+   "image": true,
+   "collocations": [
+    "make an assertion",
+    "unsupported assertion",
+    "challenge an assertion"
+   ],
+   "family": [
+    "assert (v.)",
+    "assertive (adj.)",
+    "assertively (adv.)",
+    "assertiveness (n.)"
+   ],
+   "synonyms": [
+    "claim",
+    "statement"
+   ]
+  },
+  {
+   "word": "tranquility",
+   "image": true,
+   "collocations": [
+    "a sense of tranquility",
+    "peace and tranquility",
+    "enjoy the tranquility"
+   ],
+   "family": [
+    "tranquil (adj.)",
+    "tranquilly (adv.)"
+   ],
+   "synonyms": [
+    "calm",
+    "peace",
+    "serenity"
+   ]
+  }
+ ]
+}

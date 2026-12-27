@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "relentless",
+   "topic": "General",
+   "def": "continuing strongly without stopping or becoming weaker",
+   "vi": "không ngừng, dai dẳng",
+   "example": "The relentless rain lasted for five days and flooded many streets.",
+   "exampleVi": "Cơn mưa không ngừng kéo dài năm ngày và làm ngập nhiều con đường."
+  },
+  {
+   "word": "reliability",
+   "topic": "Technology",
+   "def": "the quality of working well every time or being worthy of trust",
+   "vi": "độ tin cậy, sự đáng tin cậy",
+   "example": "This car brand is famous for its reliability, as its engines rarely break down.",
+   "exampleVi": "Hãng xe này nổi tiếng về độ tin cậy vì động cơ của họ hiếm khi hỏng."
+  },
+  {
+   "word": "reliance",
+   "topic": "Environment",
+   "def": "the state of depending on someone or something",
+   "vi": "sự phụ thuộc, sự dựa vào",
+   "example": "The country is building wind farms to reduce its reliance on imported coal.",
+   "exampleVi": "Đất nước này đang xây dựng các trang trại điện gió để giảm sự phụ thuộc vào than nhập khẩu."
+  },
+  {
+   "word": "reliant",
+   "topic": "Business",
+   "def": "needing someone or something in order to succeed or survive",
+   "vi": "phụ thuộc, lệ thuộc",
+   "example": "The island's economy is heavily reliant on tourists who visit every summer.",
+   "exampleVi": "Nền kinh tế của hòn đảo phụ thuộc nhiều vào du khách đến thăm mỗi mùa hè."
+  },
+  {
+   "word": "reluctance",
+   "topic": "Emotions",
+   "def": "a feeling of not wanting to do something",
+   "vi": "sự miễn cưỡng, sự do dự",
+   "example": "Her reluctance to speak in class comes from a fear of making mistakes.",
+   "exampleVi": "Việc cô ấy ngại phát biểu trong lớp bắt nguồn từ nỗi sợ mắc lỗi."
+  },
+  {
+   "word": "reluctant",
+   "topic": "Emotions",
+   "def": "not wanting to do something, or slow to agree to it",
+   "vi": "miễn cưỡng, do dự",
+   "example": "He was reluctant to lend his brother money because he never paid it back.",
+   "exampleVi": "Anh ấy do dự khi cho em trai vay tiền vì cậu ấy chẳng bao giờ trả lại."
+  },
+  {
+   "word": "rely",
+   "topic": "General",
+   "def": "to need or trust someone or something for help or support",
+   "vi": "dựa vào, phụ thuộc vào, tin cậy vào",
+   "example": "Many elderly people rely on their children for help with daily tasks.",
+   "exampleVi": "Nhiều người cao tuổi dựa vào con cái để được giúp đỡ trong các công việc hằng ngày."
+  },
+  {
+   "word": "remain",
+   "topic": "General",
+   "def": "to continue to be in the same state",
+   "vi": "vẫn, vẫn còn, giữ nguyên",
+   "example": "Please remain calm and follow the signs if you hear the fire alarm.",
+   "exampleVi": "Xin hãy giữ bình tĩnh và đi theo biển chỉ dẫn nếu bạn nghe thấy chuông báo cháy."
+  },
+  {
+   "word": "remainder",
+   "topic": "General",
+   "def": "the part that is left after other parts are gone or used",
+   "vi": "phần còn lại, số còn lại",
+   "example": "She spent half her salary on rent and saved the remainder.",
+   "exampleVi": "Cô ấy dành nửa tiền lương để trả tiền thuê nhà và tiết kiệm phần còn lại."
+  },
+  {
+   "word": "remarkable",
+   "topic": "General",
+   "def": "unusual or impressive enough to deserve special attention",
+   "vi": "đáng chú ý, phi thường, xuất sắc",
+   "example": "The patient made a remarkable recovery and was walking again within a week.",
+   "exampleVi": "Bệnh nhân đã hồi phục một cách phi thường và đi lại được chỉ trong một tuần."
+  },
+  {
+   "word": "remedy",
+   "topic": "Health",
+   "def": "a treatment or medicine that makes an illness or pain better",
+   "vi": "phương thuốc, cách chữa trị",
+   "example": "Hot ginger tea with honey is a popular home remedy for a sore throat.",
+   "exampleVi": "Trà gừng nóng pha mật ong là phương thuốc dân gian phổ biến để trị đau họng."
+  },
+  {
+   "word": "remnant",
+   "topic": "History",
+   "def": "a small part that is left after most has disappeared",
+   "vi": "tàn dư, phần còn sót lại, tàn tích",
+   "example": "This broken wall is the last remnant of a castle destroyed centuries ago.",
+   "exampleVi": "Bức tường đổ nát này là phần cuối cùng còn sót lại của một lâu đài bị phá hủy từ nhiều thế kỷ trước."
+  },
+  {
+   "word": "remote",
+   "topic": "Travel",
+   "def": "far away from towns, cities, or other people",
+   "vi": "xa xôi, hẻo lánh",
+   "example": "The remote village has no paved road, so visitors must arrive by boat.",
+   "exampleVi": "Ngôi làng hẻo lánh này không có đường trải nhựa nên du khách phải đến bằng thuyền."
+  },
+  {
+   "word": "removal",
+   "topic": "Environment",
+   "def": "the act of taking something away from a place",
+   "vi": "sự loại bỏ, sự dọn bỏ",
+   "example": "The city paid for the removal of plastic waste from the river.",
+   "exampleVi": "Thành phố đã chi tiền cho việc dọn bỏ rác thải nhựa khỏi dòng sông."
+  },
+  {
+   "word": "remuneration",
+   "topic": "Work",
+   "def": "money that someone receives for work or services",
+   "vi": "thù lao, tiền công",
+   "example": "Nurses are demanding fair remuneration for the long hours they work.",
+   "exampleVi": "Các y tá đang yêu cầu mức thù lao công bằng cho thời gian làm việc kéo dài của họ."
+  },
+  {
+   "word": "renewable",
+   "topic": "Environment",
+   "def": "replaced naturally, so it can be used without running out",
+   "vi": "tái tạo, có thể tái tạo",
+   "example": "Solar and wind power are renewable sources of energy that will not run out.",
+   "exampleVi": "Điện mặt trời và điện gió là những nguồn năng lượng tái tạo không bao giờ cạn kiệt."
+  },
+  {
+   "word": "renovation",
+   "topic": "General",
+   "def": "the process of repairing and improving a building or room",
+   "vi": "sự cải tạo, sự tu sửa, sự nâng cấp",
+   "example": "The library is closed for renovation and will reopen with larger reading rooms.",
+   "exampleVi": "Thư viện đang đóng cửa để cải tạo và sẽ mở lại với các phòng đọc rộng hơn."
+  },
+  {
+   "word": "renowned",
+   "topic": "Culture",
+   "def": "known and admired by many people for a quality or achievement",
+   "vi": "nổi tiếng, trứ danh, lừng danh",
+   "example": "Hoi An is renowned for its ancient houses and colourful lanterns.",
+   "exampleVi": "Hội An nổi tiếng với những ngôi nhà cổ và đèn lồng đầy màu sắc."
+  },
+  {
+   "word": "represent",
+   "topic": "Society",
+   "def": "to speak or act officially for a person or group",
+   "vi": "đại diện cho, thay mặt cho",
+   "example": "Two students were chosen to represent their school at the national meeting.",
+   "exampleVi": "Hai học sinh được chọn để đại diện cho trường tại hội nghị toàn quốc."
+  },
+  {
+   "word": "representation",
+   "topic": "Society",
+   "def": "the act of speaking or acting officially for other people",
+   "vi": "sự đại diện",
+   "example": "Women are calling for stronger representation in parliament so their concerns are heard.",
+   "exampleVi": "Phụ nữ đang kêu gọi được đại diện nhiều hơn trong quốc hội để những mối quan tâm của họ được lắng nghe."
+  },
+  {
+   "word": "reproduce",
+   "topic": "Science",
+   "def": "to make a copy of something or create the same result again",
+   "vi": "tái tạo, sao chép, lặp lại",
+   "example": "Other scientists could not reproduce the results, even though they used the same method.",
+   "exampleVi": "Các nhà khoa học khác không thể lặp lại kết quả đó dù họ dùng cùng một phương pháp."
+  },
+  {
+   "word": "reproduction",
+   "topic": "Animals",
+   "def": "the process by which living things produce young",
+   "vi": "sự sinh sản",
+   "example": "Warmer seas can affect the reproduction of turtles and reduce the number of eggs.",
+   "exampleVi": "Nước biển ấm lên có thể ảnh hưởng đến sự sinh sản của rùa và làm giảm số lượng trứng."
+  },
+  {
+   "word": "request",
+   "topic": "Communication",
+   "def": "an act of asking for something politely or formally",
+   "vi": "lời yêu cầu, lời đề nghị",
+   "example": "The manager approved my request for two days off next week.",
+   "exampleVi": "Quản lý đã chấp thuận đề nghị xin nghỉ hai ngày vào tuần tới của tôi."
+  },
+  {
+   "word": "requirement",
+   "topic": "Education",
+   "def": "something that you must have or do",
+   "vi": "yêu cầu, điều kiện bắt buộc",
+   "example": "An IELTS score of 6.5 is a requirement for entry to this university.",
+   "exampleVi": "Điểm IELTS 6.5 là điều kiện bắt buộc để vào trường đại học này."
+  },
+  {
+   "word": "requisite",
+   "topic": "Work",
+   "def": "needed for a particular purpose",
+   "vi": "cần thiết, thiết yếu",
+   "example": "She was not hired because she lacked the requisite experience for the job.",
+   "exampleVi": "Cô ấy không được tuyển vì thiếu kinh nghiệm cần thiết cho công việc."
+  },
+  {
+   "word": "research",
+   "topic": "Science",
+   "def": "careful study done to discover facts or develop knowledge",
+   "vi": "sự nghiên cứu, công trình nghiên cứu",
+   "example": "Recent research shows that regular sleep improves memory in young adults.",
+   "exampleVi": "Nghiên cứu gần đây cho thấy ngủ đều đặn giúp cải thiện trí nhớ ở người trẻ tuổi."
+  },
+  {
+   "word": "researcher",
+   "topic": "Science",
+   "def": "a person who studies a subject carefully to discover new information",
+   "vi": "nhà nghiên cứu, nghiên cứu viên",
+   "example": "The researcher interviewed 200 teenagers to learn how they use social media.",
+   "exampleVi": "Nhà nghiên cứu đã phỏng vấn 200 thanh thiếu niên để tìm hiểu cách họ sử dụng mạng xã hội."
+  },
+  {
+   "word": "resemblance",
+   "topic": "General",
+   "def": "the fact of looking like or being similar to someone or something",
+   "vi": "sự giống nhau, nét tương đồng",
+   "example": "There is a strong resemblance between the two sisters, especially around the eyes.",
+   "exampleVi": "Hai chị em có nét rất giống nhau, đặc biệt là ở đôi mắt."
+  },
+  {
+   "word": "resemble",
+   "topic": "Animals",
+   "def": "to look like or be similar to someone or something",
+   "vi": "giống, trông giống",
+   "example": "Some insects resemble leaves, which helps them hide from hungry birds.",
+   "exampleVi": "Một số loài côn trùng trông giống lá cây, nhờ đó chúng ẩn mình khỏi những con chim đói."
+  },
+  {
+   "word": "resist",
+   "topic": "Society",
+   "def": "to oppose something or try to stop it from happening",
+   "vi": "chống lại, phản đối, kháng cự",
+   "example": "Local residents resisted the plan to build a factory near their homes.",
+   "exampleVi": "Người dân địa phương đã phản đối kế hoạch xây nhà máy gần nhà họ."
+  },
+  {
+   "word": "resistant",
+   "topic": "Health",
+   "def": "not easily harmed or affected by something",
+   "vi": "có khả năng chống chịu, kháng",
+   "example": "Some bacteria have become resistant to common antibiotics, making infections harder to treat.",
+   "exampleVi": "Một số vi khuẩn đã kháng các loại kháng sinh thông thường, khiến nhiễm trùng khó điều trị hơn."
+  },
+  {
+   "word": "resolve",
+   "topic": "Communication",
+   "def": "to find a good solution to a problem or disagreement",
+   "vi": "giải quyết, dàn xếp",
+   "example": "The two neighbours resolved their argument about parking by talking calmly.",
+   "exampleVi": "Hai người hàng xóm đã giải quyết tranh cãi về chỗ đỗ xe bằng cách nói chuyện bình tĩnh."
+  },
+  {
+   "word": "resonance",
+   "topic": "Culture",
+   "def": "the power to make people share feelings, memories, or understanding",
+   "vi": "sự đồng cảm, sức gợi cảm xúc, tiếng vang",
+   "example": "The film about leaving home has a special resonance for migrant workers.",
+   "exampleVi": "Bộ phim về chuyện rời xa quê hương có sức gợi cảm xúc đặc biệt đối với người lao động di cư."
+  },
+  {
+   "word": "respective",
+   "topic": "General",
+   "def": "belonging separately to each of the people or things already mentioned",
+   "vi": "tương ứng, riêng của từng người",
+   "example": "After the meeting, the two leaders returned to their respective countries.",
+   "exampleVi": "Sau cuộc họp, hai nhà lãnh đạo trở về đất nước của mình."
+  },
+  {
+   "word": "response",
+   "topic": "Communication",
+   "def": "something said or written as an answer",
+   "vi": "câu trả lời, lời đáp, phản hồi",
+   "example": "I emailed the company last Monday but have not received a response yet.",
+   "exampleVi": "Tôi đã gửi email cho công ty hôm thứ Hai tuần trước nhưng vẫn chưa nhận được phản hồi."
+  },
+  {
+   "word": "restore",
+   "topic": "General",
+   "def": "to bring back a previous condition, ability, or situation",
+   "vi": "khôi phục, phục hồi",
+   "example": "Engineers worked all night to restore electricity to the town after the storm.",
+   "exampleVi": "Các kỹ sư đã làm việc suốt đêm để khôi phục điện cho thị trấn sau cơn bão."
+  },
+  {
+   "word": "restrain",
+   "topic": "General",
+   "def": "to stop someone or something from moving or acting freely",
+   "vi": "kiềm chế, ngăn giữ, khống chế",
+   "example": "Two guards had to restrain the angry man from attacking the referee.",
+   "exampleVi": "Hai bảo vệ phải giữ người đàn ông đang tức giận lại để ông ta không tấn công trọng tài."
+  },
+  {
+   "word": "restraint",
+   "topic": "Emotions",
+   "def": "calm control over your feelings, behaviour, or desires",
+   "vi": "sự kiềm chế, sự tự chủ",
+   "example": "She showed great restraint by staying polite while the customer shouted at her.",
+   "exampleVi": "Cô ấy đã thể hiện sự kiềm chế rất tốt khi vẫn lịch sự trong lúc khách hàng quát mắng mình."
+  },
+  {
+   "word": "restrict",
+   "topic": "Society",
+   "def": "to limit what someone can do or how much is allowed",
+   "vi": "hạn chế, giới hạn",
+   "example": "Many parents restrict their children's screen time to one hour a day.",
+   "exampleVi": "Nhiều phụ huynh giới hạn thời gian dùng thiết bị điện tử của con ở mức một giờ mỗi ngày."
+  },
+  {
+   "word": "restricted",
+   "topic": "General",
+   "def": "limited in amount, range, or freedom",
+   "vi": "bị hạn chế, bị giới hạn",
+   "example": "Parking is restricted here, so you can only stay for thirty minutes.",
+   "exampleVi": "Việc đỗ xe ở đây bị hạn chế nên bạn chỉ có thể đỗ trong ba mươi phút."
+  },
+  {
+   "word": "restriction",
+   "topic": "Travel",
+   "def": "a rule or condition that limits what is allowed",
+   "vi": "sự hạn chế, quy định hạn chế",
+   "example": "The airline has a restriction on the size of bags you can carry on.",
+   "exampleVi": "Hãng hàng không có quy định hạn chế về kích thước hành lý xách tay."
+  },
+  {
+   "word": "restrictive",
+   "topic": "Society",
+   "def": "limiting what people can do or what is allowed",
+   "vi": "mang tính hạn chế, gò bó",
+   "example": "Students complained that the dress code was too restrictive and left them no choice.",
+   "exampleVi": "Học sinh phàn nàn rằng quy định trang phục quá gò bó và không cho họ lựa chọn nào."
+  },
+  {
+   "word": "resultant",
+   "topic": "General",
+   "def": "happening or existing because of something else",
+   "vi": "do đó mà có, phát sinh từ đó",
+   "example": "The factory closed, and the resultant job losses hurt the whole town.",
+   "exampleVi": "Nhà máy đóng cửa, và tình trạng mất việc làm phát sinh từ đó đã ảnh hưởng nặng nề đến cả thị trấn."
+  },
+  {
+   "word": "retain",
+   "topic": "Business",
+   "def": "to keep or continue to have something",
+   "vi": "giữ lại, duy trì",
+   "example": "The company offers flexible hours to retain its most experienced staff.",
+   "exampleVi": "Công ty áp dụng giờ làm việc linh hoạt để giữ lại những nhân viên giàu kinh nghiệm nhất."
+  },
+  {
+   "word": "retire",
+   "topic": "Work",
+   "def": "to stop working permanently, usually because of age",
+   "vi": "nghỉ hưu, về hưu",
+   "example": "My father plans to retire at sixty and spend more time gardening.",
+   "exampleVi": "Bố tôi dự định nghỉ hưu ở tuổi sáu mươi và dành nhiều thời gian hơn để làm vườn."
+  },
+  {
+   "word": "retrospect",
+   "topic": "Psychology",
+   "def": "the act of thinking about past events, often with new understanding",
+   "vi": "sự hồi tưởng, sự nhìn lại quá khứ",
+   "example": "In retrospect, I should have accepted that job offer five years ago.",
+   "exampleVi": "Nhìn lại, đáng lẽ tôi nên nhận lời mời làm việc đó cách đây năm năm."
+  },
+  {
+   "word": "revival",
+   "topic": "Culture",
+   "def": "a return to activity, strength, or popularity",
+   "vi": "sự hồi sinh, sự phục hưng",
+   "example": "Traditional folk music is enjoying a revival among young people in the city.",
+   "exampleVi": "Nhạc dân gian truyền thống đang hồi sinh trong giới trẻ ở thành phố."
+  },
+  {
+   "word": "revive",
+   "topic": "Business",
+   "def": "to become active or popular again, or make something do this",
+   "vi": "hồi sinh, làm sống lại, khôi phục",
+   "example": "The government hopes lower taxes will revive the struggling tourism industry.",
+   "exampleVi": "Chính phủ hy vọng việc giảm thuế sẽ làm sống lại ngành du lịch đang gặp khó khăn."
+  },
+  {
+   "word": "rewarding",
+   "topic": "Work",
+   "def": "giving you satisfaction or a sense of achievement",
+   "vi": "bổ ích, đáng làm, mang lại sự hài lòng",
+   "example": "Teaching is tiring but rewarding when you see your students succeed.",
+   "exampleVi": "Dạy học tuy mệt nhưng mang lại sự hài lòng khi bạn thấy học trò của mình thành công."
+  },
+  {
+   "word": "rigorous",
+   "topic": "Science",
+   "def": "extremely careful, thorough, and strict",
+   "vi": "nghiêm ngặt, chặt chẽ, kỹ lưỡng",
+   "example": "Every new medicine must pass rigorous safety tests before patients can use it.",
+   "exampleVi": "Mọi loại thuốc mới đều phải vượt qua các thử nghiệm an toàn nghiêm ngặt trước khi bệnh nhân được dùng."
+  },
+  {
+   "word": "rivalry",
+   "topic": "Society",
+   "def": "competition between people or groups who want the same success",
+   "vi": "sự ganh đua, sự kình địch",
+   "example": "The rivalry between the two football clubs has lasted for over a century.",
+   "exampleVi": "Sự kình địch giữa hai câu lạc bộ bóng đá đã kéo dài hơn một thế kỷ."
+  },
+  {
+   "word": "role",
+   "topic": "General",
+   "def": "the function or responsibility that someone or something has",
+   "vi": "vai trò, nhiệm vụ",
+   "example": "Parents play an important role in helping children develop good habits.",
+   "exampleVi": "Cha mẹ đóng vai trò quan trọng trong việc giúp trẻ hình thành thói quen tốt."
+  },
+  {
+   "word": "rotation",
+   "topic": "Science",
+   "def": "movement in a circle around a central point or line",
+   "vi": "sự quay, sự xoay vòng",
+   "example": "The rotation of the Earth on its axis causes day and night.",
+   "exampleVi": "Sự quay của Trái Đất quanh trục của nó tạo ra ngày và đêm."
+  },
+  {
+   "word": "roughly",
+   "topic": "General",
+   "def": "about, but not exactly",
+   "vi": "khoảng, xấp xỉ, đại khái",
+   "example": "The journey takes roughly two hours, depending on the traffic.",
+   "exampleVi": "Chuyến đi mất khoảng hai giờ, tùy vào tình hình giao thông."
+  },
+  {
+   "word": "safeguard",
+   "topic": "Technology",
+   "def": "to protect someone or something from harm or loss",
+   "vi": "bảo vệ, bảo đảm an toàn cho",
+   "example": "Banks must safeguard their customers' personal data against online criminals.",
+   "exampleVi": "Các ngân hàng phải bảo vệ dữ liệu cá nhân của khách hàng trước tội phạm mạng."
+  },
+  {
+   "word": "sake",
+   "topic": "General",
+   "def": "the benefit of someone, or the purpose of an action",
+   "vi": "lợi ích, mục đích",
+   "example": "They moved to a quieter area for the sake of their children's health.",
+   "exampleVi": "Họ chuyển đến một khu yên tĩnh hơn vì sức khỏe của con cái."
+  },
+  {
+   "word": "sample",
+   "topic": "Science",
+   "def": "a small amount or group examined to learn about the whole",
+   "vi": "mẫu, mẫu thử",
+   "example": "The nurse took a blood sample to check for signs of infection.",
+   "exampleVi": "Y tá đã lấy mẫu máu để kiểm tra dấu hiệu nhiễm trùng."
+  },
+  {
+   "word": "sampling",
+   "topic": "Science",
+   "def": "the process of choosing a small part of something to study the whole",
+   "vi": "việc lấy mẫu, sự chọn mẫu",
+   "example": "Random sampling gives every person in the population an equal chance of being chosen.",
+   "exampleVi": "Việc lấy mẫu ngẫu nhiên giúp mọi người trong tổng thể có cơ hội được chọn như nhau."
+  },
+  {
+   "word": "sanction",
+   "topic": "Society",
+   "def": "an official punishment used to enforce rules or change behaviour",
+   "vi": "lệnh trừng phạt, biện pháp trừng phạt, chế tài",
+   "example": "Several countries imposed sanctions on the regime after it broke the peace agreement.",
+   "exampleVi": "Một số quốc gia đã áp đặt lệnh trừng phạt lên chính quyền này sau khi họ vi phạm thỏa thuận hòa bình."
+  },
+  {
+   "word": "satisfactory",
+   "topic": "Education",
+   "def": "good enough to meet a particular need or standard",
+   "vi": "đạt yêu cầu, thỏa đáng",
+   "example": "His progress in maths is satisfactory, but he could do better with more practice.",
+   "exampleVi": "Sự tiến bộ của em ấy ở môn toán là đạt yêu cầu, nhưng em có thể làm tốt hơn nếu luyện tập thêm."
+  },
+  {
+   "word": "satisfy",
+   "topic": "Business",
+   "def": "to give someone what they want or need",
+   "vi": "làm hài lòng, đáp ứng, thỏa mãn",
+   "example": "The restaurant added vegetarian dishes to satisfy customers who do not eat meat.",
+   "exampleVi": "Nhà hàng đã bổ sung các món chay để đáp ứng những khách hàng không ăn thịt."
+  },
+  {
+   "word": "saving",
+   "topic": "Business",
+   "def": "a reduction in the money, time, or resources used",
+   "vi": "khoản tiết kiệm, sự tiết kiệm",
+   "example": "Buying the tickets online gives you a saving of twenty per cent.",
+   "exampleVi": "Mua vé trực tuyến giúp bạn tiết kiệm được hai mươi phần trăm."
+  }
+ ]
+}

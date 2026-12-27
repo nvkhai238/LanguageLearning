@@ -1,0 +1,1061 @@
+{
+ "items": [
+  {
+   "word": "elicit",
+   "image": true,
+   "collocations": [
+    "elicit a response",
+    "elicit information",
+    "elicit sympathy"
+   ],
+   "family": [
+    "elicitation (n.)"
+   ],
+   "synonyms": [
+    "evoke",
+    "draw out"
+   ]
+  },
+  {
+   "word": "eliminate",
+   "image": true,
+   "collocations": [
+    "eliminate the need for",
+    "eliminate errors",
+    "eliminate a possibility"
+   ],
+   "family": [
+    "elimination (n.)"
+   ],
+   "synonyms": [
+    "remove"
+   ]
+  },
+  {
+   "word": "elimination",
+   "image": true,
+   "collocations": [
+    "elimination of waste",
+    "complete elimination"
+   ],
+   "family": [
+    "eliminate (v.)"
+   ],
+   "synonyms": [
+    "removal"
+   ]
+  },
+  {
+   "word": "elsewhere",
+   "image": true,
+   "collocations": [
+    "look elsewhere",
+    "go elsewhere",
+    "elsewhere in the world"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "embryo",
+   "image": true,
+   "collocations": [
+    "embryo development",
+    "human embryo",
+    "plant embryo"
+   ],
+   "family": [
+    "embryonic (adj.)",
+    "embryology (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "emerge",
+   "image": true,
+   "collocations": [
+    "emerge from",
+    "evidence emerges"
+   ],
+   "family": [
+    "emergence (n.)",
+    "emerging (adj.)",
+    "emergent (adj.)"
+   ],
+   "synonyms": [
+    "appear"
+   ]
+  },
+  {
+   "word": "emergency",
+   "image": true,
+   "collocations": [
+    "in an emergency",
+    "emergency services",
+    "emergency evacuation",
+    "a state of emergency"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "emigrate",
+   "image": true,
+   "collocations": [
+    "emigrate from",
+    "emigrate to",
+    "emigrate permanently"
+   ],
+   "family": [
+    "emigration (n.)",
+    "emigrant (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "emission",
+   "image": true,
+   "collocations": [
+    "carbon emissions",
+    "exhaust emissions",
+    "reduce emissions",
+    "emission standards"
+   ],
+   "family": [
+    "emit (v.)",
+    "emitter (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "emit",
+   "image": true,
+   "collocations": [
+    "emit light",
+    "emit radiation",
+    "emit greenhouse gases"
+   ],
+   "family": [
+    "emission (n.)",
+    "emitter (n.)"
+   ],
+   "synonyms": [
+    "release",
+    "give off"
+   ]
+  },
+  {
+   "word": "emotion",
+   "image": true,
+   "collocations": [
+    "express emotion",
+    "strong emotions",
+    "mixed emotions",
+    "control your emotions"
+   ],
+   "family": [
+    "emotional (adj.)",
+    "emotionally (adv.)",
+    "emotionless (adj.)"
+   ],
+   "synonyms": [
+    "feeling"
+   ]
+  },
+  {
+   "word": "empirical",
+   "image": true,
+   "collocations": [
+    "empirical evidence",
+    "empirical research",
+    "empirical data"
+   ],
+   "family": [
+    "empirically (adv.)",
+    "empiricism (n.)",
+    "empiricist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "employ",
+   "image": true,
+   "collocations": [
+    "employ staff",
+    "employ someone as"
+   ],
+   "family": [
+    "employment (n.)",
+    "employer (n.)",
+    "employee (n.)",
+    "unemployed (adj.)"
+   ],
+   "synonyms": [
+    "hire"
+   ]
+  },
+  {
+   "word": "empower",
+   "image": true,
+   "collocations": [
+    "empower women",
+    "empower communities",
+    "empower someone to act"
+   ],
+   "family": [
+    "empowerment (n.)",
+    "empowered (adj.)",
+    "empowering (adj.)"
+   ],
+   "synonyms": [
+    "enable"
+   ]
+  },
+  {
+   "word": "enact",
+   "image": true,
+   "collocations": [
+    "enact legislation",
+    "enact a law"
+   ],
+   "family": [
+    "enactment (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "enclose",
+   "image": true,
+   "collocations": [
+    "enclose a garden",
+    "fully enclosed"
+   ],
+   "family": [
+    "enclosure (n.)",
+    "enclosed (adj.)"
+   ],
+   "synonyms": [
+    "surround",
+    "encircle"
+   ]
+  },
+  {
+   "word": "encounter",
+   "image": true,
+   "collocations": [
+    "encounter difficulties",
+    "encounter resistance"
+   ],
+   "family": [],
+   "synonyms": [
+    "meet",
+    "come across"
+   ]
+  },
+  {
+   "word": "encourage",
+   "image": true,
+   "collocations": [
+    "encourage someone to do something",
+    "strongly encourage",
+    "encourage participation"
+   ],
+   "family": [
+    "encouragement (n.)",
+    "encouraging (adj.)",
+    "encouraged (adj.)"
+   ],
+   "synonyms": [
+    "motivate"
+   ]
+  },
+  {
+   "word": "encroach",
+   "image": true,
+   "collocations": [
+    "encroach on land",
+    "encroach on privacy",
+    "encroach on leisure time"
+   ],
+   "family": [
+    "encroachment (n)"
+   ],
+   "synonyms": [
+    "intrude"
+   ]
+  },
+  {
+   "word": "endeavor",
+   "image": true,
+   "collocations": [
+    "endeavor to do something"
+   ],
+   "family": [],
+   "synonyms": [
+    "strive",
+    "attempt"
+   ]
+  },
+  {
+   "word": "endeavour",
+   "image": true,
+   "collocations": [
+    "make every endeavour",
+    "a joint endeavour",
+    "scientific endeavour"
+   ],
+   "family": [],
+   "synonyms": [
+    "effort"
+   ]
+  },
+  {
+   "word": "endurance",
+   "image": true,
+   "collocations": [
+    "build endurance",
+    "physical endurance",
+    "endurance training",
+    "a test of endurance"
+   ],
+   "family": [
+    "endure (v.)",
+    "endurable (adj.)"
+   ],
+   "synonyms": [
+    "stamina"
+   ]
+  },
+  {
+   "word": "endure",
+   "image": true,
+   "collocations": [
+    "endure hardship",
+    "endure pain"
+   ],
+   "family": [
+    "endurance (n.)",
+    "enduring (adj.)",
+    "endurable (adj.)"
+   ],
+   "synonyms": [
+    "bear",
+    "withstand"
+   ]
+  },
+  {
+   "word": "enforce",
+   "image": true,
+   "collocations": [
+    "enforce the law",
+    "enforce regulations",
+    "strictly enforce"
+   ],
+   "family": [
+    "enforcement (n.)",
+    "enforceable (adj.)",
+    "enforcer (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "engage",
+   "image": true,
+   "collocations": [
+    "engage with an audience",
+    "engage someone's attention"
+   ],
+   "family": [
+    "engagement (n.)",
+    "engaging (adj.)",
+    "engaged (adj.)"
+   ],
+   "synonyms": [
+    "involve"
+   ]
+  },
+  {
+   "word": "enormous",
+   "image": true,
+   "collocations": [
+    "enormous pressure",
+    "an enormous amount of",
+    "enormous potential"
+   ],
+   "family": [
+    "enormously (adv.)"
+   ],
+   "synonyms": [
+    "huge",
+    "immense",
+    "vast"
+   ]
+  },
+  {
+   "word": "enquire",
+   "image": true,
+   "collocations": [
+    "enquire about prices",
+    "enquire whether"
+   ],
+   "family": [
+    "enquiry (n.)",
+    "enquirer (n.)"
+   ],
+   "synonyms": [
+    "ask",
+    "inquire"
+   ]
+  },
+  {
+   "word": "enrich",
+   "image": true,
+   "collocations": [
+    "enrich people's lives",
+    "enrich understanding"
+   ],
+   "family": [
+    "rich (adj.)",
+    "richness (n.)",
+    "enrichment (n.)"
+   ],
+   "synonyms": [
+    "enhance",
+    "improve"
+   ]
+  },
+  {
+   "word": "enrol",
+   "image": true,
+   "collocations": [
+    "enrol on a course",
+    "enrol in a programme"
+   ],
+   "family": [
+    "enrolment (n.)"
+   ],
+   "synonyms": [
+    "register",
+    "sign up"
+   ]
+  },
+  {
+   "word": "ensue",
+   "image": true,
+   "collocations": [
+    "chaos ensues",
+    "a debate ensues",
+    "ensue from"
+   ],
+   "family": [
+    "ensuing (adj.)"
+   ],
+   "synonyms": [
+    "follow"
+   ]
+  },
+  {
+   "word": "entail",
+   "image": true,
+   "collocations": [
+    "entail costs",
+    "entail risks",
+    "entail doing something"
+   ],
+   "family": [
+    "entailment (n.)"
+   ],
+   "synonyms": [
+    "involve",
+    "require"
+   ]
+  },
+  {
+   "word": "entertainment",
+   "image": true,
+   "collocations": [
+    "live entertainment",
+    "the entertainment industry",
+    "family entertainment",
+    "a form of entertainment"
+   ],
+   "family": [
+    "entertain (v.)",
+    "entertaining (adj.)",
+    "entertainer (n.)"
+   ],
+   "synonyms": [
+    "amusement"
+   ]
+  },
+  {
+   "word": "enthusiasm",
+   "image": true,
+   "collocations": [
+    "enthusiasm for",
+    "with enthusiasm",
+    "generate enthusiasm",
+    "lose enthusiasm"
+   ],
+   "family": [
+    "enthusiastic (adj.)",
+    "enthusiastically (adv.)",
+    "enthusiast (n.)",
+    "enthuse (v.)"
+   ],
+   "synonyms": [
+    "eagerness",
+    "passion"
+   ]
+  },
+  {
+   "word": "entitle",
+   "image": true,
+   "collocations": [
+    "entitle someone to benefits",
+    "be entitled to compensation",
+    "be entitled to vote"
+   ],
+   "family": [
+    "entitlement (n.)",
+    "entitled (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "entity",
+   "image": true,
+   "collocations": [
+    "a separate entity",
+    "a legal entity",
+    "a commercial entity"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "entrepreneur",
+   "image": true,
+   "collocations": [
+    "a successful entrepreneur",
+    "a young entrepreneur",
+    "a social entrepreneur"
+   ],
+   "family": [
+    "entrepreneurial (adj.)",
+    "entrepreneurship (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "envisage",
+   "image": true,
+   "collocations": [
+    "envisage a future",
+    "envisage doing something",
+    "as originally envisaged"
+   ],
+   "family": [],
+   "synonyms": [
+    "imagine",
+    "envision"
+   ]
+  },
+  {
+   "word": "envision",
+   "image": true,
+   "collocations": [
+    "envision a future",
+    "envision doing something",
+    "envision a world"
+   ],
+   "family": [],
+   "synonyms": [
+    "envisage",
+    "imagine"
+   ]
+  },
+  {
+   "word": "equator",
+   "image": true,
+   "collocations": [
+    "near the equator",
+    "cross the equator",
+    "north of the equator"
+   ],
+   "family": [
+    "equatorial (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "equip",
+   "image": true,
+   "collocations": [
+    "equip something with",
+    "equip students with skills",
+    "fully equipped kitchen"
+   ],
+   "family": [
+    "equipment (n.)",
+    "equipped (adj.)"
+   ],
+   "synonyms": [
+    "outfit"
+   ]
+  },
+  {
+   "word": "equitable",
+   "image": true,
+   "collocations": [
+    "equitable distribution",
+    "equitable access",
+    "equitable treatment"
+   ],
+   "family": [
+    "equitably (adv.)",
+    "equity (n.)",
+    "inequitable (adj.)"
+   ],
+   "synonyms": [
+    "fair",
+    "just"
+   ]
+  },
+  {
+   "word": "equivalence",
+   "image": true,
+   "collocations": [
+    "equivalence between",
+    "establish equivalence",
+    "functional equivalence"
+   ],
+   "family": [
+    "equivalent (adj.)",
+    "equivalently (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "equivalent",
+   "image": true,
+   "collocations": [
+    "equivalent to",
+    "an equivalent qualification"
+   ],
+   "family": [
+    "equivalence (n.)",
+    "equivalently (adv.)"
+   ],
+   "synonyms": [
+    "equal"
+   ]
+  },
+  {
+   "word": "era",
+   "image": true,
+   "collocations": [
+    "digital era",
+    "a new era",
+    "the end of an era"
+   ],
+   "family": [],
+   "synonyms": [
+    "age",
+    "epoch"
+   ]
+  },
+  {
+   "word": "eradicate",
+   "image": true,
+   "collocations": [
+    "eradicate disease",
+    "eradicate poverty",
+    "eradicate illiteracy"
+   ],
+   "family": [
+    "eradication (n.)"
+   ],
+   "synonyms": [
+    "eliminate",
+    "wipe out"
+   ]
+  },
+  {
+   "word": "eradication",
+   "image": true,
+   "collocations": [
+    "disease eradication",
+    "the eradication of poverty",
+    "eradication programme"
+   ],
+   "family": [
+    "eradicate (v.)"
+   ],
+   "synonyms": [
+    "elimination"
+   ]
+  },
+  {
+   "word": "erect",
+   "image": true,
+   "collocations": [
+    "erect a tent",
+    "erect a monument"
+   ],
+   "family": [
+    "erection (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "erode",
+   "image": true,
+   "collocations": [
+    "erode the soil"
+   ],
+   "family": [
+    "erosion (n.)",
+    "erosive (adj.)"
+   ],
+   "synonyms": [
+    "wear away"
+   ]
+  },
+  {
+   "word": "erosion",
+   "image": true,
+   "collocations": [
+    "soil erosion",
+    "coastal erosion",
+    "prevent erosion"
+   ],
+   "family": [
+    "erode (v.)",
+    "erosive (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "error",
+   "image": true,
+   "collocations": [
+    "make an error",
+    "human error",
+    "a margin of error",
+    "trial and error"
+   ],
+   "family": [
+    "err (v.)",
+    "erroneous (adj.)",
+    "erroneously (adv.)"
+   ],
+   "synonyms": [
+    "mistake"
+   ]
+  },
+  {
+   "word": "eruption",
+   "image": true,
+   "collocations": [
+    "volcanic eruption",
+    "predict an eruption"
+   ],
+   "family": [
+    "erupt (v.)",
+    "eruptive (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "essence",
+   "image": true,
+   "collocations": [
+    "the essence of",
+    "in essence",
+    "capture the essence"
+   ],
+   "family": [
+    "essential (adj.)",
+    "essentially (adv.)"
+   ],
+   "synonyms": [
+    "core"
+   ]
+  },
+  {
+   "word": "establish",
+   "image": true,
+   "collocations": [
+    "establish a business"
+   ],
+   "family": [
+    "establishment (n.)",
+    "established (adj.)"
+   ],
+   "synonyms": [
+    "found",
+    "set up"
+   ]
+  },
+  {
+   "word": "establishment",
+   "image": true,
+   "collocations": [
+    "the establishment of"
+   ],
+   "family": [
+    "establish (v.)",
+    "established (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "esteem",
+   "image": true,
+   "collocations": [
+    "hold someone in high esteem",
+    "earn someone's esteem",
+    "mutual esteem"
+   ],
+   "family": [
+    "esteemed (adj.)",
+    "self-esteem (n.)"
+   ],
+   "synonyms": [
+    "respect"
+   ]
+  },
+  {
+   "word": "estimate",
+   "image": true,
+   "collocations": [
+    "estimate the cost",
+    "be estimated at"
+   ],
+   "family": [
+    "estimation (n.)",
+    "estimated (adj.)",
+    "overestimate (v.)",
+    "underestimate (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "estuary",
+   "image": true,
+   "collocations": [
+    "a river estuary",
+    "estuary wildlife",
+    "a tidal estuary"
+   ],
+   "family": [
+    "estuarine (adj.)"
+   ],
+   "synonyms": [
+    "river mouth"
+   ]
+  },
+  {
+   "word": "eucalyptus",
+   "image": true,
+   "collocations": [
+    "eucalyptus tree",
+    "eucalyptus oil",
+    "eucalyptus leaves"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "evaporate",
+   "image": true,
+   "collocations": [
+    "water evaporates",
+    "evaporate rapidly",
+    "moisture evaporates"
+   ],
+   "family": [
+    "evaporation (n.)",
+    "evaporative (adj.)"
+   ],
+   "synonyms": [
+    "vaporise"
+   ]
+  },
+  {
+   "word": "evenly",
+   "image": true,
+   "collocations": [
+    "evenly distributed",
+    "evenly spaced",
+    "divide evenly"
+   ],
+   "family": [
+    "even (adj.)",
+    "uneven (adj.)",
+    "unevenly (adv.)",
+    "evenness (n.)"
+   ],
+   "synonyms": [
+    "equally"
+   ]
+  },
+  {
+   "word": "evidence",
+   "image": true,
+   "collocations": [
+    "strong evidence",
+    "scientific evidence",
+    "evidence of",
+    "provide evidence"
+   ],
+   "family": [
+    "evident (adj.)",
+    "evidently (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "evident",
+   "image": true,
+   "collocations": [
+    "clearly evident",
+    "become evident",
+    "evident from"
+   ],
+   "family": [
+    "evidence (n.)",
+    "evidently (adv.)"
+   ],
+   "synonyms": [
+    "obvious",
+    "apparent",
+    "clear"
+   ]
+  },
+  {
+   "word": "exaggerated",
+   "image": true,
+   "collocations": [
+    "exaggerated claims",
+    "greatly exaggerated"
+   ],
+   "family": [
+    "exaggerate (v.)",
+    "exaggeration (n.)"
+   ],
+   "synonyms": [
+    "overstated",
+    "inflated"
+   ]
+  },
+  {
+   "word": "excavate",
+   "image": true,
+   "collocations": [
+    "excavate a site",
+    "excavate a trench",
+    "excavate ancient remains"
+   ],
+   "family": [
+    "excavation (n.)",
+    "excavator (n.)"
+   ],
+   "synonyms": [
+    "dig"
+   ]
+  },
+  {
+   "word": "exceed",
+   "image": true,
+   "collocations": [
+    "exceed expectations",
+    "exceed the limit",
+    "exceed demand",
+    "exceed the budget"
+   ],
+   "family": [
+    "excess (n.)",
+    "excessive (adj.)",
+    "excessively (adv.)"
+   ],
+   "synonyms": [
+    "surpass"
+   ]
+  },
+  {
+   "word": "excess",
+   "image": true,
+   "collocations": [
+    "an excess of"
+   ],
+   "family": [
+    "excessive (adj.)",
+    "excessively (adv.)"
+   ],
+   "synonyms": [
+    "surplus"
+   ]
+  },
+  {
+   "word": "exchange",
+   "image": true,
+   "collocations": [
+    "exchange ideas"
+   ],
+   "family": [
+    "exchangeable (adj.)"
+   ],
+   "synonyms": [
+    "swap"
+   ]
+  },
+  {
+   "word": "exemplify",
+   "image": true,
+   "collocations": [
+    "exemplify a trend",
+    "exemplify a principle",
+    "exemplify the benefits of"
+   ],
+   "family": [
+    "example (n.)",
+    "exemplification (n.)"
+   ],
+   "synonyms": [
+    "illustrate"
+   ]
+  },
+  {
+   "word": "exempt",
+   "image": true,
+   "collocations": [
+    "exempt from tax",
+    "tax-exempt status"
+   ],
+   "family": [
+    "exemption (n.)"
+   ],
+   "synonyms": [
+    "excused"
+   ]
+  },
+  {
+   "word": "exertion",
+   "image": true,
+   "collocations": [
+    "physical exertion",
+    "mental exertion",
+    "strenuous exertion",
+    "excessive exertion"
+   ],
+   "family": [
+    "exert (v.)"
+   ],
+   "synonyms": [
+    "effort"
+   ]
+  }
+ ]
+}

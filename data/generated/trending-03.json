@@ -1,0 +1,333 @@
+{
+ "items": [
+  {
+   "title": "My Favourite Green Corner",
+   "level": "B1",
+   "topic": "Environment",
+   "part1": [
+    "Where do you go when you want some fresh air?",
+    "Are there many trees on your street?",
+    "Do you enjoy sitting outside in the evening?",
+    "Who do you usually go for walks with?",
+    "Did you spend much time in parks as a child?"
+   ],
+   "cue": "Describe a green spot in your city that you especially enjoy visiting.",
+   "cuePoints": [
+    "where this spot is and how you get there",
+    "what grows there",
+    "what you usually do during a visit",
+    "and explain what makes you choose this spot over other places in the city."
+   ],
+   "part3": [
+    "Why do people need green spaces close to their homes?",
+    "What makes a park attractive to both children and older people?",
+    "How can cities find space for trees in busy shopping areas?",
+    "Should local residents help look after public gardens?",
+    "How might a neighbourhood change if it lost most of its trees?"
+   ],
+   "phrases": [
+    {
+     "en": "a short walk from my house",
+     "vi": "cách nhà tôi một đoạn đi bộ ngắn"
+    },
+    {
+     "en": "get some fresh air",
+     "vi": "ra ngoài hít thở không khí trong lành"
+    },
+    {
+     "en": "sit in the shade",
+     "vi": "ngồi dưới bóng mát"
+    },
+    {
+     "en": "go for a slow walk",
+     "vi": "đi dạo thong thả"
+    },
+    {
+     "en": "a path along the water",
+     "vi": "lối đi dọc bờ nước"
+    },
+    {
+     "en": "take a break from studying",
+     "vi": "tạm nghỉ học một lát để thư giãn"
+    },
+    {
+     "en": "watch the world go by",
+     "vi": "ngồi ngắm mọi người qua lại"
+    },
+    {
+     "en": "clear my head",
+     "vi": "giúp đầu óc thư thái hơn"
+    },
+    {
+     "en": "feel close to nature",
+     "vi": "cảm thấy gần gũi với thiên nhiên"
+    }
+   ],
+   "sample": "My favourite green spot is a small park by the canal in my neighbourhood in Ho Chi Minh City. It's a short walk from my house, so I can go there even when I only have half an hour free.\n\nThere's a path along the water, and on one side of it there are some tall trees with wide branches. I don't know their names, but they have lovely yellow flowers in May. When the flowers fall, parts of the path look like a yellow carpet. There are also a few small gardens that people in the neighbourhood look after.\n\nI usually go there at about five in the afternoon to take a break from studying. Sometimes my younger sister comes with me. We go for a slow walk and then sit in the shade near a little bridge. She likes counting the boats that pass under it. I prefer to watch the world go by.\n\nThere's an old man who brings a small radio to the park every evening. A group of ladies exercise to the music, and my sister sometimes tries to copy their moves. She's actually quite good at it now.\n\nI like this park because I always feel a bit better after a visit. At home, I can hear motorbikes from the main road all day. Here, I can hear the leaves moving in the wind. That simple sound really helps me clear my head before I go back to my books."
+  },
+  {
+   "title": "A Noisy Stop on a Journey",
+   "level": "B1",
+   "topic": "Travel",
+   "part1": [
+    "What sounds do you often hear on your way to school or work?",
+    "Do you like listening to music when you travel?",
+    "Can you sleep on a noisy bus?",
+    "Where do you usually wait for friends in town?",
+    "Have you ever left a place because it was too loud?"
+   ],
+   "cue": "Describe a place where you spent some time during a trip and found it very loud.",
+   "cuePoints": [
+    "where you were travelling and who was with you",
+    "why you spent time at this place",
+    "what sounds you could hear around you",
+    "and explain how the noise affected your time there."
+   ],
+   "part3": [
+    "Why are some places where people travel especially noisy?",
+    "How can loud sounds affect the way people feel during a journey?",
+    "When can noise make a place more enjoyable?",
+    "What could bus stations do to make waiting more pleasant?",
+    "Should people who live near busy roads have a say in local traffic plans?"
+   ],
+   "phrases": [
+    {
+     "en": "wait for a coach",
+     "vi": "đợi xe khách"
+    },
+    {
+     "en": "at the top of my voice",
+     "vi": "hết sức bình sinh khi nói hoặc hét"
+    },
+    {
+     "en": "hear someone clearly",
+     "vi": "nghe rõ lời ai đó nói"
+    },
+    {
+     "en": "the sound of horns",
+     "vi": "tiếng còi xe"
+    },
+    {
+     "en": "make an announcement",
+     "vi": "phát thông báo"
+    },
+    {
+     "en": "cover my ears",
+     "vi": "bịt tai lại"
+    },
+    {
+     "en": "find a quieter corner",
+     "vi": "tìm một góc yên tĩnh hơn"
+    },
+    {
+     "en": "give me a headache",
+     "vi": "làm tôi đau đầu"
+    },
+    {
+     "en": "a big relief",
+     "vi": "một điều khiến tôi thấy nhẹ cả người"
+    }
+   ],
+   "sample": "Last summer, my cousin and I went to Da Lat to visit our aunt. We had to wait for a coach at a busy station in Ho Chi Minh City, and I think that was the loudest part of our whole trip.\n\nWe got there just after six in the morning. Our coach was supposed to leave at seven, but it was nearly an hour late. So we spent quite a long time sitting on a row of metal seats near the entrance.\n\nThe first thing I noticed was the sound of horns. Every few seconds, a driver used his horn to get people to move out of the way. There was also a woman selling bread right behind us. She called out to every group of passengers who came through the door.\n\nThen someone would make an announcement over a loudspeaker just above our heads. It was so loud that I wanted to cover my ears. The funny thing was that I still couldn't understand which coach they were talking about.\n\nMy aunt called to ask when we'd arrive. I had to speak at the top of my voice, and she thought I was angry with her!\n\nAfter a while, the noise started to give me a headache. We decided to find a quieter corner outside a small coffee shop. We could still see our coach from there. It was a big relief when we finally got on and I could close my eyes for a while."
+  },
+  {
+   "title": "Caught in the Crowd",
+   "level": "B2",
+   "topic": "Travel",
+   "part1": [
+    "Do you enjoy exploring busy streets on holiday?",
+    "When do you usually visit popular attractions?",
+    "How do you keep track of friends in a crowd?",
+    "What's the busiest event you've been to recently?",
+    "Do you ever change your plans to avoid queues?"
+   ],
+   "cue": "Describe a place you visited that was so packed with people that you had to change your plans.",
+   "cuePoints": [
+    "what had attracted you to the place",
+    "when you arrived and who came with you",
+    "how you dealt with the crowds",
+    "and explain whether the visit was still worth making."
+   ],
+   "part3": [
+    "Why do large crowds sometimes attract even more visitors to a place?",
+    "How does the popularity of a tourist attraction affect the people living nearby?",
+    "Would charging less at quieter times help spread visitor numbers more evenly?",
+    "Who should be responsible for managing crowds at public festivals?",
+    "How might travel videos influence what visitors expect from a destination?"
+   ],
+   "phrases": [
+    {
+     "en": "be packed with people",
+     "vi": "đông nghịt người"
+    },
+    {
+     "en": "barely have room to move",
+     "vi": "gần như không có chỗ để nhúc nhích"
+    },
+    {
+     "en": "get separated from the group",
+     "vi": "bị lạc khỏi nhóm"
+    },
+    {
+     "en": "make our way through the crowd",
+     "vi": "len qua đám đông"
+    },
+    {
+     "en": "agree on a meeting point",
+     "vi": "thống nhất một điểm hẹn"
+    },
+    {
+     "en": "give up on the idea",
+     "vi": "từ bỏ ý định đó"
+    },
+    {
+     "en": "take a side street",
+     "vi": "rẽ vào một con phố nhỏ"
+    },
+    {
+     "en": "soak up the atmosphere",
+     "vi": "tận hưởng bầu không khí xung quanh"
+    },
+    {
+     "en": "worth the effort",
+     "vi": "đáng công sức bỏ ra"
+    },
+    {
+     "en": "beat the crowds",
+     "vi": "đến sớm để tránh lúc đông người"
+    }
+   ],
+   "sample": "I went to Hoi An with three university friends last September, and we happened to be there on the night of the Mid-Autumn Festival. We'd seen photos of lanterns reflected in the river and wanted to rent a boat together after dinner.\n\nBy the time we reached the riverside, at around seven, the whole area was packed with people. We could see the boats a few metres away, but there were so many people taking photos on the steps that we could barely move.\n\nWe tried to make our way through the crowd in pairs. At one point, I turned round to ask my friend Linh something and realised I'd been following a complete stranger in a similar green jacket. Luckily, we'd agreed on a meeting point earlier, outside a shop selling leather bags.\n\nOnce we'd found each other, we gave up on the idea of a boat ride and took a side street away from the river. That's where we heard drums coming from the courtyard of a small temple. Some local children were putting on a lion dance, and a woman invited us to stand by her family's fruit stall to watch.\n\nMy favourite moment was when the little boy playing the lion's head stopped halfway through to pull up his shorts. Even the drummer started laughing.\n\nI'd say the visit was worth the effort. We got to soak up the atmosphere of a neighbourhood celebration that we'd probably have missed if we'd gone straight out on the water."
+  },
+  {
+   "title": "A Course That Stayed with Me",
+   "level": "B2",
+   "topic": "Education",
+   "part1": [
+    "What was the last new skill you learned?",
+    "Do you prefer small classes or large ones?",
+    "What helps you remember a lesson?",
+    "Have you ever taken a weekend course?",
+    "Do you enjoy showing other people how to do things?"
+   ],
+   "cue": "Describe a course that made a lasting impression on you through something you did in class.",
+   "cuePoints": [
+    "what the course covered and why you signed up",
+    "how the teacher organised the lessons",
+    "what particular class activity you remember",
+    "and explain how the experience has influenced you since then."
+   ],
+   "part3": [
+    "What makes some lessons stay in people's memories for years?",
+    "Which subjects benefit most from practical activities?",
+    "How much freedom should teachers have to change a course as they teach it?",
+    "What are the advantages of learning alongside people of different ages?",
+    "How can schools judge whether students use what they learn outside the classroom?"
+   ],
+   "phrases": [
+    {
+     "en": "sign up for a course",
+     "vi": "đăng ký một khóa học"
+    },
+    {
+     "en": "have a go at something",
+     "vi": "thử làm một việc gì đó"
+    },
+    {
+     "en": "work in pairs",
+     "vi": "làm việc theo cặp"
+    },
+    {
+     "en": "pick up a useful skill",
+     "vi": "học được một kỹ năng hữu ích"
+    },
+    {
+     "en": "get the hang of it",
+     "vi": "dần biết cách làm"
+    },
+    {
+     "en": "give someone detailed feedback",
+     "vi": "góp ý cụ thể cho ai đó"
+    },
+    {
+     "en": "put someone at ease",
+     "vi": "giúp ai đó cảm thấy thoải mái"
+    },
+    {
+     "en": "put what I learned into practice",
+     "vi": "áp dụng những gì tôi đã học vào thực tế"
+    },
+    {
+     "en": "change the way I see something",
+     "vi": "thay đổi cách tôi nhìn nhận một điều gì đó"
+    }
+   ],
+   "sample": "A course that still comes to mind is a six-week photography class I took at a youth centre in Hanoi. I'd just bought a second-hand camera with money from my part-time job, and I signed up for the course because I couldn't work out why my indoor photos always looked so dark.\n\nOur teacher, a newspaper photographer, usually spent the first fifteen minutes explaining a technique. Then she'd send us outside to have a go at it. We'd come back, choose one photo each and discuss it on a big screen.\n\nThe activity I remember best was a portrait exercise. We had to work in pairs, and my partner was a retired bus driver called Minh. For the first few minutes, I kept asking him to move his chin or turn towards the window. In every picture, he looked slightly worried.\n\nOur teacher came over and suggested I put the camera down and find out something about him. It turned out he'd driven the bus I used to take to secondary school. We started talking about a particularly difficult turn near the market, and he began acting out how he used to turn the wheel. That's when I took my favourite picture of him.\n\nSince then, I've had plenty of chances to put what I learned into practice, especially at family gatherings. I still pay attention to the light, of course, but I spend much more time chatting to people. I've realised that knowing how to put someone at ease makes a huge difference to a portrait."
+  },
+  {
+   "title": "A Tale of Two Animals",
+   "level": "B1",
+   "topic": "Animals",
+   "part1": [
+    "Which animals did you like as a child?",
+    "Who used to tell you stories at home?",
+    "Do you enjoy cartoons about animals?",
+    "Have you ever given a pet a funny name?",
+    "What kind of story would you tell a young child?"
+   ],
+   "cue": "Describe a story you enjoyed in which animals speak or behave like people.",
+   "cuePoints": [
+    "how you first came across the story",
+    "which animals appear in it",
+    "what happens when the animals face a problem",
+    "and explain which part of the story you like best and why."
+   ],
+   "part3": [
+    "Why do young children enjoy stories about talking animals?",
+    "How do storytellers choose an animal to play a brave or clever character?",
+    "What can children learn from stories in which animals make mistakes?",
+    "Can animal stories change how people treat real animals?",
+    "What makes a story enjoyable for both children and adults?"
+   ],
+   "phrases": [
+    {
+     "en": "make up a story",
+     "vi": "nghĩ ra một câu chuyện"
+    },
+    {
+     "en": "tell a bedtime story",
+     "vi": "kể chuyện trước giờ đi ngủ"
+    },
+    {
+     "en": "the main characters",
+     "vi": "các nhân vật chính"
+    },
+    {
+     "en": "get into trouble",
+     "vi": "gặp rắc rối"
+    },
+    {
+     "en": "come up with a plan",
+     "vi": "nghĩ ra một kế hoạch"
+    },
+    {
+     "en": "give someone a hand",
+     "vi": "giúp ai đó một tay"
+    },
+    {
+     "en": "take turns",
+     "vi": "thay phiên nhau"
+    },
+    {
+     "en": "do a funny voice",
+     "vi": "giả giọng hài hước"
+    },
+    {
+     "en": "make me laugh out loud",
+     "vi": "khiến tôi bật cười thành tiếng"
+    }
+   ],
+   "sample": "There's a story about a duck and a buffalo that my grandfather used to tell me when I stayed with him in the countryside near Can Tho. I once asked him where he'd read it, and he said he'd made it up while he was looking after his ducks.\n\nThe main characters are a little duck called Bean and a big buffalo called Uncle Grey. They live on the same farm, and every morning they go to the market together to sell vegetables.\n\nOne day, they get into trouble because the wooden bridge across the canal is broken. Uncle Grey can swim across, but he's worried about getting the vegetables wet. Bean says she'll give him a hand, although she's hardly bigger than a cabbage.\n\nShe comes up with a plan. She finds an old plastic washing bowl and puts some vegetables in it. Then she sits on top of them like a boat captain. Uncle Grey swims behind the bowl and pushes it across the canal with his nose.\n\nMy favourite part is when Bean starts giving orders. My grandfather used to do a funny voice for her and shout, 'Left! Right! Stop! I've lost my hat!' Then he'd spend a whole minute looking for an imaginary hat under my pillow. It always made me laugh out loud.\n\nI tell this story to my little nephew now. He knows exactly when the hat goes missing, and he usually hides his own cap under the bed before I get to that part."
+  }
+ ]
+}

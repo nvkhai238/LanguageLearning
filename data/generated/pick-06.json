@@ -1,0 +1,804 @@
+{
+ "items": [
+  {
+   "word": "stubborn",
+   "score": 5
+  },
+  {
+   "word": "armour",
+   "score": 4
+  },
+  {
+   "word": "buck",
+   "score": 1
+  },
+  {
+   "word": "sufficient",
+   "score": 9
+  },
+  {
+   "word": "capsule",
+   "score": 5
+  },
+  {
+   "word": "comprehension",
+   "score": 8
+  },
+  {
+   "word": "slogan",
+   "score": 6
+  },
+  {
+   "word": "greedy",
+   "score": 4
+  },
+  {
+   "word": "ballroom",
+   "score": 2
+  },
+  {
+   "word": "shaded",
+   "score": 3
+  },
+  {
+   "word": "crystal",
+   "score": 6
+  },
+  {
+   "word": "elect",
+   "score": 7
+  },
+  {
+   "word": "abundant",
+   "score": 9
+  },
+  {
+   "word": "overload",
+   "score": 7
+  },
+  {
+   "word": "bear",
+   "score": 8
+  },
+  {
+   "word": "activated",
+   "score": 5
+  },
+  {
+   "word": "landscape",
+   "score": 8
+  },
+  {
+   "word": "videotape",
+   "score": 1
+  },
+  {
+   "word": "houseboat",
+   "score": 2
+  },
+  {
+   "word": "moped",
+   "score": 3
+  },
+  {
+   "word": "hopeless",
+   "score": 2
+  },
+  {
+   "word": "civilian",
+   "score": 6
+  },
+  {
+   "word": "truthful",
+   "score": 2
+  },
+  {
+   "word": "accelerate",
+   "score": 9
+  },
+  {
+   "word": "ineffective",
+   "score": 7
+  },
+  {
+   "word": "bunk",
+   "score": 3
+  },
+  {
+   "word": "labor",
+   "score": 8
+  },
+  {
+   "word": "negotiate",
+   "score": 8
+  },
+  {
+   "word": "troop",
+   "score": 5
+  },
+  {
+   "word": "cubic",
+   "score": 6
+  },
+  {
+   "word": "lord",
+   "score": 3
+  },
+  {
+   "word": "warranty",
+   "score": 5
+  },
+  {
+   "word": "expose",
+   "score": 9
+  },
+  {
+   "word": "ignorance",
+   "score": 7
+  },
+  {
+   "word": "banker",
+   "score": 2
+  },
+  {
+   "word": "affection",
+   "score": 5
+  },
+  {
+   "word": "auto",
+   "score": 1
+  },
+  {
+   "word": "tiptoe",
+   "score": 2
+  },
+  {
+   "word": "indication",
+   "score": 9
+  },
+  {
+   "word": "moss",
+   "score": 5
+  },
+  {
+   "word": "arms",
+   "score": 6
+  },
+  {
+   "word": "inflation",
+   "score": 8
+  },
+  {
+   "word": "interpreter",
+   "score": 6
+  },
+  {
+   "word": "spear",
+   "score": 4
+  },
+  {
+   "word": "sob",
+   "score": 3
+  },
+  {
+   "word": "draft",
+   "score": 7
+  },
+  {
+   "word": "mileage",
+   "score": 5
+  },
+  {
+   "word": "jaw",
+   "score": 5
+  },
+  {
+   "word": "vegan",
+   "score": 6
+  },
+  {
+   "word": "omit",
+   "score": 8
+  },
+  {
+   "word": "agricultural",
+   "score": 8
+  },
+  {
+   "word": "tow",
+   "score": 4
+  },
+  {
+   "word": "repeatedly",
+   "score": 5
+  },
+  {
+   "word": "unsuitable",
+   "score": 3
+  },
+  {
+   "word": "positively",
+   "score": 3
+  },
+  {
+   "word": "evidence",
+   "score": 9
+  },
+  {
+   "word": "stitch",
+   "score": 4
+  },
+  {
+   "word": "largely",
+   "score": 9
+  },
+  {
+   "word": "energetic",
+   "score": 4
+  },
+  {
+   "word": "drastic",
+   "score": 8
+  },
+  {
+   "word": "tolerate",
+   "score": 8
+  },
+  {
+   "word": "imitate",
+   "score": 7
+  },
+  {
+   "word": "soundtrack",
+   "score": 4
+  },
+  {
+   "word": "overflow",
+   "score": 5
+  },
+  {
+   "word": "feeding",
+   "score": 2
+  },
+  {
+   "word": "progressive",
+   "score": 7
+  },
+  {
+   "word": "occasionally",
+   "score": 5
+  },
+  {
+   "word": "persuasive",
+   "score": 8
+  },
+  {
+   "word": "pointless",
+   "score": 3
+  },
+  {
+   "word": "tighten",
+   "score": 4
+  },
+  {
+   "word": "calf",
+   "score": 5
+  },
+  {
+   "word": "uneven",
+   "score": 5
+  },
+  {
+   "word": "hesitation",
+   "score": 5
+  },
+  {
+   "word": "taxpayer",
+   "score": 7
+  },
+  {
+   "word": "drill",
+   "score": 5
+  },
+  {
+   "word": "respectfully",
+   "score": 2
+  },
+  {
+   "word": "clubhouse",
+   "score": 2
+  },
+  {
+   "word": "enclose",
+   "score": 6
+  },
+  {
+   "word": "astronomer",
+   "score": 6
+  },
+  {
+   "word": "changeable",
+   "score": 2
+  },
+  {
+   "word": "commute",
+   "score": 8
+  },
+  {
+   "word": "filthy",
+   "score": 3
+  },
+  {
+   "word": "fuss",
+   "score": 3
+  },
+  {
+   "word": "interpret",
+   "score": 9
+  },
+  {
+   "word": "literacy",
+   "score": 8
+  },
+  {
+   "word": "radish",
+   "score": 2
+  },
+  {
+   "word": "enquire",
+   "score": 6
+  },
+  {
+   "word": "masterpiece",
+   "score": 5
+  },
+  {
+   "word": "orphan",
+   "score": 5
+  },
+  {
+   "word": "imaginary",
+   "score": 5
+  },
+  {
+   "word": "disposable",
+   "score": 8
+  },
+  {
+   "word": "bronze",
+   "score": 5
+  },
+  {
+   "word": "seek",
+   "score": 9
+  },
+  {
+   "word": "triumph",
+   "score": 5
+  },
+  {
+   "word": "enlarge",
+   "score": 4
+  },
+  {
+   "word": "skull",
+   "score": 6
+  },
+  {
+   "word": "opener",
+   "score": 1
+  },
+  {
+   "word": "suspicion",
+   "score": 6
+  },
+  {
+   "word": "digestion",
+   "score": 7
+  },
+  {
+   "word": "dissatisfaction",
+   "score": 7
+  },
+  {
+   "word": "crate",
+   "score": 4
+  },
+  {
+   "word": "sprain",
+   "score": 3
+  },
+  {
+   "word": "pail",
+   "score": 1
+  },
+  {
+   "word": "ministry",
+   "score": 7
+  },
+  {
+   "word": "salute",
+   "score": 3
+  },
+  {
+   "word": "gigantic",
+   "score": 4
+  },
+  {
+   "word": "tide",
+   "score": 7
+  },
+  {
+   "word": "oval",
+   "score": 4
+  },
+  {
+   "word": "pistol",
+   "score": 3
+  },
+  {
+   "word": "jobless",
+   "score": 2
+  },
+  {
+   "word": "accounting",
+   "score": 6
+  },
+  {
+   "word": "overtake",
+   "score": 7
+  },
+  {
+   "word": "moonlight",
+   "score": 1
+  },
+  {
+   "word": "entitle",
+   "score": 8
+  },
+  {
+   "word": "deepen",
+   "score": 5
+  },
+  {
+   "word": "infinite",
+   "score": 6
+  },
+  {
+   "word": "dependable",
+   "score": 5
+  },
+  {
+   "word": "inaccurate",
+   "score": 6
+  },
+  {
+   "word": "urgently",
+   "score": 3
+  },
+  {
+   "word": "delightful",
+   "score": 3
+  },
+  {
+   "word": "subjective",
+   "score": 9
+  },
+  {
+   "word": "impossibility",
+   "score": 2
+  },
+  {
+   "word": "idle",
+   "score": 6
+  },
+  {
+   "word": "basin",
+   "score": 4
+  },
+  {
+   "word": "eastward",
+   "score": 2
+  },
+  {
+   "word": "appoint",
+   "score": 7
+  },
+  {
+   "word": "overlook",
+   "score": 8
+  },
+  {
+   "word": "exhaust",
+   "score": 5
+  },
+  {
+   "word": "catalogue",
+   "score": 6
+  },
+  {
+   "word": "childish",
+   "score": 2
+  },
+  {
+   "word": "hedge",
+   "score": 4
+  },
+  {
+   "word": "pickpocket",
+   "score": 2
+  },
+  {
+   "word": "outskirts",
+   "score": 7
+  },
+  {
+   "word": "disturbing",
+   "score": 5
+  },
+  {
+   "word": "organ",
+   "score": 7
+  },
+  {
+   "word": "symphony",
+   "score": 4
+  },
+  {
+   "word": "defect",
+   "score": 7
+  },
+  {
+   "word": "variation",
+   "score": 9
+  },
+  {
+   "word": "honour",
+   "score": 5
+  },
+  {
+   "word": "globe",
+   "score": 3
+  },
+  {
+   "word": "habitat",
+   "score": 8
+  },
+  {
+   "word": "loop",
+   "score": 6
+  },
+  {
+   "word": "disgrace",
+   "score": 3
+  },
+  {
+   "word": "sue",
+   "score": 6
+  },
+  {
+   "word": "newly",
+   "score": 2
+  },
+  {
+   "word": "certainty",
+   "score": 7
+  },
+  {
+   "word": "damn",
+   "score": 1
+  },
+  {
+   "word": "counsellor",
+   "score": 6
+  },
+  {
+   "word": "remedy",
+   "score": 6
+  },
+  {
+   "word": "additional",
+   "score": 8
+  },
+  {
+   "word": "cooperating",
+   "score": 5
+  },
+  {
+   "word": "overdose",
+   "score": 5
+  },
+  {
+   "word": "layout",
+   "score": 7
+  },
+  {
+   "word": "slight",
+   "score": 8
+  },
+  {
+   "word": "grasshopper",
+   "score": 3
+  },
+  {
+   "word": "mold",
+   "score": 5
+  },
+  {
+   "word": "gulf",
+   "score": 5
+  },
+  {
+   "word": "eternal",
+   "score": 4
+  },
+  {
+   "word": "distinct",
+   "score": 9
+  },
+  {
+   "word": "confront",
+   "score": 8
+  },
+  {
+   "word": "experimental",
+   "score": 8
+  },
+  {
+   "word": "offence",
+   "score": 7
+  },
+  {
+   "word": "mistaken",
+   "score": 3
+  },
+  {
+   "word": "telegram",
+   "score": 1
+  },
+  {
+   "word": "visible",
+   "score": 7
+  },
+  {
+   "word": "unaffordable",
+   "score": 6
+  },
+  {
+   "word": "slam",
+   "score": 3
+  },
+  {
+   "word": "license",
+   "score": 6
+  },
+  {
+   "word": "beetle",
+   "score": 5
+  },
+  {
+   "word": "hydrogen",
+   "score": 7
+  },
+  {
+   "word": "gallon",
+   "score": 4
+  },
+  {
+   "word": "findings",
+   "score": 9
+  },
+  {
+   "word": "thinker",
+   "score": 3
+  },
+  {
+   "word": "utter",
+   "score": 5
+  },
+  {
+   "word": "gratitude",
+   "score": 5
+  },
+  {
+   "word": "evaporate",
+   "score": 7
+  },
+  {
+   "word": "predictable",
+   "score": 6
+  },
+  {
+   "word": "uncover",
+   "score": 8
+  },
+  {
+   "word": "harsh",
+   "score": 6
+  },
+  {
+   "word": "resemble",
+   "score": 8
+  },
+  {
+   "word": "saddle",
+   "score": 3
+  },
+  {
+   "word": "skeleton",
+   "score": 6
+  },
+  {
+   "word": "precaution",
+   "score": 7
+  },
+  {
+   "word": "encyclopedia",
+   "score": 5
+  },
+  {
+   "word": "swollen",
+   "score": 5
+  },
+  {
+   "word": "refresh",
+   "score": 4
+  },
+  {
+   "word": "silky",
+   "score": 2
+  },
+  {
+   "word": "housekeeper",
+   "score": 3
+  },
+  {
+   "word": "strain",
+   "score": 8
+  },
+  {
+   "word": "straighten",
+   "score": 2
+  },
+  {
+   "word": "accuracy",
+   "score": 9
+  },
+  {
+   "word": "debate",
+   "score": 9
+  },
+  {
+   "word": "porch",
+   "score": 3
+  },
+  {
+   "word": "harvest",
+   "score": 8
+  },
+  {
+   "word": "found",
+   "score": 8
+  },
+  {
+   "word": "calcium",
+   "score": 6
+  },
+  {
+   "word": "economically",
+   "score": 7
+  },
+  {
+   "word": "fort",
+   "score": 4
+  },
+  {
+   "word": "shrub",
+   "score": 5
+  },
+  {
+   "word": "landfill",
+   "score": 8
+  }
+ ]
+}

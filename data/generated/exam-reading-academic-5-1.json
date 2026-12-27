@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Đoạn A mở đầu bằng hình ảnh vùng đất tưởng như vô giá trị, rồi cho thấy bên dưới là một trong những kho lưu trữ carbon lớn nhất trên đất liền. Vì vậy, chọn i. Các con số về độ sâu và thời gian tích tụ giúp làm rõ giá trị của kho carbon này, còn phương pháp lấy mẫu lõi ở tiêu đề ix được trình bày trong đoạn D.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Đoạn B giải thích rằng dưới mực nước gần như không có oxy nên các sinh vật phân hủy xác thực vật nhanh nhất không thể hoạt động. Quá trình phân hủy vì thế chậm lại và sớm dừng hẳn, phù hợp với ii. Tiêu đề x sai vì nước có tính axit làm vi sinh vật hoạt động chậm hơn, còn bài không nói rêu mọc nhanh hơn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Đoạn C mô tả tác động kéo dài của việc tháo nước nên chọn iv. Than bùn khô đi và bề mặt sụt xuống, khiến người ta phải đào mương sâu hơn, làm mực nước tiếp tục hạ. Tiêu đề v nói về việc phục hồi đầm lầy bằng cách chặn mương, được trình bày ở đoạn E.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Đoạn D giới thiệu nhiều cách khảo sát đầm lầy, gồm đo mực nước bằng ống, đo trực tiếp lượng khí trao đổi và lấy mẫu lõi than bùn. Tiêu đề iii bao quát cả ba phương pháp. Tiêu đề ix chỉ đề cập đến phương pháp lấy mẫu lõi ở cuối đoạn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Đoạn E trình bày các bước phục hồi đầm lầy đã bị tháo nước, từ đắp đập chặn mương, phủ bề mặt than bùn trơ trụi, trồng rêu đến đốn cây lá kim. Vì vậy, chọn v. Tiêu đề iv nói về hậu quả của việc tháo nước, trong khi các biện pháp ở đây nhằm giữ nước lại.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Tiêu đề vi bao quát cả hai ý của đoạn F. Mực nước dâng lên trong vài tháng nhưng bề mặt đầm lầy có thể cần tới 20 năm để phục hồi, và khu vực vừa được cấp nước trở lại có thể thải nhiều khí mê-tan hơn trước. Tiêu đề vii nói về kinh phí và những tranh cãi được nêu ở đoạn G.",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Đoạn C cho biết bề mặt than bùn sụt xuống khi khô nên \"the ditches have to be deepened\". Việc phải đào mương sâu thêm trái với nhận định rằng đào xong thì không cần làm gì nữa, nên đáp án là FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Đoạn D mô tả hai cách đo khí trực tiếp bằng buồng kín hoặc thiết bị đặt trên tháp, nhưng không so sánh độ tin cậy của chúng. Từ \"Direct\" chỉ cách đo, không có nghĩa là kết quả đo bằng buồng kín đáng tin cậy hơn, nên chọn NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Đoạn E nêu rõ lý do phải che phủ bề mặt than bùn trơ trụi là \"since dry peat blows away and washes off in rain\". Gió thổi bay và nước mưa cuốn trôi đều khiến than bùn bị đưa ra khỏi khu vực, đúng với ý của câu hỏi nên chọn TRUE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Trong đoạn F, từ \"it\" trong cụm \"a newly rewetted site can emit more of it than a drained one\" chỉ khí mê-tan vừa được nhắc đến. Cả bài đọc và câu hỏi đều dùng \"can\" để nói rằng điều này có thể xảy ra, nên chọn TRUE. Lợi ích từ việc giảm phát thải CO₂ không phủ nhận khả năng đó.",
+   "keyProblem": ""
+  },
+  {
+   "n": 11,
+   "explanation": "Đoạn G ghi chi phí phục hồi là \"a few thousand pounds a hectare\", tức vài nghìn bảng Anh mỗi hecta. Đơn vị diện tích \"hectare\" đã có sẵn sau chỗ trống, nên cần điền đơn vị tiền tệ \"pounds\" ở dạng số nhiều như trong bài.",
+   "keyProblem": ""
+  },
+  {
+   "n": 12,
+   "explanation": "Đoạn G dùng cụm \"Voluntary carbon codes\" để chỉ các bộ quy tắc dùng để chứng nhận lượng phát thải mà dự án giúp tránh được. Điền \"codes\" ở dạng số nhiều để phù hợp với động từ \"certify\". Từ \"emissions\" chỉ lượng phát thải được chứng nhận.",
+   "keyProblem": ""
+  },
+  {
+   "n": 13,
+   "explanation": "Đoạn G nêu ý kiến phê bình rằng \"the estimates depend on a counterfactual nobody can observe\". Cụm \"rest on\" trong câu hỏi đồng nghĩa với \"depend on\", nên điền \"counterfactual\", tức một kịch bản giả định mà không ai có thể quan sát được. Từ \"reduction\" chỉ mức giảm phát thải mà doanh nghiệp mua.",
+   "keyProblem": ""
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "fungus",
+   "topic": "Science",
+   "def": "An organism such as a mushroom, mould, or yeast that feeds on organic matter.",
+   "vi": "nấm",
+   "example": "A fungus has caused brown spots to appear on the leaves.",
+   "exampleVi": "Một loại nấm đã khiến lá cây xuất hiện những đốm nâu."
+  },
+  {
+   "word": "further",
+   "topic": "General",
+   "def": "To a greater distance or degree.",
+   "vi": "xa hơn, hơn nữa",
+   "example": "We walked further along the river to find a quiet spot.",
+   "exampleVi": "Chúng tôi đi bộ xa hơn dọc bờ sông để tìm một chỗ yên tĩnh."
+  },
+  {
+   "word": "furthermore",
+   "topic": "Communication",
+   "def": "Used to introduce another point that supports what has already been said.",
+   "vi": "hơn nữa, vả lại",
+   "example": "The new buses are cheaper to run. Furthermore, they produce less pollution.",
+   "exampleVi": "Chi phí vận hành các xe buýt mới thấp hơn. Hơn nữa, chúng cũng ít gây ô nhiễm hơn."
+  },
+  {
+   "word": "garment",
+   "topic": "General",
+   "def": "A single piece of clothing.",
+   "vi": "món đồ mặc, trang phục",
+   "example": "Check the label on each garment before putting it in the washing machine.",
+   "exampleVi": "Hãy kiểm tra nhãn trên từng món quần áo trước khi cho vào máy giặt."
+  },
+  {
+   "word": "gather",
+   "topic": "General",
+   "def": "To collect things or information from different places or sources.",
+   "vi": "thu thập, tập hợp",
+   "example": "The students gathered information from local newspapers for their history project.",
+   "exampleVi": "Các học sinh thu thập thông tin từ báo địa phương để làm dự án môn lịch sử."
+  },
+  {
+   "word": "gauge",
+   "topic": "General",
+   "def": "To judge or measure the amount, level, or nature of something.",
+   "vi": "đánh giá, ước lượng, đo lường",
+   "example": "The council conducted a survey to gauge public support for the new park.",
+   "exampleVi": "Hội đồng địa phương tiến hành khảo sát để đánh giá mức độ ủng hộ của người dân đối với công viên mới."
+  },
+  {
+   "word": "gender",
+   "topic": "Society",
+   "def": "The social or cultural identity of being male, female, or another category.",
+   "vi": "giới, bản dạng giới",
+   "example": "Everyone should have equal access to education regardless of gender.",
+   "exampleVi": "Mọi người đều cần có cơ hội tiếp cận giáo dục như nhau, bất kể giới tính."
+  },
+  {
+   "word": "generalization",
+   "topic": "Communication",
+   "def": "A broad statement based on particular examples, sometimes without enough evidence.",
+   "vi": "nhận định khái quát, sự khái quát hóa",
+   "example": "It is unfair to make a generalization about teenagers based on one incident.",
+   "exampleVi": "Thật thiếu công bằng khi đưa ra nhận định chung về thanh thiếu niên chỉ dựa trên một vụ việc."
+  },
+  {
+   "word": "generate",
+   "topic": "General",
+   "def": "To produce something or cause it to happen.",
+   "vi": "tạo ra, làm phát sinh",
+   "example": "The music festival could generate hundreds of jobs for local residents.",
+   "exampleVi": "Lễ hội âm nhạc có thể tạo ra hàng trăm việc làm cho người dân địa phương."
+  },
+  {
+   "word": "generation",
+   "topic": "Society",
+   "def": "All the people born and living at roughly the same time.",
+   "vi": "thế hệ",
+   "example": "My grandparents belong to a generation that grew up without television.",
+   "exampleVi": "Ông bà tôi thuộc thế hệ lớn lên khi chưa có truyền hình."
+  },
+  {
+   "word": "generator",
+   "topic": "Technology",
+   "def": "A machine that converts another form of energy into electricity.",
+   "vi": "máy phát điện",
+   "example": "The hospital uses a backup generator during power cuts.",
+   "exampleVi": "Bệnh viện sử dụng máy phát điện dự phòng khi mất điện."
+  },
+  {
+   "word": "generic",
+   "topic": "General",
+   "def": "Describing a whole group or type without referring to any particular member.",
+   "vi": "chung, mang tính khái quát",
+   "example": "The word 'vehicle' is a generic term for cars, buses, and similar forms of transport.",
+   "exampleVi": "Từ 'vehicle' là tên gọi chung cho ô tô, xe buýt và các phương tiện giao thông tương tự."
+  },
+  {
+   "word": "genus",
+   "topic": "Science",
+   "def": "A group of closely related species in the scientific classification of living things.",
+   "vi": "chi sinh vật, chi",
+   "example": "Lions and tigers belong to the same genus but are different species.",
+   "exampleVi": "Sư tử và hổ thuộc cùng một chi nhưng là hai loài khác nhau."
+  },
+  {
+   "word": "grade",
+   "topic": "Education",
+   "def": "A mark that shows how well a student has performed in a subject or task.",
+   "vi": "điểm, điểm số",
+   "example": "She earned a high grade for her essay on climate change.",
+   "exampleVi": "Cô ấy đạt điểm cao cho bài luận về biến đổi khí hậu."
+  },
+  {
+   "word": "gradual",
+   "topic": "General",
+   "def": "Happening slowly through a series of small changes.",
+   "vi": "dần dần, từ từ",
+   "example": "The city has seen a gradual increase in cycling over the past decade.",
+   "exampleVi": "Trong mười năm qua, số người đi xe đạp ở thành phố đã tăng dần."
+  },
+  {
+   "word": "gradually",
+   "topic": "General",
+   "def": "Slowly over a period of time, through small changes.",
+   "vi": "dần dần, từ từ",
+   "example": "Her confidence gradually grew as she practised speaking English every day.",
+   "exampleVi": "Cô ấy dần tự tin hơn nhờ luyện nói tiếng Anh mỗi ngày."
+  },
+  {
+   "word": "graduate",
+   "topic": "Education",
+   "def": "A person who has successfully completed a university degree.",
+   "vi": "người đã tốt nghiệp đại học, cử nhân",
+   "example": "As a recent university graduate, Minh is looking for his first full-time job.",
+   "exampleVi": "Vừa tốt nghiệp đại học, Minh đang tìm công việc toàn thời gian đầu tiên."
+  },
+  {
+   "word": "graphic",
+   "topic": "Culture",
+   "def": "Related to pictures, drawings, or the use of images in design.",
+   "vi": "thuộc về đồ họa, bằng hình ảnh",
+   "example": "She studied graphic design and now creates posters for music festivals.",
+   "exampleVi": "Cô ấy học thiết kế đồ họa và hiện làm áp phích cho các lễ hội âm nhạc."
+  },
+  {
+   "word": "grasp",
+   "topic": "Education",
+   "def": "To understand something, especially a difficult idea or explanation.",
+   "vi": "hiểu, nắm bắt",
+   "example": "The teacher used a simple diagram to help us grasp the concept.",
+   "exampleVi": "Giáo viên dùng một sơ đồ đơn giản để giúp chúng tôi hiểu khái niệm này."
+  },
+  {
+   "word": "graze",
+   "topic": "Animals",
+   "def": "To feed on grass or other plants growing in a field.",
+   "vi": "gặm cỏ, ăn cỏ",
+   "example": "A small herd of cattle was grazing peacefully by the river.",
+   "exampleVi": "Một đàn bò nhỏ đang thong thả gặm cỏ bên bờ sông."
+  },
+  {
+   "word": "greenhouse",
+   "topic": "Environment",
+   "def": "A glass or plastic building that keeps plants warm while they grow.",
+   "vi": "nhà kính",
+   "example": "We grow tomatoes in a greenhouse to protect them from the cold.",
+   "exampleVi": "Chúng tôi trồng cà chua trong nhà kính để tránh rét cho cây."
+  },
+  {
+   "word": "guideline",
+   "topic": "General",
+   "def": "A piece of advice or a rule explaining how to do something.",
+   "vi": "hướng dẫn, nguyên tắc chỉ dẫn",
+   "example": "The school published clear guidelines on how to report bullying.",
+   "exampleVi": "Nhà trường đã công bố hướng dẫn cụ thể về cách báo cáo các vụ bắt nạt."
+  },
+  {
+   "word": "habitat",
+   "topic": "Environment",
+   "def": "The natural place where a particular animal or plant lives.",
+   "vi": "môi trường sống tự nhiên, sinh cảnh",
+   "example": "Cutting down forests destroys the natural habitat of many bird species.",
+   "exampleVi": "Việc chặt phá rừng làm mất môi trường sống tự nhiên của nhiều loài chim."
+  },
+  {
+   "word": "hallmark",
+   "topic": "General",
+   "def": "A distinctive feature that makes someone or something easy to recognise.",
+   "vi": "nét đặc trưng, dấu ấn riêng",
+   "example": "The clever use of natural light is a hallmark of her photography.",
+   "exampleVi": "Cách tận dụng ánh sáng tự nhiên khéo léo là nét đặc trưng trong các bức ảnh của cô ấy."
+  },
+  {
+   "word": "halt",
+   "topic": "General",
+   "def": "To stop moving or happening, or to make something stop.",
+   "vi": "dừng lại, đình chỉ, ngăn chặn",
+   "example": "Heavy rain forced workers to halt construction of the bridge.",
+   "exampleVi": "Mưa lớn buộc công nhân phải tạm dừng thi công cầu."
+  },
+  {
+   "word": "halve",
+   "topic": "General",
+   "def": "To reduce something to half its original size or amount.",
+   "vi": "giảm một nửa, cắt giảm một nửa",
+   "example": "The new railway could halve travel time between the two cities.",
+   "exampleVi": "Tuyến đường sắt mới có thể rút ngắn một nửa thời gian đi lại giữa hai thành phố."
+  },
+  {
+   "word": "handle",
+   "topic": "General",
+   "def": "To deal with a situation, task, or person.",
+   "vi": "xử lý, giải quyết, ứng phó với",
+   "example": "Our staff are trained to handle complaints from unhappy customers.",
+   "exampleVi": "Nhân viên của chúng tôi được đào tạo để xử lý khiếu nại của những khách hàng không hài lòng."
+  },
+  {
+   "word": "handling",
+   "topic": "Work",
+   "def": "The way someone deals with a situation, task, or person.",
+   "vi": "cách xử lý, cách giải quyết",
+   "example": "Passengers criticised the airline's handling of the long flight delays.",
+   "exampleVi": "Hành khách chỉ trích cách hãng hàng không xử lý tình trạng các chuyến bay bị chậm nhiều giờ."
+  },
+  {
+   "word": "hardship",
+   "topic": "Society",
+   "def": "Serious difficulty or suffering, especially when people lack basic necessities.",
+   "vi": "cảnh khốn khó, sự thiếu thốn, gian khổ",
+   "example": "Many families faced financial hardship after the local factory closed.",
+   "exampleVi": "Nhiều gia đình lâm vào cảnh khó khăn về tài chính sau khi nhà máy địa phương đóng cửa."
+  },
+  {
+   "word": "harm",
+   "topic": "Health",
+   "def": "Injury or damage to a person, animal, or thing.",
+   "vi": "tổn hại, tác hại",
+   "example": "Long periods of exposure to loud noise can cause permanent harm to hearing.",
+   "exampleVi": "Tiếp xúc với tiếng ồn lớn trong thời gian dài có thể gây tổn hại thính giác vĩnh viễn."
+  },
+  {
+   "word": "harmful",
+   "topic": "Health",
+   "def": "Causing or likely to cause injury or damage.",
+   "vi": "có hại, gây hại",
+   "example": "Breathing polluted air is particularly harmful to young children.",
+   "exampleVi": "Hít thở không khí ô nhiễm đặc biệt có hại cho trẻ nhỏ."
+  },
+  {
+   "word": "harmonious",
+   "topic": "Society",
+   "def": "Friendly and peaceful, with little disagreement or conflict.",
+   "vi": "hòa thuận, hòa hợp, êm đẹp",
+   "example": "Sharing household tasks fairly helps couples maintain a harmonious relationship.",
+   "exampleVi": "Chia sẻ việc nhà một cách công bằng giúp các cặp đôi duy trì mối quan hệ hòa thuận."
+  },
+  {
+   "word": "harmony",
+   "topic": "Society",
+   "def": "A peaceful relationship in which people agree and work well together.",
+   "vi": "sự hòa thuận, sự hòa hợp",
+   "example": "People from different cultural backgrounds live together in harmony in this neighbourhood.",
+   "exampleVi": "Người dân thuộc nhiều nền văn hóa khác nhau sống hòa thuận trong khu phố này."
+  },
+  {
+   "word": "harsh",
+   "topic": "Communication",
+   "def": "Unkind or too severe when judging or treating someone.",
+   "vi": "khắt khe, gay gắt, hà khắc",
+   "example": "The coach faced criticism for being too harsh on young players.",
+   "exampleVi": "Huấn luyện viên bị chỉ trích vì quá khắt khe với các cầu thủ trẻ."
+  },
+  {
+   "word": "harvest",
+   "topic": "Environment",
+   "def": "The crops collected from fields during a particular season.",
+   "vi": "vụ thu hoạch, sản lượng thu hoạch",
+   "example": "Several weeks of heavy rain ruined much of this year's rice harvest.",
+   "exampleVi": "Mưa lớn kéo dài nhiều tuần đã làm hỏng phần lớn sản lượng lúa vụ này."
+  },
+  {
+   "word": "hasten",
+   "topic": "General",
+   "def": "To make something happen sooner or develop more quickly.",
+   "vi": "đẩy nhanh, thúc đẩy",
+   "example": "Rising temperatures could hasten the melting of glaciers in this region.",
+   "exampleVi": "Nhiệt độ tăng có thể đẩy nhanh quá trình tan băng ở các sông băng trong khu vực này."
+  },
+  {
+   "word": "hazard",
+   "topic": "General",
+   "def": "Something that could cause injury, damage, or an accident.",
+   "vi": "mối nguy hiểm, yếu tố gây nguy hiểm",
+   "example": "Loose cables on the floor are a serious hazard for office workers.",
+   "exampleVi": "Dây điện nằm vương vãi trên sàn là mối nguy hiểm lớn đối với nhân viên văn phòng."
+  },
+  {
+   "word": "heading",
+   "topic": "Communication",
+   "def": "Words at the top of a document or section that describe its subject.",
+   "vi": "tiêu đề, đề mục",
+   "example": "Give each section of your report a clear heading.",
+   "exampleVi": "Hãy đặt tiêu đề rõ ràng cho từng phần trong báo cáo của bạn."
+  },
+  {
+   "word": "heavily",
+   "topic": "General",
+   "def": "To a great degree or in large amounts.",
+   "vi": "rất nhiều, ở mức độ cao",
+   "example": "Many coastal communities rely heavily on fishing for their income.",
+   "exampleVi": "Thu nhập của nhiều cộng đồng ven biển phụ thuộc rất nhiều vào nghề đánh bắt cá."
+  },
+  {
+   "word": "hectare",
+   "topic": "General",
+   "def": "A unit for measuring land area equal to 10,000 square metres.",
+   "vi": "héc-ta",
+   "example": "The family grows coffee on three hectares of land in the mountains.",
+   "exampleVi": "Gia đình này trồng cà phê trên ba héc-ta đất ở miền núi."
+  },
+  {
+   "word": "heighten",
+   "topic": "Emotions",
+   "def": "To make a feeling or effect stronger, or to become stronger.",
+   "vi": "làm tăng, làm gia tăng, tăng lên",
+   "example": "The lack of information heightened parents' anxiety about the school trip.",
+   "exampleVi": "Việc thiếu thông tin khiến các bậc phụ huynh thêm lo lắng về chuyến đi của trường."
+  },
+  {
+   "word": "hemisphere",
+   "topic": "Science",
+   "def": "One of the two halves of the Earth.",
+   "vi": "bán cầu",
+   "example": "Australia and New Zealand are both in the Southern Hemisphere.",
+   "exampleVi": "Úc và New Zealand đều nằm ở Nam bán cầu."
+  },
+  {
+   "word": "hereditary",
+   "topic": "Health",
+   "def": "Passed from parents to their children through genes.",
+   "vi": "có tính di truyền, do di truyền",
+   "example": "Some forms of hearing loss are hereditary and can affect several generations.",
+   "exampleVi": "Một số dạng suy giảm thính lực có tính di truyền và có thể ảnh hưởng đến nhiều thế hệ."
+  },
+  {
+   "word": "hierarchy",
+   "topic": "Work",
+   "def": "A system that arranges people or things according to rank or importance.",
+   "vi": "hệ thống cấp bậc, thứ bậc",
+   "example": "She worked her way up the company hierarchy from assistant to director.",
+   "exampleVi": "Cô ấy từng bước thăng tiến trong công ty từ vị trí trợ lý lên giám đốc."
+  },
+  {
+   "word": "highlight",
+   "topic": "Communication",
+   "def": "To draw attention to something important or especially noticeable.",
+   "vi": "nhấn mạnh, làm nổi bật",
+   "example": "The report highlights the need for better public transport in rural areas.",
+   "exampleVi": "Báo cáo nhấn mạnh sự cần thiết phải cải thiện giao thông công cộng ở vùng nông thôn."
+  },
+  {
+   "word": "highway",
+   "topic": "Travel",
+   "def": "A major public road connecting towns or cities.",
+   "vi": "đường lớn, quốc lộ",
+   "example": "The main highway between the two cities was closed after the flood.",
+   "exampleVi": "Tuyến đường chính nối hai thành phố đã bị đóng sau trận lũ."
+  },
+  {
+   "word": "historic",
+   "topic": "History",
+   "def": "Important enough to be remembered as part of history.",
+   "vi": "mang tính lịch sử, có ý nghĩa lịch sử",
+   "example": "The two countries signed a historic agreement ending decades of conflict.",
+   "exampleVi": "Hai nước đã ký một thỏa thuận mang tính lịch sử, chấm dứt nhiều thập kỷ xung đột."
+  },
+  {
+   "word": "homogeneous",
+   "topic": "General",
+   "def": "Made up of people or parts that are very similar to one another.",
+   "vi": "đồng nhất, thuần nhất",
+   "example": "The study involved a fairly homogeneous group of students of similar ages and backgrounds.",
+   "exampleVi": "Nghiên cứu có sự tham gia của một nhóm sinh viên khá đồng nhất về độ tuổi và hoàn cảnh xuất thân."
+  },
+  {
+   "word": "horizontal",
+   "topic": "General",
+   "def": "Level with the ground or running parallel to it.",
+   "vi": "nằm ngang, theo chiều ngang",
+   "example": "Draw a horizontal line from the left edge of the page to the right.",
+   "exampleVi": "Hãy kẻ một đường ngang từ mép trái sang mép phải của trang giấy."
+  },
+  {
+   "word": "hub",
+   "topic": "Travel",
+   "def": "A central place where many activities happen or transport routes meet.",
+   "vi": "trung tâm, đầu mối",
+   "example": "The city has become a major transport hub for the entire region.",
+   "exampleVi": "Thành phố đã trở thành đầu mối giao thông lớn của cả khu vực."
+  },
+  {
+   "word": "humanitarian",
+   "topic": "Society",
+   "def": "Aimed at reducing human suffering and improving people's living conditions.",
+   "vi": "nhân đạo, mang tính nhân đạo",
+   "example": "Several countries sent humanitarian aid to families affected by the earthquake.",
+   "exampleVi": "Một số nước đã gửi viện trợ nhân đạo cho các gia đình bị ảnh hưởng bởi trận động đất."
+  },
+  {
+   "word": "humanities",
+   "topic": "Education",
+   "def": "Academic subjects that study human culture, including history, literature, and philosophy.",
+   "vi": "các ngành khoa học nhân văn",
+   "example": "Students in the humanities often explore how literature reflects social change.",
+   "exampleVi": "Sinh viên các ngành khoa học nhân văn thường tìm hiểu cách văn học phản ánh những thay đổi trong xã hội."
+  },
+  {
+   "word": "humidity",
+   "topic": "Environment",
+   "def": "The amount of water vapour in the air.",
+   "vi": "độ ẩm không khí",
+   "example": "High humidity makes it difficult for clothes to dry indoors.",
+   "exampleVi": "Độ ẩm không khí cao khiến quần áo phơi trong nhà lâu khô."
+  },
+  {
+   "word": "hunger",
+   "topic": "Health",
+   "def": "The feeling of needing food or the suffering caused by too little food.",
+   "vi": "cơn đói, tình trạng thiếu ăn",
+   "example": "By midday, I could hardly concentrate on my work because of hunger.",
+   "exampleVi": "Đến trưa, tôi đói đến mức gần như không thể tập trung làm việc."
+  },
+  {
+   "word": "hurricane",
+   "topic": "Environment",
+   "def": "A powerful tropical storm with extremely strong winds.",
+   "vi": "bão nhiệt đới mạnh, bão lớn",
+   "example": "The hurricane tore roofs off houses and knocked down hundreds of trees.",
+   "exampleVi": "Cơn bão lớn đã làm tốc mái nhiều ngôi nhà và quật đổ hàng trăm cây xanh."
+  },
+  {
+   "word": "hydroelectric",
+   "topic": "Technology",
+   "def": "Relating to electricity generated by the force of moving water.",
+   "vi": "thuộc về thủy điện, chạy bằng sức nước",
+   "example": "The new hydroelectric plant uses water from the river to generate electricity.",
+   "exampleVi": "Nhà máy thủy điện mới sử dụng nước từ con sông để phát điện."
+  },
+  {
+   "word": "hydrogen",
+   "topic": "Science",
+   "def": "The lightest chemical element, a colourless gas that burns easily.",
+   "vi": "hiđrô",
+   "example": "Each water molecule contains two atoms of hydrogen and one atom of oxygen.",
+   "exampleVi": "Mỗi phân tử nước chứa hai nguyên tử hiđrô và một nguyên tử ôxy."
+  },
+  {
+   "word": "ideal",
+   "topic": "General",
+   "def": "Perfect or extremely suitable for a particular purpose.",
+   "vi": "lý tưởng, rất phù hợp",
+   "example": "The quiet library is an ideal place to prepare for exams.",
+   "exampleVi": "Thư viện yên tĩnh là nơi lý tưởng để ôn thi."
+  },
+  {
+   "word": "ideology",
+   "topic": "Society",
+   "def": "A set of beliefs that shapes how people think about politics or society.",
+   "vi": "hệ tư tưởng",
+   "example": "The two parties share a political ideology but disagree on economic policy.",
+   "exampleVi": "Hai đảng có chung hệ tư tưởng chính trị nhưng bất đồng về chính sách kinh tế."
+  },
+  {
+   "word": "idle",
+   "topic": "Work",
+   "def": "Doing no work or currently out of use.",
+   "vi": "nhàn rỗi, không hoạt động, bỏ không",
+   "example": "Several machines stood idle for weeks while the factory waited for spare parts.",
+   "exampleVi": "Một số máy móc phải nằm không suốt nhiều tuần trong lúc nhà máy chờ linh kiện thay thế."
+  },
+  {
+   "word": "ignite",
+   "topic": "Science",
+   "def": "To start burning or make something start burning.",
+   "vi": "bốc cháy, làm bùng cháy, châm lửa",
+   "example": "A single spark can ignite dry grass in hot weather.",
+   "exampleVi": "Chỉ một tia lửa cũng có thể khiến cỏ khô bốc cháy khi trời nóng."
+  },
+  {
+   "word": "ignorance",
+   "topic": "General",
+   "def": "A lack of knowledge or awareness about something.",
+   "vi": "sự thiếu hiểu biết, sự không hay biết",
+   "example": "His comments revealed a surprising ignorance of the country's history.",
+   "exampleVi": "Những lời bình luận của anh ấy cho thấy anh ấy thiếu hiểu biết đến bất ngờ về lịch sử đất nước đó."
+  }
+ ]
+}

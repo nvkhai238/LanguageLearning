@@ -1,0 +1,148 @@
+{
+ "items": [
+  {
+   "id": "wp_core_t2_problem_solution_sedentary_working_day",
+   "title": "Prolonged Sitting at Work",
+   "topic": "Health",
+   "outline": [
+    "Mở bài nêu rõ nguyên nhân chính nằm ở cách tổ chức ngày làm việc, chứ không phải do người lao động lười vận động.",
+    "Ở đoạn thân bài đầu, giải thích vì sao ngồi liên tục nhiều giờ có thể ảnh hưởng đến quá trình chuyển hóa đường và chất béo, ngay cả khi người lao động tập thể dục sau giờ làm.",
+    "Phân tích cách làm việc trước màn hình, họp trực tuyến ngay tại bàn và cách bố trí văn phòng khiến nhân viên ít có dịp đứng dậy đi lại.",
+    "Ở đoạn thân bài thứ hai, đề xuất doanh nghiệp trang bị bàn nâng hạ, tổ chức các buổi họp hai người khi đi bộ và đặt máy in cách xa bàn làm việc.",
+    "Đề xuất chính phủ đưa quyền nghỉ giải lao và yêu cầu về bàn ghế có thể điều chỉnh vào tiêu chuẩn sức khỏe nghề nghiệp, đồng thời yêu cầu các khu văn phòng có lối đi bộ.",
+    "Dùng thì hiện tại đơn để phân tích vấn đề và động từ khuyết thiếu để đề xuất giải pháp. Gắn từng biện pháp với vấn đề đã nêu và tránh tự đặt ra số liệu."
+   ],
+   "phrases": [
+    {
+     "en": "be associated with physical inactivity",
+     "vi": "có liên quan đến tình trạng ít vận động"
+    },
+    {
+     "en": "sit for long periods",
+     "vi": "ngồi trong thời gian dài"
+    },
+    {
+     "en": "a by-product of everyday work",
+     "vi": "kết quả tự nhiên của công việc hằng ngày"
+    },
+    {
+     "en": "build movement into the working day",
+     "vi": "lồng ghép hoạt động vận động vào ngày làm việc"
+    },
+    {
+     "en": "opt into an exercise programme",
+     "vi": "tự nguyện đăng ký tham gia chương trình tập luyện"
+    },
+    {
+     "en": "be entitled to regular breaks",
+     "vi": "có quyền nghỉ giải lao định kỳ"
+    },
+    {
+     "en": "place the burden on individual workers",
+     "vi": "đặt gánh nặng lên từng người lao động"
+    },
+    {
+     "en": "height-adjustable desks",
+     "vi": "bàn làm việc có thể điều chỉnh độ cao"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_core_t2_two_part_changing_careers",
+   "title": "Changing Careers Several Times",
+   "topic": "Business",
+   "outline": [
+    "Mở bài giới thiệu xu hướng đổi nghề nhiều lần và nêu quan điểm rằng xu hướng này có lợi hay có hại tùy vào khả năng chi trả cho việc học nghề mới.",
+    "Dành đoạn thân bài đầu để giải thích hai nguyên nhân. Trước hết, công nghệ và thương mại có thể làm một nghề biến mất ngay trong quãng đời làm việc của một người, như trường hợp thợ sắp chữ in.",
+    "Tiếp đó, giải thích vì sao các kỹ năng như quản lý dự án và làm việc với khách hàng giúp người lao động chuyển ngành mà ít phải tốn kém hay bắt đầu lại từ đầu.",
+    "Dành riêng đoạn thân bài thứ hai để đánh giá xu hướng. Nêu ví dụ một điều dưỡng chuyển sang thiết kế phần mềm có thể nhận ra những nhu cầu thực tế của khoa điều trị.",
+    "Đối chiếu với trường hợp một nhân viên kho ngoài 40 tuổi còn phải trả nợ mua nhà, khó có thể nghỉ làm không lương để đi học rồi chấp nhận mất thâm niên và giảm thu nhập.",
+    "Dùng thì hiện tại đơn để trình bày xu hướng và nguyên nhân. Kết bài trả lời cả hai câu hỏi, nhấn mạnh vai trò của chi phí đào tạo lại."
+   ],
+   "phrases": [
+    {
+     "en": "stay in one profession for a whole working life",
+     "vi": "gắn bó với một nghề suốt đời đi làm"
+    },
+    {
+     "en": "transferable skills",
+     "vi": "những kỹ năng có thể áp dụng ở nhiều ngành nghề"
+    },
+    {
+     "en": "start again at the bottom",
+     "vi": "bắt đầu lại từ vị trí thấp nhất"
+    },
+    {
+     "en": "absorb the cost of retraining",
+     "vi": "đủ sức trang trải chi phí đào tạo lại"
+    },
+    {
+     "en": "lose seniority",
+     "vi": "mất thâm niên công tác"
+    },
+    {
+     "en": "be priced out of retraining",
+     "vi": "không thể học nghề mới vì chi phí quá cao"
+    },
+    {
+     "en": "make a case for subsidised retraining",
+     "vi": "đưa ra lý lẽ ủng hộ việc trợ cấp chi phí đào tạo lại"
+    },
+    {
+     "en": "switch careers at one's own expense",
+     "vi": "tự chi trả chi phí chuyển nghề"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_core_t2_adv_disadv_english_medium_degrees",
+   "title": "Teaching University Courses in English",
+   "topic": "Education",
+   "outline": [
+    "Mở bài khẳng định lợi ích lớn hơn bất lợi với điều kiện các trường vẫn giảng dạy luật, y khoa và sư phạm bằng ngôn ngữ quốc gia.",
+    "Ở đoạn thân bài đầu, phân tích nguy cơ ngôn ngữ quốc gia thiếu thuật ngữ chuyên môn mới. Minh họa bằng tình huống bác sĩ khó giải thích kết quả chẩn đoán cho bệnh nhân bằng tiếng mẹ đẻ.",
+    "Nêu thêm khó khăn trong việc tiếp thu kiến thức, đặc biệt với sinh viên chưa từng học các môn ở trường phổ thông bằng tiếng Anh.",
+    "Ở đoạn thân bài thứ hai, giải thích lợi thế tiếp cận sớm các nghiên cứu và tài liệu kỹ thuật mà không phải chờ bản dịch. Việc thu hút giảng viên và sinh viên quốc tế cũng có thể giúp duy trì các khoa ít người theo học.",
+    "Cân nhắc hai mặt dựa trên khả năng khắc phục hậu quả. Có thể chủ động xây dựng thêm thuật ngữ, trong khi một khoa đã đóng cửa thường rất khó mở lại.",
+    "Dùng thì hiện tại đơn để lập luận, tránh tự đặt ra số liệu hoặc khái quát cho mọi quốc gia. Kết bài nhắc lại đánh giá và điều kiện đã nêu ở mở bài."
+   ],
+   "phrases": [
+    {
+     "en": "be delivered in English",
+     "vi": "được giảng dạy bằng tiếng Anh"
+    },
+    {
+     "en": "coin a technical term",
+     "vi": "đặt ra một thuật ngữ chuyên ngành mới"
+    },
+    {
+     "en": "keep pace with advances in research",
+     "vi": "theo kịp những tiến bộ trong nghiên cứu"
+    },
+    {
+     "en": "have access to the latest research",
+     "vi": "có thể tiếp cận các nghiên cứu mới nhất"
+    },
+    {
+     "en": "fall disproportionately on disadvantaged students",
+     "vi": "gây ảnh hưởng nặng nề hơn đến sinh viên có hoàn cảnh khó khăn"
+    },
+    {
+     "en": "attract staff and students from abroad",
+     "vi": "thu hút giảng viên và sinh viên từ nước ngoài"
+    },
+    {
+     "en": "keep small departments open",
+     "vi": "duy trì hoạt động của các khoa quy mô nhỏ"
+    },
+    {
+     "en": "explain a diagnosis in the national language",
+     "vi": "giải thích kết quả chẩn đoán bằng ngôn ngữ quốc gia"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

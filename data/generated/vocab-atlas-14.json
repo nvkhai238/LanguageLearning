@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "jeopardize",
+   "topic": "General",
+   "def": "To put something valuable in danger of being damaged or lost.",
+   "vi": "gây nguy hiểm cho, đe dọa",
+   "example": "Further delays could jeopardize our chances of winning the contract.",
+   "exampleVi": "Việc tiếp tục chậm trễ có thể đe dọa cơ hội giành được hợp đồng của chúng ta."
+  },
+  {
+   "word": "journalist",
+   "topic": "Communication",
+   "def": "A person who collects information and reports news for newspapers, television, or other media.",
+   "vi": "nhà báo, phóng viên",
+   "example": "The journalist interviewed several residents about the new housing project.",
+   "exampleVi": "Nhà báo đã phỏng vấn một số cư dân về dự án nhà ở mới."
+  },
+  {
+   "word": "judge",
+   "topic": "General",
+   "def": "To form an opinion about someone or something after considering the facts.",
+   "vi": "đánh giá, nhận xét",
+   "example": "It is difficult to judge the quality of a course from its description alone.",
+   "exampleVi": "Rất khó đánh giá chất lượng của một khóa học nếu chỉ dựa vào phần mô tả."
+  },
+  {
+   "word": "judgement",
+   "topic": "Psychology",
+   "def": "The ability to make sensible decisions based on available information.",
+   "vi": "khả năng phán đoán, óc suy xét",
+   "example": "Good judgement helps managers make difficult decisions under pressure.",
+   "exampleVi": "Khả năng phán đoán tốt giúp các nhà quản lý đưa ra những quyết định khó khăn khi chịu áp lực."
+  },
+  {
+   "word": "judicial",
+   "topic": "Society",
+   "def": "Connected with courts, judges, or the way justice is carried out.",
+   "vi": "thuộc tư pháp, thuộc tòa án",
+   "example": "The reforms aim to make the judicial system more independent.",
+   "exampleVi": "Các cải cách này nhằm tăng tính độc lập của hệ thống tư pháp."
+  },
+  {
+   "word": "junction",
+   "topic": "Travel",
+   "def": "A place where two or more roads or railway lines meet.",
+   "vi": "giao lộ, điểm giao nhau",
+   "example": "Turn left at the junction where the two main roads meet.",
+   "exampleVi": "Hãy rẽ trái tại giao lộ nơi hai con đường chính gặp nhau."
+  },
+  {
+   "word": "justification",
+   "topic": "General",
+   "def": "A good reason that explains why an action or decision is acceptable or necessary.",
+   "vi": "lý do chính đáng, cơ sở để biện minh",
+   "example": "The company offered no clear justification for raising its prices.",
+   "exampleVi": "Công ty không đưa ra được lý do chính đáng nào rõ ràng cho việc tăng giá."
+  },
+  {
+   "word": "labor",
+   "topic": "Work",
+   "def": "Work that requires effort, especially physical effort.",
+   "vi": "lao động, công sức lao động",
+   "example": "Harvesting the crops by hand requires hours of hard physical labor.",
+   "exampleVi": "Thu hoạch mùa màng bằng tay đòi hỏi nhiều giờ lao động chân tay vất vả."
+  },
+  {
+   "word": "laborious",
+   "topic": "Work",
+   "def": "Requiring a great deal of time and effort.",
+   "vi": "tốn nhiều công sức, nhọc công, vất vả",
+   "example": "Checking thousands of records by hand was a laborious task.",
+   "exampleVi": "Kiểm tra hàng nghìn hồ sơ bằng tay là một công việc tốn nhiều công sức."
+  },
+  {
+   "word": "lack",
+   "topic": "General",
+   "def": "A situation in which there is too little or none of something needed.",
+   "vi": "sự thiếu hụt, tình trạng thiếu",
+   "example": "A lack of clean water affects many families in the region.",
+   "exampleVi": "Tình trạng thiếu nước sạch ảnh hưởng đến nhiều gia đình trong khu vực."
+  },
+  {
+   "word": "lag",
+   "topic": "General",
+   "def": "To move or develop more slowly than someone or something else.",
+   "vi": "tụt lại, chậm hơn",
+   "example": "Rural areas often lag behind cities in access to public services.",
+   "exampleVi": "Các vùng nông thôn thường tụt lại phía sau các thành phố về khả năng tiếp cận dịch vụ công."
+  },
+  {
+   "word": "landfill",
+   "topic": "Environment",
+   "def": "A place where rubbish is buried under the ground.",
+   "vi": "bãi chôn lấp rác",
+   "example": "The city plans to close its largest landfill next year.",
+   "exampleVi": "Thành phố dự định đóng cửa bãi chôn lấp rác lớn nhất vào năm tới."
+  },
+  {
+   "word": "landlord",
+   "topic": "Society",
+   "def": "A person who owns a property and rents it to others.",
+   "vi": "chủ nhà cho thuê, chủ đất cho thuê",
+   "example": "Our landlord agreed to repair the leaking roof this weekend.",
+   "exampleVi": "Chủ nhà đồng ý sửa mái nhà bị dột vào cuối tuần này."
+  },
+  {
+   "word": "landscape",
+   "topic": "Environment",
+   "def": "All the natural and human-made features you can see across an area of land.",
+   "vi": "phong cảnh, cảnh quan",
+   "example": "Green hills and small villages dominate the landscape of this region.",
+   "exampleVi": "Những ngọn đồi xanh và các ngôi làng nhỏ là nét chủ đạo trong cảnh quan vùng này."
+  },
+  {
+   "word": "largely",
+   "topic": "General",
+   "def": "Mostly or to a great extent.",
+   "vi": "phần lớn, chủ yếu",
+   "example": "The success of the project depends largely on local support.",
+   "exampleVi": "Thành công của dự án phụ thuộc phần lớn vào sự ủng hộ của người dân địa phương."
+  },
+  {
+   "word": "lasting",
+   "topic": "General",
+   "def": "Continuing to exist or have an effect for a long time.",
+   "vi": "lâu dài, bền lâu",
+   "example": "A good teacher can have a lasting influence on students.",
+   "exampleVi": "Một giáo viên giỏi có thể tạo ảnh hưởng lâu dài đến học sinh."
+  },
+  {
+   "word": "latitude",
+   "topic": "Science",
+   "def": "The distance of a place north or south of the equator, measured in degrees.",
+   "vi": "vĩ độ",
+   "example": "The two cities lie at roughly the same latitude but have different climates.",
+   "exampleVi": "Hai thành phố nằm ở vĩ độ gần bằng nhau nhưng có khí hậu khác nhau."
+  },
+  {
+   "word": "layout",
+   "topic": "General",
+   "def": "The way the different parts of a space or page are arranged.",
+   "vi": "bố cục, cách bố trí",
+   "example": "The new layout makes it easier for customers to find products.",
+   "exampleVi": "Cách bố trí mới giúp khách hàng tìm sản phẩm dễ dàng hơn."
+  },
+  {
+   "word": "lead",
+   "topic": "General",
+   "def": "To guide people by showing them where to go or what to do.",
+   "vi": "dẫn đường, dẫn dắt",
+   "example": "A local guide will lead us through the forest tomorrow.",
+   "exampleVi": "Ngày mai, một hướng dẫn viên địa phương sẽ dẫn chúng tôi đi xuyên rừng."
+  },
+  {
+   "word": "lecturer",
+   "topic": "Education",
+   "def": "A person who teaches at a college or university.",
+   "vi": "giảng viên",
+   "example": "Our biology lecturer explained how plants adapt to dry conditions.",
+   "exampleVi": "Giảng viên môn sinh học của chúng tôi đã giải thích cách thực vật thích nghi với điều kiện khô hạn."
+  },
+  {
+   "word": "leisure",
+   "topic": "General",
+   "def": "Time when you are free from work and other responsibilities.",
+   "vi": "thời gian rảnh rỗi, thời gian thư nhàn",
+   "example": "She spends most of her leisure time reading novels or gardening.",
+   "exampleVi": "Cô ấy dành phần lớn thời gian rảnh để đọc tiểu thuyết hoặc làm vườn."
+  },
+  {
+   "word": "lenient",
+   "topic": "Society",
+   "def": "Less strict than expected when applying rules or giving punishments.",
+   "vi": "khoan dung, nhẹ tay, nương nhẹ",
+   "example": "The judge was lenient because it was his first offence.",
+   "exampleVi": "Thẩm phán đã nương nhẹ vì đây là lần đầu anh ta phạm tội."
+  },
+  {
+   "word": "lens",
+   "topic": "Science",
+   "def": "A curved piece of clear glass or plastic that changes the direction of light.",
+   "vi": "thấu kính",
+   "example": "The curved lens focuses sunlight onto a small area.",
+   "exampleVi": "Thấu kính cong hội tụ ánh sáng mặt trời vào một vùng nhỏ."
+  },
+  {
+   "word": "lethal",
+   "topic": "Health",
+   "def": "Capable of causing death.",
+   "vi": "gây chết người, có thể gây tử vong",
+   "example": "Even a small amount of this poison can be lethal.",
+   "exampleVi": "Chỉ một lượng nhỏ chất độc này cũng có thể gây tử vong."
+  },
+  {
+   "word": "liability",
+   "topic": "Business",
+   "def": "Legal responsibility for damage, injury, or loss.",
+   "vi": "trách nhiệm pháp lý",
+   "example": "The company accepted liability for the damage caused by its workers.",
+   "exampleVi": "Công ty đã nhận trách nhiệm pháp lý về thiệt hại do nhân viên của mình gây ra."
+  },
+  {
+   "word": "liable",
+   "topic": "General",
+   "def": "Likely to experience something unpleasant or unwanted.",
+   "vi": "dễ bị, có nguy cơ",
+   "example": "Older buildings are more liable to suffer damage during earthquakes.",
+   "exampleVi": "Các tòa nhà cũ dễ bị hư hại hơn khi xảy ra động đất."
+  },
+  {
+   "word": "licence",
+   "topic": "Society",
+   "def": "An official document that gives someone permission to do something.",
+   "vi": "giấy phép",
+   "example": "You need a valid driving licence to rent a car.",
+   "exampleVi": "Bạn cần có giấy phép lái xe còn hiệu lực để thuê ô tô."
+  },
+  {
+   "word": "license",
+   "topic": "Society",
+   "def": "To give someone official permission to do something.",
+   "vi": "cấp phép, cho phép chính thức",
+   "example": "Local authorities license restaurants to sell alcohol on their premises.",
+   "exampleVi": "Chính quyền địa phương cấp phép cho các nhà hàng bán đồ uống có cồn tại chỗ."
+  },
+  {
+   "word": "lifestyle",
+   "topic": "Health",
+   "def": "The habits and activities that make up a person's way of living.",
+   "vi": "lối sống, cách sống",
+   "example": "Regular exercise is an important part of a healthy lifestyle.",
+   "exampleVi": "Tập thể dục thường xuyên là một phần quan trọng của lối sống lành mạnh."
+  },
+  {
+   "word": "likewise",
+   "topic": "General",
+   "def": "In the same way or to a similar degree.",
+   "vi": "tương tự, cũng như vậy",
+   "example": "Parents should respect their children and encourage them to do likewise.",
+   "exampleVi": "Cha mẹ nên tôn trọng con cái và khuyến khích các con cũng làm như vậy."
+  },
+  {
+   "word": "limestone",
+   "topic": "Science",
+   "def": "A rock made mainly of calcium carbonate, often formed from the remains of sea creatures.",
+   "vi": "đá vôi",
+   "example": "Rainwater slowly dissolves limestone, creating caves over thousands of years.",
+   "exampleVi": "Nước mưa hòa tan đá vôi từ từ, tạo nên các hang động qua hàng nghìn năm."
+  },
+  {
+   "word": "limitation",
+   "topic": "General",
+   "def": "A weakness that prevents someone or something from being fully effective.",
+   "vi": "hạn chế, điểm hạn chế",
+   "example": "A major limitation of the study was its small sample size.",
+   "exampleVi": "Một hạn chế lớn của nghiên cứu là cỡ mẫu nhỏ."
+  },
+  {
+   "word": "literacy",
+   "topic": "Education",
+   "def": "The ability to read and write.",
+   "vi": "khả năng đọc viết, trình độ đọc viết",
+   "example": "The programme aims to improve literacy among adults in rural areas.",
+   "exampleVi": "Chương trình nhằm nâng cao khả năng đọc viết của người trưởng thành ở nông thôn."
+  },
+  {
+   "word": "literary",
+   "topic": "Culture",
+   "def": "Connected with literature or the study of written works such as novels and poems.",
+   "vi": "thuộc văn học, mang tính văn chương",
+   "example": "The festival celebrates the literary traditions of several Asian countries.",
+   "exampleVi": "Lễ hội tôn vinh truyền thống văn học của một số quốc gia châu Á."
+  },
+  {
+   "word": "literate",
+   "topic": "Education",
+   "def": "Able to read and write.",
+   "vi": "biết chữ, biết đọc biết viết",
+   "example": "By the age of ten, most children in the village were literate.",
+   "exampleVi": "Đến năm mười tuổi, hầu hết trẻ em trong làng đều đã biết đọc biết viết."
+  },
+  {
+   "word": "litter",
+   "topic": "Environment",
+   "def": "Rubbish that people leave scattered in public places.",
+   "vi": "rác vứt bừa bãi, rác thải vương vãi",
+   "example": "Volunteers collected bags of litter from the beach after the festival.",
+   "exampleVi": "Sau lễ hội, các tình nguyện viên đã nhặt được nhiều túi rác vương vãi trên bãi biển."
+  },
+  {
+   "word": "livestock",
+   "topic": "Animals",
+   "def": "Farm animals kept for food, other products, or work.",
+   "vi": "vật nuôi trong nông nghiệp, gia súc gia cầm",
+   "example": "Farmers moved their livestock to higher ground before the flood.",
+   "exampleVi": "Nông dân đã đưa vật nuôi lên vùng đất cao hơn trước khi lũ đến."
+  },
+  {
+   "word": "logical",
+   "topic": "Psychology",
+   "def": "Based on clear reasoning, with ideas that fit together sensibly.",
+   "vi": "hợp lý, có tính logic",
+   "example": "She gave a logical explanation for the sudden increase in costs.",
+   "exampleVi": "Cô ấy đã đưa ra lời giải thích hợp lý cho việc chi phí tăng đột ngột."
+  },
+  {
+   "word": "logistics",
+   "topic": "Business",
+   "def": "The planning and organization of moving people, goods, or equipment where they are needed.",
+   "vi": "công tác hậu cần, việc tổ chức vận chuyển",
+   "example": "Our team handles the logistics of delivering supplies to remote villages.",
+   "exampleVi": "Nhóm chúng tôi phụ trách việc tổ chức vận chuyển hàng tiếp tế đến các làng vùng sâu vùng xa."
+  },
+  {
+   "word": "loop",
+   "topic": "Travel",
+   "def": "A curved route or shape that returns to its starting point.",
+   "vi": "đường vòng khép kín, vòng khép kín",
+   "example": "The walking trail forms a loop around the lake.",
+   "exampleVi": "Đường đi bộ tạo thành một vòng khép kín quanh hồ."
+  },
+  {
+   "word": "lunar",
+   "topic": "Science",
+   "def": "Connected with the moon.",
+   "vi": "thuộc Mặt Trăng, liên quan đến Mặt Trăng",
+   "example": "Scientists studied rocks collected from the lunar surface.",
+   "exampleVi": "Các nhà khoa học đã nghiên cứu những mẫu đá thu thập từ bề mặt Mặt Trăng."
+  },
+  {
+   "word": "magnify",
+   "topic": "Science",
+   "def": "To make something appear larger than its actual size.",
+   "vi": "phóng đại, làm cho trông lớn hơn",
+   "example": "This microscope can magnify tiny objects up to a thousand times.",
+   "exampleVi": "Kính hiển vi này có thể phóng đại các vật thể nhỏ bé lên tới một nghìn lần."
+  },
+  {
+   "word": "magnitude",
+   "topic": "General",
+   "def": "The size, extent, or importance of something.",
+   "vi": "quy mô, mức độ, tầm quan trọng",
+   "example": "Officials initially failed to understand the magnitude of the disaster.",
+   "exampleVi": "Ban đầu, các quan chức chưa nhận thức được mức độ nghiêm trọng của thảm họa."
+  },
+  {
+   "word": "mainly",
+   "topic": "General",
+   "def": "More than anything else or for the most part.",
+   "vi": "chủ yếu, phần lớn",
+   "example": "The island's economy depends mainly on fishing and tourism.",
+   "exampleVi": "Nền kinh tế của đảo phụ thuộc chủ yếu vào nghề đánh bắt cá và du lịch."
+  },
+  {
+   "word": "major",
+   "topic": "General",
+   "def": "Very important, large, or serious.",
+   "vi": "lớn, quan trọng, nghiêm trọng",
+   "example": "Traffic congestion is a major problem in many large cities.",
+   "exampleVi": "Ùn tắc giao thông là một vấn đề lớn ở nhiều thành phố đông dân."
+  },
+  {
+   "word": "malnutrition",
+   "topic": "Health",
+   "def": "Poor health caused by getting too little food or the wrong balance of nutrients.",
+   "vi": "tình trạng suy dinh dưỡng",
+   "example": "Many children suffered from malnutrition after months of food shortages.",
+   "exampleVi": "Nhiều trẻ em bị suy dinh dưỡng sau nhiều tháng thiếu lương thực."
+  },
+  {
+   "word": "mammal",
+   "topic": "Animals",
+   "def": "A warm-blooded animal whose females produce milk to feed their young.",
+   "vi": "động vật có vú",
+   "example": "A whale is a mammal that feeds its young with milk.",
+   "exampleVi": "Cá voi là động vật có vú nuôi con bằng sữa mẹ."
+  },
+  {
+   "word": "mandatory",
+   "topic": "Society",
+   "def": "Required by a law or an official rule.",
+   "vi": "bắt buộc",
+   "example": "Wearing a helmet is mandatory for everyone entering the construction site.",
+   "exampleVi": "Tất cả những người vào công trường đều bắt buộc phải đội mũ bảo hộ."
+  },
+  {
+   "word": "mangrove",
+   "topic": "Environment",
+   "def": "A tropical tree that grows along coasts with its roots in salty water.",
+   "vi": "cây ngập mặn",
+   "example": "The roots of a mangrove provide shelter for young fish.",
+   "exampleVi": "Rễ cây ngập mặn là nơi trú ẩn cho cá con."
+  },
+  {
+   "word": "manipulate",
+   "topic": "Psychology",
+   "def": "To control someone unfairly or dishonestly for your own benefit.",
+   "vi": "thao túng, điều khiển",
+   "example": "Some advertisers manipulate consumers by playing on their fears.",
+   "exampleVi": "Một số nhà quảng cáo thao túng người tiêu dùng bằng cách đánh vào nỗi sợ của họ."
+  },
+  {
+   "word": "manner",
+   "topic": "General",
+   "def": "The way in which something is done or happens.",
+   "vi": "cách thức, cách",
+   "example": "The staff handled our complaint in a calm and professional manner.",
+   "exampleVi": "Nhân viên đã xử lý khiếu nại của chúng tôi một cách bình tĩnh và chuyên nghiệp."
+  },
+  {
+   "word": "manufacture",
+   "topic": "Business",
+   "def": "To make goods in large quantities, usually using machines in a factory.",
+   "vi": "sản xuất, chế tạo",
+   "example": "The factory uses robots to manufacture parts for electric cars.",
+   "exampleVi": "Nhà máy sử dụng rô-bốt để sản xuất linh kiện cho ô tô điện."
+  },
+  {
+   "word": "manure",
+   "topic": "Environment",
+   "def": "Animal waste added to soil to help plants grow.",
+   "vi": "phân chuồng",
+   "example": "Farmers spread manure on their fields to improve soil quality.",
+   "exampleVi": "Nông dân rải phân chuồng trên đồng ruộng để cải thiện chất lượng đất."
+  },
+  {
+   "word": "marked",
+   "topic": "General",
+   "def": "Very easy to notice, often because the difference or change is large.",
+   "vi": "rõ rệt, đáng kể",
+   "example": "The new teaching method led to a marked improvement in reading skills.",
+   "exampleVi": "Phương pháp giảng dạy mới giúp kỹ năng đọc của học sinh cải thiện rõ rệt."
+  },
+  {
+   "word": "marshal",
+   "topic": "General",
+   "def": "To gather and organize people, resources, or ideas for a particular purpose.",
+   "vi": "huy động, tập hợp và sắp xếp",
+   "example": "The charity quickly marshaled its resources to help flood victims.",
+   "exampleVi": "Tổ chức từ thiện đã nhanh chóng huy động các nguồn lực để giúp đỡ nạn nhân vùng lũ."
+  },
+  {
+   "word": "material",
+   "topic": "General",
+   "def": "A substance used to make or build something.",
+   "vi": "vật liệu, chất liệu",
+   "example": "Bamboo is a popular building material in many rural communities.",
+   "exampleVi": "Tre là vật liệu xây dựng phổ biến ở nhiều vùng nông thôn."
+  },
+  {
+   "word": "materialize",
+   "topic": "General",
+   "def": "To happen or become real after being expected or planned.",
+   "vi": "trở thành hiện thực, xảy ra",
+   "example": "The promised investment never materialized, so construction stopped.",
+   "exampleVi": "Khoản đầu tư đã hứa không bao giờ trở thành hiện thực nên công trình phải ngừng thi công."
+  },
+  {
+   "word": "maturity",
+   "topic": "Psychology",
+   "def": "The ability to behave responsibly and make sensible decisions.",
+   "vi": "sự trưởng thành, sự chín chắn",
+   "example": "She showed great maturity by admitting her mistake and apologizing.",
+   "exampleVi": "Cô ấy thể hiện sự chín chắn khi thừa nhận sai lầm và xin lỗi."
+  },
+  {
+   "word": "maximize",
+   "topic": "General",
+   "def": "To increase something as much as possible or make the best use of it.",
+   "vi": "tối đa hóa, tận dụng tối đa",
+   "example": "Large windows maximize the amount of natural light entering the room.",
+   "exampleVi": "Những ô cửa sổ lớn giúp căn phòng đón được nhiều ánh sáng tự nhiên nhất có thể."
+  },
+  {
+   "word": "meanwhile",
+   "topic": "General",
+   "def": "During the time that something else is happening.",
+   "vi": "trong khi đó, cùng lúc đó",
+   "example": "The children played outside. Meanwhile, their parents prepared dinner.",
+   "exampleVi": "Bọn trẻ chơi bên ngoài. Trong khi đó, bố mẹ các em chuẩn bị bữa tối."
+  },
+  {
+   "word": "measurement",
+   "topic": "Science",
+   "def": "The process of finding the size, amount, or degree of something.",
+   "vi": "việc đo lường, sự đo đạc",
+   "example": "Accurate measurement of rainfall helps scientists study changes in climate.",
+   "exampleVi": "Việc đo lượng mưa chính xác giúp các nhà khoa học nghiên cứu những thay đổi của khí hậu."
+  },
+  {
+   "word": "mediator",
+   "topic": "Communication",
+   "def": "A person who helps people in a disagreement find a solution they can all accept.",
+   "vi": "người hòa giải, bên trung gian hòa giải",
+   "example": "An independent mediator helped the workers and managers reach an agreement.",
+   "exampleVi": "Một người hòa giải độc lập đã giúp công nhân và ban quản lý đạt được thỏa thuận."
+  }
+ ]
+}

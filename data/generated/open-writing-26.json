@@ -1,0 +1,171 @@
+{
+ "items": [
+  {
+   "id": "wp_t2od_10_discussion_independent_shops",
+   "title": "Large Stores and Independent Shops",
+   "topic": "Business",
+   "outline": [
+    "Mở bài nêu cả hai quan điểm và khẳng định ngay rằng chính quyền nên hạn chế số cửa hàng lớn ở ngoại ô vì những chi phí mà giá bán chưa phản ánh.",
+    "Thân bài 1 trình bày lý do nên để người mua quyết định. Các cửa hàng lớn có thể bán rẻ hơn, còn việc hạn chế cạnh tranh dễ khiến các hộ thu nhập thấp chịu thiệt nhiều nhất.",
+    "Thân bài 2 phân tích chi phí đi lại, thời gian và tiền xăng mà người mua phải bỏ ra. Người không có ô tô còn có thể mất cơ hội mua sắm gần nhà.",
+    "Dùng ví dụ một cửa hàng thực phẩm đóng cửa khiến tiệm bánh bên cạnh cũng mất khách để giải thích vì sao khu trung tâm khó nhộn nhịp trở lại.",
+    "Kết bài thừa nhận lợi ích của giá thấp và nhắc lại lý do cần can thiệp. Dùng thì hiện tại đơn để lập luận và tránh tự đặt số liệu về các cửa hàng đóng cửa."
+   ],
+   "phrases": [
+    {
+     "en": "out-of-town retail",
+     "vi": "hoạt động bán lẻ ở ngoại ô"
+    },
+    {
+     "en": "undercut independent shops on price",
+     "vi": "bán với giá thấp hơn các cửa hàng độc lập"
+    },
+    {
+     "en": "within walking distance",
+     "vi": "ở khoảng cách có thể đi bộ tới"
+    },
+    {
+     "en": "footfall in the town centre",
+     "vi": "lượng khách qua lại ở trung tâm thị trấn"
+    },
+    {
+     "en": "pass a cost on to shoppers",
+     "vi": "chuyển một khoản chi phí sang cho người mua chịu"
+    },
+    {
+     "en": "go out of business",
+     "vi": "phải ngừng kinh doanh"
+    },
+    {
+     "en": "a one-way process",
+     "vi": "một quá trình khó đảo ngược"
+    },
+    {
+     "en": "at the checkout",
+     "vi": "tại quầy thanh toán"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_t2od_11_discussion_phones_in_schools",
+   "title": "Mobile Phones During the School Day",
+   "topic": "Education",
+   "outline": [
+    "Mở bài giới thiệu hai quan điểm và nêu giải pháp theo độ tuổi. Nhà trường nên cất điện thoại của học sinh các lớp dưới trong suốt ngày học và dạy học sinh các lớp trên cách tự quản lý việc sử dụng điện thoại.",
+    "Thân bài 1 giải thích vì sao học sinh cần được thực hành. Nếu luôn bị thu điện thoại, các em có thể lúng túng khi phải tự kiểm soát thói quen này lúc vào đại học hoặc đi làm.",
+    "Thân bài 2 lập luận rằng học sinh cần tập trung thì mới học được. Ngay cả khi điện thoại nằm im trong túi, việc chờ tin nhắn vẫn có thể khiến các em mất tập trung.",
+    "Kết bài giải thích vì sao nên cất điện thoại ở những năm đầu rồi từng bước cho học sinh lớn hơn tự quản lý.",
+    "Dùng thì hiện tại đơn để nói về thói quen và câu điều kiện để nêu hệ quả. Tránh tự đặt số liệu về thời gian dùng điện thoại hoặc phê phán công nghệ nói chung."
+   ],
+   "phrases": [
+    {
+     "en": "pay attention to the lesson",
+     "vi": "chú ý nghe giảng"
+    },
+    {
+     "en": "hold pupils' attention",
+     "vi": "duy trì sự chú ý của học sinh"
+    },
+    {
+     "en": "in the back of the mind",
+     "vi": "vẫn thấp thoáng trong tâm trí"
+    },
+    {
+     "en": "acquire a skill",
+     "vi": "học được một kỹ năng"
+    },
+    {
+     "en": "at the school gate",
+     "vi": "ở cổng trường"
+    },
+    {
+     "en": "phase in new rules",
+     "vi": "từng bước áp dụng các quy định mới"
+    },
+    {
+     "en": "develop self-regulation",
+     "vi": "rèn khả năng tự kiểm soát"
+    },
+    {
+     "en": "keep phones out of reach",
+     "vi": "để điện thoại ngoài tầm với"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "the schools must decide",
+     "right": "schools must decide",
+     "reason": "The sentence refers to schools in general, so the plural noun takes no definite article."
+    },
+    {
+     "wrong": "when he finishes the school and goes to the university or to the job",
+     "right": "when he finishes school and goes to university or starts a job",
+     "reason": "In British English, school and university take no article when referring to stages of education, and no particular job has been identified."
+    },
+    {
+     "wrong": "reading the news or the bank",
+     "right": "reading the news or doing online banking",
+     "reason": "The original coordination makes the bank an object of reading, which does not express the intended activity."
+    },
+    {
+     "wrong": "waiting a message",
+     "right": "waiting for a message",
+     "reason": "The verb wait requires the preposition for before the thing being awaited."
+    },
+    {
+     "wrong": "he is not concentrating in the lesson, also if the phone does not ring",
+     "right": "he is not concentrating on the lesson, even if the phone does not ring",
+     "reason": "Concentrate on identifies the focus of attention, and even if introduces the intended concession."
+    }
+   ]
+  },
+  {
+   "id": "wp_t2od_12_discussion_free_city_transport",
+   "title": "Who Should Pay for Urban Transport?",
+   "topic": "Society",
+   "outline": [
+    "Mở bài giới thiệu hai cách chi trả cho xe buýt và tàu điện. Nêu quan điểm nên dùng ngân sách để trợ giá phần lớn và giữ một mức vé thấp, đồng giá cho mọi chuyến.",
+    "Thân bài 1 trình bày lý do nên miễn vé. Tiền vé có thể khiến người thu nhập thấp phải bỏ chuyến đi, còn việc bán và kiểm tra vé cũng tốn kém.",
+    "Bổ sung lợi ích cho cộng đồng nếu nhiều người chuyển từ ô tô sang phương tiện công cộng, chẳng hạn như giảm ùn tắc và chi phí phát sinh do ùn tắc.",
+    "Thân bài 2 giải thích vì sao hành khách nên góp phần trả chi phí chuyến đi. Nếu dùng hết phần ngân sách còn lại để miễn vé, thành phố sẽ khó tăng số chuyến hoặc mở thêm chuyến tối cho người tan ca muộn.",
+    "Kết bài nhấn mạnh lợi ích của dịch vụ giá rẻ, chạy thường xuyên và đề xuất ưu đãi cho người khó khăn. Dùng thì hiện tại đơn để lập luận, tránh tự đặt số liệu về giá vé hoặc lượng khách."
+   ],
+   "phrases": [
+    {
+     "en": "free at the point of use",
+     "vi": "miễn phí khi sử dụng dịch vụ"
+    },
+    {
+     "en": "cover the cost of each journey",
+     "vi": "trang trải chi phí cho từng chuyến đi"
+    },
+    {
+     "en": "a turn-up-and-go service",
+     "vi": "dịch vụ có nhiều chuyến đến mức hành khách không cần xem trước giờ chạy"
+    },
+    {
+     "en": "run every ten minutes",
+     "vi": "cứ mười phút có một chuyến"
+    },
+    {
+     "en": "an evening service",
+     "vi": "dịch vụ vận tải vào buổi tối"
+    },
+    {
+     "en": "divert funds from service improvements",
+     "vi": "chuyển kinh phí dành cho việc cải thiện dịch vụ sang mục đích khác"
+    },
+    {
+     "en": "the marginal passenger",
+     "vi": "hành khách có thể quyết định đi hay không tùy vào một thay đổi nhỏ về giá vé hoặc dịch vụ"
+    },
+    {
+     "en": "take a car off the road",
+     "vi": "giảm bớt một chiếc ô tô lưu thông trên đường"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

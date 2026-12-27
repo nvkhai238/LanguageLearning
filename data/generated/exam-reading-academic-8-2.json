@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 14,
+   "explanation": "Đoạn A cho biết kiều hối thuộc nhóm dòng tiền khó theo dõi nhất và thường không được thống kê đầy đủ vì tiền được gửi thành hàng nghìn khoản nhỏ đến các hộ gia đình. Bài đọc nêu rõ cả hiện tượng lẫn nguyên nhân nên chọn TRUE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 15,
+   "explanation": "Đoạn B cho biết chi phí giảm trên những tuyến có dịch vụ chuyển tiền qua điện thoại nhưng lại tăng trên những tuyến có quy định kiểm soát chặt chẽ hơn. Vì vậy, từ \"every\" khiến nhận định này sai, nên chọn FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 16,
+   "explanation": "Đoạn C đề cập đến học phí để giải thích vì sao một khoản đầu tư cho tương lai lại được tính là chi tiêu tiêu dùng. Bài đọc không so sánh số tiền dành cho việc học giữa các hộ nhận và không nhận kiều hối, nên chọn NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 17,
+   "explanation": "Đoạn D khẳng định \"remittances rise when the home economy falters\" vì người gửi quan tâm đến nhu cầu của gia đình. Khi kinh tế gặp khó khăn, vốn đầu tư tư nhân rút đi còn kiều hối lại tăng, nên chọn TRUE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 18,
+   "explanation": "Theo khảo sát của Ibarra ở đoạn E, việc chăm sóc trẻ gần như hoàn toàn do các bà và chị gái đảm nhận. Cụm \"almost never on anyone paid to do it\" cho thấy người được thuê hầu như không đảm nhận việc này, nên chọn FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 19,
+   "explanation": "Đoạn F bàn về lý do người lao động trở về và khả năng áp dụng tay nghề đã học ở nước ngoài. Bài đọc không đề cập đến việc mở doanh nghiệp hay so sánh khả năng khởi nghiệp của người trở về với người ở lại nước ngoài, nên chọn NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 20,
+   "explanation": "Đoạn F cho biết các văn bản chính sách cho rằng người lao động trở về mang theo \"skills acquired abroad\", tức những kỹ năng chuyên môn đã học ở nước ngoài. Chọn A vì \"expertise\" chỉ năng lực chuyên môn họ mang về, còn H \"training\" chỉ quá trình đào tạo.",
+   "keyProblem": ""
+  },
+  {
+   "n": 21,
+   "explanation": "Đoạn F kể về một thợ xây trở về vùng trồng cây ăn quả, nơi không ai cần đến tay nghề của anh. Chọn E vì \"openings\" chỉ cơ hội việc làm, còn F \"shortages\" là tình trạng thiếu hụt nhân lực, hàm ý địa phương đang cần người làm nghề đó.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Đoạn G cho biết \"take-up has been modest almost everywhere they have been tried\", nghĩa là mức độ tham gia ở hầu hết những nơi triển khai đều thấp. Chọn G vì \"sluggish\" diễn tả sự hưởng ứng yếu ớt, còn C \"generous\" có thể mô tả mức hỗ trợ của chương trình.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Đoạn G viết \"The money is a transfer between households\" và giải thích rằng lý do gửi tiền chỉ người trong gia đình mới hiểu rõ. Vì vậy, chọn B \"families\". Các bộ trưởng ở D không phải là những người gửi và nhận tiền trong giao dịch này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Đoạn B cho biết phần lớn công ty thu phí theo từng giao dịch. Với cùng một mức phí, số tiền gửi càng nhỏ thì phí càng chiếm tỷ lệ lớn, nên chọn A. Đoạn G không cho rằng phí chuyển tiền khiến các chương trình của chính phủ ít người tham gia như cách ghép với D ngụ ý.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Theo đoạn C, học phí có thể giúp người học tăng thu nhập trong tương lai nhưng lại được xếp vào chi tiêu tiêu dùng. Vì vậy, số liệu thống kê ghi nhận mức đầu tư từ kiều hối thấp hơn thực tế, nên chọn B. Việc chăm sóc trẻ ở E xuất phát từ sự vắng mặt của người lớn trong gia đình.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Đoạn D giải thích rằng người gửi tiền đáp ứng nhu cầu của gia đình nên khi kinh tế quê nhà gặp khó khăn, họ thường gửi nhiều tiền hơn. Kiều hối vì thế tăng đúng lúc các dòng vốn khác rút đi, phù hợp với C. Đáp án F nói về những người trở về nước, không liên quan đến động cơ gửi tiền.",
+   "keyProblem": ""
+  }
+ ]
+}

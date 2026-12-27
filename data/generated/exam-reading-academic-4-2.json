@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 14,
+   "explanation": "Đoạn B mô tả toàn bộ quy trình sàng lọc, từ lúc gửi lời mời đến khi có chẩn đoán hoặc quay lại lịch kiểm tra định kỳ, nên chọn iv. Chi phí thấp chỉ là một tiêu chí chọn xét nghiệm ban đầu. Đoạn này không nói về chi phí vận hành chương trình (iii) hay cách phát minh ra xét nghiệm (vi).",
+   "keyProblem": ""
+  },
+  {
+   "n": 15,
+   "explanation": "Trong ví dụ ở đoạn C, cứ một kết quả dương tính thật thì có tới 50 kết quả dương tính giả. Đoạn này giải thích vì sao phần lớn người có kết quả dương tính lại không mắc bệnh, nên chọn ii. Độ chính xác của xét nghiệm chỉ là một yếu tố trong phép tính, không liên quan đến cách phát minh ra xét nghiệm (vi).",
+   "keyProblem": ""
+  },
+  {
+   "n": 16,
+   "explanation": "Đoạn D giải thích rằng chẩn đoán quá mức là phát hiện đúng một bất thường có thật nhưng sẽ không bao giờ gây triệu chứng trong suốt đời người đó, nên chọn v. Đáp án ii nói về dương tính giả ở đoạn C, khi người có kết quả dương tính thực ra không mắc bệnh.",
+   "keyProblem": ""
+  },
+  {
+   "n": 17,
+   "explanation": "Đoạn E cho thấy nếu bệnh được phát hiện sớm hơn 5 năm nhưng ngày mất vẫn như cũ, thời gian sống tính từ lúc chẩn đoán sẽ tăng thêm 5 năm. Mức tăng này chỉ có trên số liệu, nên chọn vii. Đáp án v nói về việc phát hiện bất thường không gây triệu chứng ở đoạn D.",
+   "keyProblem": ""
+  },
+  {
+   "n": 18,
+   "explanation": "Đoạn F giải thích cách chương trình xác định độ tuổi và khoảng cách giữa các lần sàng lọc để quyết định ai được nhận thư mời, nên chọn i. Những người đề nghị mở rộng tiêu chí muốn được tham gia, nên không có chuyện phải thuyết phục họ như đáp án viii.",
+   "keyProblem": ""
+  },
+  {
+   "n": 19,
+   "explanation": "Đoạn B viết \"an invitation, sent by post or message to everyone inside a defined age band\", nên điền \"invitation\". Từ \"letter\" không phù hợp vì đứng trước chỗ trống là \"An\", còn \"letter\" bắt đầu bằng một phụ âm.",
+   "keyProblem": ""
+  },
+  {
+   "n": 20,
+   "explanation": "Đoạn B viết \"The person who accepts attends for a first test\", nên điền \"test\". Từ \"investigation\" chỉ lần kiểm tra chuyên sâu hơn, dành cho những người có kết quả ban đầu vượt ngưỡng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 21,
+   "explanation": "Đoạn B dùng cụm \"a threshold fixed in advance\", nghĩa là một ngưỡng được ấn định trước để đối chiếu với kết quả xét nghiệm. Vì vậy, điền \"threshold\". Cụm \"the line\" ở câu tiếp theo chỉ nhắc lại ngưỡng vừa nêu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Đoạn B viết \"recalled for a second and more precise investigation\", nên điền \"investigation\". Bài đọc dùng \"test\" cho xét nghiệm ban đầu, còn \"diagnosis\" là kết quả thu được sau lần kiểm tra chuyên sâu này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Cuối đoạn A có cụm \"creating patients out of the healthy\", nghĩa là biến người khỏe mạnh thành bệnh nhân, nên đáp án là \"patients\". Câu hỏi hỏi họ trở thành ai, còn \"anxiety\" chỉ cảm giác lo lắng mà họ phải trải qua.",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Đoạn C gọi kết quả dương tính ở người không mắc bệnh là \"a false positive\". Bạn có thể trả lời \"false positive\" hoặc \"a false positive\". Cụm \"second look\" chỉ việc kiểm tra lại sau đó, không phải tên của kết quả.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Đoạn E gọi hiện tượng thời gian sống tính từ lúc chẩn đoán tăng lên dù người bệnh không sống lâu hơn là \"lead-time bias\". Cụm \"known as\" giới thiệu tên cần điền. Đừng nhầm với \"overdiagnosis\" ở đoạn D, vốn liên quan đến loại bất thường được phát hiện, chứ không phải thời điểm phát hiện.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Đoạn G viết \"The letter sets out the benefits and the harms in the same type size\", nên đáp án là \"the harms\" hoặc \"harms\". Việc trình bày số liệu trên mỗi 1.000 người là một thay đổi khác, không liên quan đến cỡ chữ.",
+   "keyProblem": ""
+  }
+ ]
+}

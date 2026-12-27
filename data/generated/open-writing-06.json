@@ -1,0 +1,163 @@
+{
+ "items": [
+  {
+   "id": "wp_core_t2_two_part_news_on_social_media",
+   "title": "Getting News Through Social Media",
+   "topic": "Society",
+   "outline": [
+    "Mở bài nêu ý chính xuyên suốt hai câu hỏi. Người đọc được xem tin miễn phí vì các nền tảng kiếm tiền từ quảng cáo dựa trên sự chú ý của họ.",
+    "Ở đoạn thân bài thứ nhất, giải thích vì sao việc đọc tin trên mạng xã hội vừa ít tốn kém vừa tiện lợi. Tin tức xuất hiện ngay trong ứng dụng người dùng đang mở.",
+    "Phân tích thêm sức hút của việc trao đổi tin tức với người quen. Có thể lấy ví dụ một người hàng xóm đăng ảnh đường bị ngập để mọi người cùng bình luận.",
+    "Ở đoạn thân bài thứ hai, giải thích vì sao nguồn thu phụ thuộc vào lượt xem khiến các tòa soạn khó duy trì những công việc tốn kém như theo dõi hoạt động của hội đồng địa phương.",
+    "Phân tích cách các nền tảng ưu tiên những tin dễ gây phẫn nộ, khiến thông tin sai lệch có thể lan rộng hơn lời đính chính.",
+    "Kết bài liên hệ sự tiện lợi của việc đọc tin miễn phí với những hệ quả đối với xã hội. Tránh tự đặt ra số liệu để minh họa."
+   ],
+   "phrases": [
+    {
+     "en": "free at the point of use",
+     "vi": "miễn phí khi sử dụng"
+    },
+    {
+     "en": "come across a story",
+     "vi": "tình cờ đọc được một bản tin"
+    },
+    {
+     "en": "break a story",
+     "vi": "là người đầu tiên đưa tin về một sự việc"
+    },
+    {
+     "en": "hold public officials to account",
+     "vi": "buộc các quan chức phải giải trình về việc làm của mình"
+    },
+    {
+     "en": "go unreported",
+     "vi": "không được báo chí đưa tin"
+    },
+    {
+     "en": "be ranked by predicted reactions",
+     "vi": "được xếp hạng dựa trên phản ứng dự kiến của người đọc"
+    },
+    {
+     "en": "reach a wider audience",
+     "vi": "tiếp cận được nhiều độc giả hơn"
+    },
+    {
+     "en": "at somebody else's cost",
+     "vi": "do người khác chịu chi phí"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_a1_01_bar_recycling_materials",
+   "title": "Household Recycling Rates in Verdon",
+   "topic": "Environment",
+   "outline": [
+    "Mở bài giới thiệu tỷ lệ từng loại vật liệu thải ra được thu gom để tái chế tại Verdon năm 2023. Dùng thì quá khứ đơn khi mô tả số liệu.",
+    "Trong phần tổng quan, nêu rõ năm loại vật liệu có tỷ lệ thu gom từ 61% trở lên, trong khi ba loại còn lại chỉ đạt tối đa 34%. Chai thủy tinh đứng đầu và màng nhựa đứng cuối.",
+    "Ở đoạn thân bài thứ nhất, so sánh chai thủy tinh (78%) với lon nhôm (71%), rồi nhóm bìa các tông (66%), giấy báo (63%) và lon thép (61%) vì các tỷ lệ này khá sát nhau.",
+    "Ở đoạn thân bài thứ hai, nêu tỷ lệ của chai nhựa (34%), hàng dệt may (14%) và màng nhựa (9%). Nhấn mạnh rằng tỷ lệ của chai nhựa chưa bằng một nửa tỷ lệ của chai thủy tinh.",
+    "Biểu đồ chỉ có số liệu của một năm nên tránh dùng từ chỉ sự tăng giảm. Mỗi tỷ lệ được tính trên lượng thải ra của chính loại vật liệu đó, không phải trên tổng lượng rác."
+   ],
+   "phrases": [
+    {
+     "en": "be collected for recycling",
+     "vi": "được thu gom để tái chế"
+    },
+    {
+     "en": "a recovery rate of 78%",
+     "vi": "tỷ lệ thu hồi đạt 78%"
+    },
+    {
+     "en": "lag far behind glass bottles",
+     "vi": "có tỷ lệ thu gom thấp hơn nhiều so với chai thủy tinh"
+    },
+    {
+     "en": "cluster at around 65%",
+     "vi": "tập trung quanh mức 65%"
+    },
+    {
+     "en": "at less than half the rate of glass bottles",
+     "vi": "với tỷ lệ chưa bằng một nửa tỷ lệ của chai thủy tinh"
+    },
+    {
+     "en": "the gap between steel cans and plastic bottles",
+     "vi": "chênh lệch về tỷ lệ thu gom giữa lon thép và chai nhựa"
+    },
+    {
+     "en": "be separated by a margin of five percentage points",
+     "vi": "chênh nhau năm điểm phần trăm"
+    },
+    {
+     "en": "the lowest collection rate",
+     "vi": "tỷ lệ thu gom thấp nhất"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "This is much lower than the materials I mentioned before, and it is not even a half of glass bottles.",
+     "right": "This rate was much lower than those for the materials I mentioned before, and it was less than half the rate for glass bottles.",
+     "reason": "The sentence incorrectly compares a percentage with physical materials instead of comparing their collection rates."
+    },
+    {
+     "wrong": "plastic film increased less than all the other materials",
+     "right": "plastic film had the lowest collection rate of all the materials",
+     "reason": "The chart covers only 2023 and therefore shows no increase or decrease over time."
+    }
+   ]
+  },
+  {
+   "id": "wp_a1_02_bar_hospital_waiting_times",
+   "title": "Outpatient Waiting Times in Norland",
+   "topic": "Health",
+   "outline": [
+    "Mở bài giới thiệu số ngày chờ trung bình tại bảy phòng khám ngoại trú ở Norland năm 2024, tính từ khi bệnh nhân được chuyển khám đến ngày hẹn đầu tiên mà phòng khám đề xuất. Dùng thì quá khứ đơn để mô tả số liệu.",
+    "Trong phần tổng quan, chia các phòng khám thành nhóm có thời gian chờ dài và nhóm có thời gian chờ ngắn. Nêu rõ khoa phẫu thuật chỉnh hình có thời gian chờ dài nhất, còn khoa sản có thời gian chờ ngắn hơn hẳn các khoa khác.",
+    "Ở đoạn thân bài thứ nhất, so sánh thời gian chờ tại khoa phẫu thuật chỉnh hình (96 ngày), phòng khám mắt (84 ngày) và phòng khám da liễu (71 ngày).",
+    "Ở đoạn thân bài thứ hai, nhóm phòng khám tim mạch (40 ngày), phòng khám nhi (36 ngày) và khoa vật lý trị liệu (33 ngày). Sau đó, đối chiếu với khoa sản, nơi bệnh nhân chỉ phải chờ trung bình 11 ngày.",
+    "Dùng “longer than” khi so sánh hai khoảng thời gian chờ. Không suy đoán nguyên nhân chờ lâu vì biểu đồ không cung cấp thông tin này."
+   ],
+   "phrases": [
+    {
+     "en": "wait for an appointment",
+     "vi": "chờ đến lịch hẹn khám"
+    },
+    {
+     "en": "an average wait of 96 days",
+     "vi": "thời gian chờ trung bình là 96 ngày"
+    },
+    {
+     "en": "be offered a first appointment",
+     "vi": "được đề xuất lịch khám đầu tiên"
+    },
+    {
+     "en": "at the other end of the scale",
+     "vi": "ở đầu đối diện của bảng xếp hạng"
+    },
+    {
+     "en": "three times as long as the wait for maternity care",
+     "vi": "dài gấp ba lần thời gian chờ khám sản"
+    },
+    {
+     "en": "cluster within a few days of one another",
+     "vi": "chỉ chênh nhau vài ngày"
+    },
+    {
+     "en": "a wait of over three months",
+     "vi": "thời gian chờ hơn ba tháng"
+    },
+    {
+     "en": "stand apart from the other clinics",
+     "vi": "khác biệt rõ rệt so với các phòng khám còn lại"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "the smallest amount of days",
+     "right": "the smallest number of days",
+     "reason": "The plural countable noun “days” takes “number” rather than “amount” in standard written English."
+    }
+   ]
+  }
+ ]
+}

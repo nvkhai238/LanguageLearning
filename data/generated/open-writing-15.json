@@ -1,0 +1,189 @@
+{
+ "items": [
+  {
+   "id": "wp_a2_09_map_marlow_road_plan",
+   "title": "Redevelopment of Marlow Road",
+   "topic": "Society",
+   "outline": [
+    "Dùng thì hiện tại đơn để mô tả hiện trạng và cấu trúc would hoặc is to be để trình bày phương án cải tạo.",
+    "Nêu tổng quan rằng diện tích dành cho xe cơ giới sẽ giảm, còn người đi xe đạp, người đi bộ và người sử dụng phương tiện công cộng sẽ có thêm tiện ích.",
+    "Chỉ ra bốn khu vực được giữ nguyên gồm dãy nhà liền kề, khu mua sắm, sân thể thao và các cửa hàng ở góc phố.",
+    "Nhóm các thay đổi trên đường Marlow vào một đoạn. Số làn xe sẽ giảm từ bốn xuống hai, có thêm đường dành cho xe đạp, vòng xuyến được thay bằng ngã tư có đèn tín hiệu và hầm đi bộ bị dỡ bỏ.",
+    "Mô tả riêng khu phía nam, nơi bãi đỗ xe sẽ trở thành khu chung cư, bến xe buýt được cải tạo thành điểm trung chuyển có trạm xe điện và một quảng trường trồng cây sẽ được xây dựng.",
+    "Không đánh giá phương án quy hoạch hoặc suy đoán số lượng ô tô sẽ giảm."
+   ],
+   "phrases": [
+    {
+     "en": "be given over to cyclists",
+     "vi": "được dành cho người đi xe đạp"
+    },
+    {
+     "en": "be cut to two lanes",
+     "vi": "được thu hẹp xuống còn hai làn xe"
+    },
+    {
+     "en": "be laid out as a public square",
+     "vi": "được bố trí thành quảng trường công cộng"
+    },
+    {
+     "en": "be rebuilt as a bus interchange",
+     "vi": "được xây dựng lại thành điểm trung chuyển xe buýt"
+    },
+    {
+     "en": "at its midpoint",
+     "vi": "ở chính giữa tuyến đường"
+    },
+    {
+     "en": "is to be removed",
+     "vi": "dự kiến sẽ bị dỡ bỏ"
+    },
+    {
+     "en": "make provision for pedestrians",
+     "vi": "bố trí tiện ích cho người đi bộ"
+    },
+    {
+     "en": "a signal-controlled crossroads",
+     "vi": "ngã tư có đèn tín hiệu giao thông"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "it replaces two open sites in the south with buildings",
+     "right": "it changes the use of two sites in the south",
+     "reason": "The maps show a car park and a bus depot, and the proposed interchange is not explicitly shown as a building."
+    }
+   ]
+  },
+  {
+   "id": "wp_a2_10_map_thornbay_coast",
+   "title": "Changes to the Thornbay Coast",
+   "topic": "Environment",
+   "outline": [
+    "Dùng thì quá khứ đơn cho cả hai mốc thời gian. Có thể dùng quá khứ hoàn thành để nhấn mạnh những thay đổi đã diễn ra tính đến năm 2015.",
+    "Nêu tổng quan rằng biển lấn sâu hơn vào đất liền, một số công trình được di dời hoặc không còn xuất hiện, còn đường Coast Road và đất nông nghiệp vẫn giữ nguyên.",
+    "Mô tả những thay đổi dọc bờ biển. Mép vách đá lùi về phía bắc, bãi cát phía tây nam vừa ngắn vừa hẹp hơn và cầu tàu đánh cá phía đông nam biến mất.",
+    "Nhóm các thay đổi về công trình vào đoạn tiếp theo. Khu nhà nghỉ thay thế bãi đỗ xe nhà lưu động ở phía tây, hải đăng phía đông được dời vào sâu hơn trong đất liền và bờ kè đá được xây ở phía đông nam.",
+    "Dùng từ chỉ phương hướng để xác định vị trí từng thay đổi. Không suy đoán nguyên nhân hoặc kết luận rằng bờ biển đã an toàn hơn."
+   ],
+   "phrases": [
+    {
+     "en": "retreat inland",
+     "vi": "lùi sâu vào đất liền"
+    },
+    {
+     "en": "lose ground to the sea",
+     "vi": "bị biển lấn dần"
+    },
+    {
+     "en": "be set back from the cliff edge",
+     "vi": "nằm cách mép vách đá một khoảng"
+    },
+    {
+     "en": "be relocated inland",
+     "vi": "được di dời vào sâu hơn trong đất liền"
+    },
+    {
+     "en": "line the shore",
+     "vi": "trải dọc theo bờ biển"
+    },
+    {
+     "en": "on the seaward side of Coast Road",
+     "vi": "ở phía đường Coast Road hướng ra biển"
+    },
+    {
+     "en": "shrink in size",
+     "vi": "thu hẹp về diện tích"
+    },
+    {
+     "en": "at the foot of the cliff",
+     "vi": "dưới chân vách đá"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "By 2015 the cliff edge has moved to the north and the beach became much smaller.",
+     "right": "By 2015 the cliff edge had moved to the north and the beach had become much smaller.",
+     "reason": "The present perfect is incompatible with a completed past reference point, and the past perfect expresses both changes completed by 2015."
+    },
+    {
+     "wrong": "The jetty is not there any more.",
+     "right": "The jetty was no longer there in 2015.",
+     "reason": "The map shows the absence of the jetty in 2015, so the description requires a past tense."
+    },
+    {
+     "wrong": "In 2015 there are holiday lodges in the same area but they are further from the cliff edge.",
+     "right": "In 2015 there were holiday lodges in the same area, slightly further north than the former caravan park.",
+     "reason": "The year 2015 requires a past tense, and the maps show that the lodges were further north but actually closer to the retreating cliff edge."
+    },
+    {
+     "wrong": "So the coast is safer now than in 1975.",
+     "right": "By 2015, rock sea defences lined the south-eastern shore.",
+     "reason": "The maps show the construction of sea defences but provide no evidence that the coast became safer or remains so today."
+    }
+   ]
+  },
+  {
+   "id": "wp_a2_11_mixed_household_waste",
+   "title": "Household Waste and Recycling in Norland",
+   "topic": "Environment",
+   "outline": [
+    "Dùng thì quá khứ đơn để mô tả số liệu vì cả hai biểu đồ đều kết thúc vào năm 2024.",
+    "Trong phần tổng quan, nêu rằng tỷ lệ tái chế của cả ba nhóm vật liệu đều tăng và giấy cùng bìa các tông đã vượt thủy tinh. Rác thực phẩm và rác vườn chiếm tỷ trọng lớn nhất nhưng không có trong biểu đồ đường.",
+    "Dành một đoạn cho cơ cấu rác theo khối lượng năm 2024. So sánh rác thực phẩm và rác vườn (34%), giấy và bìa các tông (22%) và nhựa (18%), rồi nhóm thủy tinh (10%), kim loại (6%) và các loại khác (10%).",
+    "Ở đoạn tiếp theo, so sánh tỷ lệ tái chế giấy và bìa các tông tăng từ 28% lên 70% với thủy tinh tăng từ 40% lên 60%. Nêu thời điểm giấy và bìa các tông vượt thủy tinh vào khoảng năm 2014.",
+    "Nhấn mạnh rằng tỷ lệ tái chế nhựa tăng từ 6% lên 34%, tăng mạnh nhất nếu xét theo tỷ lệ tương đối nhưng vẫn thấp nhất trong ba nhóm.",
+    "Phân biệt tỷ trọng của từng loại rác trong tổng khối lượng với tỷ lệ tái chế của chính loại đó. Dùng điểm phần trăm khi tính chênh lệch giữa hai tỷ lệ và tránh suy ra khối lượng tái chế."
+   ],
+   "phrases": [
+    {
+     "en": "make up a substantial share of household waste",
+     "vi": "chiếm một phần đáng kể trong tổng lượng rác sinh hoạt"
+    },
+    {
+     "en": "account for almost a fifth of the total",
+     "vi": "chiếm gần một phần năm tổng số"
+    },
+    {
+     "en": "be sent for recycling",
+     "vi": "được đưa đi tái chế"
+    },
+    {
+     "en": "pull ahead of glass",
+     "vi": "vượt thủy tinh về tỷ lệ tái chế"
+    },
+    {
+     "en": "lag behind the other two materials",
+     "vi": "có tỷ lệ tái chế thấp hơn hai nhóm vật liệu còn lại"
+    },
+    {
+     "en": "the remaining quarter",
+     "vi": "một phần tư còn lại"
+    },
+    {
+     "en": "in proportional terms",
+     "vi": "xét về mức tăng tương đối"
+    },
+    {
+     "en": "by weight",
+     "vi": "tính theo khối lượng"
+    },
+    {
+     "en": "rise by 42 percentage points",
+     "vi": "tăng 42 điểm phần trăm"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "a third of the waste never reaches the graph",
+     "right": "half of the waste consists of materials not covered by the graph",
+     "reason": "The three materials excluded from the line graph account for 34% plus 6% plus 10%, which equals 50% of household waste."
+    },
+    {
+     "wrong": "half again as much as paper and card at 22%",
+     "right": "just over half again as much as paper and card at 22%",
+     "reason": "Exactly half again as much as 22% is 33%, whereas food and garden waste accounted for 34%."
+    }
+   ]
+  }
+ ]
+}

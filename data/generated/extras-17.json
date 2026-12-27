@@ -1,0 +1,974 @@
+{
+ "items": [
+  {
+   "word": "mathematical",
+   "image": true,
+   "collocations": [
+    "mathematical model",
+    "mathematical skills",
+    "mathematical calculation"
+   ],
+   "family": [
+    "mathematics (n.)",
+    "mathematically (adv.)",
+    "mathematician (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "adjustment",
+   "image": true,
+   "collocations": [
+    "make an adjustment",
+    "minor adjustment"
+   ],
+   "family": [
+    "adjust (v.)",
+    "adjustable (adj.)",
+    "readjust (v.)"
+   ],
+   "synonyms": [
+    "modification",
+    "alteration"
+   ]
+  },
+  {
+   "word": "oath",
+   "image": true,
+   "collocations": [
+    "take an oath",
+    "swear an oath",
+    "under oath",
+    "break an oath"
+   ],
+   "family": [],
+   "synonyms": [
+    "vow",
+    "pledge"
+   ]
+  },
+  {
+   "word": "arctic",
+   "image": true,
+   "collocations": [
+    "arctic fox",
+    "arctic conditions"
+   ],
+   "family": [],
+   "synonyms": [
+    "polar"
+   ]
+  },
+  {
+   "word": "scent",
+   "image": true,
+   "collocations": [
+    "a delicate scent",
+    "the scent of flowers"
+   ],
+   "family": [
+    "scented (adj.)",
+    "unscented (adj.)"
+   ],
+   "synonyms": [
+    "smell",
+    "fragrance"
+   ]
+  },
+  {
+   "word": "justify",
+   "image": true,
+   "collocations": [
+    "justify a decision",
+    "justify the cost",
+    "justify doing something"
+   ],
+   "family": [
+    "justification (n.)",
+    "justifiable (adj.)",
+    "justifiably (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "affordable",
+   "image": true,
+   "collocations": [
+    "affordable housing",
+    "affordable prices",
+    "affordable healthcare"
+   ],
+   "family": [
+    "afford (v.)",
+    "affordability (n.)",
+    "unaffordable (adj.)"
+   ],
+   "synonyms": [
+    "reasonably priced"
+   ]
+  },
+  {
+   "word": "insult",
+   "image": false,
+   "collocations": [
+    "a personal insult",
+    "add insult to injury"
+   ],
+   "family": [
+    "insulting (adj.)",
+    "insulted (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "acquisition",
+   "image": true,
+   "collocations": [
+    "language acquisition",
+    "acquisition of skills"
+   ],
+   "family": [
+    "acquire (v.)",
+    "acquired (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "glow",
+   "image": false,
+   "collocations": [
+    "a warm glow"
+   ],
+   "family": [
+    "glowing (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "herb",
+   "image": true,
+   "collocations": [
+    "fresh herbs",
+    "dried herbs",
+    "herb garden"
+   ],
+   "family": [
+    "herbal (adj.)",
+    "herbalist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "wealthy",
+   "image": true,
+   "collocations": [
+    "wealthy family",
+    "wealthy countries",
+    "wealthy individuals"
+   ],
+   "family": [
+    "wealth (n.)"
+   ],
+   "synonyms": [
+    "rich",
+    "affluent"
+   ]
+  },
+  {
+   "word": "cease",
+   "image": true,
+   "collocations": [
+    "cease operations",
+    "cease to exist",
+    "cease production",
+    "cease trading"
+   ],
+   "family": [
+    "cessation (n.)",
+    "ceaseless (adj.)",
+    "ceaselessly (adv.)"
+   ],
+   "synonyms": [
+    "stop",
+    "discontinue"
+   ]
+  },
+  {
+   "word": "berry",
+   "image": true,
+   "collocations": [
+    "wild berries",
+    "ripe berries",
+    "pick berries"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "hilarious",
+   "image": true,
+   "collocations": [
+    "hilarious story",
+    "hilarious comedy",
+    "absolutely hilarious"
+   ],
+   "family": [
+    "hilariously (adv.)",
+    "hilarity (n.)"
+   ],
+   "synonyms": [
+    "very funny",
+    "side-splitting"
+   ]
+  },
+  {
+   "word": "query",
+   "image": true,
+   "collocations": [
+    "answer a query",
+    "raise a query"
+   ],
+   "family": [],
+   "synonyms": [
+    "question",
+    "enquiry"
+   ]
+  },
+  {
+   "word": "wreck",
+   "image": true,
+   "collocations": [
+    "a car wreck"
+   ],
+   "family": [
+    "wreckage (n.)",
+    "wrecked (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "tackle",
+   "image": true,
+   "collocations": [
+    "tackle a problem",
+    "tackle inequality"
+   ],
+   "family": [],
+   "synonyms": [
+    "address",
+    "confront"
+   ]
+  },
+  {
+   "word": "swan",
+   "image": true,
+   "collocations": [
+    "a pair of swans",
+    "a swan's nest",
+    "black swan"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "waist",
+   "image": true,
+   "collocations": [
+    "waist size",
+    "around the waist",
+    "from the waist up"
+   ],
+   "family": [
+    "waistline (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "virtue",
+   "image": true,
+   "collocations": [
+    "moral virtue"
+   ],
+   "family": [
+    "virtuous (adj.)",
+    "virtuously (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "swift",
+   "image": true,
+   "collocations": [
+    "swift action",
+    "swift response",
+    "swift recovery"
+   ],
+   "family": [
+    "swiftly (adv.)",
+    "swiftness (n.)"
+   ],
+   "synonyms": [
+    "quick",
+    "rapid",
+    "speedy"
+   ]
+  },
+  {
+   "word": "rival",
+   "image": true,
+   "collocations": [
+    "a major rival",
+    "a rival company",
+    "rival teams"
+   ],
+   "family": [
+    "rivalry (n.)",
+    "unrivalled (adj.)"
+   ],
+   "synonyms": [
+    "competitor"
+   ]
+  },
+  {
+   "word": "assumption",
+   "image": true,
+   "collocations": [
+    "make an assumption",
+    "underlying assumption",
+    "challenge an assumption"
+   ],
+   "family": [
+    "assume (v.)",
+    "assumed (adj.)"
+   ],
+   "synonyms": [
+    "supposition",
+    "presumption"
+   ]
+  },
+  {
+   "word": "shrink",
+   "image": false,
+   "collocations": [],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "commonwealth",
+   "image": false,
+   "collocations": [
+    "the Commonwealth",
+    "Commonwealth countries",
+    "Commonwealth membership"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "audition",
+   "image": true,
+   "collocations": [
+    "attend an audition",
+    "hold auditions"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "crawl",
+   "image": true,
+   "collocations": [
+    "crawl on hands and knees",
+    "crawl along"
+   ],
+   "family": [
+    "crawler (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "axis",
+   "image": true,
+   "collocations": [
+    "rotate on its axis",
+    "axis of rotation"
+   ],
+   "family": [
+    "axial (adj.)",
+    "axially (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "absurd",
+   "image": true,
+   "collocations": [
+    "an absurd idea",
+    "an absurd claim",
+    "completely absurd"
+   ],
+   "family": [
+    "absurdity (n.)",
+    "absurdly (adv.)"
+   ],
+   "synonyms": [
+    "ridiculous",
+    "ludicrous"
+   ]
+  },
+  {
+   "word": "margin",
+   "image": false,
+   "collocations": [
+    "a wide margin"
+   ],
+   "family": [
+    "marginal (adj.)",
+    "marginally (adv.)"
+   ],
+   "synonyms": [
+    "gap"
+   ]
+  },
+  {
+   "word": "mortal",
+   "image": true,
+   "collocations": [
+    "mere mortals"
+   ],
+   "family": [
+    "mortality (n.)",
+    "immortal (adj.)",
+    "immortality (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "penguin",
+   "image": true,
+   "collocations": [
+    "penguin colony",
+    "penguin chick",
+    "penguin species"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "vaccine",
+   "image": true,
+   "collocations": [
+    "develop a vaccine",
+    "receive a vaccine",
+    "vaccine safety",
+    "vaccine development"
+   ],
+   "family": [
+    "vaccinate (v.)",
+    "vaccination (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "unconscious",
+   "image": true,
+   "collocations": [
+    "fall unconscious",
+    "remain unconscious"
+   ],
+   "family": [
+    "conscious (adj.)",
+    "unconsciousness (n.)",
+    "consciousness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "burial",
+   "image": true,
+   "collocations": [
+    "burial site",
+    "burial ground",
+    "burial customs"
+   ],
+   "family": [
+    "bury (v.)"
+   ],
+   "synonyms": [
+    "interment"
+   ]
+  },
+  {
+   "word": "transcript",
+   "image": false,
+   "collocations": [
+    "academic transcript"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "torch",
+   "image": true,
+   "collocations": [
+    "switch on a torch",
+    "a torch beam",
+    "carry a torch"
+   ],
+   "family": [],
+   "synonyms": [
+    "flashlight"
+   ]
+  },
+  {
+   "word": "sensible",
+   "image": true,
+   "collocations": [
+    "a sensible decision",
+    "a sensible approach",
+    "sensible advice"
+   ],
+   "family": [
+    "sensibly (adv.)",
+    "sense (n.)"
+   ],
+   "synonyms": [
+    "reasonable",
+    "practical",
+    "wise"
+   ]
+  },
+  {
+   "word": "donkey",
+   "image": true,
+   "collocations": [
+    "a pack donkey",
+    "ride a donkey",
+    "a donkey brays"
+   ],
+   "family": [],
+   "synonyms": [
+    "ass"
+   ]
+  },
+  {
+   "word": "explosive",
+   "image": true,
+   "collocations": [
+    "explosive materials",
+    "explosive force"
+   ],
+   "family": [
+    "explode (v.)",
+    "explosion (n.)",
+    "explosively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "rehearsal",
+   "image": true,
+   "collocations": [
+    "dress rehearsal",
+    "in rehearsal",
+    "rehearsal room"
+   ],
+   "family": [
+    "rehearse (v.)"
+   ],
+   "synonyms": [
+    "practice",
+    "run-through"
+   ]
+  },
+  {
+   "word": "risky",
+   "image": true,
+   "collocations": [
+    "a risky investment",
+    "risky behaviour",
+    "a risky strategy",
+    "highly risky"
+   ],
+   "family": [
+    "risk (n.)",
+    "risk (v.)",
+    "riskiness (n.)"
+   ],
+   "synonyms": [
+    "dangerous",
+    "hazardous"
+   ]
+  },
+  {
+   "word": "excessive",
+   "image": true,
+   "collocations": [
+    "excessive consumption",
+    "excessive pressure",
+    "excessive noise",
+    "excessive use of"
+   ],
+   "family": [
+    "excess (n.)",
+    "excessively (adv.)"
+   ],
+   "synonyms": [
+    "undue",
+    "inordinate"
+   ]
+  },
+  {
+   "word": "amateur",
+   "image": true,
+   "collocations": [
+    "amateur photographer",
+    "amateur athlete",
+    "amateur theatre"
+   ],
+   "family": [
+    "amateurish (adj.)",
+    "amateurism (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "carrier",
+   "image": true,
+   "collocations": [
+    "air carrier"
+   ],
+   "family": [
+    "carry (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "portable",
+   "image": true,
+   "collocations": [
+    "portable device",
+    "portable charger",
+    "portable equipment"
+   ],
+   "family": [
+    "portability (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "quest",
+   "image": true,
+   "collocations": [
+    "a quest for knowledge",
+    "in quest of",
+    "embark on a quest"
+   ],
+   "family": [],
+   "synonyms": [
+    "search",
+    "pursuit"
+   ]
+  },
+  {
+   "word": "hence",
+   "image": true,
+   "collocations": [
+    "hence the need for",
+    "hence the importance of"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "corps",
+   "image": false,
+   "collocations": [
+    "medical corps",
+    "diplomatic corps",
+    "press corps"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "mechanism",
+   "image": true,
+   "collocations": [
+    "coping mechanism",
+    "defence mechanism"
+   ],
+   "family": [
+    "mechanistic (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "chill",
+   "image": false,
+   "collocations": [
+    "chill the dough"
+   ],
+   "family": [
+    "chilled (adj.)",
+    "chilly (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "transit",
+   "image": true,
+   "collocations": [
+    "in transit",
+    "public transit",
+    "transit system"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "criteria",
+   "image": true,
+   "collocations": [
+    "meet the criteria",
+    "selection criteria",
+    "assessment criteria"
+   ],
+   "family": [
+    "criterion (n.)"
+   ],
+   "synonyms": [
+    "standards"
+   ]
+  },
+  {
+   "word": "premier",
+   "image": false,
+   "collocations": [
+    "a premier research institution"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "bulk",
+   "image": true,
+   "collocations": [
+    "the bulk of"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "suspension",
+   "image": true,
+   "collocations": [
+    "suspension of services"
+   ],
+   "family": [
+    "suspend (v.)",
+    "suspended (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "vertical",
+   "image": true,
+   "collocations": [
+    "a vertical line",
+    "vertical stripes",
+    "a vertical axis"
+   ],
+   "family": [
+    "vertically (adv.)",
+    "verticality (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "strap",
+   "image": true,
+   "collocations": [
+    "shoulder strap",
+    "adjustable strap"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "compliance",
+   "image": true,
+   "collocations": [
+    "compliance with regulations",
+    "ensure compliance",
+    "in compliance with"
+   ],
+   "family": [
+    "comply (v.)",
+    "compliant (adj.)",
+    "non-compliance (n.)"
+   ],
+   "synonyms": [
+    "adherence",
+    "conformity"
+   ]
+  },
+  {
+   "word": "diversity",
+   "image": true,
+   "collocations": [
+    "cultural diversity",
+    "biological diversity",
+    "promote diversity"
+   ],
+   "family": [
+    "diverse (adj.)",
+    "diversify (v.)",
+    "diversification (n.)"
+   ],
+   "synonyms": [
+    "variety"
+   ]
+  },
+  {
+   "word": "collaboration",
+   "image": true,
+   "collocations": [
+    "in collaboration with",
+    "close collaboration",
+    "international collaboration",
+    "collaboration between"
+   ],
+   "family": [
+    "collaborate (v.)",
+    "collaborative (adj.)",
+    "collaboratively (adv.)",
+    "collaborator (n.)"
+   ],
+   "synonyms": [
+    "cooperation",
+    "teamwork"
+   ]
+  },
+  {
+   "word": "goose",
+   "image": true,
+   "collocations": [
+    "wild geese",
+    "a flock of geese"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "fusion",
+   "image": true,
+   "collocations": [
+    "a fusion of styles",
+    "fusion cuisine"
+   ],
+   "family": [
+    "fuse (v.)"
+   ],
+   "synonyms": [
+    "merging",
+    "combination"
+   ]
+  },
+  {
+   "word": "structural",
+   "image": true,
+   "collocations": [
+    "structural damage",
+    "structural change",
+    "structural engineering",
+    "structural reform"
+   ],
+   "family": [
+    "structure (n.)",
+    "structure (v.)",
+    "structurally (adv.)",
+    "restructure (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "prophet",
+   "image": true,
+   "collocations": [
+    "a religious prophet",
+    "the teachings of a prophet"
+   ],
+   "family": [
+    "prophecy (n.)",
+    "prophesy (v.)",
+    "prophetic (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "verdict",
+   "image": true,
+   "collocations": [
+    "reach a verdict",
+    "a guilty verdict",
+    "return a verdict"
+   ],
+   "family": [],
+   "synonyms": [
+    "judgment",
+    "decision"
+   ]
+  },
+  {
+   "word": "hostile",
+   "image": true,
+   "collocations": [
+    "hostile to change",
+    "hostile reception",
+    "hostile environment",
+    "hostile forces"
+   ],
+   "family": [
+    "hostility (n.)"
+   ],
+   "synonyms": [
+    "unfriendly",
+    "antagonistic"
+   ]
+  },
+  {
+   "word": "voluntary",
+   "image": true,
+   "collocations": [
+    "voluntary work",
+    "voluntary participation",
+    "voluntary contributions"
+   ],
+   "family": [
+    "voluntarily (adv.)",
+    "volunteer (n.)",
+    "volunteer (v.)",
+    "involuntary (adj.)"
+   ],
+   "synonyms": [
+    "optional"
+   ]
+  },
+  {
+   "word": "forensic",
+   "image": true,
+   "collocations": [
+    "forensic science",
+    "forensic evidence",
+    "forensic analysis",
+    "forensic examination"
+   ],
+   "family": [
+    "forensically (adv.)",
+    "forensics (n.)"
+   ],
+   "synonyms": []
+  }
+ ]
+}

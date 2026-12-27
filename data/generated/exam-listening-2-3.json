@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "n": 21,
+   "explanation": "Đáp án B vì giảng viên yêu cầu hai sinh viên phải được quản lý căng tin đồng ý bằng văn bản, thể hiện qua cụm \"yes in writing\". Việc này phải hoàn tất trước khi mua cân nên A sai. Dev đã gửi email đến địa chỉ chung của bộ phận ăn uống nên C không phải việc cần làm tiếp theo.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Giảng viên chốt lại bằng câu \"Both, weighed separately\", nghĩa là cân riêng từng loại thức ăn thừa, nên chọn B. Giảng viên từng cân nhắc bỏ phần nghiên cứu ở bếp nhưng sau đó bác bỏ ý này. Nếu gom chung vào một thùng, họ sẽ không phân biệt được nguyên nhân gây lãng phí ở từng khâu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Đáp án B vì hai sinh viên phải đợi sáu tuần mới có chữ ký phê duyệt, trong khi cả dự án chỉ kéo dài bốn tuần. Dev ban đầu nói \"They said no\" nhưng lập tức đính chính rằng quản lý siêu thị rất hào hứng. Giảng viên chỉ tán thành quyết định mà hai sinh viên đã đưa ra.",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Giảng viên muốn hỏi mọi người đã ăn món gì, đói đến mức nào khi xếp hàng và có ăn hết phần của mình không, nên chọn B. Hỏi ý kiến chung về lãng phí thực phẩm là ý tưởng ban đầu của hai sinh viên mà giảng viên bác bỏ. Giảng viên cũng không yêu cầu hỏi thời gian xếp hàng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Đáp án A vì giảng viên nói \"you do need it the moment a photograph could identify somebody\" và yêu cầu nộp đơn xin phê duyệt về đạo đức nghiên cứu ngay trong tuần. Chỉ việc cân thùng rác mới không cần phê duyệt. Dev là người nói sẽ không dùng ảnh để phân tích nên B không trả lời đúng câu hỏi.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Ferris sẽ gửi hồ sơ giao hàng qua email vào thứ Năm và giảng viên nói ngay \"Take them\", nên chọn A. Chỉ cần một buổi chiều để xử lý số hồ sơ này là hai sinh viên có thể tăng gấp đôi lượng dữ liệu. Giảng viên không yêu cầu họ điều chỉnh kế hoạch.",
+   "keyProblem": ""
+  },
+  {
+   "n": 27,
+   "explanation": "Dù đánh giá phỏng vấn nhân viên phục vụ là ý tưởng thú vị nhất, giảng viên vẫn kết luận \"Not in four weeks\", nên chọn C. Hai sinh viên phải xin bốn giấy đồng thuận, chép lại nội dung phỏng vấn và áp dụng một phương pháp mã hóa dữ liệu mà họ chưa được học. Giảng viên đề nghị bỏ phần này khỏi dự án hiện tại.",
+   "keyProblem": ""
+  },
+  {
+   "n": 28,
+   "explanation": "Giảng viên đồng ý cho thử nghiệm nhưng yêu cầu hai sinh viên xác định và ghi lại trước những tình huống khiến họ phải thay đổi phương pháp, nên chọn B. Câu \"Do it\" dễ khiến bạn chọn A, nhưng kế hoạch ban đầu chỉ coi ngày thử nghiệm như một buổi tập dượt nên vẫn cần chỉnh sửa.",
+   "keyProblem": ""
+  },
+  {
+   "n": 29,
+   "explanation": "Đáp án C vì ở ký túc xá, sinh viên tự nấu ăn nên khó so sánh với căng tin. Nghiên cứu ở hai địa điểm cũng khiến họ khó đi sâu vào từng nơi. Giảng viên kết luận \"That isn't a comparison, it's a second project\", nghĩa là phần này phải tách thành một dự án khác.",
+   "keyProblem": ""
+  },
+  {
+   "n": 30,
+   "explanation": "Ban đầu giảng viên phản đối việc khảo sát cảm nghĩ của mọi người, nhưng sau đó đồng ý cho hỏi duy nhất một câu về số ngày mỗi tuần họ ăn ở căng tin. Lời dặn \"Do that, and only that, and think hard about the wording\" cho thấy hai sinh viên phải thu hẹp nội dung và cân nhắc kỹ cách đặt câu hỏi, nên chọn B.",
+   "keyProblem": ""
+  }
+ ]
+}

@@ -1,0 +1,958 @@
+{
+ "items": [
+  {
+   "word": "fellow",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "fellowship (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "blind",
+   "image": true,
+   "collocations": [
+    "blind passengers"
+   ],
+   "family": [
+    "blindness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "monster",
+   "image": true,
+   "collocations": [
+    "sea monster",
+    "a fictional monster"
+   ],
+   "family": [
+    "monstrous (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "suddenly",
+   "image": true,
+   "collocations": [
+    "suddenly appear",
+    "suddenly realise",
+    "stop suddenly"
+   ],
+   "family": [
+    "sudden (adj.)",
+    "suddenness (n.)"
+   ],
+   "synonyms": [
+    "abruptly"
+   ]
+  },
+  {
+   "word": "length",
+   "image": true,
+   "collocations": [
+    "in length"
+   ],
+   "family": [
+    "long (adj.)",
+    "lengthen (v.)",
+    "lengthy (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "religion",
+   "image": true,
+   "collocations": [
+    "freedom of religion",
+    "organised religion"
+   ],
+   "family": [
+    "religious (adj)",
+    "religiously (adv)"
+   ],
+   "synonyms": [
+    "faith"
+   ]
+  },
+  {
+   "word": "volume",
+   "image": false,
+   "collocations": [
+    "turn down the volume"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "discount",
+   "image": true,
+   "collocations": [
+    "offer a discount",
+    "at a discount"
+   ],
+   "family": [
+    "discounted (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "fuel",
+   "image": true,
+   "collocations": [
+    "fossil fuels",
+    "fuel consumption",
+    "fuel prices"
+   ],
+   "family": [
+    "fuelling (n.)",
+    "biofuel (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "transport",
+   "image": true,
+   "collocations": [
+    "public transport",
+    "transport links",
+    "transport network"
+   ],
+   "family": [
+    "transportation (n.)",
+    "transporter (n.)",
+    "transportable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "require",
+   "image": true,
+   "collocations": [
+    "require assistance",
+    "require attention",
+    "require further investigation"
+   ],
+   "family": [
+    "requirement (n.)",
+    "required (adj.)"
+   ],
+   "synonyms": [
+    "need",
+    "demand"
+   ]
+  },
+  {
+   "word": "rare",
+   "image": true,
+   "collocations": [
+    "rare species",
+    "rare opportunity"
+   ],
+   "family": [
+    "rarely (adv.)",
+    "rarity (n.)"
+   ],
+   "synonyms": [
+    "uncommon",
+    "scarce"
+   ]
+  },
+  {
+   "word": "presence",
+   "image": true,
+   "collocations": [
+    "in someone's presence",
+    "the presence of"
+   ],
+   "family": [
+    "present (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "monitor",
+   "image": false,
+   "collocations": [
+    "computer monitor"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "northern",
+   "image": true,
+   "collocations": [
+    "northern regions",
+    "the northern hemisphere",
+    "the northern coast"
+   ],
+   "family": [
+    "north (n.)",
+    "northward (adv.)",
+    "northerly (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "wire",
+   "image": true,
+   "collocations": [
+    "copper wire",
+    "electrical wire",
+    "wire fence"
+   ],
+   "family": [
+    "wiring (n.)",
+    "wireless (adj.)",
+    "rewire (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "assume",
+   "image": true,
+   "collocations": [
+    "assume that"
+   ],
+   "family": [
+    "assumption (n.)",
+    "assumed (adj.)"
+   ],
+   "synonyms": [
+    "suppose",
+    "presume"
+   ]
+  },
+  {
+   "word": "republic",
+   "image": true,
+   "collocations": [
+    "become a republic",
+    "establish a republic",
+    "a parliamentary republic"
+   ],
+   "family": [
+    "republican (adj.)",
+    "republicanism (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "virus",
+   "image": true,
+   "collocations": [
+    "spread a virus",
+    "virus infection"
+   ],
+   "family": [
+    "viral (adj.)",
+    "antiviral (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "deliver",
+   "image": true,
+   "collocations": [
+    "deliver a parcel"
+   ],
+   "family": [
+    "delivery (n.)",
+    "deliverable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "critical",
+   "image": true,
+   "collocations": [
+    "critical to success"
+   ],
+   "family": [
+    "critically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "nuclear",
+   "image": true,
+   "collocations": [
+    "nuclear energy",
+    "nuclear power station",
+    "nuclear waste",
+    "nuclear weapons"
+   ],
+   "family": [
+    "nucleus (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "assistance",
+   "image": true,
+   "collocations": [
+    "provide assistance",
+    "financial assistance",
+    "seek assistance",
+    "with the assistance of"
+   ],
+   "family": [
+    "assist (v.)",
+    "assistant (n.)"
+   ],
+   "synonyms": [
+    "help",
+    "support",
+    "aid"
+   ]
+  },
+  {
+   "word": "connect",
+   "image": true,
+   "collocations": [
+    "connect to the internet",
+    "connect A with B"
+   ],
+   "family": [
+    "connection (n.)",
+    "connected (adj.)",
+    "connectivity (n.)",
+    "disconnect (v.)"
+   ],
+   "synonyms": [
+    "link",
+    "join"
+   ]
+  },
+  {
+   "word": "fantasy",
+   "image": true,
+   "collocations": [
+    "a childhood fantasy",
+    "a fantasy world",
+    "indulge in fantasy"
+   ],
+   "family": [
+    "fantasise (v.)",
+    "fantasize (v.)"
+   ],
+   "synonyms": [
+    "daydream"
+   ]
+  },
+  {
+   "word": "tiny",
+   "image": true,
+   "collocations": [
+    "a tiny amount",
+    "a tiny fraction",
+    "a tiny village"
+   ],
+   "family": [
+    "tinier (adj.)",
+    "tiniest (adj.)"
+   ],
+   "synonyms": [
+    "minute",
+    "minuscule"
+   ]
+  },
+  {
+   "word": "guilty",
+   "image": false,
+   "collocations": [
+    "feel guilty about"
+   ],
+   "family": [
+    "guilt (n.)",
+    "guiltily (adv.)"
+   ],
+   "synonyms": [
+    "remorseful"
+   ]
+  },
+  {
+   "word": "alternative",
+   "image": false,
+   "collocations": [
+    "alternative energy"
+   ],
+   "family": [
+    "alternatively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "election",
+   "image": true,
+   "collocations": [
+    "hold an election",
+    "general election",
+    "election campaign",
+    "win an election"
+   ],
+   "family": [
+    "elect (v.)",
+    "electoral (adj.)",
+    "electorate (n.)",
+    "elector (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "limit",
+   "image": true,
+   "collocations": [
+    "speed limit",
+    "time limit",
+    "set a limit"
+   ],
+   "family": [
+    "limited (adj.)",
+    "limitation (n.)",
+    "unlimited (adj.)",
+    "limitless (adj.)"
+   ],
+   "synonyms": [
+    "restriction"
+   ]
+  },
+  {
+   "word": "pure",
+   "image": true,
+   "collocations": [
+    "pure water",
+    "pure wool"
+   ],
+   "family": [
+    "purity (n.)",
+    "purify (v.)",
+    "impure (adj.)"
+   ],
+   "synonyms": [
+    "unmixed"
+   ]
+  },
+  {
+   "word": "ensure",
+   "image": true,
+   "collocations": [
+    "ensure safety",
+    "ensure access",
+    "ensure that"
+   ],
+   "family": [],
+   "synonyms": [
+    "make sure"
+   ]
+  },
+  {
+   "word": "facility",
+   "image": true,
+   "collocations": [
+    "sports facilities",
+    "healthcare facilities",
+    "a research facility"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "industrial",
+   "image": true,
+   "collocations": [
+    "industrial production",
+    "industrial waste",
+    "industrial area",
+    "industrial development"
+   ],
+   "family": [
+    "industry (n.)",
+    "industrialize (v.)",
+    "industrialization (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "maximum",
+   "image": true,
+   "collocations": [
+    "maximum capacity",
+    "maximum speed"
+   ],
+   "family": [
+    "maximise (v.)",
+    "maximisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "bunch",
+   "image": true,
+   "collocations": [
+    "a bunch of grapes",
+    "a bunch of flowers"
+   ],
+   "family": [],
+   "synonyms": [
+    "cluster"
+   ]
+  },
+  {
+   "word": "equal",
+   "image": true,
+   "collocations": [
+    "equal opportunities",
+    "equal access",
+    "equal to"
+   ],
+   "family": [
+    "equality (n.)",
+    "equally (adv.)",
+    "unequal (adj.)",
+    "equalise (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "lift",
+   "image": false,
+   "collocations": [
+    "take the lift"
+   ],
+   "family": [],
+   "synonyms": [
+    "elevator"
+   ]
+  },
+  {
+   "word": "mess",
+   "image": true,
+   "collocations": [
+    "make a mess",
+    "in a mess"
+   ],
+   "family": [
+    "messy (adj.)",
+    "messily (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "pattern",
+   "image": false,
+   "collocations": [
+    "a floral pattern"
+   ],
+   "family": [
+    "patterned (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "employment",
+   "image": true,
+   "collocations": [
+    "employment opportunities",
+    "full-time employment",
+    "seek employment",
+    "employment rate"
+   ],
+   "family": [
+    "employ (v.)",
+    "employee (n.)",
+    "employer (n.)",
+    "unemployment (n.)"
+   ],
+   "synonyms": [
+    "work"
+   ]
+  },
+  {
+   "word": "sharp",
+   "image": true,
+   "collocations": [
+    "sharp knife"
+   ],
+   "family": [
+    "sharpen (v.)",
+    "sharpness (n.)",
+    "sharpener (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "vice",
+   "image": false,
+   "collocations": [],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "selection",
+   "image": false,
+   "collocations": [
+    "a wide selection of"
+   ],
+   "family": [
+    "select (v.)"
+   ],
+   "synonyms": [
+    "choice",
+    "assortment"
+   ]
+  },
+  {
+   "word": "motor",
+   "image": true,
+   "collocations": [
+    "an electric motor"
+   ],
+   "family": [
+    "motorised (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "gain",
+   "image": false,
+   "collocations": [
+    "financial gain"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "satellite",
+   "image": true,
+   "collocations": [
+    "launch a satellite",
+    "communications satellite",
+    "satellite imagery"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "mayor",
+   "image": true,
+   "collocations": [
+    "elect a mayor",
+    "the mayor of a city",
+    "deputy mayor",
+    "run for mayor"
+   ],
+   "family": [
+    "mayoral (adj.)",
+    "mayoralty (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "visual",
+   "image": true,
+   "collocations": [
+    "visual aids",
+    "visual effects",
+    "visual impairment",
+    "visual information"
+   ],
+   "family": [
+    "visually (adv.)",
+    "visualise (v.)",
+    "visualisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "alcohol",
+   "image": true,
+   "collocations": [
+    "alcohol consumption",
+    "alcohol abuse",
+    "alcohol content"
+   ],
+   "family": [
+    "alcoholic (adj.)",
+    "non-alcoholic (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "environmental",
+   "image": true,
+   "collocations": [
+    "environmental protection",
+    "environmental impact",
+    "environmental factors",
+    "environmental damage"
+   ],
+   "family": [
+    "environment (n.)",
+    "environmentally (adv.)",
+    "environmentalist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "recommend",
+   "image": true,
+   "collocations": [
+    "highly recommend",
+    "recommend a book",
+    "recommend doing something",
+    "recommend someone for a job"
+   ],
+   "family": [
+    "recommendation (n.)",
+    "recommended (adj.)"
+   ],
+   "synonyms": [
+    "suggest"
+   ]
+  },
+  {
+   "word": "identity",
+   "image": false,
+   "collocations": [
+    "cultural identity",
+    "sense of identity"
+   ],
+   "family": [
+    "identify (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "whenever",
+   "image": false,
+   "collocations": [
+    "whenever possible",
+    "whenever you like"
+   ],
+   "family": [
+    "when (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "sheet",
+   "image": false,
+   "collocations": [
+    "a sheet of paper"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "registration",
+   "image": true,
+   "collocations": [
+    "online registration",
+    "registration fee",
+    "registration form"
+   ],
+   "family": [
+    "register (v.)",
+    "registered (adj.)"
+   ],
+   "synonyms": [
+    "enrolment"
+   ]
+  },
+  {
+   "word": "weapon",
+   "image": true,
+   "collocations": [
+    "nuclear weapon",
+    "carry a weapon",
+    "weapon sales"
+   ],
+   "family": [
+    "weaponry (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "upper",
+   "image": true,
+   "collocations": [
+    "upper floor",
+    "upper body"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "grab",
+   "image": true,
+   "collocations": [],
+   "family": [],
+   "synonyms": [
+    "seize"
+   ]
+  },
+  {
+   "word": "governor",
+   "image": true,
+   "collocations": [
+    "state governor"
+   ],
+   "family": [
+    "govern (v.)",
+    "government (n.)",
+    "governance (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "economy",
+   "image": true,
+   "collocations": [
+    "local economy",
+    "global economy",
+    "boost the economy"
+   ],
+   "family": [
+    "economic (adj.)",
+    "economist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "bomb",
+   "image": true,
+   "collocations": [
+    "an unexploded bomb",
+    "defuse a bomb",
+    "a bomb disposal team"
+   ],
+   "family": [
+    "bombing (n.)",
+    "bomber (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "exact",
+   "image": true,
+   "collocations": [
+    "exact location",
+    "exact amount",
+    "exact copy"
+   ],
+   "family": [
+    "exactly (adv.)",
+    "exactness (n.)",
+    "inexact (adj.)"
+   ],
+   "synonyms": [
+    "precise"
+   ]
+  },
+  {
+   "word": "properly",
+   "image": true,
+   "collocations": [
+    "function properly",
+    "behave properly",
+    "properly trained",
+    "properly equipped"
+   ],
+   "family": [
+    "proper (adj.)",
+    "improper (adj.)",
+    "improperly (adv.)"
+   ],
+   "synonyms": [
+    "correctly"
+   ]
+  },
+  {
+   "word": "eventually",
+   "image": true,
+   "collocations": [
+    "eventually succeed",
+    "eventually lead to",
+    "eventually become"
+   ],
+   "family": [
+    "eventual (adj.)"
+   ],
+   "synonyms": [
+    "finally",
+    "ultimately"
+   ]
+  },
+  {
+   "word": "giant",
+   "image": true,
+   "collocations": [
+    "a giant leap",
+    "a giant screen"
+   ],
+   "family": [
+    "gigantic (adj.)"
+   ],
+   "synonyms": [
+    "huge",
+    "enormous"
+   ]
+  },
+  {
+   "word": "suspect",
+   "image": false,
+   "collocations": [
+    "a prime suspect"
+   ],
+   "family": [
+    "suspicion (n.)",
+    "suspicious (adj.)",
+    "suspiciously (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "dare",
+   "image": true,
+   "collocations": [
+    "dare to ask",
+    "not dare"
+   ],
+   "family": [
+    "daring (adj.)",
+    "daringly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "arrest",
+   "image": false,
+   "collocations": [
+    "under arrest",
+    "make an arrest"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "threat",
+   "image": true,
+   "collocations": [
+    "pose a threat to",
+    "under threat",
+    "a serious threat"
+   ],
+   "family": [
+    "threaten (v.)",
+    "threatening (adj.)"
+   ],
+   "synonyms": [
+    "danger",
+    "menace"
+   ]
+  }
+ ]
+}

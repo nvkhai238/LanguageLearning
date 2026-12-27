@@ -1,0 +1,1043 @@
+{
+ "items": [
+  {
+   "word": "crystal",
+   "image": true,
+   "collocations": [
+    "salt crystals",
+    "crystal structure"
+   ],
+   "family": [
+    "crystalline (adj.)",
+    "crystallise (v.)",
+    "crystallisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "cubic",
+   "image": true,
+   "collocations": [
+    "cubic metre",
+    "cubic centimetre",
+    "cubic capacity"
+   ],
+   "family": [
+    "cube (n.)",
+    "cube (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "culminate",
+   "image": true,
+   "collocations": [
+    "culminate in success",
+    "culminate in an agreement",
+    "culminate in a celebration"
+   ],
+   "family": [
+    "culmination (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "cultivate",
+   "image": true,
+   "collocations": [
+    "cultivate crops"
+   ],
+   "family": [
+    "cultivation (n.)",
+    "cultivator (n.)",
+    "cultivated (adj.)"
+   ],
+   "synonyms": [
+    "grow"
+   ]
+  },
+  {
+   "word": "culture",
+   "image": true,
+   "collocations": [
+    "local culture",
+    "cultural exchange",
+    "popular culture"
+   ],
+   "family": [
+    "cultural (adj.)",
+    "culturally (adv.)",
+    "multicultural (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "curb",
+   "image": true,
+   "collocations": [
+    "curb spending",
+    "curb inflation"
+   ],
+   "family": [],
+   "synonyms": [
+    "restrain",
+    "limit"
+   ]
+  },
+  {
+   "word": "curiosity",
+   "image": true,
+   "collocations": [
+    "arouse curiosity",
+    "satisfy your curiosity",
+    "out of curiosity"
+   ],
+   "family": [
+    "curious (adj.)",
+    "curiously (adv.)"
+   ],
+   "synonyms": [
+    "inquisitiveness"
+   ]
+  },
+  {
+   "word": "curriculum",
+   "image": true,
+   "collocations": [
+    "school curriculum",
+    "national curriculum",
+    "core curriculum",
+    "curriculum reform"
+   ],
+   "family": [
+    "curricular (adj.)",
+    "extracurricular (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "curve",
+   "image": true,
+   "collocations": [
+    "a sharp curve",
+    "a gentle curve"
+   ],
+   "family": [
+    "curved (adj.)",
+    "curvature (n.)"
+   ],
+   "synonyms": [
+    "bend"
+   ]
+  },
+  {
+   "word": "custom",
+   "image": true,
+   "collocations": [
+    "local customs",
+    "an ancient custom"
+   ],
+   "family": [
+    "customary (adj.)",
+    "customarily (adv.)"
+   ],
+   "synonyms": [
+    "tradition",
+    "practice"
+   ]
+  },
+  {
+   "word": "dam",
+   "image": true,
+   "collocations": [
+    "build a dam",
+    "a hydroelectric dam"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "deadline",
+   "image": true,
+   "collocations": [
+    "meet a deadline",
+    "miss a deadline",
+    "extend a deadline",
+    "a tight deadline"
+   ],
+   "family": [],
+   "synonyms": [
+    "time limit"
+   ]
+  },
+  {
+   "word": "debate",
+   "image": true,
+   "collocations": [
+    "public debate",
+    "heated debate"
+   ],
+   "family": [
+    "debatable (adj.)",
+    "debater (n.)"
+   ],
+   "synonyms": [
+    "discussion"
+   ]
+  },
+  {
+   "word": "decay",
+   "image": true,
+   "collocations": [
+    "decaying vegetation"
+   ],
+   "family": [
+    "decayed (adj.)",
+    "decaying (adj.)"
+   ],
+   "synonyms": [
+    "rot"
+   ]
+  },
+  {
+   "word": "deception",
+   "image": true,
+   "collocations": [
+    "deliberate deception",
+    "practise deception",
+    "an act of deception"
+   ],
+   "family": [
+    "deceive (v.)",
+    "deceptive (adj.)",
+    "deceptively (adv.)"
+   ],
+   "synonyms": [
+    "deceit",
+    "trickery"
+   ]
+  },
+  {
+   "word": "decipher",
+   "image": true,
+   "collocations": [
+    "decipher a code",
+    "decipher handwriting",
+    "decipher a message"
+   ],
+   "family": [
+    "decipherable (adj.)",
+    "indecipherable (adj.)",
+    "decipherment (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "declare",
+   "image": true,
+   "collocations": [
+    "declare a winner",
+    "declare an emergency"
+   ],
+   "family": [
+    "declaration (n.)",
+    "declared (adj.)"
+   ],
+   "synonyms": [
+    "proclaim"
+   ]
+  },
+  {
+   "word": "decline",
+   "image": true,
+   "collocations": [],
+   "family": [
+    "declining (adj.)"
+   ],
+   "synonyms": [
+    "decrease"
+   ]
+  },
+  {
+   "word": "decompose",
+   "image": true,
+   "collocations": [
+    "decompose naturally",
+    "decompose into"
+   ],
+   "family": [
+    "decomposition (n.)",
+    "decomposer (n.)"
+   ],
+   "synonyms": [
+    "decay",
+    "rot"
+   ]
+  },
+  {
+   "word": "decrease",
+   "image": true,
+   "collocations": [
+    "decrease significantly",
+    "decrease by half"
+   ],
+   "family": [
+    "decreasing (adj.)"
+   ],
+   "synonyms": [
+    "decline"
+   ]
+  },
+  {
+   "word": "deduction",
+   "image": true,
+   "collocations": [
+    "logical deduction"
+   ],
+   "family": [
+    "deduce (v.)",
+    "deductive (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "deem",
+   "image": true,
+   "collocations": [
+    "deem necessary",
+    "deem appropriate",
+    "be deemed unsafe"
+   ],
+   "family": [],
+   "synonyms": [
+    "consider",
+    "judge"
+   ]
+  },
+  {
+   "word": "defect",
+   "image": true,
+   "collocations": [
+    "a design defect",
+    "a manufacturing defect",
+    "a birth defect"
+   ],
+   "family": [
+    "defective (adj.)"
+   ],
+   "synonyms": [
+    "flaw",
+    "fault"
+   ]
+  },
+  {
+   "word": "defective",
+   "image": true,
+   "collocations": [
+    "defective product",
+    "defective equipment",
+    "defective wiring"
+   ],
+   "family": [
+    "defect (n.)",
+    "defectively (adv.)"
+   ],
+   "synonyms": [
+    "faulty"
+   ]
+  },
+  {
+   "word": "defence",
+   "image": true,
+   "collocations": [
+    "defence against",
+    "in defence of",
+    "self-defence",
+    "defence spending"
+   ],
+   "family": [
+    "defend (v.)",
+    "defender (n.)",
+    "defensive (adj.)"
+   ],
+   "synonyms": [
+    "protection"
+   ]
+  },
+  {
+   "word": "deficiency",
+   "image": true,
+   "collocations": [
+    "iron deficiency",
+    "vitamin deficiency",
+    "nutritional deficiency",
+    "remedy a deficiency"
+   ],
+   "family": [
+    "deficient (adj.)"
+   ],
+   "synonyms": [
+    "shortage",
+    "lack"
+   ]
+  },
+  {
+   "word": "deficit",
+   "image": true,
+   "collocations": [
+    "budget deficit",
+    "reduce the deficit"
+   ],
+   "family": [],
+   "synonyms": [
+    "shortfall"
+   ]
+  },
+  {
+   "word": "definite",
+   "image": true,
+   "collocations": [
+    "a definite answer",
+    "definite plans"
+   ],
+   "family": [
+    "definitely (adv.)",
+    "definiteness (n.)",
+    "indefinite (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "deforestation",
+   "image": true,
+   "collocations": [
+    "prevent deforestation",
+    "widespread deforestation",
+    "tropical deforestation"
+   ],
+   "family": [
+    "deforest (v.)",
+    "forest (n.)",
+    "reforestation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "delay",
+   "image": true,
+   "collocations": [
+    "delay a decision",
+    "delay doing something"
+   ],
+   "family": [
+    "delayed (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "deliberate",
+   "image": true,
+   "collocations": [
+    "a deliberate attempt",
+    "deliberate damage"
+   ],
+   "family": [
+    "deliberately (adv.)"
+   ],
+   "synonyms": [
+    "intentional"
+   ]
+  },
+  {
+   "word": "deliberation",
+   "image": true,
+   "collocations": [
+    "after much deliberation",
+    "careful deliberation"
+   ],
+   "family": [
+    "deliberate (v.)"
+   ],
+   "synonyms": [
+    "consideration",
+    "reflection"
+   ]
+  },
+  {
+   "word": "delinquency",
+   "image": true,
+   "collocations": [
+    "juvenile delinquency",
+    "prevent delinquency"
+   ],
+   "family": [
+    "delinquent (adj.)",
+    "delinquent (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "delinquent",
+   "image": true,
+   "collocations": [
+    "delinquent behaviour"
+   ],
+   "family": [
+    "delinquency (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "demolish",
+   "image": true,
+   "collocations": [
+    "demolish a building",
+    "demolish completely"
+   ],
+   "family": [
+    "demolition (n.)"
+   ],
+   "synonyms": [
+    "destroy",
+    "raze"
+   ]
+  },
+  {
+   "word": "demonstrate",
+   "image": true,
+   "collocations": [
+    "demonstrate that",
+    "demonstrate how"
+   ],
+   "family": [
+    "demonstration (n.)",
+    "demonstrable (adj.)"
+   ],
+   "synonyms": [
+    "show"
+   ]
+  },
+  {
+   "word": "demonstration",
+   "image": true,
+   "collocations": [
+    "give a demonstration"
+   ],
+   "family": [
+    "demonstrate (v.)",
+    "demonstrator (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "dense",
+   "image": true,
+   "collocations": [
+    "dense forest",
+    "dense population"
+   ],
+   "family": [
+    "density (n.)",
+    "densely (adv.)"
+   ],
+   "synonyms": [
+    "thick"
+   ]
+  },
+  {
+   "word": "dependence",
+   "image": true,
+   "collocations": [
+    "dependence on",
+    "reduce dependence",
+    "financial dependence"
+   ],
+   "family": [
+    "depend (v.)",
+    "dependent (adj.)",
+    "independence (n.)",
+    "independent (adj.)"
+   ],
+   "synonyms": [
+    "reliance"
+   ]
+  },
+  {
+   "word": "dependent",
+   "image": true,
+   "collocations": [
+    "dependent on",
+    "financially dependent",
+    "heavily dependent on",
+    "dependent children"
+   ],
+   "family": [
+    "depend (v.)",
+    "dependence (n.)",
+    "dependency (n.)",
+    "independent (adj.)"
+   ],
+   "synonyms": [
+    "reliant"
+   ]
+  },
+  {
+   "word": "deplete",
+   "image": true,
+   "collocations": [
+    "deplete resources",
+    "deplete energy reserves",
+    "deplete stocks"
+   ],
+   "family": [
+    "depletion (n.)",
+    "depleted (adj.)"
+   ],
+   "synonyms": [
+    "exhaust",
+    "drain"
+   ]
+  },
+  {
+   "word": "depletion",
+   "image": true,
+   "collocations": [
+    "resource depletion",
+    "ozone depletion",
+    "depletion of reserves"
+   ],
+   "family": [
+    "deplete (v.)",
+    "depleted (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "depreciation",
+   "image": true,
+   "collocations": [
+    "annual depreciation",
+    "currency depreciation",
+    "depreciation rate",
+    "allow for depreciation"
+   ],
+   "family": [
+    "depreciate (v.)",
+    "depreciable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "depressed",
+   "image": true,
+   "collocations": [
+    "feel depressed",
+    "severely depressed"
+   ],
+   "family": [
+    "depress (v.)",
+    "depression (n.)",
+    "depressing (adj.)"
+   ],
+   "synonyms": [
+    "dejected",
+    "downcast"
+   ]
+  },
+  {
+   "word": "deprive",
+   "image": true,
+   "collocations": [
+    "deprive someone of something",
+    "deprive someone of sleep",
+    "deprive someone of opportunities"
+   ],
+   "family": [
+    "deprivation (n.)",
+    "deprived (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "derive",
+   "image": true,
+   "collocations": [
+    "derive pleasure from",
+    "derive income from",
+    "be derived from"
+   ],
+   "family": [
+    "derivation (n.)",
+    "derivative (n.)"
+   ],
+   "synonyms": [
+    "obtain",
+    "gain"
+   ]
+  },
+  {
+   "word": "descendant",
+   "image": true,
+   "collocations": [
+    "direct descendant",
+    "descendant of",
+    "descendants of immigrants"
+   ],
+   "family": [
+    "descend (v.)",
+    "descent (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "desert",
+   "image": true,
+   "collocations": [
+    "a vast desert",
+    "desert plants"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "desertification",
+   "image": true,
+   "collocations": [
+    "combat desertification",
+    "prevent desertification",
+    "land degradation and desertification"
+   ],
+   "family": [
+    "desert (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "designate",
+   "image": true,
+   "collocations": [
+    "designate someone as",
+    "designate an area for",
+    "designated parking spaces"
+   ],
+   "family": [
+    "designation (n.)",
+    "designated (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "designation",
+   "image": true,
+   "collocations": [
+    "designation as",
+    "official designation"
+   ],
+   "family": [
+    "designate (v.)",
+    "designated (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "desirable",
+   "image": true,
+   "collocations": [
+    "highly desirable",
+    "desirable outcome",
+    "desirable qualities"
+   ],
+   "family": [
+    "desire (n.)",
+    "desire (v.)",
+    "desirability (n.)",
+    "undesirable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "detection",
+   "image": true,
+   "collocations": [
+    "early detection",
+    "avoid detection",
+    "fraud detection",
+    "smoke detection"
+   ],
+   "family": [
+    "detect (v.)",
+    "detector (n.)",
+    "detectable (adj.)",
+    "undetectable (adj.)"
+   ],
+   "synonyms": [
+    "discovery",
+    "identification"
+   ]
+  },
+  {
+   "word": "deter",
+   "image": true,
+   "collocations": [
+    "deter someone from doing something",
+    "deter crime",
+    "deter potential customers"
+   ],
+   "family": [
+    "deterrent (n.)",
+    "deterrence (n.)"
+   ],
+   "synonyms": [
+    "discourage",
+    "dissuade"
+   ]
+  },
+  {
+   "word": "deterioration",
+   "image": true,
+   "collocations": [
+    "a deterioration in health",
+    "gradual deterioration",
+    "prevent further deterioration"
+   ],
+   "family": [
+    "deteriorate (v.)"
+   ],
+   "synonyms": [
+    "decline",
+    "worsening",
+    "degradation"
+   ]
+  },
+  {
+   "word": "determination",
+   "image": true,
+   "collocations": [
+    "sheer determination",
+    "determination to succeed"
+   ],
+   "family": [
+    "determined (adj.)"
+   ],
+   "synonyms": [
+    "resolve",
+    "persistence"
+   ]
+  },
+  {
+   "word": "detriment",
+   "image": true,
+   "collocations": [
+    "to the detriment of",
+    "without detriment to",
+    "a detriment to health"
+   ],
+   "family": [
+    "detrimental (adj.)",
+    "detrimentally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "devaluation",
+   "image": true,
+   "collocations": [
+    "currency devaluation",
+    "sharp devaluation"
+   ],
+   "family": [
+    "devalue (v.)",
+    "value (n.)",
+    "revaluation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "devastate",
+   "image": true,
+   "collocations": [
+    "devastate a region",
+    "devastate the economy",
+    "devastating impact"
+   ],
+   "family": [
+    "devastation (n.)",
+    "devastating (adj.)",
+    "devastated (adj.)"
+   ],
+   "synonyms": [
+    "destroy",
+    "ravage"
+   ]
+  },
+  {
+   "word": "devastating",
+   "image": true,
+   "collocations": [
+    "devastating consequences",
+    "devastating impact",
+    "devastating earthquake"
+   ],
+   "family": [
+    "devastate (v.)",
+    "devastation (n.)",
+    "devastated (adj.)",
+    "devastatingly (adv.)"
+   ],
+   "synonyms": [
+    "disastrous",
+    "destructive"
+   ]
+  },
+  {
+   "word": "deviate",
+   "image": true,
+   "collocations": [
+    "deviate from a plan",
+    "deviate from the norm",
+    "deviate from a route"
+   ],
+   "family": [
+    "deviation (n.)"
+   ],
+   "synonyms": [
+    "diverge",
+    "stray"
+   ]
+  },
+  {
+   "word": "deviation",
+   "image": true,
+   "collocations": [
+    "deviation from the norm",
+    "significant deviation"
+   ],
+   "family": [
+    "deviate (v.)"
+   ],
+   "synonyms": [
+    "departure",
+    "divergence"
+   ]
+  },
+  {
+   "word": "devote",
+   "image": true,
+   "collocations": [
+    "devote time to",
+    "devote resources to",
+    "devote oneself to"
+   ],
+   "family": [
+    "devotion (n.)",
+    "devoted (adj.)",
+    "devotedly (adv.)"
+   ],
+   "synonyms": [
+    "dedicate"
+   ]
+  },
+  {
+   "word": "diagnose",
+   "image": true,
+   "collocations": [
+    "diagnose a disease",
+    "be diagnosed with"
+   ],
+   "family": [
+    "diagnosis (n.)",
+    "diagnostic (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "diagram",
+   "image": true,
+   "collocations": [
+    "draw a diagram",
+    "a labelled diagram",
+    "a flow diagram"
+   ],
+   "family": [
+    "diagrammatic (adj.)",
+    "diagrammatically (adv.)"
+   ],
+   "synonyms": [
+    "illustration"
+   ]
+  },
+  {
+   "word": "dialect",
+   "image": true,
+   "collocations": [
+    "local dialect",
+    "regional dialect",
+    "speak a dialect"
+   ],
+   "family": [
+    "dialectal (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "dialogue",
+   "image": true,
+   "collocations": [
+    "open dialogue",
+    "engage in dialogue",
+    "dialogue between communities"
+   ],
+   "family": [],
+   "synonyms": [
+    "conversation",
+    "discussion"
+   ]
+  },
+  {
+   "word": "diameter",
+   "image": true,
+   "collocations": [
+    "in diameter",
+    "measure the diameter",
+    "internal diameter",
+    "external diameter"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "differ",
+   "image": true,
+   "collocations": [
+    "differ from",
+    "differ in size",
+    "differ widely"
+   ],
+   "family": [
+    "different (adj.)",
+    "difference (n.)",
+    "differently (adv.)"
+   ],
+   "synonyms": [
+    "vary"
+   ]
+  },
+  {
+   "word": "differentiate",
+   "image": true,
+   "collocations": [
+    "differentiate between",
+    "differentiate A from B"
+   ],
+   "family": [
+    "differentiation (n.)",
+    "different (adj.)",
+    "difference (n.)",
+    "differ (v.)"
+   ],
+   "synonyms": [
+    "distinguish"
+   ]
+  }
+ ]
+}

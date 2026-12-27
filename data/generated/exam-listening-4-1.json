@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Lúc đầu Tom đánh vần họ của mình với một chữ L, nhưng sau đó anh sửa lại: \"H. A. double L. O. R. A. N. Halloran.\" Cụm \"double L\" có nghĩa là hai chữ L liền nhau, nên đáp án là Halloran.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Tom đọc số điện thoại là \"Oh four one two, double six, three nine, four one\". Trong đó, \"Oh\" là số 0 và \"double six\" là hai số 6 liền nhau, nên số đầy đủ là 0412 663 941. Bronwyn cũng đọc lại đúng số này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Dù Tom chỉ đăng ký cho mình, anh vẫn được hưởng mức phí ưu đãi vì đang học đại học. Bronwyn xác nhận \"so you'd be on the concession, not the single\", nên điền \"concession\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Ban đầu Bronwyn nói ngày 8 tháng 3, nhưng cô nhớ ra hôm đó rơi vào kỳ nghỉ lễ và câu lạc bộ không tổ chức đi bộ vào ngày lễ. Cô sửa lại thành \"Make that the fifteenth\", nên điền 15.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Bãi đỗ xe của quán rượu là điểm hẹn cũ, đã thay đổi từ hai năm trước. Bronwyn nói \"We meet at the showground car park now\", nên từ cần điền trước \"car park\" là \"showground\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Tom đăng ký diện ưu đãi và Bronwyn nói \"The concession one is forty\", nên phí hằng năm của anh là 40 đô la. Mức 55 đô la dành cho thành viên cá nhân thông thường, còn 90 đô la dành cho gia đình.",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Chọn B vì khi nói về nước uống, Bronwyn nhấn mạnh \"Two litres minimum\", tức là phải mang ít nhất hai lít nước. A là thùng đựng đồ ăn mà một số người mang theo rồi quên cả nước. C cũng sai vì gậy đi bộ là vật dụng tùy chọn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Chọn A vì Bronwyn cho biết mỗi chuyến đi đều được xếp độ khó từ 1 đến 5. Cô khuyên đừng dựa vào quãng đường (B), vì đi 6 km lên dốc có thể mệt hơn đi 15 km trên đường bằng. Chỉ khi vẫn chưa chắc chắn mới cần hỏi trưởng đoàn (C).",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Chọn A vì trưởng đoàn sẽ nhắn tin báo hủy vào tối hôm trước, như Bronwyn nói \"which she'll do by text the night before\". Gọi đến câu lạc bộ vào sáng Chủ nhật (B) sẽ không có ai nghe máy. Bản tin thứ Năm (C) cung cấp thông tin về độ khó và số điện thoại của trưởng đoàn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Chọn B vì cả đoàn phải điểm danh tại bãi đỗ xe và chỉ xuất phát khi số người có mặt khớp với danh sách. Bronwyn cũng nói rõ câu lạc bộ không nhường chỗ cho người khác (A) và không hoàn tiền (C) vì phí được thu theo năm.",
+   "keyProblem": ""
+  }
+ ]
+}

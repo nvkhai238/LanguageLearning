@@ -1,0 +1,982 @@
+{
+ "items": [
+  {
+   "word": "grave",
+   "image": true,
+   "collocations": [
+    "visit a grave"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "routine",
+   "image": true,
+   "collocations": [
+    "daily routine",
+    "exercise routine",
+    "establish a routine"
+   ],
+   "family": [
+    "routinely (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "liquid",
+   "image": false,
+   "collocations": [
+    "liquid water",
+    "liquid soap"
+   ],
+   "family": [
+    "liquefy (v.)",
+    "liquefaction (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "volunteer",
+   "image": false,
+   "collocations": [
+    "volunteer to help",
+    "volunteer for a charity"
+   ],
+   "family": [
+    "voluntary (adj.)",
+    "voluntarily (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "spiritual",
+   "image": true,
+   "collocations": [
+    "spiritual well-being",
+    "spiritual beliefs",
+    "spiritual growth"
+   ],
+   "family": [
+    "spirit (n.)",
+    "spiritually (adv.)",
+    "spirituality (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ridiculous",
+   "image": true,
+   "collocations": [
+    "a ridiculous idea",
+    "look ridiculous",
+    "absolutely ridiculous"
+   ],
+   "family": [
+    "ridiculously (adv.)",
+    "ridiculousness (n.)",
+    "ridicule (v.)"
+   ],
+   "synonyms": [
+    "absurd",
+    "ludicrous",
+    "preposterous"
+   ]
+  },
+  {
+   "word": "boom",
+   "image": true,
+   "collocations": [
+    "economic boom",
+    "a boom in tourism"
+   ],
+   "family": [
+    "booming (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "honestly",
+   "image": true,
+   "collocations": [
+    "answer honestly",
+    "speak honestly"
+   ],
+   "family": [
+    "honest (adj.)",
+    "honesty (n.)",
+    "dishonest (adj.)"
+   ],
+   "synonyms": [
+    "truthfully",
+    "sincerely"
+   ]
+  },
+  {
+   "word": "workshop",
+   "image": true,
+   "collocations": [
+    "attend a workshop",
+    "run a workshop",
+    "a training workshop"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "paradise",
+   "image": true,
+   "collocations": [
+    "a tropical paradise",
+    "a paradise for wildlife",
+    "an island paradise"
+   ],
+   "family": [
+    "paradisiacal (adj.)"
+   ],
+   "synonyms": [
+    "heaven"
+   ]
+  },
+  {
+   "word": "refuse",
+   "image": false,
+   "collocations": [
+    "refuse collection"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "celebrity",
+   "image": true,
+   "collocations": [
+    "celebrity endorsement",
+    "celebrity culture"
+   ],
+   "family": [
+    "celebrated (adj.)"
+   ],
+   "synonyms": [
+    "star"
+   ]
+  },
+  {
+   "word": "climate",
+   "image": true,
+   "collocations": [
+    "climate change",
+    "mild climate"
+   ],
+   "family": [
+    "climatic (adj.)",
+    "climatology (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "hopefully",
+   "image": true,
+   "collocations": [
+    "hopefully soon"
+   ],
+   "family": [
+    "hope (n.)",
+    "hope (v.)",
+    "hopeful (adj.)",
+    "hopeless (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "formal",
+   "image": false,
+   "collocations": [
+    "formal dress"
+   ],
+   "family": [
+    "formally (adv.)",
+    "formality (n.)",
+    "informal (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "gentleman",
+   "image": false,
+   "collocations": [
+    "an elderly gentleman",
+    "ladies and gentlemen"
+   ],
+   "family": [
+    "gentlemanly (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "dozen",
+   "image": true,
+   "collocations": [
+    "a dozen eggs",
+    "half a dozen"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "inform",
+   "image": true,
+   "collocations": [
+    "inform someone of something",
+    "keep someone informed"
+   ],
+   "family": [
+    "information (n.)",
+    "informative (adj.)",
+    "informed (adj.)"
+   ],
+   "synonyms": [
+    "notify",
+    "tell"
+   ]
+  },
+  {
+   "word": "frequency",
+   "image": true,
+   "collocations": [
+    "the frequency of",
+    "with increasing frequency",
+    "high frequency"
+   ],
+   "family": [
+    "frequent (adj.)",
+    "frequently (adv.)",
+    "infrequent (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "twin",
+   "image": true,
+   "collocations": [
+    "identical twins",
+    "twin sister"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "chemistry",
+   "image": true,
+   "collocations": [
+    "organic chemistry",
+    "study chemistry",
+    "soil chemistry"
+   ],
+   "family": [
+    "chemical (adj.)",
+    "chemist (n.)",
+    "chemically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "deposit",
+   "image": true,
+   "collocations": [
+    "pay a deposit",
+    "refundable deposit"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "retail",
+   "image": true,
+   "collocations": [
+    "retail price",
+    "retail sector",
+    "online retail",
+    "retail outlet"
+   ],
+   "family": [
+    "retailer (n.)",
+    "retailing (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "severe",
+   "image": true,
+   "collocations": [
+    "severe pain",
+    "severe weather",
+    "a severe shortage"
+   ],
+   "family": [
+    "severity (n.)",
+    "severely (adv.)"
+   ],
+   "synonyms": [
+    "intense"
+   ]
+  },
+  {
+   "word": "logic",
+   "image": true,
+   "collocations": [
+    "the logic behind something",
+    "sound logic",
+    "flawed logic"
+   ],
+   "family": [
+    "logical (adj.)",
+    "logically (adv.)",
+    "illogical (adj.)",
+    "logician (n.)"
+   ],
+   "synonyms": [
+    "reasoning"
+   ]
+  },
+  {
+   "word": "sponsor",
+   "image": true,
+   "collocations": [
+    "a corporate sponsor",
+    "the main sponsor"
+   ],
+   "family": [
+    "sponsorship (n.)"
+   ],
+   "synonyms": [
+    "backer"
+   ]
+  },
+  {
+   "word": "wrap",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "wrapping (n.)",
+    "wrapper (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "proceed",
+   "image": true,
+   "collocations": [
+    "proceed with a plan",
+    "proceed to the next stage",
+    "proceed cautiously"
+   ],
+   "family": [
+    "proceedings (n.)"
+   ],
+   "synonyms": [
+    "continue"
+   ]
+  },
+  {
+   "word": "prescription",
+   "image": true,
+   "collocations": [
+    "write a prescription",
+    "fill a prescription",
+    "prescription medicine"
+   ],
+   "family": [
+    "prescribe (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "assignment",
+   "image": true,
+   "collocations": [
+    "complete an assignment",
+    "submit an assignment"
+   ],
+   "family": [
+    "assign (v.)",
+    "assigned (adj.)"
+   ],
+   "synonyms": [
+    "task"
+   ]
+  },
+  {
+   "word": "penny",
+   "image": true,
+   "collocations": [],
+   "family": [
+    "penniless (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "survival",
+   "image": true,
+   "collocations": [
+    "survival skills",
+    "survival rate",
+    "long-term survival",
+    "fight for survival"
+   ],
+   "family": [
+    "survive (v.)",
+    "survivor (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "fitness",
+   "image": true,
+   "collocations": [
+    "physical fitness",
+    "fitness level",
+    "fitness centre"
+   ],
+   "family": [
+    "fit (adj.)",
+    "unfit (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "courage",
+   "image": true,
+   "collocations": [
+    "have the courage to do something",
+    "show courage"
+   ],
+   "family": [
+    "courageous (adj.)",
+    "courageously (adv.)"
+   ],
+   "synonyms": [
+    "bravery"
+   ]
+  },
+  {
+   "word": "occur",
+   "image": true,
+   "collocations": [
+    "occur naturally",
+    "occur frequently"
+   ],
+   "family": [
+    "occurrence (n.)"
+   ],
+   "synonyms": [
+    "happen",
+    "take place"
+   ]
+  },
+  {
+   "word": "moral",
+   "image": false,
+   "collocations": [
+    "the moral of the story"
+   ],
+   "family": [
+    "morality (n.)",
+    "morally (adv.)",
+    "immoral (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "anger",
+   "image": true,
+   "collocations": [
+    "control your anger",
+    "express anger",
+    "public anger",
+    "anger management"
+   ],
+   "family": [
+    "angry (adj.)",
+    "angrily (adv.)"
+   ],
+   "synonyms": [
+    "rage",
+    "fury"
+   ]
+  },
+  {
+   "word": "democracy",
+   "image": true,
+   "collocations": [
+    "parliamentary democracy",
+    "representative democracy",
+    "strengthen democracy"
+   ],
+   "family": [
+    "democratic (adj.)",
+    "democratically (adv.)",
+    "democratisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "impressive",
+   "image": true,
+   "collocations": [
+    "impressive achievement",
+    "impressive progress",
+    "impressive performance"
+   ],
+   "family": [
+    "impress (v.)",
+    "impression (n.)",
+    "impressed (adj.)",
+    "impressively (adv.)"
+   ],
+   "synonyms": [
+    "remarkable",
+    "striking"
+   ]
+  },
+  {
+   "word": "formula",
+   "image": true,
+   "collocations": [
+    "mathematical formula"
+   ],
+   "family": [
+    "formulate (v.)",
+    "formulation (n.)",
+    "formulaic (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "tend",
+   "image": true,
+   "collocations": [
+    "tend to do something",
+    "tend towards"
+   ],
+   "family": [
+    "tendency (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "extraordinary",
+   "image": true,
+   "collocations": [
+    "extraordinary achievement",
+    "extraordinary ability",
+    "extraordinary circumstances"
+   ],
+   "family": [
+    "extraordinarily (adv.)"
+   ],
+   "synonyms": [
+    "remarkable",
+    "exceptional"
+   ]
+  },
+  {
+   "word": "tournament",
+   "image": true,
+   "collocations": [
+    "host a tournament",
+    "enter a tournament",
+    "win a tournament",
+    "tennis tournament"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "rubber",
+   "image": true,
+   "collocations": [
+    "natural rubber",
+    "rubber band",
+    "rubber gloves",
+    "rubber boots"
+   ],
+   "family": [
+    "rubbery (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "outdoor",
+   "image": true,
+   "collocations": [
+    "outdoor activities",
+    "outdoor sports",
+    "outdoor swimming pool",
+    "outdoor clothing"
+   ],
+   "family": [
+    "outdoors (adv.)"
+   ],
+   "synonyms": [
+    "open-air"
+   ]
+  },
+  {
+   "word": "improvement",
+   "image": true,
+   "collocations": [
+    "significant improvement",
+    "room for improvement",
+    "an improvement on",
+    "make improvements"
+   ],
+   "family": [
+    "improve (v.)",
+    "improved (adj.)"
+   ],
+   "synonyms": [
+    "progress"
+   ]
+  },
+  {
+   "word": "occasion",
+   "image": true,
+   "collocations": [
+    "on several occasions",
+    "a special occasion"
+   ],
+   "family": [
+    "occasional (adj.)",
+    "occasionally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "nonsense",
+   "image": true,
+   "collocations": [
+    "talk nonsense",
+    "complete nonsense",
+    "a load of nonsense"
+   ],
+   "family": [
+    "nonsensical (adj.)"
+   ],
+   "synonyms": [
+    "rubbish"
+   ]
+  },
+  {
+   "word": "merely",
+   "image": true,
+   "collocations": [
+    "merely a matter of",
+    "not merely",
+    "merely because"
+   ],
+   "family": [
+    "mere (adj.)"
+   ],
+   "synonyms": [
+    "only",
+    "just",
+    "simply"
+   ]
+  },
+  {
+   "word": "defend",
+   "image": true,
+   "collocations": [
+    "defend against attack"
+   ],
+   "family": [
+    "defence (n.)",
+    "defender (n.)",
+    "defensive (adj.)"
+   ],
+   "synonyms": [
+    "protect",
+    "guard"
+   ]
+  },
+  {
+   "word": "specialist",
+   "image": true,
+   "collocations": [
+    "a specialist in",
+    "see a specialist",
+    "specialist knowledge",
+    "specialist training"
+   ],
+   "family": [
+    "specialise (v.)",
+    "specialisation (n.)",
+    "specialised (adj.)"
+   ],
+   "synonyms": [
+    "expert"
+   ]
+  },
+  {
+   "word": "destruction",
+   "image": true,
+   "collocations": [
+    "habitat destruction",
+    "widespread destruction",
+    "a trail of destruction"
+   ],
+   "family": [
+    "destroy (v.)",
+    "destructive (adj.)",
+    "destructively (adv.)"
+   ],
+   "synonyms": [
+    "devastation"
+   ]
+  },
+  {
+   "word": "abstract",
+   "image": true,
+   "collocations": [
+    "an abstract concept",
+    "abstract thinking"
+   ],
+   "family": [
+    "abstraction (n.)",
+    "abstractly (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "narrow",
+   "image": true,
+   "collocations": [
+    "a narrow street"
+   ],
+   "family": [
+    "narrowness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "powder",
+   "image": true,
+   "collocations": [
+    "washing powder",
+    "baking powder",
+    "fine powder",
+    "cocoa powder"
+   ],
+   "family": [
+    "powdery (adj.)",
+    "powdered (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "qualified",
+   "image": true,
+   "collocations": [
+    "fully qualified",
+    "qualified to teach",
+    "qualified for the job"
+   ],
+   "family": [
+    "qualify (v.)",
+    "qualification (n.)",
+    "unqualified (adj.)"
+   ],
+   "synonyms": [
+    "competent",
+    "certified"
+   ]
+  },
+  {
+   "word": "wound",
+   "image": true,
+   "collocations": [
+    "a deep wound",
+    "treat a wound"
+   ],
+   "family": [
+    "wounded (adj.)"
+   ],
+   "synonyms": [
+    "injury"
+   ]
+  },
+  {
+   "word": "bold",
+   "image": true,
+   "collocations": [
+    "bold decision",
+    "bold approach"
+   ],
+   "family": [
+    "boldly (adv.)",
+    "boldness (n.)"
+   ],
+   "synonyms": [
+    "daring"
+   ]
+  },
+  {
+   "word": "scary",
+   "image": true,
+   "collocations": [
+    "scary movie",
+    "scary experience",
+    "look scary"
+   ],
+   "family": [
+    "scare (v.)",
+    "scare (n.)",
+    "scared (adj.)"
+   ],
+   "synonyms": [
+    "frightening"
+   ]
+  },
+  {
+   "word": "comparison",
+   "image": true,
+   "collocations": [
+    "make a comparison",
+    "in comparison with",
+    "by comparison",
+    "a direct comparison"
+   ],
+   "family": [
+    "compare (v.)",
+    "comparable (adj.)",
+    "comparative (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ceremony",
+   "image": true,
+   "collocations": [
+    "opening ceremony",
+    "graduation ceremony"
+   ],
+   "family": [
+    "ceremonial (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "delete",
+   "image": true,
+   "collocations": [
+    "delete a file",
+    "delete an account",
+    "permanently delete"
+   ],
+   "family": [
+    "deletion (n.)"
+   ],
+   "synonyms": [
+    "remove",
+    "erase"
+   ]
+  },
+  {
+   "word": "oral",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "orally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "layer",
+   "image": true,
+   "collocations": [
+    "a thin layer",
+    "a layer of dust",
+    "protective layer",
+    "outer layer"
+   ],
+   "family": [
+    "layered (adj.)",
+    "layering (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "pound",
+   "image": false,
+   "collocations": [
+    "a pound of butter"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "reward",
+   "image": true,
+   "collocations": [
+    "financial reward"
+   ],
+   "family": [
+    "rewarding (adj.)",
+    "unrewarding (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "liver",
+   "image": true,
+   "collocations": [
+    "liver disease",
+    "liver function",
+    "liver transplant"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "oxygen",
+   "image": true,
+   "collocations": [
+    "oxygen supply",
+    "oxygen levels",
+    "lack of oxygen",
+    "oxygen mask"
+   ],
+   "family": [
+    "oxygenate (v.)",
+    "oxygenation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "dirt",
+   "image": true,
+   "collocations": [
+    "remove dirt",
+    "covered in dirt"
+   ],
+   "family": [
+    "dirty (adj.)"
+   ],
+   "synonyms": [
+    "grime"
+   ]
+  },
+  {
+   "word": "broadcast",
+   "image": false,
+   "collocations": [
+    "news broadcast"
+   ],
+   "family": [
+    "broadcaster (n.)",
+    "broadcasting (n.)"
+   ],
+   "synonyms": []
+  }
+ ]
+}

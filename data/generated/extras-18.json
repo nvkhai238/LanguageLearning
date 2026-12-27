@@ -1,0 +1,966 @@
+{
+ "items": [
+  {
+   "word": "sustainable",
+   "image": true,
+   "collocations": [
+    "sustainable development",
+    "sustainable agriculture",
+    "sustainable transport",
+    "sustainable growth"
+   ],
+   "family": [
+    "sustain (v.)",
+    "sustainability (n.)",
+    "sustainably (adv.)",
+    "unsustainable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "profound",
+   "image": true,
+   "collocations": [
+    "a profound impact",
+    "profound changes",
+    "profound understanding",
+    "profound sadness"
+   ],
+   "family": [
+    "profoundly (adv.)",
+    "profundity (n.)"
+   ],
+   "synonyms": [
+    "deep"
+   ]
+  },
+  {
+   "word": "exterior",
+   "image": true,
+   "collocations": [
+    "the exterior of a building"
+   ],
+   "family": [],
+   "synonyms": [
+    "outside"
+   ]
+  },
+  {
+   "word": "vicious",
+   "image": true,
+   "collocations": [
+    "vicious attack"
+   ],
+   "family": [
+    "viciously (adv.)",
+    "viciousness (n.)"
+   ],
+   "synonyms": [
+    "cruel",
+    "brutal",
+    "savage"
+   ]
+  },
+  {
+   "word": "dominant",
+   "image": true,
+   "collocations": [
+    "a dominant role",
+    "a dominant position",
+    "the dominant culture"
+   ],
+   "family": [
+    "dominate (v.)",
+    "dominance (n.)"
+   ],
+   "synonyms": [
+    "leading",
+    "predominant"
+   ]
+  },
+  {
+   "word": "bouquet",
+   "image": true,
+   "collocations": [
+    "a bouquet of flowers",
+    "bridal bouquet",
+    "a bouquet of roses"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "naive",
+   "image": true,
+   "collocations": [
+    "naive assumption",
+    "naive optimism",
+    "politically naive"
+   ],
+   "family": [
+    "naively (adv.)",
+    "naivety (n.)"
+   ],
+   "synonyms": [
+    "gullible"
+   ]
+  },
+  {
+   "word": "fraction",
+   "image": true,
+   "collocations": [
+    "a fraction of",
+    "a small fraction",
+    "a fraction of a second"
+   ],
+   "family": [
+    "fractional (adj.)",
+    "fractionally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "pigeon",
+   "image": true,
+   "collocations": [
+    "a flock of pigeons",
+    "homing pigeon",
+    "feed the pigeons"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "marvel",
+   "image": false,
+   "collocations": [
+    "marvel at"
+   ],
+   "family": [
+    "marvellous (adj.)",
+    "marvellously (adv.)"
+   ],
+   "synonyms": [
+    "wonder"
+   ]
+  },
+  {
+   "word": "bypass",
+   "image": false,
+   "collocations": [
+    "bypass security checks"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "fuse",
+   "image": false,
+   "collocations": [
+    "fuse together"
+   ],
+   "family": [
+    "fusion (n.)",
+    "fused (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "fossil",
+   "image": true,
+   "collocations": [
+    "fossil record",
+    "fossil evidence"
+   ],
+   "family": [
+    "fossilise (v.)",
+    "fossilisation (n.)",
+    "fossilised (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "elaborate",
+   "image": true,
+   "collocations": [
+    "an elaborate design",
+    "an elaborate plan"
+   ],
+   "family": [
+    "elaboration (n.)",
+    "elaborately (adv.)",
+    "elaborateness (n.)"
+   ],
+   "synonyms": [
+    "intricate"
+   ]
+  },
+  {
+   "word": "prospective",
+   "image": true,
+   "collocations": [
+    "prospective students",
+    "prospective buyers",
+    "prospective employers"
+   ],
+   "family": [
+    "prospect (n.)"
+   ],
+   "synonyms": [
+    "potential"
+   ]
+  },
+  {
+   "word": "thereby",
+   "image": true,
+   "collocations": [
+    "thereby reducing costs",
+    "thereby improving efficiency",
+    "thereby enabling"
+   ],
+   "family": [],
+   "synonyms": [
+    "thus"
+   ]
+  },
+  {
+   "word": "peninsula",
+   "image": true,
+   "collocations": [
+    "a narrow peninsula",
+    "the tip of the peninsula",
+    "on a peninsula"
+   ],
+   "family": [
+    "peninsular (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "specimen",
+   "image": true,
+   "collocations": [
+    "collect a specimen",
+    "a plant specimen",
+    "a urine specimen"
+   ],
+   "family": [],
+   "synonyms": [
+    "sample"
+   ]
+  },
+  {
+   "word": "tailor",
+   "image": true,
+   "collocations": [],
+   "family": [
+    "tailoring (n.)",
+    "tailored (adj.)",
+    "tailor-made (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "gadget",
+   "image": true,
+   "collocations": [
+    "electronic gadget",
+    "kitchen gadget",
+    "handy gadget"
+   ],
+   "family": [],
+   "synonyms": [
+    "device"
+   ]
+  },
+  {
+   "word": "descent",
+   "image": true,
+   "collocations": [
+    "begin the descent",
+    "a steep descent"
+   ],
+   "family": [
+    "descend (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "render",
+   "image": true,
+   "collocations": [
+    "render something useless"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "aquarium",
+   "image": true,
+   "collocations": [
+    "a freshwater aquarium",
+    "aquarium fish"
+   ],
+   "family": [],
+   "synonyms": [
+    "fish tank"
+   ]
+  },
+  {
+   "word": "refreshing",
+   "image": false,
+   "collocations": [
+    "refreshing change"
+   ],
+   "family": [
+    "refresh (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "fatigue",
+   "image": true,
+   "collocations": [
+    "chronic fatigue",
+    "mental fatigue",
+    "muscle fatigue"
+   ],
+   "family": [
+    "fatigued (adj.)",
+    "fatiguing (adj.)"
+   ],
+   "synonyms": [
+    "exhaustion",
+    "tiredness"
+   ]
+  },
+  {
+   "word": "atmospheric",
+   "image": true,
+   "collocations": [
+    "atmospheric pressure",
+    "atmospheric conditions",
+    "atmospheric pollution"
+   ],
+   "family": [
+    "atmosphere (n.)",
+    "atmospherically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "spontaneous",
+   "image": true,
+   "collocations": [
+    "spontaneous reaction",
+    "spontaneous applause",
+    "spontaneous decision"
+   ],
+   "family": [
+    "spontaneously (adv.)",
+    "spontaneity (n.)"
+   ],
+   "synonyms": [
+    "unplanned",
+    "impromptu"
+   ]
+  },
+  {
+   "word": "irony",
+   "image": true,
+   "collocations": [
+    "the irony of the situation"
+   ],
+   "family": [
+    "ironic (adj.)",
+    "ironically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "acre",
+   "image": true,
+   "collocations": [
+    "an acre of land",
+    "per acre",
+    "hundreds of acres"
+   ],
+   "family": [
+    "acreage (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "injustice",
+   "image": true,
+   "collocations": [
+    "social injustice",
+    "a sense of injustice",
+    "suffer an injustice",
+    "challenge injustice"
+   ],
+   "family": [
+    "justice (n.)",
+    "unjust (adj.)",
+    "unjustly (adv.)"
+   ],
+   "synonyms": [
+    "unfairness",
+    "inequity"
+   ]
+  },
+  {
+   "word": "invoice",
+   "image": true,
+   "collocations": [
+    "issue an invoice",
+    "pay an invoice",
+    "an outstanding invoice"
+   ],
+   "family": [
+    "invoicing (n.)"
+   ],
+   "synonyms": [
+    "bill"
+   ]
+  },
+  {
+   "word": "offspring",
+   "image": true,
+   "collocations": [
+    "produce offspring",
+    "protect their offspring",
+    "healthy offspring"
+   ],
+   "family": [],
+   "synonyms": [
+    "progeny",
+    "young"
+   ]
+  },
+  {
+   "word": "speculation",
+   "image": true,
+   "collocations": [
+    "pure speculation",
+    "fuel speculation",
+    "speculation about"
+   ],
+   "family": [
+    "speculate (v.)",
+    "speculative (adj.)"
+   ],
+   "synonyms": [
+    "conjecture",
+    "guesswork"
+   ]
+  },
+  {
+   "word": "preacher",
+   "image": true,
+   "collocations": [
+    "a local preacher",
+    "a street preacher"
+   ],
+   "family": [
+    "preach (v.)",
+    "preaching (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "vegetation",
+   "image": true,
+   "collocations": [
+    "dense vegetation",
+    "native vegetation",
+    "vegetation cover",
+    "clear vegetation"
+   ],
+   "family": [],
+   "synonyms": [
+    "plant life"
+   ]
+  },
+  {
+   "word": "slack",
+   "image": false,
+   "collocations": [
+    "slack off"
+   ],
+   "family": [
+    "slackness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "purity",
+   "image": true,
+   "collocations": [
+    "water purity",
+    "high purity",
+    "purity of gold"
+   ],
+   "family": [
+    "pure (adj.)",
+    "purify (v.)",
+    "purification (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "robust",
+   "image": true,
+   "collocations": [
+    "robust system",
+    "robust economy"
+   ],
+   "family": [
+    "robustness (n.)",
+    "robustly (adv.)"
+   ],
+   "synonyms": [
+    "strong",
+    "sturdy"
+   ]
+  },
+  {
+   "word": "alignment",
+   "image": true,
+   "collocations": [
+    "wheel alignment",
+    "in alignment with"
+   ],
+   "family": [
+    "align (v.)",
+    "aligned (adj.)",
+    "misalignment (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "immense",
+   "image": true,
+   "collocations": [
+    "immense pressure",
+    "immense potential",
+    "immense satisfaction",
+    "immense contribution"
+   ],
+   "family": [
+    "immensely (adv.)",
+    "immensity (n.)"
+   ],
+   "synonyms": [
+    "enormous",
+    "vast",
+    "huge"
+   ]
+  },
+  {
+   "word": "integral",
+   "image": true,
+   "collocations": [
+    "an integral part of",
+    "integral to success",
+    "an integral component"
+   ],
+   "family": [
+    "integrate (v.)",
+    "integration (n.)",
+    "integrated (adj.)"
+   ],
+   "synonyms": [
+    "essential",
+    "indispensable"
+   ]
+  },
+  {
+   "word": "flick",
+   "image": true,
+   "collocations": [
+    "flick a switch"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "manipulation",
+   "image": true,
+   "collocations": [
+    "emotional manipulation"
+   ],
+   "family": [
+    "manipulate (v.)",
+    "manipulative (adj.)",
+    "manipulator (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "canoe",
+   "image": true,
+   "collocations": [
+    "paddle a canoe",
+    "hire a canoe"
+   ],
+   "family": [
+    "canoeing (n.)",
+    "canoeist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "simplicity",
+   "image": true,
+   "collocations": [
+    "for simplicity",
+    "simplicity of design",
+    "elegant simplicity"
+   ],
+   "family": [
+    "simple (adj.)",
+    "simply (adv.)",
+    "simplify (v.)",
+    "simplification (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "obscure",
+   "image": false,
+   "collocations": [
+    "obscure the view",
+    "obscure the truth"
+   ],
+   "family": [
+    "obscurity (n.)",
+    "obscurely (adv.)"
+   ],
+   "synonyms": [
+    "conceal"
+   ]
+  },
+  {
+   "word": "peasant",
+   "image": true,
+   "collocations": [
+    "peasant farmer",
+    "peasant family",
+    "peasant uprising"
+   ],
+   "family": [
+    "peasantry (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "salvage",
+   "image": true,
+   "collocations": [
+    "salvage materials",
+    "salvage a reputation"
+   ],
+   "family": [
+    "salvageable (adj.)"
+   ],
+   "synonyms": [
+    "recover",
+    "save"
+   ]
+  },
+  {
+   "word": "likelihood",
+   "image": true,
+   "collocations": [
+    "the likelihood of",
+    "increase the likelihood",
+    "reduce the likelihood",
+    "in all likelihood"
+   ],
+   "family": [
+    "likely (adj.)",
+    "unlikely (adj.)"
+   ],
+   "synonyms": [
+    "probability",
+    "chance"
+   ]
+  },
+  {
+   "word": "tract",
+   "image": true,
+   "collocations": [
+    "a tract of land",
+    "vast tracts of forest"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "quarry",
+   "image": true,
+   "collocations": [
+    "stone quarry",
+    "disused quarry"
+   ],
+   "family": [
+    "quarrying (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "exploitation",
+   "image": true,
+   "collocations": [
+    "labour exploitation"
+   ],
+   "family": [
+    "exploit (v.)",
+    "exploitative (adj.)",
+    "exploiter (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "isolate",
+   "image": true,
+   "collocations": [
+    "isolate someone from"
+   ],
+   "family": [
+    "isolation (n.)",
+    "isolated (adj.)"
+   ],
+   "synonyms": [
+    "separate"
+   ]
+  },
+  {
+   "word": "wrench",
+   "image": false,
+   "collocations": [
+    "wrench something open"
+   ],
+   "family": [],
+   "synonyms": [
+    "yank"
+   ]
+  },
+  {
+   "word": "waterfront",
+   "image": true,
+   "collocations": [
+    "along the waterfront",
+    "waterfront development",
+    "a waterfront restaurant"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "ruthless",
+   "image": true,
+   "collocations": [
+    "ruthless competition",
+    "ruthless ambition",
+    "a ruthless leader"
+   ],
+   "family": [
+    "ruthlessly (adv.)",
+    "ruthlessness (n.)"
+   ],
+   "synonyms": [
+    "merciless",
+    "pitiless"
+   ]
+  },
+  {
+   "word": "inclusive",
+   "image": true,
+   "collocations": [
+    "inclusive education",
+    "an inclusive society"
+   ],
+   "family": [
+    "include (v.)",
+    "inclusion (n.)",
+    "inclusiveness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "peacock",
+   "image": true,
+   "collocations": [
+    "peacock feathers",
+    "a peacock's tail",
+    "as proud as a peacock"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "preach",
+   "image": false,
+   "collocations": [
+    "preach tolerance",
+    "practise what you preach"
+   ],
+   "family": [
+    "preacher (n.)",
+    "preaching (n.)",
+    "preachy (adj.)"
+   ],
+   "synonyms": [
+    "advocate"
+   ]
+  },
+  {
+   "word": "fiddle",
+   "image": false,
+   "collocations": [
+    "fiddle with a pen"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "cite",
+   "image": true,
+   "collocations": [
+    "cite a source"
+   ],
+   "family": [
+    "citation (n.)"
+   ],
+   "synonyms": [
+    "reference"
+   ]
+  },
+  {
+   "word": "numb",
+   "image": true,
+   "collocations": [
+    "go numb",
+    "feel numb"
+   ],
+   "family": [
+    "numbness (n)",
+    "numbly (adv)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "plaster",
+   "image": true,
+   "collocations": [
+    "a coat of plaster"
+   ],
+   "family": [
+    "plasterer (n.)",
+    "plastering (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "muscular",
+   "image": true,
+   "collocations": [
+    "muscular build"
+   ],
+   "family": [
+    "muscle (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "bribe",
+   "image": true,
+   "collocations": [
+    "bribe an official",
+    "bribe someone into doing something"
+   ],
+   "family": [
+    "bribery (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "induction",
+   "image": true,
+   "collocations": [
+    "induction programme"
+   ],
+   "family": [
+    "induct (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "sponsorship",
+   "image": true,
+   "collocations": [
+    "corporate sponsorship",
+    "secure sponsorship",
+    "sponsorship deal"
+   ],
+   "family": [
+    "sponsor (n.)",
+    "sponsor (v.)"
+   ],
+   "synonyms": [
+    "funding",
+    "backing"
+   ]
+  },
+  {
+   "word": "rotate",
+   "image": true,
+   "collocations": [
+    "rotate clockwise"
+   ],
+   "family": [
+    "rotation (n.)",
+    "rotational (adj.)"
+   ],
+   "synonyms": [
+    "turn",
+    "revolve"
+   ]
+  },
+  {
+   "word": "chilly",
+   "image": true,
+   "collocations": [
+    "a chilly morning",
+    "feel chilly"
+   ],
+   "family": [
+    "chill (n.)",
+    "chill (v.)",
+    "chilliness (n.)"
+   ],
+   "synonyms": [
+    "cold",
+    "cool"
+   ]
+  },
+  {
+   "word": "durable",
+   "image": true,
+   "collocations": [
+    "durable materials",
+    "durable goods"
+   ],
+   "family": [
+    "durability (n.)",
+    "durably (adv.)"
+   ],
+   "synonyms": [
+    "hard-wearing",
+    "long-lasting"
+   ]
+  }
+ ]
+}

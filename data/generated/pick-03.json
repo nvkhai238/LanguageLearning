@@ -1,0 +1,804 @@
+{
+ "items": [
+  {
+   "word": "interrupt",
+   "score": 6
+  },
+  {
+   "word": "poem",
+   "score": 4
+  },
+  {
+   "word": "apply",
+   "score": 7
+  },
+  {
+   "word": "bite",
+   "score": 3
+  },
+  {
+   "word": "instant",
+   "score": 6
+  },
+  {
+   "word": "quantity",
+   "score": 9
+  },
+  {
+   "word": "injure",
+   "score": 6
+  },
+  {
+   "word": "pianist",
+   "score": 2
+  },
+  {
+   "word": "complain",
+   "score": 5
+  },
+  {
+   "word": "profession",
+   "score": 8
+  },
+  {
+   "word": "yoga",
+   "score": 3
+  },
+  {
+   "word": "roundabout",
+   "score": 5
+  },
+  {
+   "word": "bay",
+   "score": 5
+  },
+  {
+   "word": "react",
+   "score": 8
+  },
+  {
+   "word": "incorrect",
+   "score": 2
+  },
+  {
+   "word": "physically",
+   "score": 6
+  },
+  {
+   "word": "meanwhile",
+   "score": 8
+  },
+  {
+   "word": "altogether",
+   "score": 6
+  },
+  {
+   "word": "aim",
+   "score": 9
+  },
+  {
+   "word": "terrific",
+   "score": 2
+  },
+  {
+   "word": "mainly",
+   "score": 7
+  },
+  {
+   "word": "realise",
+   "score": 6
+  },
+  {
+   "word": "staff",
+   "score": 7
+  },
+  {
+   "word": "saucer",
+   "score": 1
+  },
+  {
+   "word": "buffet",
+   "score": 3
+  },
+  {
+   "word": "balcony",
+   "score": 3
+  },
+  {
+   "word": "documentary",
+   "score": 6
+  },
+  {
+   "word": "strongly",
+   "score": 5
+  },
+  {
+   "word": "relaxing",
+   "score": 2
+  },
+  {
+   "word": "uncertain",
+   "score": 6
+  },
+  {
+   "word": "sink",
+   "score": 5
+  },
+  {
+   "word": "trade",
+   "score": 9
+  },
+  {
+   "word": "native",
+   "score": 8
+  },
+  {
+   "word": "boarding",
+   "score": 4
+  },
+  {
+   "word": "opera",
+   "score": 4
+  },
+  {
+   "word": "storey",
+   "score": 5
+  },
+  {
+   "word": "incredibly",
+   "score": 3
+  },
+  {
+   "word": "perfume",
+   "score": 3
+  },
+  {
+   "word": "invest",
+   "score": 9
+  },
+  {
+   "word": "unhealthy",
+   "score": 2
+  },
+  {
+   "word": "scientific",
+   "score": 8
+  },
+  {
+   "word": "alarm",
+   "score": 4
+  },
+  {
+   "word": "dull",
+   "score": 4
+  },
+  {
+   "word": "explanation",
+   "score": 7
+  },
+  {
+   "word": "disappointed",
+   "score": 3
+  },
+  {
+   "word": "helmet",
+   "score": 4
+  },
+  {
+   "word": "turtle",
+   "score": 4
+  },
+  {
+   "word": "compete",
+   "score": 8
+  },
+  {
+   "word": "newsletter",
+   "score": 4
+  },
+  {
+   "word": "occupation",
+   "score": 8
+  },
+  {
+   "word": "remain",
+   "score": 9
+  },
+  {
+   "word": "flyer",
+   "score": 3
+  },
+  {
+   "word": "vest",
+   "score": 2
+  },
+  {
+   "word": "pray",
+   "score": 3
+  },
+  {
+   "word": "dialogue",
+   "score": 7
+  },
+  {
+   "word": "bush",
+   "score": 4
+  },
+  {
+   "word": "sudden",
+   "score": 6
+  },
+  {
+   "word": "zipper",
+   "score": 1
+  },
+  {
+   "word": "focus",
+   "score": 9
+  },
+  {
+   "word": "makeup",
+   "score": 3
+  },
+  {
+   "word": "campsite",
+   "score": 4
+  },
+  {
+   "word": "arts",
+   "score": 7
+  },
+  {
+   "word": "frequent",
+   "score": 8
+  },
+  {
+   "word": "rainforest",
+   "score": 7
+  },
+  {
+   "word": "gradually",
+   "score": 9
+  },
+  {
+   "word": "fireplace",
+   "score": 2
+  },
+  {
+   "word": "casual",
+   "score": 5
+  },
+  {
+   "word": "cattle",
+   "score": 7
+  },
+  {
+   "word": "fixed",
+   "score": 7
+  },
+  {
+   "word": "spice",
+   "score": 4
+  },
+  {
+   "word": "pretend",
+   "score": 4
+  },
+  {
+   "word": "corn",
+   "score": 5
+  },
+  {
+   "word": "organization",
+   "score": 8
+  },
+  {
+   "word": "hammer",
+   "score": 3
+  },
+  {
+   "word": "insist",
+   "score": 6
+  },
+  {
+   "word": "dust",
+   "score": 5
+  },
+  {
+   "word": "afterward",
+   "score": 5
+  },
+  {
+   "word": "rob",
+   "score": 4
+  },
+  {
+   "word": "researcher",
+   "score": 8
+  },
+  {
+   "word": "represent",
+   "score": 8
+  },
+  {
+   "word": "exist",
+   "score": 8
+  },
+  {
+   "word": "rather",
+   "score": 6
+  },
+  {
+   "word": "mention",
+   "score": 7
+  },
+  {
+   "word": "shade",
+   "score": 5
+  },
+  {
+   "word": "recycling",
+   "score": 8
+  },
+  {
+   "word": "semester",
+   "score": 7
+  },
+  {
+   "word": "crying",
+   "score": 1
+  },
+  {
+   "word": "tortoise",
+   "score": 4
+  },
+  {
+   "word": "encourage",
+   "score": 9
+  },
+  {
+   "word": "unbelievable",
+   "score": 2
+  },
+  {
+   "word": "slim",
+   "score": 3
+  },
+  {
+   "word": "millimetre",
+   "score": 4
+  },
+  {
+   "word": "planned",
+   "score": 2
+  },
+  {
+   "word": "consist",
+   "score": 9
+  },
+  {
+   "word": "symbol",
+   "score": 7
+  },
+  {
+   "word": "painkiller",
+   "score": 4
+  },
+  {
+   "word": "connection",
+   "score": 8
+  },
+  {
+   "word": "neighboring",
+   "score": 6
+  },
+  {
+   "word": "combine",
+   "score": 9
+  },
+  {
+   "word": "ideal",
+   "score": 7
+  },
+  {
+   "word": "alphabetical",
+   "score": 4
+  },
+  {
+   "word": "gap",
+   "score": 6
+  },
+  {
+   "word": "rowing",
+   "score": 3
+  },
+  {
+   "word": "thanksgiving",
+   "score": 1
+  },
+  {
+   "word": "nightgown",
+   "score": 1
+  },
+  {
+   "word": "politician",
+   "score": 6
+  },
+  {
+   "word": "bucket",
+   "score": 3
+  },
+  {
+   "word": "medal",
+   "score": 4
+  },
+  {
+   "word": "source",
+   "score": 9
+  },
+  {
+   "word": "stressful",
+   "score": 5
+  },
+  {
+   "word": "telescope",
+   "score": 5
+  },
+  {
+   "word": "bubble",
+   "score": 4
+  },
+  {
+   "word": "decorate",
+   "score": 3
+  },
+  {
+   "word": "stew",
+   "score": 2
+  },
+  {
+   "word": "inventor",
+   "score": 5
+  },
+  {
+   "word": "illegal",
+   "score": 7
+  },
+  {
+   "word": "championship",
+   "score": 4
+  },
+  {
+   "word": "friendship",
+   "score": 3
+  },
+  {
+   "word": "appearance",
+   "score": 6
+  },
+  {
+   "word": "nut",
+   "score": 4
+  },
+  {
+   "word": "perfectly",
+   "score": 2
+  },
+  {
+   "word": "captain",
+   "score": 4
+  },
+  {
+   "word": "proper",
+   "score": 6
+  },
+  {
+   "word": "dialog",
+   "score": 4
+  },
+  {
+   "word": "typewriter",
+   "score": 2
+  },
+  {
+   "word": "softly",
+   "score": 1
+  },
+  {
+   "word": "contest",
+   "score": 5
+  },
+  {
+   "word": "host",
+   "score": 5
+  },
+  {
+   "word": "agreed",
+   "score": 2
+  },
+  {
+   "word": "diagram",
+   "score": 8
+  },
+  {
+   "word": "sunblock",
+   "score": 2
+  },
+  {
+   "word": "kayak",
+   "score": 3
+  },
+  {
+   "word": "closet",
+   "score": 2
+  },
+  {
+   "word": "heading",
+   "score": 7
+  },
+  {
+   "word": "biologist",
+   "score": 6
+  },
+  {
+   "word": "employ",
+   "score": 8
+  },
+  {
+   "word": "cage",
+   "score": 4
+  },
+  {
+   "word": "mood",
+   "score": 6
+  },
+  {
+   "word": "sight",
+   "score": 5
+  },
+  {
+   "word": "install",
+   "score": 7
+  },
+  {
+   "word": "historian",
+   "score": 6
+  },
+  {
+   "word": "annoy",
+   "score": 3
+  },
+  {
+   "word": "further",
+   "score": 9
+  },
+  {
+   "word": "stressed",
+   "score": 4
+  },
+  {
+   "word": "enjoyable",
+   "score": 2
+  },
+  {
+   "word": "sweat",
+   "score": 4
+  },
+  {
+   "word": "lead",
+   "score": 9
+  },
+  {
+   "word": "regularly",
+   "score": 5
+  },
+  {
+   "word": "babysitter",
+   "score": 2
+  },
+  {
+   "word": "fasten",
+   "score": 4
+  },
+  {
+   "word": "role",
+   "score": 9
+  },
+  {
+   "word": "survive",
+   "score": 8
+  },
+  {
+   "word": "lizard",
+   "score": 4
+  },
+  {
+   "word": "departure",
+   "score": 6
+  },
+  {
+   "word": "culture",
+   "score": 8
+  },
+  {
+   "word": "personality",
+   "score": 7
+  },
+  {
+   "word": "shot",
+   "score": 3
+  },
+  {
+   "word": "junior",
+   "score": 5
+  },
+  {
+   "word": "complaint",
+   "score": 6
+  },
+  {
+   "word": "increasing",
+   "score": 7
+  },
+  {
+   "word": "dig",
+   "score": 5
+  },
+  {
+   "word": "production",
+   "score": 9
+  },
+  {
+   "word": "position",
+   "score": 7
+  },
+  {
+   "word": "cafeteria",
+   "score": 4
+  },
+  {
+   "word": "mushroom",
+   "score": 4
+  },
+  {
+   "word": "tune",
+   "score": 3
+  },
+  {
+   "word": "butcher",
+   "score": 3
+  },
+  {
+   "word": "seed",
+   "score": 7
+  },
+  {
+   "word": "anniversary",
+   "score": 4
+  },
+  {
+   "word": "backward",
+   "score": 4
+  },
+  {
+   "word": "breathing",
+   "score": 4
+  },
+  {
+   "word": "related",
+   "score": 8
+  },
+  {
+   "word": "average",
+   "score": 9
+  },
+  {
+   "word": "librarian",
+   "score": 5
+  },
+  {
+   "word": "gasoline",
+   "score": 6
+  },
+  {
+   "word": "creature",
+   "score": 5
+  },
+  {
+   "word": "starting",
+   "score": 1
+  },
+  {
+   "word": "invention",
+   "score": 7
+  },
+  {
+   "word": "split",
+   "score": 7
+  },
+  {
+   "word": "pyramid",
+   "score": 5
+  },
+  {
+   "word": "thriller",
+   "score": 2
+  },
+  {
+   "word": "overweight",
+   "score": 6
+  },
+  {
+   "word": "straw",
+   "score": 4
+  },
+  {
+   "word": "congratulation",
+   "score": 2
+  },
+  {
+   "word": "razor",
+   "score": 2
+  },
+  {
+   "word": "involve",
+   "score": 9
+  },
+  {
+   "word": "influence",
+   "score": 9
+  },
+  {
+   "word": "material",
+   "score": 8
+  },
+  {
+   "word": "decoration",
+   "score": 3
+  },
+  {
+   "word": "caravan",
+   "score": 3
+  },
+  {
+   "word": "tight",
+   "score": 5
+  },
+  {
+   "word": "sailor",
+   "score": 4
+  },
+  {
+   "word": "hidden",
+   "score": 5
+  },
+  {
+   "word": "unpack",
+   "score": 2
+  },
+  {
+   "word": "frighten",
+   "score": 3
+  },
+  {
+   "word": "photography",
+   "score": 5
+  },
+  {
+   "word": "heel",
+   "score": 3
+  },
+  {
+   "word": "bat",
+   "score": 5
+  },
+  {
+   "word": "fee",
+   "score": 7
+  },
+  {
+   "word": "appetite",
+   "score": 6
+  }
+ ]
+}

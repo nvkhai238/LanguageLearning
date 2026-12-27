@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_valued_possession_r2om01",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "hang on to something",
+     "vi": "giữ lại thứ gì, không bỏ đi"
+    },
+    {
+     "en": "part with something",
+     "vi": "rời bỏ, cho hoặc bán đi thứ mình vẫn muốn giữ"
+    },
+    {
+     "en": "sentimental value",
+     "vi": "giá trị tinh thần, giá trị kỷ niệm"
+    },
+    {
+     "en": "gathering dust",
+     "vi": "nằm phủ bụi, để lâu không dùng đến"
+    },
+    {
+     "en": "pass something down",
+     "vi": "truyền lại thứ gì cho thế hệ sau"
+    },
+    {
+     "en": "have a clear-out",
+     "vi": "dọn dẹp và bỏ bớt đồ đạc"
+    },
+    {
+     "en": "a keepsake",
+     "vi": "vật kỷ niệm, vật lưu niệm"
+    },
+    {
+     "en": "clutter",
+     "vi": "đồ đạc bừa bộn, không cần thiết"
+    },
+    {
+     "en": "make room for something",
+     "vi": "dọn chỗ cho thứ gì"
+    },
+    {
+     "en": "throw something out",
+     "vi": "vứt thứ gì đi"
+    }
+   ]
+  },
+  {
+   "id": "set_recent_purchase_r2om02",
+   "topic": "Business",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "worth every penny",
+     "vi": "đáng đồng tiền bát gạo, đáng từng xu"
+    },
+    {
+     "en": "a false economy",
+     "vi": "tiết kiệm kiểu lợi trước mắt nhưng về sau tốn kém hơn"
+    },
+    {
+     "en": "shell out for something",
+     "vi": "bấm bụng chi một khoản lớn cho thứ gì"
+    },
+    {
+     "en": "set someone back",
+     "vi": "tiêu tốn của ai bao nhiêu tiền"
+    },
+    {
+     "en": "get your money's worth",
+     "vi": "dùng cho đáng số tiền đã bỏ ra"
+    },
+    {
+     "en": "shop around",
+     "vi": "tham khảo giá nhiều nơi trước khi mua"
+    },
+    {
+     "en": "hold up well",
+     "vi": "vẫn bền, vẫn tốt sau thời gian dài sử dụng"
+    },
+    {
+     "en": "an impulse buy",
+     "vi": "món đồ mua theo cảm hứng nhất thời"
+    },
+    {
+     "en": "make do with something",
+     "vi": "dùng tạm, xoay xở với thứ chưa thật sự đáp ứng nhu cầu"
+    },
+    {
+     "en": "a bargain",
+     "vi": "món hời"
+    }
+   ]
+  },
+  {
+   "id": "set_gift_you_gave_r2om03",
+   "topic": "Culture",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "go down well",
+     "vi": "được đón nhận nồng nhiệt"
+    },
+    {
+     "en": "rack your brains",
+     "vi": "vắt óc suy nghĩ"
+    },
+    {
+     "en": "settle on something",
+     "vi": "cuối cùng quyết định chọn thứ gì"
+    },
+    {
+     "en": "a token gesture",
+     "vi": "hành động lấy lệ, chỉ mang tính hình thức"
+    },
+    {
+     "en": "put thought into something",
+     "vi": "dành tâm tư, suy nghĩ kỹ cho việc gì"
+    },
+    {
+     "en": "off the shelf",
+     "vi": "có sẵn, không được chọn riêng cho ai"
+    },
+    {
+     "en": "mean a lot to someone",
+     "vi": "rất có ý nghĩa đối với ai"
+    },
+    {
+     "en": "be spoilt for choice",
+     "vi": "có quá nhiều lựa chọn nên khó quyết định"
+    },
+    {
+     "en": "thoughtful",
+     "vi": "chu đáo, biết quan tâm đến người khác"
+    },
+    {
+     "en": "a voucher",
+     "vi": "phiếu quà tặng, phiếu mua hàng"
+    }
+   ]
+  },
+  {
+   "id": "set_equipment_you_rely_on_r2om04",
+   "topic": "Technology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "rely on something",
+     "vi": "phụ thuộc vào, trông cậy vào thứ gì"
+    },
+    {
+     "en": "come in handy",
+     "vi": "trở nên hữu ích, có lúc cần đến"
+    },
+    {
+     "en": "get the hang of something",
+     "vi": "quen tay, nắm được cách làm việc gì"
+    },
+    {
+     "en": "do without something",
+     "vi": "xoay xở được khi không có thứ gì"
+    },
+    {
+     "en": "wear and tear",
+     "vi": "sự hao mòn do sử dụng thông thường"
+    },
+    {
+     "en": "second nature",
+     "vi": "việc đã thành thói quen, làm mà không cần nghĩ"
+    },
+    {
+     "en": "a spare part",
+     "vi": "phụ tùng thay thế"
+    },
+    {
+     "en": "pick something up",
+     "vi": "tự học được điều gì một cách tự nhiên"
+    },
+    {
+     "en": "in working order",
+     "vi": "còn hoạt động tốt"
+    },
+    {
+     "en": "beyond repair",
+     "vi": "hỏng nặng đến mức không thể sửa được"
+    }
+   ]
+  },
+  {
+   "id": "set_app_you_would_recommend_r2om05",
+   "topic": "Technology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "get to grips with something",
+     "vi": "bắt đầu hiểu và làm chủ được điều gì khó"
+    },
+    {
+     "en": "put somebody off",
+     "vi": "làm ai nản lòng, mất hứng thú"
+    },
+    {
+     "en": "at a glance",
+     "vi": "chỉ cần nhìn lướt qua là hiểu"
+    },
+    {
+     "en": "talk somebody through something",
+     "vi": "hướng dẫn ai từng bước làm việc gì"
+    },
+    {
+     "en": "come across something",
+     "vi": "tình cờ tìm thấy, bắt gặp thứ gì"
+    },
+    {
+     "en": "a stumbling block",
+     "vi": "trở ngại, rào cản"
+    },
+    {
+     "en": "save somebody a trip",
+     "vi": "giúp ai đỡ phải đi một chuyến"
+    },
+    {
+     "en": "up to date",
+     "vi": "được cập nhật, có thông tin mới nhất"
+    },
+    {
+     "en": "user-friendly",
+     "vi": "thân thiện với người dùng, dễ sử dụng"
+    },
+    {
+     "en": "do the job",
+     "vi": "đáp ứng được nhu cầu, đủ dùng"
+    }
+   ]
+  },
+  {
+   "id": "set_photograph_you_keep_r2om06",
+   "topic": "History",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "take after somebody",
+     "vi": "giống ai trong gia đình về ngoại hình hoặc tính cách"
+    },
+    {
+     "en": "come to light",
+     "vi": "được phát hiện, được đưa ra ánh sáng"
+    },
+    {
+     "en": "the spitting image of somebody",
+     "vi": "giống ai như đúc"
+    },
+    {
+     "en": "a world away from",
+     "vi": "khác một trời một vực so với"
+    },
+    {
+     "en": "look back on something",
+     "vi": "nhìn lại, hồi tưởng điều gì trong quá khứ"
+    },
+    {
+     "en": "for safe keeping",
+     "vi": "để cất giữ cho an toàn"
+    },
+    {
+     "en": "tucked away",
+     "vi": "được cất ở nơi khuất, ít ai để ý"
+    },
+    {
+     "en": "turn up",
+     "vi": "bất ngờ xuất hiện, được tìm thấy sau khi thất lạc"
+    },
+    {
+     "en": "a snapshot",
+     "vi": "ảnh chụp nhanh, không tạo dáng"
+    },
+    {
+     "en": "faded",
+     "vi": "phai màu, phai nhạt theo thời gian"
+    }
+   ]
+  }
+ ]
+}

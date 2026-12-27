@@ -1,0 +1,156 @@
+{
+ "items": [
+  {
+   "id": "wp_core_ac1_bar_transport_modes",
+   "title": "Daily Travel in Verdon",
+   "topic": "Travel",
+   "outline": [
+    "Dùng thì quá khứ đơn để mô tả số liệu năm 2023.",
+    "Nêu tổng quan rằng ô tô đứng đầu, đi bộ đứng thứ hai và số chuyến đi bằng ô tô còn cao hơn tổng số chuyến đi bằng xe buýt, tàu điện ngầm và taxi.",
+    "Nhóm hai hình thức phổ biến nhất để so sánh. Trung bình mỗi người đi ô tô 1,42 chuyến và đi bộ 0,95 chuyến mỗi ngày, tức số chuyến đi ô tô gấp khoảng 1,5 lần số chuyến đi bộ.",
+    "Trình bày bốn hình thức còn lại theo thứ tự giảm dần gồm xe buýt (0,61), tàu điện ngầm (0,38), xe đạp (0,24) và taxi (0,11).",
+    "Biểu đồ chỉ có số liệu của một năm nên tránh mô tả xu hướng tăng giảm hoặc suy đoán về sở thích của người dân."
+   ],
+   "phrases": [
+    {
+     "en": "account for the largest share of daily journeys",
+     "vi": "chiếm tỷ trọng lớn nhất trong tổng số chuyến đi hằng ngày"
+    },
+    {
+     "en": "come a distant second",
+     "vi": "đứng thứ hai nhưng cách khá xa vị trí dẫn đầu"
+    },
+    {
+     "en": "at the other end of the scale",
+     "vi": "ở đầu kia của bảng xếp hạng"
+    },
+    {
+     "en": "be used a fraction as often as cars",
+     "vi": "được sử dụng với tần suất chỉ bằng một phần nhỏ so với ô tô"
+    },
+    {
+     "en": "bus, metro and taxi journeys taken together",
+     "vi": "tổng số chuyến đi bằng xe buýt, tàu điện ngầm và taxi"
+    },
+    {
+     "en": "make up only a small part of daily travel",
+     "vi": "chỉ chiếm một phần nhỏ trong tổng số chuyến đi hằng ngày"
+    },
+    {
+     "en": "be well ahead of walking",
+     "vi": "vượt xa hình thức đi bộ về số chuyến"
+    },
+    {
+     "en": "fall short of the figure for cars",
+     "vi": "thấp hơn con số ghi nhận ở ô tô"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_core_ac1_line_renewable_electricity",
+   "title": "Renewable Electricity Generation in Norland",
+   "topic": "Environment",
+   "outline": [
+    "Dùng thì quá khứ đơn vì giai đoạn từ năm 2010 đến năm 2022 đã kết thúc.",
+    "Nêu tổng quan rằng sản lượng điện gió và điện mặt trời tăng mạnh, trong khi sản lượng thủy điện gần như không đổi. Thủy điện từ vị trí dẫn đầu xuống vị trí cuối cùng.",
+    "Nhóm điện gió và điện mặt trời để so sánh tốc độ tăng. Điện gió tăng từ 4 lên 41 TWh với mức tăng ngày càng lớn, còn điện mặt trời tăng từ 1 lên 6 TWh vào năm 2016 rồi tăng nhanh lên 30 TWh vào năm 2022.",
+    "Mô tả riêng thủy điện, với sản lượng nhích từ 22 lên 25 TWh. Điện gió vượt thủy điện trong khoảng 2018–2020, còn điện mặt trời vượt thủy điện trong khoảng 2020–2022.",
+    "Phân biệt mức tăng với giá trị cuối kỳ. Điện gió tăng thêm 37 TWh và đạt 41 TWh. Chỉ chọn các mốc quan trọng, tránh liệt kê cả bảy năm."
+   ],
+   "phrases": [
+    {
+     "en": "rise steadily from 4 to 41 TWh",
+     "vi": "tăng liên tục từ 4 lên 41 TWh"
+    },
+    {
+     "en": "a roughly tenfold increase in wind power generation",
+     "vi": "mức tăng lên khoảng gấp mười lần của sản lượng điện gió"
+    },
+    {
+     "en": "climb from a low base",
+     "vi": "tăng từ mức ban đầu thấp"
+    },
+    {
+     "en": "remain broadly unchanged at around 24 TWh",
+     "vi": "duy trì ở mức tương đối ổn định quanh 24 TWh"
+    },
+    {
+     "en": "be overtaken by wind power",
+     "vi": "bị điện gió vượt qua về sản lượng"
+    },
+    {
+     "en": "accelerate sharply after 2016",
+     "vi": "tăng tốc rõ rệt sau năm 2016"
+    },
+    {
+     "en": "the gap between wind and hydroelectric output narrowed",
+     "vi": "chênh lệch giữa sản lượng điện gió và thủy điện thu hẹp lại"
+    },
+    {
+     "en": "account for the bulk of renewable electricity generation",
+     "vi": "chiếm phần lớn tổng sản lượng điện tái tạo"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "the order of the three sources reversed",
+     "right": "hydroelectricity fell from first to last place",
+     "reason": "The ranking did not reverse completely because wind remained ahead of solar throughout the period."
+    },
+    {
+     "wrong": "a tenfold increase spread evenly across the period",
+     "right": "a roughly tenfold increase, with progressively larger gains in each two-year interval",
+     "reason": "Wind generation increased by 2, 3, 5, 7, 9 and 11 TWh in successive two-year intervals, so the gains were uneven."
+    }
+   ]
+  },
+  {
+   "id": "wp_core_ac1_pie_council_budget",
+   "title": "Ashfield City Council Budget Allocation",
+   "topic": "Society",
+   "outline": [
+    "Dùng thì quá khứ đơn để mô tả cách hội đồng thành phố phân bổ ngân sách năm 2024.",
+    "Nêu tổng quan rằng giáo dục chiếm tỷ trọng lớn nhất và hành chính chiếm tỷ trọng nhỏ nhất. Ba khoản chi lớn nhất chiếm tổng cộng 72% ngân sách, còn ba khoản kia chiếm 28%.",
+    "Nhóm ba khoản chi lớn nhất gồm giáo dục (34%), giao thông và đường sá (21%) và nhà ở (17%). Tỷ trọng dành cho giáo dục gấp khoảng 1,6 lần tỷ trọng dành cho giao thông và đường sá.",
+    "Nhóm ba khoản còn lại gồm y tế và chăm sóc xã hội (14%), công viên và hoạt động giải trí (8%) và hành chính (6%). Tỷ trọng dành cho y tế và chăm sóc xã hội cao hơn gấp đôi tỷ trọng dành cho hành chính.",
+    "Tập trung so sánh tỷ lệ phần trăm vì biểu đồ không cho biết tổng số tiền. Tránh mô tả xu hướng tăng giảm khi chỉ có số liệu của một năm."
+   ],
+   "phrases": [
+    {
+     "en": "account for just over a third of the budget",
+     "vi": "chiếm hơn một phần ba ngân sách một chút"
+    },
+    {
+     "en": "the single largest item of expenditure",
+     "vi": "khoản chi lớn nhất"
+    },
+    {
+     "en": "a combined share of 72%",
+     "vi": "tổng tỷ trọng là 72%"
+    },
+    {
+     "en": "be allocated to education",
+     "vi": "được phân bổ cho giáo dục"
+    },
+    {
+     "en": "at the other extreme",
+     "vi": "ở phía đối lập, xét về tỷ trọng"
+    },
+    {
+     "en": "take up a share of 17%",
+     "vi": "chiếm tỷ trọng 17%"
+    },
+    {
+     "en": "outweigh the three smallest categories combined",
+     "vi": "chiếm tỷ trọng lớn hơn cả ba khoản chi nhỏ nhất cộng lại"
+    },
+    {
+     "en": "the remaining 28% of the budget",
+     "vi": "28% ngân sách còn lại"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

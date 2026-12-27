@@ -1,0 +1,192 @@
+{
+ "items": [
+  {
+   "id": "wp_a2_06_map_ashfield_centre",
+   "title": "Changes in Ashfield Town Centre",
+   "topic": "Society",
+   "outline": [
+    "Dùng quá khứ đơn để mô tả năm 1995, hiện tại đơn cho hiện trạng và hiện tại hoàn thành bị động cho những thay đổi kéo dài đến nay.",
+    "Nêu xu hướng chung là trung tâm thị trấn chuyển từ nơi buôn bán và xe cộ qua lại sang nơi mua sắm, vui chơi. Quảng trường chợ, nhà thờ và trường học vẫn giữ nguyên.",
+    "Nhóm các thay đổi ở phía nam High Street. Chợ gia súc nhường chỗ cho bãi đỗ xe nhiều tầng, trạm xăng biến mất, vườn hoa được mở rộng và có thêm trạm trung chuyển xe buýt.",
+    "Ở phía bắc, so sánh dãy cửa hàng nhỏ trước đây với các cửa hàng thuộc chuỗi và quán cà phê hiện nay. Tòa nhà Corn Exchange được chuyển thành thư viện.",
+    "Nêu việc High Street trở thành phố đi bộ. Dùng các hướng trên bản đồ để xác định vị trí từng địa điểm và tránh suy đoán về nguyên nhân thay đổi."
+   ],
+   "phrases": [
+    {
+     "en": "be converted into a library",
+     "vi": "được chuyển đổi thành thư viện"
+    },
+    {
+     "en": "give way to a multi-storey car park",
+     "vi": "nhường chỗ cho bãi đỗ xe nhiều tầng"
+    },
+    {
+     "en": "be extended over the former petrol station site",
+     "vi": "được mở rộng sang khu đất trước đây là trạm xăng"
+    },
+    {
+     "en": "remain unchanged",
+     "vi": "vẫn giữ nguyên"
+    },
+    {
+     "en": "on the site of the former cattle market",
+     "vi": "trên khu đất trước đây là chợ gia súc"
+    },
+    {
+     "en": "run east to west",
+     "vi": "chạy theo hướng đông – tây"
+    },
+    {
+     "en": "be cleared to make way for a car park",
+     "vi": "được giải tỏa để lấy đất làm bãi đỗ xe"
+    },
+    {
+     "en": "in the north-eastern corner",
+     "vi": "ở góc đông bắc"
+    },
+    {
+     "en": "be pedestrianised",
+     "vi": "được chuyển thành phố đi bộ"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "extended westwards over its site",
+     "right": "extended northwards and westwards to cover its site",
+     "reason": "The former petrol station lay north of the original gardens, which expanded both northwards and westwards."
+    }
+   ]
+  },
+  {
+   "id": "wp_a2_07_map_sports_centre_sites",
+   "title": "Proposed Sports Centre Sites in Verdon",
+   "topic": "Society",
+   "outline": [
+    "Dùng hiện tại đơn cho các địa điểm hiện có và dùng would hoặc is to be để mô tả hai phương án vì cả hai đều chưa được triển khai.",
+    "Nêu điểm khác biệt chính giữa việc tận dụng bãi hàng cũ ở phía đông và xây dựng trên đồng cỏ ở phía tây. Cả hai phương án đều giữ nguyên sáu địa điểm và tuyến đường hiện có.",
+    "Với phương án A, mô tả trung tâm thể thao có bể bơi trong nhà ở phía đông nam, bãi đỗ xe nhiều tầng ngay phía nam trung tâm và đồng cỏ Fenn Meadow được giữ làm công viên.",
+    "Với phương án B, nêu vị trí trung tâm thể thao và các sân ngoài trời ở phía tây nam, khu nhà ở trên bãi hàng cũ và đường mới chạy từ đường tránh xuống phía nam dọc rìa phía tây thị trấn.",
+    "Đối chiếu cách sử dụng hai khu đất và các tiện ích trong từng đoạn. Không viết như thể công trình đã hoàn thành hoặc đề xuất phương án nên chọn."
+   ],
+   "phrases": [
+    {
+     "en": "be retained as parkland",
+     "vi": "được giữ lại làm công viên"
+    },
+    {
+     "en": "occupy the site of the old goods yard",
+     "vi": "nằm trên khu đất của bãi hàng cũ"
+    },
+    {
+     "en": "be served by a multi-storey car park",
+     "vi": "có bãi đỗ xe nhiều tầng phục vụ người sử dụng"
+    },
+    {
+     "en": "run south from the northern bypass",
+     "vi": "chạy về phía nam từ tuyến đường tránh ở phía bắc"
+    },
+    {
+     "en": "in the eastern half of the town",
+     "vi": "ở nửa phía đông thị trấn"
+    },
+    {
+     "en": "under this plan",
+     "vi": "theo phương án này"
+    },
+    {
+     "en": "leave the primary school untouched",
+     "vi": "giữ nguyên trường tiểu học"
+    },
+    {
+     "en": "be set aside for housing",
+     "vi": "được dành để xây nhà ở"
+    },
+    {
+     "en": "along the western edge of the town",
+     "vi": "dọc theo rìa phía tây thị trấn"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "beside the railway station",
+     "right": "across the River Verd from the railway station",
+     "reason": "The goods yard and the railway station are on opposite sides of the River Verd."
+    }
+   ]
+  },
+  {
+   "id": "wp_a2_08_map_college_campus",
+   "title": "Changes to the Verdon College Campus",
+   "topic": "Education",
+   "outline": [
+    "Dùng quá khứ đơn vì cả năm 2010 và năm 2024 đều đã qua. Có thể dùng quá khứ hoàn thành khi nhìn lại hiện trạng năm 2010 từ mốc năm 2024.",
+    "Trong phần tổng quan, nêu rằng phần lớn các công trình vẫn giữ nguyên, còn khu thể thao ngoài trời có nhiều thay đổi và xuất hiện nhà thi đấu trong nhà.",
+    "Mô tả khu phía bắc trước. Thư viện được mở rộng về phía nam, còn khối giảng đường chính và các phòng thí nghiệm vẫn giữ nguyên.",
+    "Ở dải giữa khuôn viên, nhà thi đấu thay thế sân thể thao ở phía tây. Bãi đỗ xe và khu ký túc xá không thay đổi.",
+    "Ở phía nam, sân quần vợt không còn nữa và có thêm nhà để xe đạp ở phía đông nam. Con đường trong khuôn viên vẫn giữ nguyên.",
+    "Tránh dùng hiện tại hoàn thành hoặc dạng bị động của disappear. Không kết bài bằng nhận xét chủ quan về mức độ hiện đại của trường."
+   ],
+   "phrases": [
+    {
+     "en": "be built over",
+     "vi": "được xây công trình lên trên"
+    },
+    {
+     "en": "stand on the same spot",
+     "vi": "nằm đúng vị trí cũ"
+    },
+    {
+     "en": "be extended southwards",
+     "vi": "được mở rộng về phía nam"
+    },
+    {
+     "en": "remain in place",
+     "vi": "vẫn ở nguyên vị trí"
+    },
+    {
+     "en": "occupy a site in the south-east",
+     "vi": "nằm trên một khu đất ở phía đông nam"
+    },
+    {
+     "en": "make room for a sports hall",
+     "vi": "nhường chỗ cho nhà thi đấu"
+    },
+    {
+     "en": "by the later date",
+     "vi": "tính đến mốc thời gian sau"
+    },
+    {
+     "en": "along the northern edge of the campus",
+     "vi": "dọc theo rìa phía bắc khuôn viên trường"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "has changed a little bit in these fourteen years",
+     "right": "changed a little over those fourteen years",
+     "reason": "The comparison covers a completed period from 2010 to 2024, so the past simple is appropriate."
+    },
+    {
+     "wrong": "most of the buildings are still the same as before",
+     "right": "most of the buildings were still the same as before",
+     "reason": "The buildings are being described as they were in 2024, a finished point in the past."
+    },
+    {
+     "wrong": "there was the science laboratories",
+     "right": "there were science laboratories",
+     "reason": "The plural noun 'laboratories' requires the plural verb 'were' in this construction."
+    },
+    {
+     "wrong": "In 2024 the library is extended to the south",
+     "right": "By 2024 the library had been extended to the south",
+     "reason": "The extension was already visible in 2024, so the present passive is inappropriate."
+    },
+    {
+     "wrong": "were disappeared",
+     "right": "disappeared",
+     "reason": "Disappear is an intransitive verb and cannot be used in the passive voice."
+    }
+   ]
+  }
+ ]
+}

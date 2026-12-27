@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Đoạn D cho biết việc khởi động lại một chương trình thường tốn kém hơn việc lập chương trình mới vì nhân viên đã từng gửi góp ý mà không nhận được phản hồi. Đoạn A chỉ so sánh việc bắt đầu với việc dừng chương trình.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Đoạn B cho biết các nhà in ghi từng đề xuất được chấp nhận vào sổ và ghi bên cạnh số tiền đã trả. Đoạn C chỉ nói đến việc tính tiền thưởng, còn đoạn E bàn về cách xác định mức thưởng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Đoạn E cho biết thưởng tiền làm tăng số lượng đề xuất nhưng giảm chất lượng trung bình, còn việc tuyên dương có tác dụng ngược lại. Đoạn B cũng nhắc đến tiền thưởng nhưng không so sánh tác động của hai hình thức khen thưởng này.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Đoạn G cho biết một đề xuất cải tiến có thể hàm ý rằng cách làm cũ chưa tốt, trong khi người nghĩ ra cách làm đó lại thường được giao đánh giá đề xuất. Đây chính là xung đột lợi ích. Đoạn C chỉ nêu bộ phận đánh giá và tiêu chí đánh giá.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Đoạn C cho biết tại những công ty có theo dõi thời gian, toàn bộ quy trình kéo dài từ sáu tuần đến chín tháng. Ba tháng ở đoạn D chỉ là thời gian một nhân viên chờ mà chưa nhận được phản hồi.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Đoạn A viết \"A scheme is cheap to start and awkward to stop\", nghĩa là việc bắt đầu ít tốn kém nhưng việc dừng lại khá khó khăn. Sau \"difficult to\" cần dùng động từ nguyên mẫu, nên điền \"stop\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Đoạn C nêu hai điều cần kiểm tra trước khi chuyển đề xuất đi, gồm việc đề xuất có trùng lặp hay rõ ràng là không khả thi. Câu hỏi đảo thứ tự và đã có \"impossibility\", nên điền \"duplication\". Yếu tố an toàn được xem xét ở bước đánh giá sau đó.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Theo đoạn E, những người phản đối việc thưởng theo tỷ lệ phần trăm cho rằng chương trình sẽ biến thành một \"claims process\", trong đó nhân viên thổi phồng mức tiết kiệm ước tính để đòi thưởng. Nếu chỉ điền \"process\", câu sẽ mất ý đòi thưởng mà nhóm này phản đối.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Đoạn F viết \"publicity for implementation rather than for submission\", nên điền \"submission\". Các chương trình lâu bền công bố những thay đổi đã thực hiện thay vì số phiếu góp ý đã nhận. Từ \"forms\" chỉ xuất hiện trong phần giải thích về số phiếu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Đoạn B mô tả tiền thưởng thời kỳ đầu là \"small cash awards\", còn đoạn E bàn về cách xác định mức thưởng. Bài đọc không so sánh mức thưởng giữa hai thời kỳ, nên chọn NOT GIVEN. Từ \"small\" chưa đủ để kết luận mức thưởng trước đây thấp hơn hiện nay và chọn FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 11,
+   "explanation": "Đoạn D cho biết số đề xuất giảm gần như luôn sau một thời gian phản hồi chậm. Cụm \"is usually preceded by\" trong câu hỏi vẫn giữ nguyên trình tự này, tức là phản hồi chậm xảy ra trước khi số đề xuất giảm, nên chọn TRUE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 12,
+   "explanation": "Đoạn F nói rõ \"the scheme reports what has been changed, not how many forms arrived\". Các chương trình này công bố những thay đổi đã thực hiện và không công bố số phiếu góp ý nhận được, trái với nhận định trong câu hỏi nên chọn FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 13,
+   "explanation": "Đoạn G cho biết các chương trình giao việc đánh giá cho người khác thay vì cấp trên trực tiếp ghi nhận nhiều đề xuất hơn, nên chọn TRUE. Điều chưa rõ là chất lượng đề xuất có tốt hơn hay không, còn câu hỏi chỉ đề cập đến số lượng.",
+   "keyProblem": ""
+  }
+ ]
+}

@@ -1,0 +1,1100 @@
+{
+ "items": [
+  {
+   "word": "altitude",
+   "image": true,
+   "collocations": [
+    "at high altitude",
+    "gain altitude",
+    "cruising altitude"
+   ],
+   "family": [],
+   "synonyms": [
+    "height",
+    "elevation"
+   ]
+  },
+  {
+   "word": "aluminium",
+   "image": true,
+   "collocations": [
+    "aluminium foil",
+    "aluminium alloy",
+    "aluminium can",
+    "recycled aluminium"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "ambiguous",
+   "image": true,
+   "collocations": [
+    "ambiguous wording",
+    "ambiguous statement",
+    "remain ambiguous"
+   ],
+   "family": [
+    "ambiguity (n.)",
+    "ambiguously (adv.)",
+    "unambiguous (adj.)"
+   ],
+   "synonyms": [
+    "unclear",
+    "equivocal"
+   ]
+  },
+  {
+   "word": "ambitious",
+   "image": true,
+   "collocations": [
+    "highly ambitious",
+    "ambitious young people"
+   ],
+   "family": [
+    "ambition (n.)",
+    "ambitiously (adv.)"
+   ],
+   "synonyms": [
+    "aspiring"
+   ]
+  },
+  {
+   "word": "ambivalent",
+   "image": true,
+   "collocations": [
+    "feel ambivalent about",
+    "ambivalent attitude",
+    "remain ambivalent"
+   ],
+   "family": [
+    "ambivalence (n.)",
+    "ambivalently (adv.)"
+   ],
+   "synonyms": [
+    "conflicted",
+    "undecided"
+   ]
+  },
+  {
+   "word": "amend",
+   "image": true,
+   "collocations": [
+    "amend a law",
+    "amend a proposal",
+    "amend a contract"
+   ],
+   "family": [
+    "amendment (n.)",
+    "amended (adj.)"
+   ],
+   "synonyms": [
+    "revise",
+    "modify"
+   ]
+  },
+  {
+   "word": "amendment",
+   "image": true,
+   "collocations": [
+    "make an amendment",
+    "propose an amendment",
+    "constitutional amendment",
+    "amendment to a law"
+   ],
+   "family": [
+    "amend (v.)",
+    "amended (adj.)"
+   ],
+   "synonyms": [
+    "revision",
+    "modification"
+   ]
+  },
+  {
+   "word": "amphibian",
+   "image": true,
+   "collocations": [
+    "amphibian species",
+    "amphibian populations",
+    "amphibian conservation"
+   ],
+   "family": [
+    "amphibious (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ample",
+   "image": true,
+   "collocations": [
+    "ample time",
+    "ample evidence",
+    "ample space",
+    "ample opportunity"
+   ],
+   "family": [
+    "amply (adv.)"
+   ],
+   "synonyms": [
+    "plentiful",
+    "abundant"
+   ]
+  },
+  {
+   "word": "amplify",
+   "image": true,
+   "collocations": [
+    "amplify sound",
+    "amplify a signal"
+   ],
+   "family": [
+    "amplification (n.)",
+    "amplifier (n.)"
+   ],
+   "synonyms": [
+    "boost"
+   ]
+  },
+  {
+   "word": "analogous",
+   "image": true,
+   "collocations": [
+    "analogous to",
+    "an analogous situation",
+    "an analogous process"
+   ],
+   "family": [
+    "analogy (n.)",
+    "analogously (adv.)"
+   ],
+   "synonyms": [
+    "comparable",
+    "similar"
+   ]
+  },
+  {
+   "word": "analogy",
+   "image": true,
+   "collocations": [
+    "draw an analogy",
+    "an analogy between",
+    "a useful analogy"
+   ],
+   "family": [
+    "analogous (adj.)",
+    "analogously (adv.)"
+   ],
+   "synonyms": [
+    "comparison"
+   ]
+  },
+  {
+   "word": "analyse",
+   "image": true,
+   "collocations": [
+    "analyse data",
+    "analyse the results",
+    "analyse a problem"
+   ],
+   "family": [
+    "analysis (n.)",
+    "analyst (n.)",
+    "analytical (adj.)",
+    "analytically (adv.)"
+   ],
+   "synonyms": [
+    "examine",
+    "investigate"
+   ]
+  },
+  {
+   "word": "analytic",
+   "image": true,
+   "collocations": [
+    "analytic approach",
+    "analytic skills",
+    "analytic framework"
+   ],
+   "family": [
+    "analyse (v.)",
+    "analysis (n.)",
+    "analytical (adj.)",
+    "analytically (adv.)"
+   ],
+   "synonyms": [
+    "analytical"
+   ]
+  },
+  {
+   "word": "analyze",
+   "image": true,
+   "collocations": [
+    "analyze data",
+    "analyze results",
+    "analyze a problem"
+   ],
+   "family": [
+    "analysis (n.)",
+    "analyst (n.)",
+    "analytical (adj.)",
+    "analytically (adv.)"
+   ],
+   "synonyms": [
+    "examine",
+    "investigate"
+   ]
+  },
+  {
+   "word": "anatomy",
+   "image": true,
+   "collocations": [
+    "human anatomy",
+    "study anatomy",
+    "comparative anatomy"
+   ],
+   "family": [
+    "anatomical (adj.)",
+    "anatomically (adv.)",
+    "anatomist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ancestor",
+   "image": true,
+   "collocations": [
+    "common ancestor",
+    "distant ancestor"
+   ],
+   "family": [
+    "ancestry (n.)",
+    "ancestral (adj.)"
+   ],
+   "synonyms": [
+    "forebear",
+    "forefather"
+   ]
+  },
+  {
+   "word": "antibiotics",
+   "image": true,
+   "collocations": [
+    "prescribe antibiotics",
+    "a course of antibiotics"
+   ],
+   "family": [
+    "antibiotic (n.)",
+    "antibiotic (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "anxiety",
+   "image": true,
+   "collocations": [
+    "anxiety about",
+    "reduce anxiety",
+    "severe anxiety"
+   ],
+   "family": [
+    "anxious (adj.)",
+    "anxiously (adv.)"
+   ],
+   "synonyms": [
+    "worry",
+    "unease"
+   ]
+  },
+  {
+   "word": "anxious",
+   "image": true,
+   "collocations": [
+    "anxious about",
+    "feel anxious"
+   ],
+   "family": [
+    "anxiety (n.)",
+    "anxiously (adv.)"
+   ],
+   "synonyms": [
+    "worried",
+    "uneasy"
+   ]
+  },
+  {
+   "word": "apparent",
+   "image": true,
+   "collocations": [
+    "become apparent",
+    "for no apparent reason"
+   ],
+   "family": [
+    "apparently (adv.)"
+   ],
+   "synonyms": [
+    "obvious",
+    "evident"
+   ]
+  },
+  {
+   "word": "apparently",
+   "image": true,
+   "collocations": [
+    "apparently harmless",
+    "apparently unaware",
+    "apparently simple"
+   ],
+   "family": [
+    "apparent (adj.)"
+   ],
+   "synonyms": [
+    "seemingly"
+   ]
+  },
+  {
+   "word": "appealing",
+   "image": true,
+   "collocations": [
+    "appealing prospect",
+    "visually appealing",
+    "appealing to consumers"
+   ],
+   "family": [
+    "appeal (v.)",
+    "appeal (n.)",
+    "unappealing (adj.)"
+   ],
+   "synonyms": [
+    "attractive",
+    "inviting"
+   ]
+  },
+  {
+   "word": "applicant",
+   "image": true,
+   "collocations": [
+    "job applicant",
+    "successful applicant",
+    "applicant for a position"
+   ],
+   "family": [
+    "apply (v.)",
+    "application (n.)"
+   ],
+   "synonyms": [
+    "candidate"
+   ]
+  },
+  {
+   "word": "apply",
+   "image": true,
+   "collocations": [
+    "apply for a job",
+    "apply to a university"
+   ],
+   "family": [
+    "application (n.)",
+    "applicant (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "appoint",
+   "image": true,
+   "collocations": [
+    "appoint someone as",
+    "appoint a committee"
+   ],
+   "family": [
+    "appointment (n.)",
+    "appointee (n.)",
+    "appointed (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "appraisal",
+   "image": true,
+   "collocations": [
+    "performance appraisal",
+    "critical appraisal",
+    "property appraisal",
+    "appraisal process"
+   ],
+   "family": [
+    "appraise (v.)",
+    "appraiser (n.)"
+   ],
+   "synonyms": [
+    "assessment",
+    "evaluation"
+   ]
+  },
+  {
+   "word": "appraise",
+   "image": true,
+   "collocations": [
+    "appraise performance",
+    "appraise a property",
+    "critically appraise"
+   ],
+   "family": [
+    "appraisal (n.)",
+    "appraiser (n.)"
+   ],
+   "synonyms": [
+    "assess",
+    "evaluate"
+   ]
+  },
+  {
+   "word": "appreciably",
+   "image": true,
+   "collocations": [
+    "appreciably higher",
+    "appreciably reduce",
+    "differ appreciably"
+   ],
+   "family": [
+    "appreciable (adj.)"
+   ],
+   "synonyms": [
+    "noticeably",
+    "significantly"
+   ]
+  },
+  {
+   "word": "apprehension",
+   "image": true,
+   "collocations": [
+    "apprehension about",
+    "a sense of apprehension",
+    "with apprehension"
+   ],
+   "family": [
+    "apprehensive (adj.)",
+    "apprehensively (adv.)"
+   ],
+   "synonyms": [
+    "anxiety",
+    "unease"
+   ]
+  },
+  {
+   "word": "appropriate",
+   "image": true,
+   "collocations": [
+    "appropriate for",
+    "appropriate measures",
+    "appropriate behaviour"
+   ],
+   "family": [
+    "appropriately (adv.)",
+    "appropriateness (n.)",
+    "inappropriate (adj.)"
+   ],
+   "synonyms": [
+    "suitable",
+    "fitting"
+   ]
+  },
+  {
+   "word": "approve",
+   "image": true,
+   "collocations": [
+    "approve a proposal",
+    "approve an application"
+   ],
+   "family": [
+    "approval (n.)"
+   ],
+   "synonyms": [
+    "authorize",
+    "endorse"
+   ]
+  },
+  {
+   "word": "approximate",
+   "image": true,
+   "collocations": [
+    "approximate cost",
+    "approximate size",
+    "approximate figure"
+   ],
+   "family": [
+    "approximately (adv.)",
+    "approximation (n.)"
+   ],
+   "synonyms": [
+    "rough",
+    "estimated"
+   ]
+  },
+  {
+   "word": "approximation",
+   "image": true,
+   "collocations": [
+    "a rough approximation",
+    "a close approximation",
+    "a reasonable approximation"
+   ],
+   "family": [
+    "approximate (v.)",
+    "approximate (adj.)",
+    "approximately (adv.)"
+   ],
+   "synonyms": [
+    "estimate"
+   ]
+  },
+  {
+   "word": "arable",
+   "image": true,
+   "collocations": [
+    "arable land",
+    "arable farming"
+   ],
+   "family": [],
+   "synonyms": [
+    "cultivable"
+   ]
+  },
+  {
+   "word": "arbitrary",
+   "image": true,
+   "collocations": [
+    "an arbitrary decision",
+    "an arbitrary limit"
+   ],
+   "family": [
+    "arbitrarily (adv.)",
+    "arbitrariness (n.)"
+   ],
+   "synonyms": [
+    "random",
+    "capricious"
+   ]
+  },
+  {
+   "word": "archaeologist",
+   "image": true,
+   "collocations": [
+    "a team of archaeologists",
+    "a leading archaeologist",
+    "a field archaeologist"
+   ],
+   "family": [
+    "archaeology (n.)",
+    "archaeological (adj.)",
+    "archaeologically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "archaeology",
+   "image": true,
+   "collocations": [
+    "study archaeology",
+    "an archaeology degree",
+    "an archaeology museum"
+   ],
+   "family": [
+    "archaeologist (n.)",
+    "archaeological (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "architect",
+   "image": true,
+   "collocations": [
+    "qualified architect",
+    "chief architect"
+   ],
+   "family": [
+    "architecture (n.)",
+    "architectural (adj.)",
+    "architecturally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "architecture",
+   "image": true,
+   "collocations": [
+    "modern architecture",
+    "sustainable architecture"
+   ],
+   "family": [
+    "architect (n.)",
+    "architectural (adj.)",
+    "architecturally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "arms",
+   "image": true,
+   "collocations": [
+    "arms trade",
+    "arms race",
+    "arms control",
+    "lay down arms"
+   ],
+   "family": [
+    "arm (v.)",
+    "armed (adj.)",
+    "disarm (v.)",
+    "disarmament (n.)"
+   ],
+   "synonyms": [
+    "weapons",
+    "armaments"
+   ]
+  },
+  {
+   "word": "arouse",
+   "image": true,
+   "collocations": [
+    "arouse curiosity",
+    "arouse suspicion",
+    "arouse interest",
+    "arouse opposition"
+   ],
+   "family": [
+    "arousal (n.)"
+   ],
+   "synonyms": [
+    "provoke",
+    "awaken"
+   ]
+  },
+  {
+   "word": "array",
+   "image": true,
+   "collocations": [
+    "a wide array of",
+    "an impressive array of"
+   ],
+   "family": [],
+   "synonyms": [
+    "range",
+    "assortment"
+   ]
+  },
+  {
+   "word": "artery",
+   "image": true,
+   "collocations": [
+    "coronary artery",
+    "blocked artery",
+    "major artery"
+   ],
+   "family": [
+    "arterial (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "articulate",
+   "image": true,
+   "collocations": [
+    "an articulate speaker"
+   ],
+   "family": [
+    "articulately (adv.)",
+    "inarticulate (adj.)"
+   ],
+   "synonyms": [
+    "eloquent"
+   ]
+  },
+  {
+   "word": "artificial",
+   "image": true,
+   "collocations": [
+    "artificial intelligence",
+    "artificial lighting",
+    "artificial sweeteners"
+   ],
+   "family": [
+    "artificially (adv.)",
+    "artificiality (n.)"
+   ],
+   "synonyms": [
+    "synthetic",
+    "man-made"
+   ]
+  },
+  {
+   "word": "arts",
+   "image": true,
+   "collocations": [
+    "the performing arts",
+    "arts centre"
+   ],
+   "family": [
+    "art (n.)",
+    "artist (n.)",
+    "artistic (adj.)",
+    "artistically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "ascribe",
+   "image": true,
+   "collocations": [
+    "ascribe success to"
+   ],
+   "family": [
+    "ascription (n.)"
+   ],
+   "synonyms": [
+    "attribute"
+   ]
+  },
+  {
+   "word": "aspiration",
+   "image": true,
+   "collocations": [
+    "career aspirations",
+    "fulfil an aspiration",
+    "aspiration to succeed"
+   ],
+   "family": [
+    "aspire (v.)",
+    "aspiring (adj.)",
+    "aspirational (adj.)"
+   ],
+   "synonyms": [
+    "ambition",
+    "goal"
+   ]
+  },
+  {
+   "word": "aspire",
+   "image": true,
+   "collocations": [
+    "aspire to do something",
+    "aspire to greatness",
+    "aspire to a career in medicine"
+   ],
+   "family": [
+    "aspiration (n.)",
+    "aspiring (adj.)",
+    "aspirant (n.)"
+   ],
+   "synonyms": [
+    "aim"
+   ]
+  },
+  {
+   "word": "assemble",
+   "image": true,
+   "collocations": [
+    "assemble furniture"
+   ],
+   "family": [
+    "assembly (n.)",
+    "assembler (n.)",
+    "disassemble (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "assert",
+   "image": true,
+   "collocations": [
+    "assert that"
+   ],
+   "family": [
+    "assertion (n.)",
+    "assertive (adj.)",
+    "assertively (adv.)",
+    "assertiveness (n.)"
+   ],
+   "synonyms": [
+    "declare",
+    "maintain"
+   ]
+  },
+  {
+   "word": "assessed",
+   "image": true,
+   "collocations": [
+    "assessed the damage",
+    "assessed the risk",
+    "be assessed on"
+   ],
+   "family": [
+    "assess (v.)",
+    "assessment (n.)",
+    "assessor (n.)"
+   ],
+   "synonyms": [
+    "evaluated",
+    "appraised"
+   ]
+  },
+  {
+   "word": "assign",
+   "image": true,
+   "collocations": [
+    "assign a task",
+    "assign responsibility",
+    "assign someone to a team"
+   ],
+   "family": [
+    "assignment (n.)"
+   ],
+   "synonyms": [
+    "allocate",
+    "allot"
+   ]
+  },
+  {
+   "word": "assurance",
+   "image": true,
+   "collocations": [
+    "give an assurance"
+   ],
+   "family": [
+    "assure (v.)",
+    "assured (adj.)",
+    "reassurance (n.)"
+   ],
+   "synonyms": [
+    "promise"
+   ]
+  },
+  {
+   "word": "astronomer",
+   "image": true,
+   "collocations": [
+    "professional astronomer",
+    "amateur astronomer"
+   ],
+   "family": [
+    "astronomy (n.)",
+    "astronomical (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "astronomical",
+   "image": true,
+   "collocations": [
+    "astronomical costs",
+    "astronomical sums"
+   ],
+   "family": [
+    "astronomy (n.)",
+    "astronomer (n.)",
+    "astronomically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "astronomy",
+   "image": true,
+   "collocations": [
+    "study astronomy",
+    "observational astronomy",
+    "amateur astronomy"
+   ],
+   "family": [
+    "astronomer (n.)",
+    "astronomical (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "asymmetric",
+   "image": true,
+   "collocations": [
+    "asymmetric design"
+   ],
+   "family": [
+    "asymmetry (n.)",
+    "asymmetrical (adj.)",
+    "asymmetrically (adv.)",
+    "symmetric (adj.)"
+   ],
+   "synonyms": [
+    "asymmetrical"
+   ]
+  },
+  {
+   "word": "athlete",
+   "image": true,
+   "collocations": [
+    "professional athlete",
+    "elite athlete",
+    "a promising young athlete"
+   ],
+   "family": [
+    "athletic (adj.)",
+    "athletics (n.)",
+    "athleticism (n.)"
+   ],
+   "synonyms": [
+    "sportsperson"
+   ]
+  },
+  {
+   "word": "atomic",
+   "image": true,
+   "collocations": [
+    "atomic structure",
+    "atomic energy",
+    "atomic number",
+    "atomic clock"
+   ],
+   "family": [
+    "atom (n.)",
+    "atomically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "attach",
+   "image": true,
+   "collocations": [
+    "attach something to something"
+   ],
+   "family": [
+    "attachment (n.)",
+    "attached (adj.)",
+    "unattached (adj.)"
+   ],
+   "synonyms": [
+    "fasten",
+    "affix"
+   ]
+  },
+  {
+   "word": "attain",
+   "image": true,
+   "collocations": [
+    "attain a goal",
+    "attain a high standard",
+    "attain independence"
+   ],
+   "family": [
+    "attainment (n.)",
+    "attainable (adj.)",
+    "unattainable (adj.)"
+   ],
+   "synonyms": [
+    "achieve",
+    "reach"
+   ]
+  },
+  {
+   "word": "attempt",
+   "image": true,
+   "collocations": [
+    "make an attempt",
+    "a successful attempt",
+    "in an attempt to"
+   ],
+   "family": [
+    "attempted (adj.)"
+   ],
+   "synonyms": [
+    "try"
+   ]
+  },
+  {
+   "word": "attitude",
+   "image": true,
+   "collocations": [
+    "positive attitude",
+    "attitude towards",
+    "change of attitude",
+    "public attitudes"
+   ],
+   "family": [],
+   "synonyms": [
+    "outlook"
+   ]
+  },
+  {
+   "word": "attract",
+   "image": true,
+   "collocations": [
+    "attract attention",
+    "attract tourists",
+    "attract investment",
+    "attract customers"
+   ],
+   "family": [
+    "attraction (n.)",
+    "attractive (adj.)",
+    "attractively (adv.)"
+   ],
+   "synonyms": [
+    "draw",
+    "entice"
+   ]
+  },
+  {
+   "word": "attraction",
+   "image": true,
+   "collocations": [
+    "tourist attraction",
+    "main attraction"
+   ],
+   "family": [
+    "attract (v.)",
+    "attractive (adj.)",
+    "attractively (adv.)",
+    "attractiveness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "attributable",
+   "image": true,
+   "collocations": [
+    "attributable to",
+    "directly attributable to",
+    "largely attributable to"
+   ],
+   "family": [
+    "attribute (v.)",
+    "attribution (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "attribute",
+   "image": true,
+   "collocations": [
+    "attribute success to",
+    "be attributed to"
+   ],
+   "family": [
+    "attribution (n.)",
+    "attributable (adj.)"
+   ],
+   "synonyms": [
+    "ascribe"
+   ]
+  },
+  {
+   "word": "attribution",
+   "image": true,
+   "collocations": [
+    "source attribution"
+   ],
+   "family": [
+    "attribute (v.)",
+    "attributable (adj.)"
+   ],
+   "synonyms": []
+  }
+ ]
+}

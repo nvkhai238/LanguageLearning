@@ -1,0 +1,163 @@
+{
+ "items": [
+  {
+   "id": "wp_gtl_10_semiformal_apology_neighbour_fence",
+   "title": "Garden Damage After Tree Removal",
+   "topic": "Society",
+   "outline": [
+    "Mở thư bằng “Dear Mrs Petrisor,” và kết thư bằng “Kind regards,”. Giữ giọng điệu lịch sự, gần gũi giữa hai người hàng xóm.",
+    "Xin lỗi về sự việc ngày 4 tháng 10, nêu rõ hai tấm hàng rào bị nứt, luống cây bụi non bị đè bẹp và tiếng ồn kéo dài quá giờ đã báo.",
+    "Dùng thì quá khứ để giải thích ngắn gọn rằng thân cây đổ lên hàng rào và xe cẩu đến muộn khiến công việc kéo dài đến 7 giờ tối thay vì 4 giờ chiều.",
+    "Cho biết nhà thầu sẽ thay hai tấm hàng rào vào ngày 18 tháng 10 và tự chịu chi phí. Để bà chọn giữa việc trồng lại cây cùng loại và nhận tiền bồi thường.",
+    "Tránh mở đầu bằng “I am writing to inform you” vì cách nói này quá xa cách khi viết thư xin lỗi hàng xóm."
+   ],
+   "phrases": [
+    {
+     "en": "put things right",
+     "vi": "khắc phục sự việc"
+    },
+    {
+     "en": "at the contractor's expense",
+     "vi": "do nhà thầu chịu chi phí"
+    },
+    {
+     "en": "overrun by three hours",
+     "vi": "kéo dài quá giờ dự kiến ba tiếng"
+    },
+    {
+     "en": "come down in one piece",
+     "vi": "đổ xuống nguyên cả cây"
+    },
+    {
+     "en": "make good the damage",
+     "vi": "khắc phục những thiệt hại đã gây ra"
+    },
+    {
+     "en": "replace like for like",
+     "vi": "thay bằng loại tương đương"
+    },
+    {
+     "en": "give you fair warning",
+     "vi": "báo trước đủ sớm để bà kịp chuẩn bị"
+    },
+    {
+     "en": "whichever suits you",
+     "vi": "tùy phương án nào thuận tiện cho bà"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "I am sorry about Saturday 4 October,",
+     "right": "Dear Mrs Petrisor,\n\nI am sorry about Saturday 4 October,",
+     "reason": "The task explicitly requires the letter to begin with “Dear Mrs Petrisor,”."
+    }
+   ]
+  },
+  {
+   "id": "wp_gtl_11_semiformal_declining_residents_committee",
+   "title": "Declining the Residents’ Group Secretary Role",
+   "topic": "Society",
+   "outline": [
+    "Mở thư bằng “Dear Mr Ndiaye,” và kết thư bằng “Best regards,” để đáp lại giọng điệu lịch sự trong thư của ông.",
+    "Cảm ơn ông đã nghĩ đến mình và giải thích vì sao khu phố cần có nhóm đại diện trước kế hoạch xây 40 căn hộ trên khu đất của kho cũ.",
+    "Từ chối rõ ràng vị trí thư ký vì còn phụ trách tài chính cho câu lạc bộ bơi đến hết tháng 3 và cứ ba tuần lại đi công tác hai tuần. Nêu hệ quả là khó gửi biên bản họp đúng hạn.",
+    "Đề nghị soạn mẫu thư phản đối trước Chủ nhật, sau đó kiểm tra cổng thông tin quy hoạch hằng tuần và báo tin mới cho nhóm trong tám tuần tới.",
+    "Gợi ý ông liên hệ với người ở nhà số 14 vì họ từng đứng ra phản đối một dự án khác. Tránh hứa chung chung khiến ông hiểu nhầm rằng mình đã nhận lời làm thư ký."
+   ],
+   "phrases": [
+    {
+     "en": "take on the role of secretary",
+     "vi": "đảm nhận vai trò thư ký"
+    },
+    {
+     "en": "be tied up until the end of March",
+     "vi": "bận đến hết tháng 3"
+    },
+    {
+     "en": "do the job properly",
+     "vi": "làm tròn trách nhiệm"
+    },
+    {
+     "en": "put my name to an objection",
+     "vi": "đứng tên trong đơn phản đối"
+    },
+    {
+     "en": "draft a template for objection letters",
+     "vi": "soạn mẫu thư phản đối"
+    },
+    {
+     "en": "keep an eye on the planning portal",
+     "vi": "theo dõi cổng thông tin quy hoạch"
+    },
+    {
+     "en": "for the next eight weeks",
+     "vi": "trong tám tuần tới"
+    },
+    {
+     "en": "be worth approaching",
+     "vi": "đáng để liên hệ hỏi ý kiến"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "Thank you for your letter, and for thinking of me at all.",
+     "right": "Dear Mr Ndiaye,\n\nThank you for your letter, and for thinking of me at all.",
+     "reason": "The task explicitly requires the letter to begin with “Dear Mr Ndiaye,”."
+    }
+   ]
+  },
+  {
+   "id": "wp_gtl_12_semiformal_arrangements_market_stall",
+   "title": "Sharing Weekend Market Stall Duties",
+   "topic": "Business",
+   "outline": [
+    "Mở thư bằng “Dear Mrs Kowalczyk,” và kết thư bằng “Kind regards,”. Giữ giọng điệu lịch sự, thân thiện với người cùng bán hàng.",
+    "Giải thích rằng khóa học làm bánh diễn ra vào sáng thứ Bảy từ ngày 2 tháng 11 đến ngày 7 tháng 12 nên trong sáu tuần đó mình không thể có mặt tại quầy trước 11 giờ.",
+    "Đề xuất phương án thứ nhất là bà ấy phụ trách cả sáu buổi sáng thứ Bảy, còn mình bán hàng vào tất cả các Chủ nhật trong tháng 12 và trả phí thuê chỗ cho hai tuần.",
+    "Đưa ra phương án thứ hai là vào ba ngày thứ Bảy đến lượt mình, bà ấy mở quầy lúc 7 giờ và mình đến tiếp quản lúc 11 giờ. Nêu rõ mình nghiêng về phương án đầu và giải thích lý do.",
+    "Chỉ đưa ra hai phương án và nhờ bà ấy báo lựa chọn chậm nhất vào ngày 15 tháng 10 để mình kịp nộp lịch phân ca cho ban quản lý chợ vào hoặc trước ngày 20 tháng 10."
+   ],
+   "phrases": [
+    {
+     "en": "cover the stall",
+     "vi": "trông quầy thay người khác"
+    },
+    {
+     "en": "take alternate Saturdays",
+     "vi": "thay phiên nhau bán hàng vào các ngày thứ Bảy"
+    },
+    {
+     "en": "the pitch fee",
+     "vi": "phí thuê chỗ bán hàng"
+    },
+    {
+     "en": "swap the days round",
+     "vi": "đổi ngày trực quầy cho nhau"
+    },
+    {
+     "en": "hand over at eleven",
+     "vi": "bàn giao quầy lúc 11 giờ"
+    },
+    {
+     "en": "the rota has to be with the office",
+     "vi": "ban quản lý phải nhận được lịch phân ca"
+    },
+    {
+     "en": "trade through the busiest hour",
+     "vi": "bán hàng liên tục suốt giờ đông khách nhất"
+    },
+    {
+     "en": "settle up at the end",
+     "vi": "thanh toán các khoản với nhau khi kết thúc"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "I hope last weekend went well.",
+     "right": "Dear Mrs Kowalczyk,\n\nI hope last weekend went well.",
+     "reason": "The task explicitly requires the letter to begin with “Dear Mrs Kowalczyk,”."
+    }
+   ]
+  }
+ ]
+}

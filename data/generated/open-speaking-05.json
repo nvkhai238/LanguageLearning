@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_quiet_place_201",
+   "topic": "Environment",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "tucked away",
+     "vi": "nằm khuất, nằm ở nơi kín đáo"
+    },
+    {
+     "en": "come across something",
+     "vi": "tình cờ bắt gặp thứ gì đó"
+    },
+    {
+     "en": "clear your head",
+     "vi": "để đầu óc thư thái, tạm gác lại mọi lo nghĩ"
+    },
+    {
+     "en": "within walking distance",
+     "vi": "đủ gần để đi bộ tới"
+    },
+    {
+     "en": "background noise",
+     "vi": "tiếng ồn nền"
+    },
+    {
+     "en": "drown something out",
+     "vi": "át đi, lấn át (âm thanh khác)"
+    },
+    {
+     "en": "peace and quiet",
+     "vi": "sự yên tĩnh, không bị ai quấy rầy"
+    },
+    {
+     "en": "a stone's throw from",
+     "vi": "rất gần, chỉ cách vài bước chân"
+    },
+    {
+     "en": "unwind",
+     "vi": "thư giãn, xả hơi"
+    },
+    {
+     "en": "noise pollution",
+     "vi": "ô nhiễm tiếng ồn"
+    }
+   ]
+  },
+  {
+   "id": "set_green_space_202",
+   "topic": "Environment",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "green space",
+     "vi": "không gian xanh, mảng xanh đô thị"
+    },
+    {
+     "en": "on your doorstep",
+     "vi": "ngay sát nhà"
+    },
+    {
+     "en": "stretch your legs",
+     "vi": "đi lại cho giãn chân (sau khi ngồi lâu)"
+    },
+    {
+     "en": "well kept",
+     "vi": "được chăm sóc cẩn thận, gọn gàng"
+    },
+    {
+     "en": "run down",
+     "vi": "xuống cấp, nhếch nhác vì không được bảo trì"
+    },
+    {
+     "en": "get some fresh air",
+     "vi": "ra ngoài hít thở không khí trong lành"
+    },
+    {
+     "en": "let off steam",
+     "vi": "xả bớt năng lượng hoặc bực bội"
+    },
+    {
+     "en": "overgrown",
+     "vi": "cây cỏ mọc um tùm"
+    },
+    {
+     "en": "a built-up area",
+     "vi": "khu vực có nhiều nhà cửa, công trình san sát"
+    },
+    {
+     "en": "set land aside",
+     "vi": "dành riêng đất cho một mục đích nhất định"
+    }
+   ]
+  },
+  {
+   "id": "set_favourite_room_203",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "make do with something",
+     "vi": "xoay xở tạm với thứ gì đó"
+    },
+    {
+     "en": "cramped",
+     "vi": "chật chội, tù túng"
+    },
+    {
+     "en": "clutter",
+     "vi": "đồ đạc lặt vặt bừa bộn"
+    },
+    {
+     "en": "open-plan",
+     "vi": "thiết kế không gian mở, ít vách ngăn"
+    },
+    {
+     "en": "a bit of a squeeze",
+     "vi": "hơi chật, chỉ vừa đủ chỗ"
+    },
+    {
+     "en": "get under each other's feet",
+     "vi": "vướng chân nhau, cản trở nhau trong nhà"
+    },
+    {
+     "en": "natural light",
+     "vi": "ánh sáng tự nhiên"
+    },
+    {
+     "en": "storage space",
+     "vi": "chỗ cất giữ đồ đạc"
+    },
+    {
+     "en": "double up as something",
+     "vi": "kiêm luôn chức năng của thứ khác"
+    },
+    {
+     "en": "put your feet up",
+     "vi": "nghỉ ngơi thoải mái sau giờ làm việc"
+    }
+   ]
+  },
+  {
+   "id": "set_crowded_place_204",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "packed",
+     "vi": "đông nghịt, chật kín người"
+    },
+    {
+     "en": "bottleneck",
+     "vi": "điểm nghẽn, nút thắt cổ chai"
+    },
+    {
+     "en": "at a standstill",
+     "vi": "tắc cứng, không nhúc nhích được"
+    },
+    {
+     "en": "shoulder to shoulder",
+     "vi": "chen chúc, vai kề vai"
+    },
+    {
+     "en": "peak time",
+     "vi": "giờ cao điểm"
+    },
+    {
+     "en": "queue up for something",
+     "vi": "xếp hàng chờ đến lượt"
+    },
+    {
+     "en": "give somewhere a wide berth",
+     "vi": "cố ý tránh xa một nơi nào đó"
+    },
+    {
+     "en": "spill out onto",
+     "vi": "đổ ra, tràn ra (đường phố, vỉa hè)"
+    },
+    {
+     "en": "put up with something",
+     "vi": "chịu đựng điều gì đó khó chịu"
+    },
+    {
+     "en": "the crowds die down",
+     "vi": "đám đông thưa dần"
+    }
+   ]
+  },
+  {
+   "id": "set_childhood_place_205",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "waste ground",
+     "vi": "bãi đất hoang trong thành phố"
+    },
+    {
+     "en": "hang around somewhere",
+     "vi": "la cà, quanh quẩn ở đâu đó"
+    },
+    {
+     "en": "out of bounds",
+     "vi": "khu vực cấm, không được phép vào"
+    },
+    {
+     "en": "come back to you",
+     "vi": "chợt ùa về trong ký ức"
+    },
+    {
+     "en": "stick in your mind",
+     "vi": "in sâu trong tâm trí"
+    },
+    {
+     "en": "in those days",
+     "vi": "hồi đó, vào thời ấy"
+    },
+    {
+     "en": "keep an eye on someone",
+     "vi": "để mắt tới, trông chừng ai đó"
+    },
+    {
+     "en": "long since gone",
+     "vi": "đã không còn từ lâu"
+    },
+    {
+     "en": "roam",
+     "vi": "tự do rong chơi, đi lang thang khắp nơi"
+    },
+    {
+     "en": "a short cut",
+     "vi": "đường tắt"
+    }
+   ]
+  },
+  {
+   "id": "set_place_surprised_206",
+   "topic": "Travel",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "off season",
+     "vi": "mùa thấp điểm, mùa vắng khách"
+    },
+    {
+     "en": "live up to something",
+     "vi": "đúng như kỳ vọng, xứng với lời khen"
+    },
+    {
+     "en": "the middle of nowhere",
+     "vi": "nơi hẻo lánh, xa xôi"
+    },
+    {
+     "en": "a let-down",
+     "vi": "điều gây thất vọng"
+    },
+    {
+     "en": "turn out to be",
+     "vi": "hóa ra là"
+    },
+    {
+     "en": "get the wrong idea",
+     "vi": "hiểu lầm, có ấn tượng sai"
+    },
+    {
+     "en": "unspoilt",
+     "vi": "còn nguyên sơ, chưa bị du lịch hay xây dựng làm biến đổi"
+    },
+    {
+     "en": "word of mouth",
+     "vi": "sự truyền miệng"
+    },
+    {
+     "en": "make the most of something",
+     "vi": "tận dụng tối đa điều gì đó"
+    },
+    {
+     "en": "off the beaten track",
+     "vi": "ở nơi ít người biết đến, xa các điểm du lịch quen thuộc"
+    }
+   ]
+  }
+ ]
+}

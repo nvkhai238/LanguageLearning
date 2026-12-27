@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Đoạn A nhấn mạnh rằng chỉ cần một mắt xích bị gián đoạn thì cả chuỗi lạnh sẽ mất tác dụng, nên chọn iv. Đoạn này chỉ nhắc sơ qua việc duy trì nhiệt độ trong một khoảng hẹp. Các mức nhiệt cụ thể ở tiêu đề vii được trình bày trong đoạn C.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Đoạn B kể lại những chuyến hàng đầu tiên chở nước đá và thịt đông lạnh, nên chọn viii. Việc New Zealand có thêm thị trường tiêu thụ chỉ là một hệ quả của những chuyến hàng này. Đoạn D mới bàn rộng về cơ hội mở rộng thị trường cho các nước có khí hậu ấm như tiêu đề i.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Đoạn C nêu mức nhiệt cụ thể cho từng nhóm hàng, từ 0 đến 4°C với các sản phẩm từ sữa, −18°C với thịt cá cần bảo quản lâu và 13°C với chuối. Vì vậy, chọn vii. Đoạn này giải thích mức −18°C dựa trên hoạt động của enzyme, không đề cập đến hương vị như tiêu đề ii.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Đoạn D cho biết nhờ vận chuyển lạnh, các nước có khí hậu ấm có thể cạnh tranh trên thị trường mùa đông ở những vùng giàu hơn, nên chọn i. Việc nhắc đến thời kỳ trước khi xuất khẩu bùng nổ nhằm giải thích điều gì đã thay đổi. Hậu quả của việc thiếu chuỗi lạnh ở tiêu đề vi được trình bày trong đoạn E.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Đoạn E mô tả hậu quả ở những nơi thiếu kho lạnh. Nông sản dễ hỏng, khiến nông dân phải bán gấp và chấp nhận bất cứ giá nào người mua đưa ra, nên chọn vi. Các vùng nóng được nhắc đến vì chịu tổn thất lớn, còn cơ hội mở rộng thị trường ở tiêu đề i là ý của đoạn D.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Đoạn F nói về lượng điện tiêu thụ và tác động của khí làm lạnh khi rò rỉ vào khí quyển, nên chọn ix. Các nước ký Tu chính án Kigali cam kết giảm sử dụng những khí này. Đoạn văn không đề cập đến trợ cấp cho các công ty vận tải như tiêu đề x.",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Đoạn G cho biết một kho lạnh nhỏ chạy bằng năng lượng mặt trời có thể giúp cả làng tăng thu nhập trong suốt một mùa vụ, nên chọn iii. Việc ngôi làng trước đây chưa có kho lạnh chỉ là bối cảnh. Trọng tâm là lợi ích của việc xây kho lạnh đầu tiên, nên vi không phù hợp.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Đoạn B viết \"His first voyages lost money\", nghĩa là Tudor bị lỗ trong những chuyến đầu tiên. Điều này trái với nhận định rằng ông có lãi, nên chọn FALSE. Việc ông bán nước đá ở Calcutta diễn ra sau đó, còn câu hỏi chỉ xét những chuyến đầu tiên.",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Theo đoạn C, chuối được vận chuyển ở 13°C, còn các sản phẩm từ sữa tươi thường được giữ ở 0–4°C. Nhiệt độ vận chuyển chuối cao hơn, trái với từ \"lower\" trong câu hỏi, nên chọn FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Đoạn C mô tả mỗi container lạnh đều có \"sensors that log temperature every few minutes\", nghĩa là các cảm biến cứ vài phút lại ghi nhiệt độ một lần. Đây chính là việc ghi nhiệt độ định kỳ như câu hỏi nêu, nên chọn TRUE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 11,
+   "explanation": "Đoạn E cho biết một phần lớn lượng thực phẩm thất thoát tập trung ở các vùng nóng thiếu kho lạnh và nêu ví dụ ở Nam Á cùng châu Phi hạ Sahara. Bài đọc không cho biết riêng Nam Á chiếm bao nhiêu trong tổng lượng thất thoát, nên chưa thể xác định khu vực này có chiếm đa số hay không. Chọn NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 12,
+   "explanation": "Đoạn B viết \"packed in sawdust\", nghĩa là nước đá được đóng gói trong mùn cưa, nên điền \"sawdust\". Từ \"blocks\" chỉ các khối nước đá, còn \"a ship\" là phương tiện vận chuyển.",
+   "keyProblem": ""
+  },
+  {
+   "n": 13,
+   "explanation": "Cuối đoạn E có cụm \"the cheapest form of agricultural investment available\", nên điền \"agricultural investment\". Sau \"form of\" cần nêu loại hình đầu tư mà việc bảo quản lạnh thuộc về. Nếu chỉ điền \"investment\" thì sẽ thiếu thông tin cho biết đây là đầu tư vào nông nghiệp.",
+   "keyProblem": ""
+  }
+ ]
+}

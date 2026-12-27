@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_no_good_solution_r2c05",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "a trade-off",
+     "vi": "sự đánh đổi"
+    },
+    {
+     "en": "there's no easy fix",
+     "vi": "không có cách giải quyết nào dễ dàng"
+    },
+    {
+     "en": "a vicious circle",
+     "vi": "vòng luẩn quẩn"
+    },
+    {
+     "en": "bear the cost",
+     "vi": "gánh chịu chi phí, tổn thất"
+    },
+    {
+     "en": "put something off",
+     "vi": "trì hoãn việc gì"
+    },
+    {
+     "en": "a stopgap",
+     "vi": "giải pháp tạm thời"
+    },
+    {
+     "en": "at someone's expense",
+     "vi": "khiến ai đó phải chịu thiệt"
+    },
+    {
+     "en": "run into problems",
+     "vi": "gặp phải rắc rối"
+    },
+    {
+     "en": "make matters worse",
+     "vi": "làm cho tình hình tệ hơn"
+    },
+    {
+     "en": "grind to a halt",
+     "vi": "chậm dần rồi ngừng hẳn, tê liệt"
+    }
+   ]
+  },
+  {
+   "id": "set_do_differently_r2c06",
+   "topic": "Psychology",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "kick yourself",
+     "vi": "tự trách mình, tiếc hùi hụi"
+    },
+    {
+     "en": "if I had my time again",
+     "vi": "nếu tôi được làm lại từ đầu"
+    },
+    {
+     "en": "make the most of something",
+     "vi": "tận dụng tối đa điều gì"
+    },
+    {
+     "en": "let something slide",
+     "vi": "bỏ bê, buông lỏng việc gì"
+    },
+    {
+     "en": "take something for granted",
+     "vi": "coi điều gì là hiển nhiên, không biết trân trọng"
+    },
+    {
+     "en": "a missed opportunity",
+     "vi": "cơ hội bị bỏ lỡ"
+    },
+    {
+     "en": "dwell on something",
+     "vi": "cứ nghĩ mãi về chuyện gì"
+    },
+    {
+     "en": "get round to doing something",
+     "vi": "cuối cùng cũng bắt tay vào làm việc đã trì hoãn"
+    },
+    {
+     "en": "beat yourself up about something",
+     "vi": "tự dằn vặt mình về chuyện gì"
+    },
+    {
+     "en": "there's no going back",
+     "vi": "không thể quay lại được nữa"
+    }
+   ]
+  },
+  {
+   "id": "set_skill_machines_replace_r2c07",
+   "topic": "Technology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "phase something out",
+     "vi": "loại bỏ dần thứ gì"
+    },
+    {
+     "en": "take over from someone",
+     "vi": "tiếp quản, thay thế công việc của ai"
+    },
+    {
+     "en": "be no substitute for something",
+     "vi": "không thể thay thế được điều gì"
+    },
+    {
+     "en": "pick up on something",
+     "vi": "nhận ra điều tinh tế mà người khác bỏ qua"
+    },
+    {
+     "en": "a rule of thumb",
+     "vi": "nguyên tắc ước chừng dựa trên kinh nghiệm"
+    },
+    {
+     "en": "learn on the job",
+     "vi": "vừa làm vừa học"
+    },
+    {
+     "en": "free up time",
+     "vi": "giúp có thêm thời gian rảnh"
+    },
+    {
+     "en": "cut costs",
+     "vi": "cắt giảm chi phí"
+    },
+    {
+     "en": "get the gist of something",
+     "vi": "nắm được ý chính của điều gì"
+    },
+    {
+     "en": "obsolete",
+     "vi": "lỗi thời, không còn được dùng nữa"
+    }
+   ]
+  },
+  {
+   "id": "set_change_you_resisted_r2c08",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "come round to an idea",
+     "vi": "dần dần chấp nhận một ý tưởng"
+    },
+    {
+     "en": "dig your heels in",
+     "vi": "khăng khăng không chịu thay đổi ý kiến"
+    },
+    {
+     "en": "win somebody over",
+     "vi": "thuyết phục được người vốn phản đối mình"
+    },
+    {
+     "en": "have a point",
+     "vi": "nói cũng có lý"
+    },
+    {
+     "en": "eat your words",
+     "vi": "phải thừa nhận mình đã nói sai"
+    },
+    {
+     "en": "get used to something",
+     "vi": "quen dần với điều gì"
+    },
+    {
+     "en": "up in arms",
+     "vi": "phẫn nộ phản đối"
+    },
+    {
+     "en": "a knee-jerk reaction",
+     "vi": "phản ứng tức thì, thiếu suy nghĩ"
+    },
+    {
+     "en": "be dead against something",
+     "vi": "kịch liệt phản đối điều gì"
+    },
+    {
+     "en": "sceptical",
+     "vi": "hoài nghi"
+    }
+   ]
+  },
+  {
+   "id": "set_arrived_late_r2ee01",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "run late",
+     "vi": "bị trễ giờ so với dự định"
+    },
+    {
+     "en": "cut it fine",
+     "vi": "để sát giờ, hầu như không chừa thời gian dư"
+    },
+    {
+     "en": "hold someone up",
+     "vi": "làm ai đó bị chậm trễ"
+    },
+    {
+     "en": "in plenty of time",
+     "vi": "sớm, còn dư dả thời gian"
+    },
+    {
+     "en": "make up time",
+     "vi": "đi nhanh hơn để bù lại thời gian bị trễ"
+    },
+    {
+     "en": "mortified",
+     "vi": "xấu hổ vô cùng, ngượng chín mặt"
+    },
+    {
+     "en": "keep somebody waiting",
+     "vi": "bắt ai đó phải chờ"
+    },
+    {
+     "en": "at the last minute",
+     "vi": "vào phút chót"
+    },
+    {
+     "en": "build in a buffer",
+     "vi": "chừa sẵn thời gian dự phòng"
+    },
+    {
+     "en": "get away with something",
+     "vi": "làm sai mà không bị hậu quả gì"
+    }
+   ]
+  },
+  {
+   "id": "set_a_disagreement_r2ee02",
+   "topic": "Psychology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "see eye to eye",
+     "vi": "đồng quan điểm với ai"
+    },
+    {
+     "en": "back down",
+     "vi": "nhượng bộ, thôi không khăng khăng nữa"
+    },
+    {
+     "en": "have a point",
+     "vi": "nói cũng có lý"
+    },
+    {
+     "en": "stand your ground",
+     "vi": "giữ vững lập trường"
+    },
+    {
+     "en": "put your case",
+     "vi": "trình bày lý lẽ của mình"
+    },
+    {
+     "en": "meet somebody halfway",
+     "vi": "thỏa hiệp, mỗi bên nhường một bước"
+    },
+    {
+     "en": "a difference of opinion",
+     "vi": "sự bất đồng ý kiến"
+    },
+    {
+     "en": "for the sake of argument",
+     "vi": "cứ giả sử như vậy để tiện tranh luận"
+    },
+    {
+     "en": "come round to something",
+     "vi": "dần dần chấp nhận điều gì"
+    },
+    {
+     "en": "tactless",
+     "vi": "thiếu tế nhị, không khéo léo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "items": [
+  {
+   "id": "set_dressed_up_r2ee03",
+   "topic": "Culture",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "dress up",
+     "vi": "ăn mặc chỉn chu, diện đồ đẹp"
+    },
+    {
+     "en": "hand-me-down",
+     "vi": "quần áo cũ được anh chị hoặc người thân để lại"
+    },
+    {
+     "en": "smart casual",
+     "vi": "phong cách lịch sự nhưng không quá trang trọng"
+    },
+    {
+     "en": "a dress code",
+     "vi": "quy định về trang phục"
+    },
+    {
+     "en": "look the part",
+     "vi": "có vẻ ngoài phù hợp với vai trò hoặc hoàn cảnh"
+    },
+    {
+     "en": "stick out",
+     "vi": "nổi bật, khác hẳn những người xung quanh"
+    },
+    {
+     "en": "make an effort",
+     "vi": "chịu khó chăm chút, cố gắng"
+    },
+    {
+     "en": "get changed",
+     "vi": "thay quần áo"
+    },
+    {
+     "en": "self-conscious",
+     "vi": "ngại ngùng, mất tự nhiên vì lo người khác nhìn mình"
+    },
+    {
+     "en": "fit like a glove",
+     "vi": "vừa như in"
+    }
+   ]
+  },
+  {
+   "id": "set_tech_failed_r2ee04",
+   "topic": "Technology",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "go down",
+     "vi": "bị sập, ngừng hoạt động (hệ thống, mạng)"
+    },
+    {
+     "en": "play up",
+     "vi": "trục trặc, chập chờn"
+    },
+    {
+     "en": "a back-up",
+     "vi": "bản sao lưu, phương án dự phòng"
+    },
+    {
+     "en": "grind to a halt",
+     "vi": "chậm dần rồi ngừng hẳn, tê liệt"
+    },
+    {
+     "en": "rely on something",
+     "vi": "phụ thuộc vào cái gì"
+    },
+    {
+     "en": "make do",
+     "vi": "xoay xở tạm với những gì đang có"
+    },
+    {
+     "en": "a workaround",
+     "vi": "cách khắc phục tạm thời, giải pháp tình thế"
+    },
+    {
+     "en": "up and running",
+     "vi": "hoạt động bình thường trở lại"
+    },
+    {
+     "en": "take something for granted",
+     "vi": "coi điều gì là hiển nhiên, lúc nào cũng có sẵn"
+    }
+   ]
+  },
+  {
+   "id": "set_had_to_be_patient_r2ee05",
+   "topic": "Psychology",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "lose your temper",
+     "vi": "mất bình tĩnh, nổi nóng"
+    },
+    {
+     "en": "bite your tongue",
+     "vi": "cố nhịn không nói ra"
+    },
+    {
+     "en": "get the hang of something",
+     "vi": "bắt đầu quen tay, nắm được cách làm việc gì"
+    },
+    {
+     "en": "take somebody through something",
+     "vi": "hướng dẫn ai từng bước một"
+    },
+    {
+     "en": "at your own pace",
+     "vi": "theo tốc độ phù hợp với mình"
+    },
+    {
+     "en": "wear thin",
+     "vi": "cạn dần (sự kiên nhẫn), ngày càng khó chịu đựng"
+    },
+    {
+     "en": "put yourself in somebody's shoes",
+     "vi": "đặt mình vào hoàn cảnh của người khác"
+    },
+    {
+     "en": "second nature",
+     "vi": "việc đã thành thói quen, làm mà không cần nghĩ"
+    },
+    {
+     "en": "keep your cool",
+     "vi": "giữ bình tĩnh"
+    },
+    {
+     "en": "rush somebody",
+     "vi": "hối thúc, giục ai làm nhanh"
+    }
+   ]
+  },
+  {
+   "id": "set_unexpected_meeting_r2ee06",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "bump into somebody",
+     "vi": "tình cờ gặp ai"
+    },
+    {
+     "en": "out of the blue",
+     "vi": "hoàn toàn bất ngờ, không hề báo trước"
+    },
+    {
+     "en": "lose touch",
+     "vi": "dần mất liên lạc"
+    },
+    {
+     "en": "it clicked",
+     "vi": "chợt hiểu ra, chợt nhận ra"
+    },
+    {
+     "en": "a small world",
+     "vi": "trái đất tròn, thế giới thật nhỏ bé"
+    },
+    {
+     "en": "catch up",
+     "vi": "hàn huyên, hỏi thăm chuyện của nhau sau thời gian dài"
+    },
+    {
+     "en": "put a name to a face",
+     "vi": "nhớ ra người mình gặp là ai, tên gì"
+    },
+    {
+     "en": "fall into conversation",
+     "vi": "tự nhiên bắt chuyện với nhau"
+    },
+    {
+     "en": "drift apart",
+     "vi": "dần trở nên xa cách"
+    },
+    {
+     "en": "a chance encounter",
+     "vi": "cuộc gặp gỡ tình cờ"
+    }
+   ]
+  },
+  {
+   "id": "set_changed_your_mind_r2ee07",
+   "topic": "Psychology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "change your mind",
+     "vi": "đổi ý, thay đổi quyết định"
+    },
+    {
+     "en": "have second thoughts",
+     "vi": "bắt đầu do dự về quyết định đã đưa ra"
+    },
+    {
+     "en": "a change of heart",
+     "vi": "sự thay đổi trong lòng, thay đổi thái độ"
+    },
+    {
+     "en": "win somebody over",
+     "vi": "thuyết phục được người vốn phản đối mình"
+    },
+    {
+     "en": "be dead set against something",
+     "vi": "kiên quyết phản đối điều gì"
+    },
+    {
+     "en": "in hindsight",
+     "vi": "giờ nhìn lại, ngẫm lại"
+    },
+    {
+     "en": "come to terms with something",
+     "vi": "dần chấp nhận điều mình không mong muốn"
+    },
+    {
+     "en": "a trial period",
+     "vi": "giai đoạn thử nghiệm"
+    },
+    {
+     "en": "on the fence",
+     "vi": "còn lưỡng lự, chưa nghiêng về bên nào"
+    },
+    {
+     "en": "stick to your guns",
+     "vi": "giữ vững lập trường"
+    }
+   ]
+  },
+  {
+   "id": "set_difficult_choice_r2ee08",
+   "topic": "Psychology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "weigh something up",
+     "vi": "cân nhắc lợi và hại của điều gì"
+    },
+    {
+     "en": "tip the balance",
+     "vi": "là yếu tố nhỏ làm nghiêng cán cân quyết định"
+    },
+    {
+     "en": "narrow it down",
+     "vi": "thu hẹp số lựa chọn"
+    },
+    {
+     "en": "sleep on it",
+     "vi": "để qua một đêm suy nghĩ rồi mới quyết định"
+    },
+    {
+     "en": "go with your gut",
+     "vi": "quyết định theo linh cảm, trực giác"
+    },
+    {
+     "en": "second-guess yourself",
+     "vi": "cứ nghi ngờ quyết định của chính mình"
+    },
+    {
+     "en": "have your heart set on something",
+     "vi": "một lòng muốn có hoặc làm bằng được điều gì"
+    },
+    {
+     "en": "the deciding factor",
+     "vi": "yếu tố quyết định"
+    },
+    {
+     "en": "settle for something",
+     "vi": "đành chấp nhận thứ không được như mong muốn"
+    },
+    {
+     "en": "on paper",
+     "vi": "trên lý thuyết, xét trên giấy tờ"
+    }
+   ]
+  }
+ ]
+}

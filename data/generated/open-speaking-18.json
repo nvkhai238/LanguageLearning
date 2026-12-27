@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_learning_a_skill_303",
+   "topic": "Education",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "pick something up",
+     "vi": "học được điều gì đó một cách tự nhiên, không qua trường lớp"
+    },
+    {
+     "en": "get the hang of something",
+     "vi": "bắt đầu quen tay, nắm được cách làm việc gì"
+    },
+    {
+     "en": "come naturally to someone",
+     "vi": "đến với ai một cách tự nhiên, dễ dàng như năng khiếu sẵn có"
+    },
+    {
+     "en": "start from scratch",
+     "vi": "bắt đầu lại từ con số không"
+    },
+    {
+     "en": "stick at something",
+     "vi": "kiên trì theo đuổi việc gì"
+    },
+    {
+     "en": "a steep learning curve",
+     "vi": "giai đoạn phải học rất nhiều trong thời gian ngắn"
+    },
+    {
+     "en": "put the hours in",
+     "vi": "bỏ nhiều thời gian, công sức luyện tập"
+    },
+    {
+     "en": "muscle memory",
+     "vi": "trí nhớ cơ bắp, phản xạ làm theo thói quen của cơ thể"
+    },
+    {
+     "en": "give up on something",
+     "vi": "từ bỏ việc gì vì không còn tin sẽ thành công"
+    },
+    {
+     "en": "beat yourself up about something",
+     "vi": "tự dằn vặt, trách móc bản thân quá mức về chuyện gì"
+    }
+   ]
+  },
+  {
+   "id": "set_goal_achieved_304",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "set yourself a target",
+     "vi": "tự đặt ra mục tiêu cho mình"
+    },
+    {
+     "en": "chip away at something",
+     "vi": "làm dần từng chút một để hoàn thành việc lớn"
+    },
+    {
+     "en": "pay off",
+     "vi": "được đền đáp, mang lại kết quả tốt"
+    },
+    {
+     "en": "lose sight of something",
+     "vi": "quên mất điều thực sự quan trọng"
+    },
+    {
+     "en": "a stepping stone",
+     "vi": "bước đệm, bàn đạp để tiến xa hơn"
+    },
+    {
+     "en": "get your foot in the door",
+     "vi": "có được cơ hội đầu tiên để bước chân vào ngành"
+    },
+    {
+     "en": "make headway",
+     "vi": "đạt được tiến triển rõ rệt"
+    },
+    {
+     "en": "fall behind",
+     "vi": "bị tụt lại, chậm so với kế hoạch hoặc người khác"
+    },
+    {
+     "en": "a milestone",
+     "vi": "cột mốc quan trọng"
+    },
+    {
+     "en": "juggle two things",
+     "vi": "xoay xở cùng lúc hai việc đòi hỏi nhiều công sức"
+    }
+   ]
+  },
+  {
+   "id": "set_teamwork_305",
+   "topic": "Business",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "pull your weight",
+     "vi": "làm tròn phần việc của mình trong nhóm"
+    },
+    {
+     "en": "divide something up",
+     "vi": "chia nhỏ công việc cho từng người"
+    },
+    {
+     "en": "play to someone's strengths",
+     "vi": "phát huy thế mạnh của ai, giao đúng việc họ giỏi"
+    },
+    {
+     "en": "keep someone in the loop",
+     "vi": "thường xuyên cập nhật tình hình cho ai"
+    },
+    {
+     "en": "a sticking point",
+     "vi": "điểm vướng mắc khiến công việc bị đình trệ"
+    },
+    {
+     "en": "chase someone up",
+     "vi": "liên hệ giục ai đó phản hồi"
+    },
+    {
+     "en": "take something on",
+     "vi": "nhận trách nhiệm làm một việc"
+    },
+    {
+     "en": "come to a head",
+     "vi": "lên đến đỉnh điểm, buộc phải giải quyết"
+    },
+    {
+     "en": "smooth something over",
+     "vi": "xoa dịu bất đồng, dàn xếp cho êm chuyện"
+    },
+    {
+     "en": "get on with someone",
+     "vi": "hòa hợp, có quan hệ tốt với ai"
+    }
+   ]
+  },
+  {
+   "id": "set_working_from_home_306",
+   "topic": "Business",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "tucked away",
+     "vi": "nằm khuất trong một góc nhỏ yên tĩnh"
+    },
+    {
+     "en": "a change of scene",
+     "vi": "sự thay đổi không gian cho đỡ nhàm chán"
+    },
+    {
+     "en": "make do with something",
+     "vi": "dùng tạm, xoay xở với thứ không thực sự đáp ứng đủ"
+    },
+    {
+     "en": "shut yourself away",
+     "vi": "giam mình ở một nơi, tách khỏi mọi người"
+    },
+    {
+     "en": "at a push",
+     "vi": "nếu thật cần thì cũng tạm được"
+    },
+    {
+     "en": "the commute",
+     "vi": "quãng đường đi lại hằng ngày giữa nhà và chỗ làm"
+    },
+    {
+     "en": "blur the line between",
+     "vi": "làm mờ ranh giới giữa (hai điều)"
+    },
+    {
+     "en": "space to yourself",
+     "vi": "không gian riêng cho bản thân"
+    },
+    {
+     "en": "wind down",
+     "vi": "thư giãn dần sau giờ làm việc"
+    },
+    {
+     "en": "cramped",
+     "vi": "chật chội, tù túng"
+    }
+   ]
+  },
+  {
+   "id": "set_career_interest_307",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "know the ins and outs of something",
+     "vi": "hiểu rõ mọi ngóc ngách, chi tiết của việc gì"
+    },
+    {
+     "en": "have a way with people",
+     "vi": "có tài giao tiếp, khéo cư xử với mọi người"
+    },
+    {
+     "en": "no two days are the same",
+     "vi": "mỗi ngày một khác, không ngày nào giống ngày nào"
+    },
+    {
+     "en": "be cut out for something",
+     "vi": "có tố chất phù hợp với công việc gì"
+    },
+    {
+     "en": "follow in someone's footsteps",
+     "vi": "nối nghiệp ai, theo nghề của cha mẹ"
+    },
+    {
+     "en": "make a living",
+     "vi": "kiếm sống"
+    },
+    {
+     "en": "go into something",
+     "vi": "bước vào một ngành nghề nào đó"
+    },
+    {
+     "en": "job security",
+     "vi": "sự ổn định, đảm bảo về việc làm"
+    },
+    {
+     "en": "end up doing something",
+     "vi": "rốt cuộc lại làm việc gì dù không định trước"
+    },
+    {
+     "en": "look up to someone",
+     "vi": "ngưỡng mộ, kính trọng ai"
+    }
+   ]
+  },
+  {
+   "id": "set_exam_preparation_308",
+   "topic": "Education",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "cram for something",
+     "vi": "học nhồi nhét, học gấp để thi"
+    },
+    {
+     "en": "sit an exam",
+     "vi": "dự thi, làm bài thi"
+    },
+    {
+     "en": "past papers",
+     "vi": "đề thi của các năm trước"
+    },
+    {
+     "en": "go blank",
+     "vi": "đầu óc bỗng trống rỗng, không nhớ được gì"
+    },
+    {
+     "en": "revision",
+     "vi": "việc ôn tập, ôn bài"
+    },
+    {
+     "en": "scrape a pass",
+     "vi": "đỗ vớt, vừa đủ điểm qua"
+    },
+    {
+     "en": "under exam conditions",
+     "vi": "trong điều kiện như thi thật (tính giờ, giữ im lặng)"
+    },
+    {
+     "en": "leave it to the last minute",
+     "vi": "để nước đến chân mới nhảy"
+    },
+    {
+     "en": "have a lot riding on something",
+     "vi": "phụ thuộc rất nhiều vào kết quả của việc gì"
+    },
+    {
+     "en": "knuckle down",
+     "vi": "bắt đầu tập trung học hành, làm việc nghiêm túc"
+    }
+   ]
+  }
+ ]
+}

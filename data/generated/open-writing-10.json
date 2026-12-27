@@ -1,0 +1,164 @@
+{
+ "items": [
+  {
+   "id": "wp_a1_12_stacked_bar_household_energy_use",
+   "title": "Household Energy Use in Ashfield",
+   "topic": "Environment",
+   "outline": [
+    "Dùng thì quá khứ đơn vì biểu đồ chỉ cung cấp số liệu của năm 2023.",
+    "Trong phần tổng quan, nêu hai xu hướng trái ngược nhau từ nhà riêng biệt đến căn hộ cao tầng. Tỷ trọng năng lượng dùng để sưởi ấm giảm dần, còn tỷ trọng dành cho thiết bị điện và chiếu sáng tăng dần.",
+    "Nhóm hai mục có biến động lớn để so sánh. Tỷ trọng dành cho sưởi ấm giảm từ 62% xuống 41%, trong khi tỷ trọng dành cho thiết bị điện và chiếu sáng tăng từ 15% lên 33%.",
+    "Nhóm hai mục ít biến động. Tỷ trọng dành cho việc đun nước luôn ở mức 18%, còn nấu ăn chỉ tăng từ 5% lên 8% và luôn chiếm tỷ trọng nhỏ nhất.",
+    "Chỉ so sánh tỷ trọng vì biểu đồ không cho biết tổng lượng năng lượng tiêu thụ của từng loại nhà ở."
+   ],
+   "phrases": [
+    {
+     "en": "be devoted to space heating",
+     "vi": "được dùng để sưởi ấm không gian sống"
+    },
+    {
+     "en": "take an identical share",
+     "vi": "chiếm tỷ trọng bằng nhau"
+    },
+    {
+     "en": "make up a third of total energy use",
+     "vi": "chiếm một phần ba tổng lượng năng lượng tiêu thụ"
+    },
+    {
+     "en": "in share terms",
+     "vi": "xét về tỷ trọng"
+    },
+    {
+     "en": "account for the largest single share",
+     "vi": "chiếm tỷ trọng lớn nhất trong các hạng mục"
+    },
+    {
+     "en": "fall by 21 percentage points",
+     "vi": "giảm 21 điểm phần trăm"
+    },
+    {
+     "en": "remain the smallest component throughout",
+     "vi": "luôn là hạng mục chiếm tỷ trọng nhỏ nhất"
+    },
+    {
+     "en": "move in opposite directions",
+     "vi": "biến động theo hai hướng trái ngược nhau"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "so the two effectively traded places",
+     "right": "so the gap between the two narrowed considerably",
+     "reason": "Space heating remained the largest category in all four dwelling types, so the two categories never exchanged positions."
+    }
+   ]
+  },
+  {
+   "id": "wp_a1_13_stacked_bar_employment_status",
+   "title": "Employment by Age Group in Norland",
+   "topic": "Society",
+   "outline": [
+    "Dùng thì quá khứ đơn vì số liệu thuộc năm 2024. So sánh các nhóm tuổi trong cùng một năm.",
+    "Trong phần tổng quan, nêu tỷ lệ làm việc toàn thời gian cao nhất ở nhóm tuổi trung niên và thấp hơn nhiều ở hai đầu dải tuổi. Tỷ lệ tự kinh doanh tăng đều qua từng nhóm tuổi.",
+    "Đặt tỷ lệ làm việc toàn thời gian cạnh tỷ lệ không có việc làm được trả công để làm rõ hai xu hướng trái ngược. Ở nhóm 35–49 tuổi, hai tỷ lệ này lần lượt đạt mức cao nhất là 65% và thấp nhất là 7%.",
+    "So sánh thêm hai nhóm tuổi ở hai đầu. Tỷ lệ không có việc làm được trả công là 40% ở nhóm 16–24 tuổi và 62% ở nhóm từ 65 tuổi trở lên.",
+    "Nhóm hai hình thức làm việc còn lại. Tỷ lệ tự kinh doanh tăng từ 5% lên 22%, còn tỷ lệ làm việc bán thời gian đạt 31% ở nhóm trẻ nhất và chỉ dao động từ 10% đến 13% ở các nhóm khác.",
+    "Tránh diễn đạt như thể biểu đồ theo dõi cùng một nhóm người khi họ già đi hoặc chuyển sang tự kinh doanh."
+   ],
+   "phrases": [
+    {
+     "en": "be in full-time employment",
+     "vi": "làm việc toàn thời gian"
+    },
+    {
+     "en": "be outside paid work",
+     "vi": "không có việc làm được trả công"
+    },
+    {
+     "en": "peak among those aged 35 to 49",
+     "vi": "đạt mức cao nhất ở nhóm từ 35 đến 49 tuổi"
+    },
+    {
+     "en": "fall away sharply at both ends",
+     "vi": "giảm mạnh ở hai đầu dải tuổi"
+    },
+    {
+     "en": "rise with every step up in age",
+     "vi": "tăng qua từng nhóm tuổi từ trẻ đến lớn tuổi"
+    },
+    {
+     "en": "be concentrated among young people",
+     "vi": "tập trung chủ yếu ở người trẻ"
+    },
+    {
+     "en": "an almost exact mirror image",
+     "vi": "một xu hướng gần như đối xứng ngược chiều"
+    },
+    {
+     "en": "account for a fifth of the age group",
+     "vi": "chiếm một phần năm số người trong nhóm tuổi"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "among the over-65s",
+     "right": "among those aged 65 and over",
+     "reason": "The oldest age band includes people aged exactly 65, whereas the term over-65s strictly refers to people older than 65."
+    },
+    {
+     "wrong": "among the 16 to 24 band",
+     "right": "in the 16–24 age band",
+     "reason": "The preposition in is appropriate when referring to membership of a single age band."
+    }
+   ]
+  },
+  {
+   "id": "wp_a1_14_pie_household_spending_pair",
+   "title": "Household Spending Patterns in Verdon",
+   "topic": "Society",
+   "outline": [
+    "Dùng thì quá khứ đơn vì cả hai mốc 2004 và 2024 đều đã qua.",
+    "Trong phần tổng quan, nêu nhà ở và nhiên liệu luôn chiếm tỷ trọng lớn nhất, với khoảng cách so với mục đứng thứ hai ngày càng rộng. Tỷ trọng dành cho liên lạc và các dịch vụ thuê bao tăng hơn gấp đôi, còn giải trí và quần áo đều giảm.",
+    "Nhóm ba khoản có tỷ trọng tăng. Nhà ở và nhiên liệu tăng từ 24% lên 33%, liên lạc và dịch vụ thuê bao từ 5% lên 12%, còn y tế và bảo hiểm từ 8% lên 11%.",
+    "Nhóm bốn khoản có tỷ trọng giảm. Giải trí và ăn ngoài giảm mạnh nhất từ 18% xuống 10%, tiếp đến là thực phẩm và đồ uống từ 21% xuống 16%, quần áo từ 9% xuống 5% và đi lại từ 15% xuống 13%.",
+    "Nhấn mạnh sự thay đổi thứ hạng đáng chú ý. Giải trí và ăn ngoài tụt từ thứ ba xuống thứ sáu, còn thực phẩm và đồ uống vẫn đứng thứ hai.",
+    "Chỉ nhận xét về tỷ trọng trong ngân sách. Một khoản chiếm tỷ trọng nhỏ hơn vẫn có thể tương ứng với số tiền lớn hơn."
+   ],
+   "phrases": [
+    {
+     "en": "take a larger share of the budget",
+     "vi": "chiếm tỷ trọng lớn hơn trong ngân sách"
+    },
+    {
+     "en": "keep its position as the largest spending category",
+     "vi": "giữ vị trí là khoản chi lớn nhất"
+    },
+    {
+     "en": "more than double its share",
+     "vi": "tăng tỷ trọng lên hơn gấp đôi"
+    },
+    {
+     "en": "give up five percentage points",
+     "vi": "giảm năm điểm phần trăm"
+    },
+    {
+     "en": "slip down the ranking",
+     "vi": "tụt hạng"
+    },
+    {
+     "en": "account for a third of monthly spending",
+     "vi": "chiếm một phần ba tổng chi tiêu hằng tháng"
+    },
+    {
+     "en": "hold on to second place",
+     "vi": "giữ vững vị trí thứ hai"
+    },
+    {
+     "en": "widen its lead over the second-largest category",
+     "vi": "nới rộng khoảng cách với khoản chi đứng thứ hai"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

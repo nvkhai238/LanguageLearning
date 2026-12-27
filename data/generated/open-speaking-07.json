@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_health_habits_001",
+   "topic": "Health",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "stick at something",
+     "vi": "kiên trì làm việc gì"
+    },
+    {
+     "en": "get into the habit of doing something",
+     "vi": "tập được thói quen làm việc gì"
+    },
+    {
+     "en": "let something slide",
+     "vi": "lơ là, dần bỏ bê việc gì"
+    },
+    {
+     "en": "cut down on something",
+     "vi": "cắt giảm cái gì"
+    },
+    {
+     "en": "clear your head",
+     "vi": "giúp đầu óc thư thái, tỉnh táo lại"
+    },
+    {
+     "en": "be in a rut",
+     "vi": "mắc kẹt trong lối sống đơn điệu, nhàm chán"
+    },
+    {
+     "en": "make time for something",
+     "vi": "dành thời gian cho việc gì"
+    },
+    {
+     "en": "knock-on effect",
+     "vi": "tác động dây chuyền"
+    },
+    {
+     "en": "sluggish",
+     "vi": "uể oải, chậm chạp"
+    },
+    {
+     "en": "on autopilot",
+     "vi": "làm theo quán tính, không cần suy nghĩ"
+    }
+   ]
+  },
+  {
+   "id": "set_environment_001",
+   "topic": "Environment",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "give something a go",
+     "vi": "thử làm việc gì"
+    },
+    {
+     "en": "put somebody off",
+     "vi": "làm ai nản lòng, mất hứng"
+    },
+    {
+     "en": "throw something away",
+     "vi": "vứt bỏ cái gì"
+    },
+    {
+     "en": "a drop in the ocean",
+     "vi": "muối bỏ bể"
+    },
+    {
+     "en": "go to waste",
+     "vi": "bị lãng phí, bỏ phí"
+    },
+    {
+     "en": "single-use",
+     "vi": "dùng một lần"
+    },
+    {
+     "en": "get into the swing of it",
+     "vi": "bắt nhịp, quen dần với việc mới"
+    },
+    {
+     "en": "make a dent in something",
+     "vi": "làm giảm đáng kể cái gì"
+    },
+    {
+     "en": "food waste",
+     "vi": "thực phẩm bị bỏ phí"
+    },
+    {
+     "en": "be worth the effort",
+     "vi": "đáng công sức bỏ ra"
+    }
+   ]
+  },
+  {
+   "id": "set_travel_journeys_001",
+   "topic": "Travel",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "set off",
+     "vi": "khởi hành, lên đường"
+    },
+    {
+     "en": "break down",
+     "vi": "(xe cộ) bị hỏng, chết máy"
+    },
+    {
+     "en": "the middle of nowhere",
+     "vi": "nơi hẻo lánh, đồng không mông quạnh"
+    },
+    {
+     "en": "with time to spare",
+     "vi": "sớm hơn cần thiết, vẫn còn dư thời gian"
+    },
+    {
+     "en": "a change of scene",
+     "vi": "sự thay đổi không khí, đổi môi trường"
+    },
+    {
+     "en": "put up with something",
+     "vi": "chịu đựng điều gì"
+    },
+    {
+     "en": "off the beaten track",
+     "vi": "ở nơi ít khách du lịch lui tới"
+    },
+    {
+     "en": "make good time",
+     "vi": "đi nhanh hơn dự kiến"
+    },
+    {
+     "en": "overrun with tourists",
+     "vi": "quá tải khách du lịch"
+    },
+    {
+     "en": "seasonal",
+     "vi": "theo mùa, theo thời vụ"
+    }
+   ]
+  },
+  {
+   "id": "set_food_meals_001",
+   "topic": "Culture",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "tuck in",
+     "vi": "bắt đầu ăn một cách ngon lành"
+    },
+    {
+     "en": "throw something together",
+     "vi": "nấu vội món gì từ những thứ có sẵn"
+    },
+    {
+     "en": "go down well",
+     "vi": "được mọi người yêu thích, đón nhận"
+    },
+    {
+     "en": "eat out",
+     "vi": "đi ăn ngoài, ăn nhà hàng"
+    },
+    {
+     "en": "home-cooked",
+     "vi": "nấu tại nhà"
+    },
+    {
+     "en": "a spread",
+     "vi": "bàn ăn thịnh soạn, mâm cao cỗ đầy"
+    },
+    {
+     "en": "run out of something",
+     "vi": "hết sạch thứ gì"
+    },
+    {
+     "en": "sit down to a meal",
+     "vi": "ngồi vào bàn ăn cùng nhau"
+    },
+    {
+     "en": "acquired taste",
+     "vi": "thứ phải thử nhiều lần mới thấy thích"
+    },
+    {
+     "en": "stock up on something",
+     "vi": "mua tích trữ thứ gì"
+    }
+   ]
+  },
+  {
+   "id": "set_news_media_001",
+   "topic": "Society",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "come across something",
+     "vi": "tình cờ bắt gặp cái gì"
+    },
+    {
+     "en": "make headlines",
+     "vi": "lên trang nhất, gây chú ý trên báo chí"
+    },
+    {
+     "en": "take something with a pinch of salt",
+     "vi": "không tin hoàn toàn điều gì, còn hoài nghi"
+    },
+    {
+     "en": "a follow-up",
+     "vi": "bài viết hoặc bản tin tiếp nối tin trước"
+    },
+    {
+     "en": "keep up with the news",
+     "vi": "theo dõi, cập nhật tin tức"
+    },
+    {
+     "en": "biased",
+     "vi": "thiên vị, thiếu khách quan"
+    },
+    {
+     "en": "break a story",
+     "vi": "đưa tin đầu tiên về một sự việc"
+    },
+    {
+     "en": "die down",
+     "vi": "lắng xuống, dịu dần"
+    },
+    {
+     "en": "word of mouth",
+     "vi": "truyền miệng"
+    },
+    {
+     "en": "get to the bottom of something",
+     "vi": "tìm ra ngọn ngành, nguyên nhân thực sự của việc gì"
+    }
+   ]
+  },
+  {
+   "id": "set_family_friends_001",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "look up to somebody",
+     "vi": "ngưỡng mộ, kính trọng ai"
+    },
+    {
+     "en": "set in your ways",
+     "vi": "cố hữu, khó thay đổi thói quen"
+    },
+    {
+     "en": "have time for somebody",
+     "vi": "sẵn lòng lắng nghe, quan tâm đến ai"
+    },
+    {
+     "en": "take somebody under your wing",
+     "vi": "che chở, dìu dắt ai"
+    },
+    {
+     "en": "come round to something",
+     "vi": "đổi ý và dần chấp nhận điều gì"
+    },
+    {
+     "en": "keep in touch",
+     "vi": "giữ liên lạc"
+    },
+    {
+     "en": "a good listener",
+     "vi": "người biết lắng nghe"
+    },
+    {
+     "en": "generation gap",
+     "vi": "khoảng cách thế hệ"
+    },
+    {
+     "en": "drift apart",
+     "vi": "dần trở nên xa cách"
+    },
+    {
+     "en": "bring somebody up",
+     "vi": "nuôi dạy ai khôn lớn"
+    }
+   ]
+  }
+ ]
+}

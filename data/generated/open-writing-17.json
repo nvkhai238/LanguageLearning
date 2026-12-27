@@ -1,0 +1,151 @@
+{
+ "items": [
+  {
+   "id": "wp_gtl_01_formal_enquiry_field_course",
+   "title": "Summer Marine Ecology Field Course",
+   "topic": "Education",
+   "outline": [
+    "Mở thư bằng “Dear Sir or Madam,” và kết thư bằng “Yours faithfully,” vì thông báo không ghi tên người nhận.",
+    "Giới thiệu công việc kỹ thuật viên phòng thí nghiệm tại trường trung học và khóa sinh học buổi tối đã hoàn thành. Giải thích rằng bạn muốn có kinh nghiệm thực địa.",
+    "Hỏi cụ thể liệu học viên có được thực hành cả trên thuyền lẫn trên bờ hay không và học phí có bao gồm chỗ ở cùng dụng cụ hay không.",
+    "Hỏi xem đợt học bắt đầu ngày 4 tháng 8 còn chỗ không. Tránh chỉ đề nghị trung tâm gửi mọi thông tin về khóa học.",
+    "Đề nghị trung tâm trả lời chậm nhất vào ngày 30 tháng 4 vì nhà trường yêu cầu báo trước 12 tuần khi xin nghỉ để đi học."
+   ],
+   "phrases": [
+    {
+     "en": "enquire about a place on the course",
+     "vi": "hỏi về việc đăng ký một suất học"
+    },
+    {
+     "en": "the fee covers accommodation and equipment",
+     "vi": "học phí bao gồm chi phí chỗ ở và dụng cụ"
+    },
+    {
+     "en": "be based on the coast",
+     "vi": "nằm ở vùng ven biển"
+    },
+    {
+     "en": "hands-on experience of fieldwork",
+     "vi": "kinh nghiệm trực tiếp làm việc ngoài thực địa"
+    },
+    {
+     "en": "subject to availability",
+     "vi": "tùy vào số chỗ còn trống"
+    },
+    {
+     "en": "give notice of study leave",
+     "vi": "báo trước về việc xin nghỉ để đi học"
+    },
+    {
+     "en": "be added to a reserve list",
+     "vi": "được đưa vào danh sách chờ"
+    },
+    {
+     "en": "a reply before the end of April",
+     "vi": "phản hồi trước khi tháng 4 kết thúc"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "if the fee include",
+     "right": "if the fee includes",
+     "reason": "The singular subject “the fee” requires the third-person singular verb “includes” in the present simple."
+    }
+   ]
+  },
+  {
+   "id": "wp_gtl_02_formal_application_reserve_guide",
+   "title": "Weekend Volunteer Guides at a Wetland Reserve",
+   "topic": "Environment",
+   "outline": [
+    "Mở thư bằng “Dear Mr Halloran,” và kết thư bằng “Yours sincerely,” vì đã biết tên người nhận.",
+    "Nêu rõ bạn ứng tuyển vị trí hướng dẫn viên tình nguyện cuối tuần và đọc được thông báo trong bản tin mùa xuân. Có thể nói thêm rằng bạn làm việc tại nhà thuốc từ thứ Hai đến thứ Sáu.",
+    "Dùng thì hiện tại hoàn thành để kể về năm năm tham gia kiểm đếm chim hằng tháng tại đầm lầy Netherby. Liên hệ kinh nghiệm này với khả năng nhận diện các loài chim mà du khách thường hỏi.",
+    "Dùng thì quá khứ đơn để kể về việc từng dẫn nhóm 12 thành viên câu lạc bộ thanh thiếu niên đi bộ hai tuần một lần. Dùng ví dụ này để thể hiện khả năng dẫn đoàn thay vì liệt kê tính từ tự khen.",
+    "Nêu rõ bạn có thể làm hai ngày thứ Bảy mỗi tháng từ tháng 5 và tất cả các ngày Chủ nhật trong tháng 8. Đề nghị được làm quen với các tuyến đường và nghe hướng dẫn an toàn trước khi bắt đầu."
+   ],
+   "phrases": [
+    {
+     "en": "apply for the post of weekend volunteer guide",
+     "vi": "ứng tuyển vị trí hướng dẫn viên tình nguyện cuối tuần"
+    },
+    {
+     "en": "advertised in the spring newsletter",
+     "vi": "được đăng tuyển trong bản tin mùa xuân"
+    },
+    {
+     "en": "take part in a monthly bird count",
+     "vi": "tham gia kiểm đếm chim hằng tháng"
+    },
+    {
+     "en": "be responsible for leading a group of twelve",
+     "vi": "chịu trách nhiệm dẫn một đoàn 12 người"
+    },
+    {
+     "en": "commit to two Saturdays a month",
+     "vi": "cam kết dành hai ngày thứ Bảy mỗi tháng"
+    },
+    {
+     "en": "familiarise myself with the paths",
+     "vi": "làm quen với các lối đi trong khu bảo tồn"
+    },
+    {
+     "en": "supply a reference from the count coordinator",
+     "vi": "cung cấp thư giới thiệu của người điều phối hoạt động kiểm đếm chim"
+    },
+    {
+     "en": "at short notice",
+     "vi": "khi chỉ được báo trước trong thời gian ngắn"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "id": "wp_gtl_03_formal_resignation_depot",
+   "title": "Early Departure for an Engineering Apprenticeship",
+   "topic": "Business",
+   "outline": [
+    "Mở thư bằng “Dear Mrs Achebe,” và kết thư bằng “Yours sincerely,”. Giữ giọng điệu chân thành và thể hiện rõ bạn đã quyết định nghỉ việc.",
+    "Thông báo nghỉ việc ở vị trí giám sát ca. Phân biệt ngày kết thúc thời hạn báo trước theo quy định là 27 tháng 9 với ngày làm việc cuối cùng bạn mong muốn là 13 tháng 9.",
+    "Giải thích rằng bạn đã nhận một suất học nghề kỹ thuật toàn thời gian kéo dài hai năm và buổi định hướng bắt đầu ngày 22 tháng 9. Tránh gợi ý rằng bạn nghỉ vì bất mãn với công việc.",
+    "Dùng thì tương lai đơn để cam kết soạn sổ tay ca đêm, trong đó có lịch phân ca, quy trình kiểm tra kho lạnh và lịch giao hàng cuối tuần. Nêu kế hoạch làm việc cùng Devi và Owen trong ba tuần để hướng dẫn họ.",
+    "Cam kết hoàn tất bàn giao trước hoặc trong ngày 12 tháng 9. Dựa vào kế hoạch này để lịch sự xin phép nghỉ sau ngày 13 tháng 9 và đề nghị công ty xác nhận."
+   ],
+   "phrases": [
+    {
+     "en": "give notice of my resignation",
+     "vi": "chính thức thông báo xin nghỉ việc"
+    },
+    {
+     "en": "with effect from 14 September",
+     "vi": "có hiệu lực từ ngày 14 tháng 9"
+    },
+    {
+     "en": "serve out the notice period",
+     "vi": "làm việc đến hết thời hạn báo trước"
+    },
+    {
+     "en": "hand over my duties to Devi and Owen",
+     "vi": "bàn giao công việc của tôi cho Devi và Owen"
+    },
+    {
+     "en": "take up a place on an engineering apprenticeship",
+     "vi": "nhận một suất học nghề kỹ thuật"
+    },
+    {
+     "en": "bring my colleagues up to speed",
+     "vi": "giúp đồng nghiệp nhanh chóng nắm bắt công việc"
+    },
+    {
+     "en": "at no cost to the depot",
+     "vi": "không làm phát sinh chi phí cho kho phân phối"
+    },
+    {
+     "en": "confirm in writing",
+     "vi": "xác nhận bằng văn bản"
+    }
+   ],
+   "fixes": []
+  }
+ ]
+}

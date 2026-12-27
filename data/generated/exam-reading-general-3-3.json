@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 28,
+   "explanation": "Đoạn B giải thích rằng cách duy nhất để đưa bò ra chợ là cho chúng tự đi bộ. Từ nhu cầu đó, nghề lùa bò thuê ra đời, nên chọn iii. Các con số trong đoạn cho biết giá trị của bò ở hai nơi, không phải chi phí cho bò ăn như viii.",
+   "keyProblem": ""
+  },
+  {
+   "n": 29,
+   "explanation": "Đoạn C cho biết người ta chọn nền đường mềm để bò không bị mất sức và đường đủ rộng để cả đàn không phải đi thành hàng một. Vì vậy, i phù hợp nhất. Thỏa thuận về chiều rộng đường là thỏa thuận với chủ đất, còn bài không đề cập đến sự khác biệt về quy định giữa các hạt như v.",
+   "keyProblem": ""
+  },
+  {
+   "n": 30,
+   "explanation": "Đoạn D mô tả một ngày lùa bò kết thúc từ giữa buổi chiều và những bãi nghỉ qua đêm cách nhau một ngày đường, nên chọn ii. Đoạn này có nhắc đến việc thuê bãi nhưng không nêu chi phí cho bò ăn như viii. Các nghề phát triển quanh bãi nghỉ ở iv được trình bày trong đoạn E.",
+   "keyProblem": ""
+  },
+  {
+   "n": 31,
+   "explanation": "Đoạn E kể về hoạt động của các chủ quán trọ, thương lái và thợ rèn quanh những bãi nghỉ, nên chọn iv. Thức ăn và bia được bán cho người lùa bò, còn đoạn này không nêu chi phí nuôi cả đàn như viii.",
+   "keyProblem": ""
+  },
+  {
+   "n": 32,
+   "explanation": "Đoạn F giải thích vì sao đường sắt nhanh chóng khiến việc lùa bò đi bộ ra chợ chấm dứt, nên chọn vi. Việc mua bán bò vẫn tiếp diễn. Chuyện những con đường được bảo tồn nhờ bị bỏ quên như vii nằm ở đoạn G.",
+   "keyProblem": ""
+  },
+  {
+   "n": 33,
+   "explanation": "Đoạn D nêu rõ lý do cho đàn bò nghỉ sớm là \"cattle that walk into the evening arrive thin and sell badly\". Bò đi đến tối sẽ gầy đi và bán được giá thấp hơn, nên chọn A. Khoản tiền trả cho chủ đất ở D liên quan đến quyền đi qua đất của họ, không liên quan đến giờ nghỉ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 34,
+   "explanation": "Đoạn F cho biết bò đi tàu chỉ mất hai ngày thay vì ba tuần và khi đến chợ vẫn nặng cân hơn bò đi bộ. Đây là dấu hiệu cho thấy bò đi tàu có thể trạng tốt hơn, nên chọn B. Việc thương lượng ở F diễn ra mãi sau này, khi các nhóm đi bộ muốn sử dụng đường cũ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 35,
+   "explanation": "Đoạn G cho biết không ai chịu trách nhiệm sửa đường và cũng không ai muốn xây dựng trên vùng đất đường đi qua. Nhờ vậy, mặt đường vẫn nguyên vẹn, nên chọn C. Việc thương lượng ở F nhằm giúp người đi bộ được phép đi qua những khu đất này về sau.",
+   "keyProblem": ""
+  },
+  {
+   "n": 36,
+   "explanation": "Đoạn A cho biết những con đường này có lưu lượng qua lại cao nhất vùng trong \"roughly two hundred years\", nên đáp án là \"two hundred years\". Cụm \"a single generation\" chỉ khoảng thời gian từ khi đường còn đông đúc đến khi không còn ai qua lại.",
+   "keyProblem": ""
+  },
+  {
+   "n": 37,
+   "explanation": "Cuối đoạn C có câu \"the width was written into the agreement\", nên chi tiết được ghi vào thỏa thuận là \"the width\". Cụm \"right of passage\" chỉ quyền đi qua đất mà người ta trả tiền để có được.",
+   "keyProblem": ""
+  },
+  {
+   "n": 38,
+   "explanation": "Đoạn E viết \"each hoof taking two small iron plates\", nghĩa là mỗi móng bò được gắn hai miếng sắt. Câu hỏi chỉ hỏi số lượng trên mỗi móng, nên chỉ cần trả lời \"two\". Con số \"two hundred\" ở đoạn C là số bò trong một đàn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 39,
+   "explanation": "Đoạn G cho biết các nhà thực vật học, tức \"botanists\", quý những dải đồng cỏ này vì ở đó vẫn còn những loài cây đã biến mất khỏi các cánh đồng xung quanh. Các nhóm đi bộ ở đoạn H quan tâm đến việc lập bản đồ và xin quyền đi qua, nên \"walkers' groups\" không phù hợp.",
+   "keyProblem": ""
+  },
+  {
+   "n": 40,
+   "explanation": "Câu cuối đoạn H mô tả hình trên biển chỉ đường là \"a small black-and-white symbol of a cow\". Bài dùng \"a cow\" để chỉ một con bò cụ thể trên biển, còn \"cattle\" là từ chỉ bò nói chung.",
+   "keyProblem": ""
+  }
+ ]
+}

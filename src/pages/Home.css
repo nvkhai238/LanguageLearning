@@ -1,0 +1,86 @@
+.ho-home { display: grid; gap: 0 1.5rem; }
+.ho-main, .ho-side { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; align-content: start; min-width: 0; }
+.ho-main section > h2 { margin-bottom: 0.875rem; }
+.ho-note { color: var(--muted); font-size: 0.875rem; }
+
+/* The day as a path: a line through round nodes, filled once done. */
+.ho-plan li a { position: relative; display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: 0 1rem; padding: 0.625rem 0; color: var(--ink); text-decoration: none; }
+.ho-node { grid-row: 1 / span 2; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; background: var(--sheet); border: 3px solid var(--line); border-radius: 50%; }
+.ho-plan li:not(:last-child) a::before { content: ''; position: absolute; left: calc(1.125rem - 1.5px); top: 2.875rem; bottom: -0.625rem; border-left: 3px solid var(--line); }
+.ho-plan li a:hover .ho-title { color: var(--pen); }
+.ho-title { font-weight: 600; overflow-wrap: anywhere; }
+.ho-title [lang='en'] { font-family: var(--text); }
+.ho-done .ho-title { color: var(--muted); }
+.ho-done .ho-node { color: var(--on-pen); background: var(--green); border-color: var(--green); }
+.ho-now .ho-node { border-color: var(--pen); box-shadow: inset 0 0 0 4px var(--sheet); background: var(--pen); }
+.ho-now .ho-note { color: var(--pen); font-weight: 600; }
+
+.ho-skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+.ho-skills a { display: grid; gap: 0.25rem; height: 100%; padding: 1rem; }
+.ho-skills .skillmark { margin-bottom: 0.5rem; }
+.ho-skills strong { font-size: 1.0625rem; }
+.ho-skills .bar { margin-top: 0.5rem; }
+
+.ho-side { margin-top: 1.5rem; }
+.ho-streak h2 { display: flex; align-items: center; gap: 0.625rem; margin-bottom: 1rem; }
+.ho-flame { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; color: var(--muted); background: var(--paper); border-radius: 12px; }
+.ho-flame[data-on='true'] { color: var(--sun-ink); background: var(--sun-soft); }
+.ho-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0.25rem; }
+.ho-week li { display: grid; justify-items: center; gap: 0.375rem; font-size: 0.75rem; font-weight: 500; color: var(--muted); }
+.ho-week i { display: grid; place-items: center; width: 1.875rem; height: 1.875rem; background: var(--paper); border-radius: 50%; }
+.ho-week .on i { color: #2b1b00; background: var(--sun); }
+.ho-week li:last-child { color: var(--ink); font-weight: 700; }
+.ho-week li:last-child i { outline: 2px solid var(--sun); outline-offset: 2px; }
+.ho-goal { display: grid; gap: 0.625rem; justify-items: start; }
+.ho-goal p { color: var(--muted); }
+.ho-goal strong { color: var(--ink); }
+.ho-goal ul { display: grid; gap: 0.5rem; justify-self: stretch; }
+.ho-goal li { display: grid; grid-template-columns: 5rem minmax(0, 1fr) 2rem; align-items: center; gap: 0.75rem; font-size: 0.875rem; }
+.ho-goal li b { text-align: right; font-variant-numeric: tabular-nums; }
+.ho-goal > a:not(.btn) { display: inline-flex; align-items: center; min-height: 2.5rem; font-weight: 600; font-size: 0.9375rem; }
+.ho-mistakes-link { display: flex; align-items: center; gap: 0.875rem; padding: 1rem 1.25rem; }
+.ho-mistakes-link > span { flex: 1; display: grid; }
+.ho-mistakes-link > .icon { flex: none; color: var(--pen); }
+.ho-word { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); overflow: hidden; padding: 0; }
+.ho-word img { width: 100%; height: 100%; object-fit: cover; }
+.ho-word > span { display: grid; justify-items: start; gap: 0.125rem; padding: 0.875rem 1rem; }
+.ho-word strong { font: 650 1.375rem/1.3 var(--text); overflow-wrap: anywhere; }
+.ho-word .level { margin-top: 0.375rem; }
+
+.ho-setup { max-width: 44rem; }
+.ho-setup > .card { padding: 1.5rem 1.25rem; }
+.ho-welcome { display: grid; gap: 1.5rem; max-width: 78rem; align-items: center; }
+.ho-intro { display: grid; gap: 1.25rem; }
+.ho-pitch { font-size: clamp(1.75rem, 5vw, 2.75rem); line-height: 1.15; font-weight: 800; letter-spacing: -0.025em; text-wrap: balance; }
+.ho-intro li { display: flex; align-items: center; gap: 0.75rem; padding: 0.25rem 0; }
+.ho-intro li .icon { flex: none; color: var(--pen); }
+.ho-collage { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.625rem; }
+.ho-welcome h1 { font-size: 1.5rem; }
+.ho-setup form { display: grid; gap: 1.75rem; }
+.ho-setup fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+.ho-setup legend, .ho-setup .ho-date > label { padding: 0; margin-bottom: 0.5rem; font-weight: 600; }
+.ho-date { display: grid; justify-items: start; }
+.ho-date input { min-height: 2.75rem; padding: 0.375rem 0.625rem; background: var(--sheet); border: 1px solid var(--edge); border-radius: var(--radius); }
+.ho-bands { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
+.ho-amounts { display: grid; gap: 0.5rem; }
+.ho-setup label.ho-choice { display: flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding: 0.375rem 0.625rem; background: var(--sheet); border: 1px solid var(--edge); border-radius: var(--radius); cursor: pointer; }
+.ho-choice:hover { border-color: var(--pen); }
+.ho-choice:has(input:checked) { color: var(--pen); background: var(--pen-soft); border-color: var(--pen); font-weight: 600; }
+.ho-choice:has(input:focus-visible) { outline: 3px solid var(--pen); outline-offset: 2px; }
+.ho-choice input { flex: none; width: 1rem; height: 1rem; margin: 0; accent-color: var(--pen); }
+.ho-choice input:focus-visible { outline: none; }
+.ho-choice small { margin-left: auto; font-size: 0.875rem; font-weight: 400; color: var(--muted); }
+
+@media (min-width: 640px) {
+  .ho-setup > .card { padding: 2rem; }
+  .ho-setup:not(.ho-welcome) .ho-bands { grid-template-columns: repeat(9, 1fr); }
+  .ho-setup:not(.ho-welcome) .ho-choice:has([name='band']) { justify-content: center; gap: 0.25rem; padding: 0.375rem 0; }
+  .ho-skills { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 999px) { .ho-collage .cover:nth-child(n + 4) { display: none; } }
+@media (min-width: 1000px) {
+  .ho-home { grid-template-columns: minmax(0, 1fr) 20rem; }
+  .ho-home > .pagehead { grid-column: 1 / -1; }
+  .ho-side { margin-top: 0; }
+  .ho-welcome { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 3rem; }
+}

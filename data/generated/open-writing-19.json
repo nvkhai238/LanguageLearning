@@ -1,0 +1,174 @@
+{
+ "items": [
+  {
+   "id": "wp_gtl_07_formal_explanation_missed_assessment",
+   "title": "Missing a Final Assessment",
+   "topic": "Education",
+   "outline": [
+    "Mở thư bằng “Dear Sir or Madam,” và kết thư bằng “Yours faithfully,” vì không biết tên người phụ trách phòng khảo thí.",
+    "Giới thiệu mình là sinh viên hệ bán thời gian, nêu mã học phần SM204 và thời điểm kiểm tra lúc 14 giờ ngày 11 tháng 6.",
+    "Dùng thì quá khứ đơn để kể việc mẹ nhập viện tối 9 tháng 6, bạn đi ngay trong đêm và đến ngày 14 mới trở về.",
+    "Giải thích rằng ngày 10 tháng 6 bạn gọi hai lần nhưng phòng ban đang tập huấn. Biểu mẫu trực tuyến cũng đã đóng vì hạn đăng ký là 24 giờ trước buổi kiểm tra.",
+    "Đề nghị được dự kỳ thi lại vào tháng 8 mà không bị giới hạn điểm tối đa và cho biết bạn có thể cung cấp giấy xác nhận của bệnh viện.",
+    "Giữ giọng văn khách quan, tránh xin lỗi dài dòng hoặc đổ lỗi cho nhà trường."
+   ],
+   "phrases": [
+    {
+     "en": "be admitted to hospital",
+     "vi": "phải nhập viện"
+    },
+    {
+     "en": "be called away to attend to a family emergency",
+     "vi": "phải đi gấp để giải quyết việc khẩn cấp của gia đình"
+    },
+    {
+     "en": "outside my control",
+     "vi": "ngoài tầm kiểm soát của tôi"
+    },
+    {
+     "en": "sit an assessment",
+     "vi": "tham dự một buổi kiểm tra"
+    },
+    {
+     "en": "in the resit window",
+     "vi": "trong đợt thi lại"
+    },
+    {
+     "en": "supporting evidence from the hospital",
+     "vi": "giấy tờ xác nhận của bệnh viện"
+    },
+    {
+     "en": "be recorded as absent",
+     "vi": "bị ghi nhận là vắng mặt"
+    },
+    {
+     "en": "the deadline had passed",
+     "vi": "đã quá hạn đăng ký"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "I am writing about the final assessment",
+     "right": "Dear Sir or Madam,\n\nI am writing about the final assessment",
+     "reason": "The task explicitly requires the letter to begin with this greeting."
+    }
+   ]
+  },
+  {
+   "id": "wp_gtl_08_formal_recommendation_first_aid_trainer",
+   "title": "Recommending a First-Aid Trainer",
+   "topic": "Health",
+   "outline": [
+    "Mở thư bằng “Dear Dr Whitfield,” và kết thư bằng “Yours sincerely,” vì đã biết tên và chức danh của người nhận.",
+    "Giới thiệu Yusuf Kamara, nêu rõ hai người từng làm việc cùng nhau sáu năm tại một nhà máy và sau này bạn là quản lý trực tiếp của anh ấy.",
+    "Dùng thì quá khứ đơn để mô tả công việc sơ cứu tại nhà máy và các buổi ôn tập hằng quý mà Yusuf phụ trách.",
+    "Minh họa năng lực giảng dạy bằng việc Yusuf rút ngắn buổi học từ hai giờ xuống còn 20 phút ngay cạnh dây chuyền sản xuất, nhờ đó phần lớn nhân viên trong ca đã tham gia.",
+    "Kể cách Yusuf giúp một học viên đang lúng túng lấy lại bình tĩnh. Tránh chỉ khen chung chung mà thiếu dẫn chứng.",
+    "Nêu rõ Yusuf chưa có chứng chỉ đánh giá năng lực học viên, đề nghị phòng khám trao đổi ngắn với anh ấy trước khi lập danh sách sơ tuyển và cho biết bạn sẵn sàng trả lời thêm qua điện thoại."
+   ],
+   "phrases": [
+    {
+     "en": "in the capacity of his supervisor",
+     "vi": "với tư cách là quản lý trực tiếp của anh ấy"
+    },
+    {
+     "en": "recommend Yusuf for the post",
+     "vi": "giới thiệu Yusuf vào vị trí này"
+    },
+    {
+     "en": "work alongside a colleague",
+     "vi": "làm việc cùng một đồng nghiệp"
+    },
+    {
+     "en": "run quarterly refresher sessions",
+     "vi": "tổ chức các buổi ôn tập hằng quý"
+    },
+    {
+     "en": "attendance rose from a handful of volunteers to most of the shift",
+     "vi": "số người tham dự tăng từ vài người tự nguyện lên gần như cả ca làm việc"
+    },
+    {
+     "en": "put people at ease",
+     "vi": "giúp mọi người cảm thấy thoải mái"
+    },
+    {
+     "en": "hold an assessor qualification",
+     "vi": "có chứng chỉ đánh giá năng lực học viên"
+    },
+    {
+     "en": "recommend him without reservation",
+     "vi": "hoàn toàn tin tưởng khi giới thiệu anh ấy"
+    },
+    {
+     "en": "teach an accredited course",
+     "vi": "giảng dạy một khóa học được công nhận chính thức"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "I am writing to support the application of Yusuf Kamara",
+     "right": "Dear Dr Whitfield,\n\nI am writing to support the application of Yusuf Kamara",
+     "reason": "The task explicitly requires the letter to begin with the manager's title and surname in the greeting."
+    }
+   ]
+  },
+  {
+   "id": "wp_gtl_09_formal_suggestion_station_cycle_shelter",
+   "title": "Secure Bicycle Parking at Stapleford Halt",
+   "topic": "Travel",
+   "outline": [
+    "Mở thư bằng “Dear Sir or Madam,” và kết thư bằng “Yours faithfully,” vì không biết tên người phụ trách nhà ga.",
+    "Dùng thì hiện tại hoàn thành để nói về bốn năm đạp xe đến ga Stapleford Halt. Nêu quãng đường 3 km mỗi chiều, tần suất năm ngày một tuần và chuyến tàu lúc 7 giờ 12.",
+    "Mô tả tám giá để xe ngoài trời thường kín chỗ vào 7 giờ 30 và không có mái che. Dùng thì quá khứ đơn để kể việc hai chiếc xe bị lấy cắp năm ngoái, trong đó có xe của bạn.",
+    "Đề xuất lắp mái che cho tám giá hiện có trước để người đi xe đạp có thể sử dụng thuận tiện hơn vào mùa đông mà không cần di dời các giá xe.",
+    "Đề xuất bổ sung mười ngăn gửi xe có khóa ở cuối bãi đỗ ô tô, tại vị trí đang đặt thùng chứa phế thải. Giải thích lợi ích về an ninh và khả năng tiết kiệm chỗ đỗ ô tô.",
+    "Thừa nhận kinh phí có hạn và giữ giọng văn mang tính xây dựng, tránh trách móc đơn vị vận hành ga."
+   ],
+   "phrases": [
+    {
+     "en": "as a regular user of Stapleford Halt",
+     "vi": "với tư cách là người thường xuyên đi tàu tại ga Stapleford Halt"
+    },
+    {
+     "en": "be full by half past seven",
+     "vi": "đã kín chỗ vào lúc 7 giờ 30"
+    },
+    {
+     "en": "leave a bicycle unattended",
+     "vi": "để xe đạp ở nơi không có người trông coi"
+    },
+    {
+     "en": "a shelter over the existing stands",
+     "vi": "mái che cho các giá để xe hiện có"
+    },
+    {
+     "en": "at the far end of the car park",
+     "vi": "ở phía cuối bãi đỗ ô tô"
+    },
+    {
+     "en": "free up parking spaces",
+     "vi": "giải phóng thêm chỗ đỗ xe"
+    },
+    {
+     "en": "as a first step",
+     "vi": "trước mắt"
+    },
+    {
+     "en": "I appreciate that funding is limited",
+     "vi": "tôi hiểu rằng kinh phí có hạn"
+    },
+    {
+     "en": "lockable bicycle storage units",
+     "vi": "các ngăn gửi xe đạp có khóa"
+    }
+   ],
+   "fixes": [
+    {
+     "wrong": "I am writing as a regular user of Stapleford Halt",
+     "right": "Dear Sir or Madam,\n\nI am writing as a regular user of Stapleford Halt",
+     "reason": "The task explicitly requires the letter to begin with this greeting."
+    }
+   ]
+  }
+ ]
+}

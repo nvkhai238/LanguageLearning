@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "word": "influential",
+   "topic": "Society",
+   "def": "Having the power to strongly affect what people think or do.",
+   "vi": "có ảnh hưởng lớn",
+   "example": "She became an influential voice in the debate on education reform.",
+   "exampleVi": "Cô trở thành một tiếng nói có ảnh hưởng lớn trong cuộc tranh luận về cải cách giáo dục."
+  },
+  {
+   "word": "informal",
+   "topic": "Communication",
+   "def": "Relaxed and friendly, without strict rules about how to behave.",
+   "vi": "thân mật, không trang trọng",
+   "example": "We had an informal chat about our plans over coffee.",
+   "exampleVi": "Chúng tôi trò chuyện thân mật về những dự định của mình bên tách cà phê."
+  },
+  {
+   "word": "infringement",
+   "topic": "Society",
+   "def": "An act that breaks a law or fails to respect someone's rights.",
+   "vi": "sự vi phạm, sự xâm phạm",
+   "example": "Reading someone's private messages without permission is an infringement of their privacy.",
+   "exampleVi": "Đọc tin nhắn riêng tư của người khác khi chưa được phép là hành vi xâm phạm quyền riêng tư của họ."
+  },
+  {
+   "word": "inhabit",
+   "topic": "Animals",
+   "def": "To live in a particular place or type of environment.",
+   "vi": "sinh sống ở, cư trú tại",
+   "example": "Several species of monkeys inhabit the forests near the river.",
+   "exampleVi": "Một số loài khỉ sinh sống trong những khu rừng gần sông."
+  },
+  {
+   "word": "inhabitant",
+   "topic": "Society",
+   "def": "A person or animal that lives in a particular place.",
+   "vi": "cư dân, người sinh sống tại một nơi",
+   "example": "The island has fewer than a thousand permanent inhabitants.",
+   "exampleVi": "Hòn đảo có chưa đến một nghìn cư dân thường trú."
+  },
+  {
+   "word": "inherit",
+   "topic": "Society",
+   "def": "To receive money or property from someone after they die.",
+   "vi": "thừa kế",
+   "example": "She inherited a small house from her grandmother last year.",
+   "exampleVi": "Năm ngoái, cô được thừa kế một căn nhà nhỏ từ bà."
+  },
+  {
+   "word": "inhibit",
+   "topic": "Science",
+   "def": "To slow down or prevent a process or activity.",
+   "vi": "ức chế, kìm hãm, cản trở",
+   "example": "Low temperatures can inhibit the growth of certain bacteria.",
+   "exampleVi": "Nhiệt độ thấp có thể ức chế sự phát triển của một số loại vi khuẩn."
+  },
+  {
+   "word": "initiate",
+   "topic": "General",
+   "def": "To make a process or activity begin.",
+   "vi": "khởi xướng, bắt đầu",
+   "example": "The school initiated a programme to reduce food waste in the cafeteria.",
+   "exampleVi": "Nhà trường khởi xướng một chương trình nhằm giảm lãng phí thực phẩm tại căng tin."
+  },
+  {
+   "word": "inland",
+   "topic": "Environment",
+   "def": "Situated away from the coast, towards the middle of a country.",
+   "vi": "thuộc nội địa, nằm sâu trong đất liền",
+   "example": "Inland towns often experience hotter summers than towns near the coast.",
+   "exampleVi": "Các thị trấn trong nội địa thường có mùa hè nóng hơn các thị trấn ven biển."
+  },
+  {
+   "word": "innovate",
+   "topic": "Business",
+   "def": "To introduce new ideas, methods, or products.",
+   "vi": "đổi mới, sáng tạo",
+   "example": "Small businesses must innovate to compete with larger companies.",
+   "exampleVi": "Các doanh nghiệp nhỏ phải đổi mới để cạnh tranh với những công ty lớn hơn."
+  },
+  {
+   "word": "innumerable",
+   "topic": "General",
+   "def": "So many that they are impossible to count.",
+   "vi": "vô số, nhiều không kể xiết",
+   "example": "On clear nights, we could see innumerable stars above the village.",
+   "exampleVi": "Vào những đêm trời quang, chúng tôi có thể nhìn thấy vô số vì sao trên bầu trời làng quê."
+  },
+  {
+   "word": "inquiry",
+   "topic": "Society",
+   "def": "An investigation to discover the facts about an event or situation.",
+   "vi": "cuộc điều tra, cuộc xem xét",
+   "example": "The government launched an independent inquiry into the cause of the accident.",
+   "exampleVi": "Chính phủ đã mở một cuộc điều tra độc lập về nguyên nhân vụ tai nạn."
+  },
+  {
+   "word": "insert",
+   "topic": "General",
+   "def": "To put something inside another thing or into a particular space.",
+   "vi": "đưa vào, chèn vào, nhét vào",
+   "example": "Please insert your card into the machine and enter your PIN.",
+   "exampleVi": "Vui lòng đưa thẻ vào máy và nhập mã PIN."
+  },
+  {
+   "word": "insight",
+   "topic": "Psychology",
+   "def": "A clear and deep understanding of a person, problem, or situation.",
+   "vi": "sự thấu hiểu, sự hiểu biết sâu sắc",
+   "example": "The interviews provided valuable insight into the challenges faced by single parents.",
+   "exampleVi": "Các cuộc phỏng vấn giúp chúng tôi hiểu sâu hơn về những khó khăn mà cha mẹ đơn thân phải đối mặt."
+  },
+  {
+   "word": "insignificant",
+   "topic": "General",
+   "def": "Too small or unimportant to make much difference.",
+   "vi": "không đáng kể, không quan trọng",
+   "example": "The price difference between the two models was insignificant.",
+   "exampleVi": "Mức chênh lệch giá giữa hai mẫu sản phẩm này không đáng kể."
+  },
+  {
+   "word": "insofar",
+   "topic": "General",
+   "def": "To the extent that something is true or possible, usually followed by 'as'.",
+   "vi": "trong chừng mực, trong phạm vi",
+   "example": "The survey is useful insofar as it reflects the views of local residents.",
+   "exampleVi": "Cuộc khảo sát này hữu ích trong chừng mực nó phản ánh được quan điểm của người dân địa phương."
+  },
+  {
+   "word": "inspect",
+   "topic": "Work",
+   "def": "To examine something carefully to find faults or check its condition.",
+   "vi": "kiểm tra, xem xét kỹ",
+   "example": "Engineers inspect the bridge every year for signs of damage.",
+   "exampleVi": "Hằng năm, các kỹ sư kiểm tra cây cầu để phát hiện dấu hiệu hư hỏng."
+  },
+  {
+   "word": "inspire",
+   "topic": "Emotions",
+   "def": "To make someone feel eager and confident enough to do something.",
+   "vi": "truyền cảm hứng, khích lệ",
+   "example": "Her science teacher inspired her to pursue a career in medicine.",
+   "exampleVi": "Giáo viên môn khoa học đã truyền cảm hứng cho cô theo đuổi nghề y."
+  },
+  {
+   "word": "install",
+   "topic": "Technology",
+   "def": "To put equipment or software in place so it is ready to use.",
+   "vi": "lắp đặt, cài đặt",
+   "example": "We installed solar panels on the roof to reduce our electricity bills.",
+   "exampleVi": "Chúng tôi lắp đặt các tấm pin mặt trời trên mái nhà để giảm tiền điện."
+  },
+  {
+   "word": "installation",
+   "topic": "Technology",
+   "def": "The process of setting up equipment or software so it can be used.",
+   "vi": "việc lắp đặt, việc cài đặt",
+   "example": "The price includes delivery and installation of the new washing machine.",
+   "exampleVi": "Giá này đã bao gồm phí giao và lắp đặt máy giặt mới."
+  },
+  {
+   "word": "instinct",
+   "topic": "Animals",
+   "def": "A natural tendency to behave in a certain way without learning or thinking.",
+   "vi": "bản năng",
+   "example": "Newly hatched turtles follow their instinct and head towards the sea.",
+   "exampleVi": "Rùa con mới nở làm theo bản năng và bò về phía biển."
+  },
+  {
+   "word": "instructive",
+   "topic": "Education",
+   "def": "Providing useful information or helping someone understand something better.",
+   "vi": "bổ ích, có tính giáo dục",
+   "example": "Comparing the two essays was particularly instructive for students learning to write.",
+   "exampleVi": "Việc so sánh hai bài luận đặc biệt bổ ích đối với những học sinh đang học viết."
+  },
+  {
+   "word": "instrumental",
+   "topic": "General",
+   "def": "Playing an important role in making something happen.",
+   "vi": "đóng vai trò quan trọng, có công lớn",
+   "example": "Local volunteers were instrumental in raising funds for the new library.",
+   "exampleVi": "Các tình nguyện viên địa phương đóng vai trò quan trọng trong việc gây quỹ xây thư viện mới."
+  },
+  {
+   "word": "insufficient",
+   "topic": "General",
+   "def": "Less than what is needed for a particular purpose.",
+   "vi": "không đủ, thiếu",
+   "example": "There was insufficient evidence to prove that the driver was responsible.",
+   "exampleVi": "Không có đủ bằng chứng để chứng minh người lái xe phải chịu trách nhiệm."
+  },
+  {
+   "word": "insulation",
+   "topic": "Technology",
+   "def": "Material that reduces the movement of heat, sound, or electricity through something.",
+   "vi": "vật liệu cách nhiệt, vật liệu cách âm, vật liệu cách điện",
+   "example": "We added insulation to the roof to keep the house warm in winter.",
+   "exampleVi": "Chúng tôi bổ sung vật liệu cách nhiệt cho mái nhà để giữ ấm cho căn nhà vào mùa đông."
+  },
+  {
+   "word": "intact",
+   "topic": "General",
+   "def": "Complete and undamaged, with no parts missing.",
+   "vi": "nguyên vẹn, nguyên trạng",
+   "example": "Despite the earthquake, most of the historic buildings remained intact.",
+   "exampleVi": "Dù xảy ra động đất, phần lớn các công trình lịch sử vẫn còn nguyên vẹn."
+  },
+  {
+   "word": "intangible",
+   "topic": "Business",
+   "def": "Real or valuable but impossible to touch or difficult to measure.",
+   "vi": "vô hình, khó đo lường",
+   "example": "Customer trust is an intangible asset that takes years to build.",
+   "exampleVi": "Niềm tin của khách hàng là tài sản vô hình mà doanh nghiệp phải mất nhiều năm để gây dựng."
+  },
+  {
+   "word": "integrate",
+   "topic": "General",
+   "def": "To combine separate things so they work well together.",
+   "vi": "tích hợp, kết hợp, lồng ghép",
+   "example": "Teachers integrate practical activities into lessons to help students understand difficult concepts.",
+   "exampleVi": "Giáo viên lồng ghép các hoạt động thực hành vào bài học để giúp học sinh hiểu những khái niệm khó."
+  },
+  {
+   "word": "integrity",
+   "topic": "Society",
+   "def": "The quality of being honest and acting according to strong moral principles.",
+   "vi": "sự chính trực, tính liêm chính",
+   "example": "The journalist showed integrity by refusing to accept money from politicians.",
+   "exampleVi": "Nhà báo thể hiện sự chính trực khi từ chối nhận tiền từ các chính trị gia."
+  },
+  {
+   "word": "intelligence",
+   "topic": "Psychology",
+   "def": "The ability to learn, understand ideas, and solve problems.",
+   "vi": "trí thông minh, trí tuệ",
+   "example": "These puzzles test several aspects of intelligence, including memory and reasoning.",
+   "exampleVi": "Những câu đố này kiểm tra nhiều khía cạnh của trí thông minh, bao gồm trí nhớ và khả năng suy luận."
+  },
+  {
+   "word": "intelligent",
+   "topic": "Psychology",
+   "def": "Able to learn quickly, understand ideas, and think clearly.",
+   "vi": "thông minh, sáng dạ",
+   "example": "Dolphins are intelligent animals that can learn complex tasks quickly.",
+   "exampleVi": "Cá heo là loài động vật thông minh có thể nhanh chóng học cách thực hiện những nhiệm vụ phức tạp."
+  },
+  {
+   "word": "intensify",
+   "topic": "General",
+   "def": "To become stronger or more extreme, or to make something stronger.",
+   "vi": "trở nên dữ dội hơn, làm gia tăng, tăng cường",
+   "example": "Competition for affordable housing may intensify as the city's population grows.",
+   "exampleVi": "Sự cạnh tranh để tìm nhà ở vừa túi tiền có thể trở nên gay gắt hơn khi dân số thành phố tăng."
+  },
+  {
+   "word": "intensive",
+   "topic": "Education",
+   "def": "Involving a great deal of work or effort over a short period.",
+   "vi": "chuyên sâu, cấp tốc, có cường độ cao",
+   "example": "She took an intensive English course before starting university abroad.",
+   "exampleVi": "Cô tham gia một khóa tiếng Anh cấp tốc trước khi đi du học đại học."
+  },
+  {
+   "word": "intention",
+   "topic": "General",
+   "def": "Something you plan or mean to do.",
+   "vi": "ý định, dự định",
+   "example": "He announced his intention to study abroad after finishing high school.",
+   "exampleVi": "Anh cho biết mình có ý định đi du học sau khi tốt nghiệp trung học phổ thông."
+  },
+  {
+   "word": "interact",
+   "topic": "Communication",
+   "def": "To communicate or take part in activities with other people.",
+   "vi": "tương tác, giao tiếp",
+   "example": "Group activities encourage students to interact with classmates they rarely speak to.",
+   "exampleVi": "Các hoạt động nhóm khuyến khích học sinh giao tiếp với những bạn cùng lớp mà các em ít khi trò chuyện."
+  },
+  {
+   "word": "interface",
+   "topic": "Technology",
+   "def": "The part of a computer system that allows people to control and use it.",
+   "vi": "giao diện",
+   "example": "The app has a simple interface that makes booking tickets easy.",
+   "exampleVi": "Ứng dụng có giao diện đơn giản giúp người dùng dễ dàng đặt vé."
+  },
+  {
+   "word": "interference",
+   "topic": "Society",
+   "def": "Unwanted involvement in another person's activities or decisions.",
+   "vi": "sự can thiệp, sự xen vào",
+   "example": "The editors demanded the freedom to publish stories without political interference.",
+   "exampleVi": "Các biên tập viên yêu cầu được tự do đăng bài mà không chịu sự can thiệp chính trị."
+  },
+  {
+   "word": "interim",
+   "topic": "Work",
+   "def": "Intended to last until a permanent solution or arrangement is available.",
+   "vi": "tạm thời, lâm thời",
+   "example": "The company appointed an interim director while searching for a permanent replacement.",
+   "exampleVi": "Công ty bổ nhiệm một giám đốc tạm thời trong lúc tìm người thay thế chính thức."
+  },
+  {
+   "word": "intermediate",
+   "topic": "Education",
+   "def": "Between a beginner level and an advanced level.",
+   "vi": "ở trình độ trung cấp, ở mức trung bình",
+   "example": "This intermediate course is suitable for students who already know basic grammar.",
+   "exampleVi": "Khóa học trình độ trung cấp này phù hợp với những học viên đã nắm được ngữ pháp cơ bản."
+  },
+  {
+   "word": "intermittent",
+   "topic": "General",
+   "def": "Stopping and starting repeatedly, with breaks in between.",
+   "vi": "ngắt quãng, gián đoạn, từng đợt",
+   "example": "Intermittent rain forced the players to leave the field several times.",
+   "exampleVi": "Mưa từng đợt khiến các cầu thủ phải rời sân nhiều lần."
+  },
+  {
+   "word": "internship",
+   "topic": "Work",
+   "def": "A temporary position that gives someone practical experience in a particular profession.",
+   "vi": "kỳ thực tập, vị trí thực tập",
+   "example": "She completed a summer internship at a local advertising agency.",
+   "exampleVi": "Cô đã hoàn thành kỳ thực tập hè tại một công ty quảng cáo ở địa phương."
+  },
+  {
+   "word": "interpret",
+   "topic": "Communication",
+   "def": "To understand or explain the meaning of something.",
+   "vi": "diễn giải, hiểu, giải thích",
+   "example": "People from different cultures may interpret the same gesture differently.",
+   "exampleVi": "Những người thuộc các nền văn hóa khác nhau có thể hiểu cùng một cử chỉ theo những cách khác nhau."
+  },
+  {
+   "word": "interpreter",
+   "topic": "Communication",
+   "def": "Someone who translates spoken or signed language as people communicate.",
+   "vi": "phiên dịch viên, người phiên dịch",
+   "example": "An interpreter helped the doctor communicate with a patient who spoke only Arabic.",
+   "exampleVi": "Một phiên dịch viên giúp bác sĩ giao tiếp với một bệnh nhân chỉ nói được tiếng Ả Rập."
+  },
+  {
+   "word": "intersection",
+   "topic": "Travel",
+   "def": "A place where two or more roads meet or cross.",
+   "vi": "giao lộ, ngã giao nhau",
+   "example": "Turn left at the intersection just beyond the bus station.",
+   "exampleVi": "Hãy rẽ trái tại giao lộ ngay sau bến xe buýt."
+  },
+  {
+   "word": "interval",
+   "topic": "General",
+   "def": "A period of time between two events.",
+   "vi": "khoảng thời gian, khoảng cách thời gian",
+   "example": "The buses leave the station at regular intervals of fifteen minutes.",
+   "exampleVi": "Cứ mười lăm phút lại có một chuyến xe buýt rời bến."
+  },
+  {
+   "word": "intervene",
+   "topic": "Society",
+   "def": "To become involved in a situation to change what happens.",
+   "vi": "can thiệp",
+   "example": "A teacher had to intervene when the argument became violent.",
+   "exampleVi": "Một giáo viên phải can thiệp khi cuộc cãi vã chuyển thành ẩu đả."
+  },
+  {
+   "word": "introductory",
+   "topic": "Education",
+   "def": "Giving basic information about a subject to someone learning it for the first time.",
+   "vi": "nhập môn, mang tính giới thiệu",
+   "example": "The university offers an introductory course in economics for first-year students.",
+   "exampleVi": "Trường đại học có một khóa kinh tế học nhập môn dành cho sinh viên năm nhất."
+  },
+  {
+   "word": "invalid",
+   "topic": "General",
+   "def": "Not officially or legally accepted.",
+   "vi": "không hợp lệ, không có hiệu lực",
+   "example": "Your ticket is invalid if it does not show the travel date.",
+   "exampleVi": "Vé của bạn không hợp lệ nếu trên vé không ghi ngày đi."
+  },
+  {
+   "word": "invalidate",
+   "topic": "General",
+   "def": "To make something no longer legally or officially acceptable.",
+   "vi": "làm mất hiệu lực, khiến không còn hợp lệ",
+   "example": "Making changes to the document after signing may invalidate the agreement.",
+   "exampleVi": "Việc sửa đổi văn bản sau khi ký có thể làm mất hiệu lực của thỏa thuận."
+  },
+  {
+   "word": "invaluable",
+   "topic": "General",
+   "def": "Extremely useful or helpful.",
+   "vi": "vô cùng hữu ích, vô giá",
+   "example": "Her advice was invaluable when I applied for my first job.",
+   "exampleVi": "Lời khuyên của cô ấy vô cùng hữu ích khi tôi lần đầu đi xin việc."
+  },
+  {
+   "word": "invariably",
+   "topic": "General",
+   "def": "Always, every time something happens.",
+   "vi": "luôn luôn, lần nào cũng",
+   "example": "Whenever we visit our grandparents, they invariably prepare our favourite dishes.",
+   "exampleVi": "Mỗi lần chúng tôi đến thăm, ông bà đều nấu những món chúng tôi thích nhất."
+  },
+  {
+   "word": "invention",
+   "topic": "Technology",
+   "def": "Something new that someone has designed or created.",
+   "vi": "phát minh, sáng chế",
+   "example": "The telephone was an important invention that changed how people communicated.",
+   "exampleVi": "Điện thoại là một phát minh quan trọng đã thay đổi cách con người giao tiếp."
+  },
+  {
+   "word": "inventory",
+   "topic": "Business",
+   "def": "A detailed list of all the items owned or kept in a place.",
+   "vi": "bảng kiểm kê, danh mục tài sản",
+   "example": "The manager keeps an inventory of all equipment in the warehouse.",
+   "exampleVi": "Người quản lý lưu giữ bảng kiểm kê toàn bộ thiết bị trong kho."
+  },
+  {
+   "word": "inverse",
+   "topic": "Science",
+   "def": "Opposite in direction, order, or effect.",
+   "vi": "ngược, nghịch, trái ngược",
+   "example": "The study found an inverse relationship between exercise levels and stress.",
+   "exampleVi": "Nghiên cứu phát hiện mối quan hệ nghịch giữa mức độ vận động và mức độ căng thẳng."
+  },
+  {
+   "word": "invest",
+   "topic": "Business",
+   "def": "To put money into something in the hope of making a profit.",
+   "vi": "đầu tư",
+   "example": "They decided to invest some of their savings in a small business.",
+   "exampleVi": "Họ quyết định đầu tư một phần tiền tiết kiệm vào một doanh nghiệp nhỏ."
+  },
+  {
+   "word": "involve",
+   "topic": "General",
+   "def": "To include something as a necessary part of an activity or situation.",
+   "vi": "bao gồm, đòi hỏi",
+   "example": "The job involves travelling to different cities several times a month.",
+   "exampleVi": "Công việc này đòi hỏi phải đi đến nhiều thành phố khác nhau vài lần mỗi tháng."
+  },
+  {
+   "word": "irrespective",
+   "topic": "General",
+   "def": "Without considering a particular fact or condition, always followed by 'of'.",
+   "vi": "bất kể, không phân biệt",
+   "example": "All children deserve access to education, irrespective of their family income.",
+   "exampleVi": "Mọi trẻ em đều xứng đáng được tiếp cận giáo dục, bất kể thu nhập của gia đình."
+  },
+  {
+   "word": "irrigate",
+   "topic": "Environment",
+   "def": "To supply water to land or crops to help plants grow.",
+   "vi": "tưới, tưới tiêu",
+   "example": "Farmers use water from the nearby river to irrigate their fields.",
+   "exampleVi": "Nông dân dùng nước từ con sông gần đó để tưới ruộng."
+  },
+  {
+   "word": "irrigation",
+   "topic": "Environment",
+   "def": "The process of supplying water to land so crops can grow.",
+   "vi": "việc tưới tiêu, việc tưới nước",
+   "example": "Efficient irrigation helps farmers grow crops in areas with little rainfall.",
+   "exampleVi": "Việc tưới tiêu hiệu quả giúp nông dân trồng trọt ở những vùng ít mưa."
+  },
+  {
+   "word": "isolation",
+   "topic": "Society",
+   "def": "The state of being separated from other people or places.",
+   "vi": "sự cô lập, tình trạng cách biệt",
+   "example": "Working from home can lead to feelings of isolation and loneliness.",
+   "exampleVi": "Làm việc tại nhà có thể khiến người ta cảm thấy bị cô lập và cô đơn."
+  },
+  {
+   "word": "issue",
+   "topic": "Society",
+   "def": "An important subject or problem that people need to discuss.",
+   "vi": "vấn đề",
+   "example": "Affordable housing is a major issue for young people in large cities.",
+   "exampleVi": "Nhà ở vừa túi tiền là một vấn đề lớn đối với người trẻ ở các thành phố lớn."
+  },
+  {
+   "word": "jeopardise",
+   "topic": "General",
+   "def": "To put something at risk of harm, loss, or failure.",
+   "vi": "gây nguy hiểm cho, đe dọa",
+   "example": "Further delays could jeopardise the success of the entire project.",
+   "exampleVi": "Việc tiếp tục chậm trễ có thể đe dọa thành công của toàn bộ dự án."
+  }
+ ]
+}

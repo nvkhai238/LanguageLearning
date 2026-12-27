@@ -1,0 +1,1026 @@
+{
+ "items": [
+  {
+   "word": "thermal",
+   "image": true,
+   "collocations": [
+    "thermal energy",
+    "thermal insulation",
+    "thermal imaging",
+    "thermal underwear"
+   ],
+   "family": [
+    "thermally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "threatened",
+   "image": true,
+   "collocations": [
+    "threatened species",
+    "threatened with extinction"
+   ],
+   "family": [
+    "threat (n.)",
+    "threaten (v.)",
+    "threatening (adj.)"
+   ],
+   "synonyms": [
+    "endangered",
+    "at risk"
+   ]
+  },
+  {
+   "word": "threshold",
+   "image": true,
+   "collocations": [
+    "pain threshold",
+    "income threshold"
+   ],
+   "family": [],
+   "synonyms": [
+    "limit"
+   ]
+  },
+  {
+   "word": "thrive",
+   "image": true,
+   "collocations": [
+    "thrive in warm conditions",
+    "thrive on challenges",
+    "a thriving business"
+   ],
+   "family": [
+    "thriving (adj.)"
+   ],
+   "synonyms": [
+    "flourish",
+    "prosper"
+   ]
+  },
+  {
+   "word": "tide",
+   "image": true,
+   "collocations": [
+    "high tide",
+    "low tide"
+   ],
+   "family": [
+    "tidal (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "timber",
+   "image": true,
+   "collocations": [
+    "timber industry",
+    "timber frame",
+    "sustainably sourced timber"
+   ],
+   "family": [],
+   "synonyms": [
+    "wood",
+    "lumber"
+   ]
+  },
+  {
+   "word": "tobacco",
+   "image": true,
+   "collocations": [
+    "tobacco products",
+    "tobacco industry",
+    "tobacco farming",
+    "tobacco control"
+   ],
+   "family": [
+    "tobacconist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "tolerate",
+   "image": true,
+   "collocations": [
+    "tolerate noise",
+    "tolerate uncertainty",
+    "refuse to tolerate"
+   ],
+   "family": [
+    "tolerance (n.)",
+    "tolerant (adj.)",
+    "tolerable (adj.)",
+    "intolerant (adj.)"
+   ],
+   "synonyms": [
+    "put up with"
+   ]
+  },
+  {
+   "word": "track",
+   "image": true,
+   "collocations": [
+    "a railway track",
+    "a running track"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "tracking",
+   "image": true,
+   "collocations": [
+    "satellite tracking",
+    "parcel tracking",
+    "tracking device",
+    "real-time tracking"
+   ],
+   "family": [
+    "track (v.)",
+    "tracker (n.)"
+   ],
+   "synonyms": [
+    "monitoring"
+   ]
+  },
+  {
+   "word": "trade",
+   "image": true,
+   "collocations": [
+    "international trade",
+    "trade agreement",
+    "trade with"
+   ],
+   "family": [
+    "trader (n.)",
+    "trading (n.)"
+   ],
+   "synonyms": [
+    "commerce"
+   ]
+  },
+  {
+   "word": "trademark",
+   "image": true,
+   "collocations": [
+    "registered trademark",
+    "trademark protection",
+    "trademark infringement"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "tradition",
+   "image": true,
+   "collocations": [
+    "family tradition",
+    "preserve a tradition",
+    "break with tradition",
+    "oral tradition"
+   ],
+   "family": [
+    "traditional (adj.)",
+    "traditionally (adv.)",
+    "traditionalist (n.)"
+   ],
+   "synonyms": [
+    "custom"
+   ]
+  },
+  {
+   "word": "trait",
+   "image": true,
+   "collocations": [
+    "personality trait",
+    "inherited trait",
+    "distinctive trait"
+   ],
+   "family": [],
+   "synonyms": [
+    "characteristic",
+    "attribute"
+   ]
+  },
+  {
+   "word": "transaction",
+   "image": true,
+   "collocations": [
+    "financial transaction",
+    "complete a transaction",
+    "transaction fee",
+    "online transaction"
+   ],
+   "family": [
+    "transact (v.)",
+    "transactional (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "transcend",
+   "image": true,
+   "collocations": [
+    "transcend boundaries",
+    "transcend cultural differences",
+    "transcend national interests"
+   ],
+   "family": [
+    "transcendence (n)",
+    "transcendent (adj)"
+   ],
+   "synonyms": [
+    "go beyond"
+   ]
+  },
+  {
+   "word": "transferable",
+   "image": true,
+   "collocations": [
+    "transferable skills",
+    "transferable ticket",
+    "transferable knowledge"
+   ],
+   "family": [
+    "transfer (v.)",
+    "transfer (n.)",
+    "non-transferable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "transformation",
+   "image": true,
+   "collocations": [
+    "undergo a transformation",
+    "a dramatic transformation",
+    "digital transformation",
+    "transformation into"
+   ],
+   "family": [
+    "transform (v.)",
+    "transformative (adj.)"
+   ],
+   "synonyms": [
+    "conversion"
+   ]
+  },
+  {
+   "word": "translate",
+   "image": true,
+   "collocations": [
+    "translate into English",
+    "translate from Chinese"
+   ],
+   "family": [
+    "translation (n.)",
+    "translator (n.)",
+    "translatable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "transmit",
+   "image": true,
+   "collocations": [
+    "transmit data",
+    "transmit a signal"
+   ],
+   "family": [
+    "transmission (n.)",
+    "transmitter (n.)"
+   ],
+   "synonyms": [
+    "send",
+    "relay"
+   ]
+  },
+  {
+   "word": "transparent",
+   "image": true,
+   "collocations": [
+    "transparent glass"
+   ],
+   "family": [
+    "transparency (n.)"
+   ],
+   "synonyms": [
+    "clear",
+    "see-through"
+   ]
+  },
+  {
+   "word": "transplant",
+   "image": true,
+   "collocations": [
+    "transplant seedlings"
+   ],
+   "family": [
+    "transplantation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "treble",
+   "image": true,
+   "collocations": [
+    "treble in size",
+    "treble the cost"
+   ],
+   "family": [],
+   "synonyms": [
+    "triple"
+   ]
+  },
+  {
+   "word": "tremendous",
+   "image": true,
+   "collocations": [
+    "tremendous pressure",
+    "a tremendous effort",
+    "tremendous growth"
+   ],
+   "family": [
+    "tremendously (adv.)"
+   ],
+   "synonyms": [
+    "enormous",
+    "immense"
+   ]
+  },
+  {
+   "word": "trend",
+   "image": true,
+   "collocations": [
+    "an upward trend",
+    "a growing trend",
+    "a trend towards"
+   ],
+   "family": [
+    "trendy (adj.)"
+   ],
+   "synonyms": [
+    "tendency"
+   ]
+  },
+  {
+   "word": "triple",
+   "image": true,
+   "collocations": [
+    "triple the cost",
+    "triple room",
+    "triple glazing"
+   ],
+   "family": [],
+   "synonyms": [
+    "threefold"
+   ]
+  },
+  {
+   "word": "trivial",
+   "image": true,
+   "collocations": [
+    "trivial matter",
+    "trivial detail",
+    "trivial complaint"
+   ],
+   "family": [
+    "trivially (adv.)",
+    "triviality (n.)",
+    "trivialise (v.)"
+   ],
+   "synonyms": [
+    "unimportant",
+    "insignificant",
+    "minor"
+   ]
+  },
+  {
+   "word": "trust",
+   "image": true,
+   "collocations": [
+    "build trust",
+    "mutual trust"
+   ],
+   "family": [
+    "trustworthy (adj.)",
+    "trusting (adj.)",
+    "distrust (n.)"
+   ],
+   "synonyms": [
+    "confidence",
+    "faith"
+   ]
+  },
+  {
+   "word": "tube",
+   "image": true,
+   "collocations": [
+    "a plastic tube"
+   ],
+   "family": [
+    "tubular (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "tumour",
+   "image": true,
+   "collocations": [
+    "benign tumour",
+    "malignant tumour",
+    "remove a tumour",
+    "tumour growth"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "turbine",
+   "image": true,
+   "collocations": [
+    "wind turbine",
+    "steam turbine",
+    "gas turbine",
+    "turbine blade"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "turbulent",
+   "image": true,
+   "collocations": [
+    "turbulent times"
+   ],
+   "family": [
+    "turbulence (n.)"
+   ],
+   "synonyms": [
+    "unstable",
+    "unsettled"
+   ]
+  },
+  {
+   "word": "turnover",
+   "image": true,
+   "collocations": [
+    "annual turnover",
+    "high turnover"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "tutor",
+   "image": true,
+   "collocations": [
+    "private tutor",
+    "personal tutor"
+   ],
+   "family": [
+    "tutoring (n.)",
+    "tutorial (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "tutorial",
+   "image": true,
+   "collocations": [
+    "attend a tutorial"
+   ],
+   "family": [
+    "tutor (n.)",
+    "tutor (v.)",
+    "tutoring (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "typically",
+   "image": true,
+   "collocations": [
+    "typically require",
+    "typically involve",
+    "typically found in"
+   ],
+   "family": [
+    "typical (adj.)",
+    "atypical (adj.)"
+   ],
+   "synonyms": [
+    "usually",
+    "generally"
+   ]
+  },
+  {
+   "word": "ultraviolet",
+   "image": true,
+   "collocations": [
+    "ultraviolet radiation",
+    "ultraviolet rays",
+    "ultraviolet light"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "unaffordable",
+   "image": true,
+   "collocations": [
+    "unaffordable housing",
+    "unaffordable rents",
+    "become unaffordable"
+   ],
+   "family": [
+    "afford (v.)",
+    "affordable (adj.)",
+    "affordability (n.)"
+   ],
+   "synonyms": [
+    "prohibitively expensive"
+   ]
+  },
+  {
+   "word": "unanimous",
+   "image": true,
+   "collocations": [
+    "unanimous decision",
+    "unanimous support",
+    "unanimous agreement",
+    "unanimous vote"
+   ],
+   "family": [
+    "unanimously (adv.)",
+    "unanimity (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "uncertainty",
+   "image": true,
+   "collocations": [
+    "economic uncertainty",
+    "a period of uncertainty",
+    "reduce uncertainty",
+    "uncertainty about the future"
+   ],
+   "family": [
+    "uncertain (adj.)",
+    "certain (adj.)",
+    "certainty (n.)"
+   ],
+   "synonyms": [
+    "doubt"
+   ]
+  },
+  {
+   "word": "uncover",
+   "image": true,
+   "collocations": [
+    "uncover evidence",
+    "uncover the truth",
+    "uncover a problem"
+   ],
+   "family": [
+    "cover (v.)",
+    "uncovered (adj.)"
+   ],
+   "synonyms": [
+    "reveal",
+    "discover",
+    "expose"
+   ]
+  },
+  {
+   "word": "underestimate",
+   "image": true,
+   "collocations": [
+    "underestimate the cost",
+    "underestimate the importance of",
+    "seriously underestimate"
+   ],
+   "family": [
+    "underestimation (n.)",
+    "estimate (v.)",
+    "estimation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "undergo",
+   "image": true,
+   "collocations": [
+    "undergo surgery",
+    "undergo training",
+    "undergo significant changes",
+    "undergo tests"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "undergraduate",
+   "image": true,
+   "collocations": [
+    "undergraduate student",
+    "undergraduate degree",
+    "undergraduate course"
+   ],
+   "family": [
+    "graduate (n.)",
+    "postgraduate (n.)",
+    "graduation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "underlying",
+   "image": true,
+   "collocations": [
+    "underlying cause",
+    "underlying problem",
+    "underlying assumption",
+    "underlying health condition"
+   ],
+   "family": [
+    "underlie (v.)"
+   ],
+   "synonyms": [
+    "fundamental"
+   ]
+  },
+  {
+   "word": "undermine",
+   "image": true,
+   "collocations": [
+    "undermine confidence",
+    "undermine authority",
+    "undermine public trust",
+    "undermine efforts"
+   ],
+   "family": [],
+   "synonyms": [
+    "weaken",
+    "erode"
+   ]
+  },
+  {
+   "word": "undertake",
+   "image": true,
+   "collocations": [
+    "undertake research",
+    "undertake a task"
+   ],
+   "family": [
+    "undertaking (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "undertaking",
+   "image": true,
+   "collocations": [
+    "a major undertaking",
+    "a joint undertaking"
+   ],
+   "family": [
+    "undertake (v.)"
+   ],
+   "synonyms": [
+    "enterprise",
+    "project"
+   ]
+  },
+  {
+   "word": "undoubtedly",
+   "image": true,
+   "collocations": [
+    "undoubtedly true",
+    "undoubtedly important",
+    "will undoubtedly benefit"
+   ],
+   "family": [
+    "doubt (n.)",
+    "doubtful (adj.)",
+    "undoubted (adj.)"
+   ],
+   "synonyms": [
+    "certainly",
+    "unquestionably"
+   ]
+  },
+  {
+   "word": "unemployed",
+   "image": true,
+   "collocations": [
+    "become unemployed",
+    "unemployed workers",
+    "the long-term unemployed"
+   ],
+   "family": [
+    "unemployment (n.)",
+    "employment (n.)",
+    "employ (v.)",
+    "employee (n.)"
+   ],
+   "synonyms": [
+    "jobless"
+   ]
+  },
+  {
+   "word": "uniformly",
+   "image": true,
+   "collocations": [
+    "uniformly distributed",
+    "apply uniformly",
+    "uniformly high"
+   ],
+   "family": [
+    "uniform (adj.)",
+    "uniformity (n.)"
+   ],
+   "synonyms": [
+    "evenly"
+   ]
+  },
+  {
+   "word": "unify",
+   "image": true,
+   "collocations": [
+    "unify a country",
+    "unify different groups",
+    "a unifying force"
+   ],
+   "family": [
+    "unification (n.)",
+    "unity (n.)",
+    "unified (adj.)"
+   ],
+   "synonyms": [
+    "unite"
+   ]
+  },
+  {
+   "word": "unit",
+   "image": true,
+   "collocations": [
+    "a family unit"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "universally",
+   "image": true,
+   "collocations": [
+    "universally accepted",
+    "universally recognised",
+    "universally available"
+   ],
+   "family": [
+    "universal (adj.)",
+    "universality (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "unlikely",
+   "image": true,
+   "collocations": [
+    "unlikely to happen",
+    "highly unlikely"
+   ],
+   "family": [
+    "likely (adj.)",
+    "likelihood (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "unprecedented",
+   "image": true,
+   "collocations": [
+    "unprecedented growth",
+    "on an unprecedented scale",
+    "unprecedented challenges"
+   ],
+   "family": [
+    "precedent (n.)"
+   ],
+   "synonyms": [
+    "unheard-of"
+   ]
+  },
+  {
+   "word": "unwarranted",
+   "image": true,
+   "collocations": [
+    "unwarranted criticism",
+    "unwarranted assumptions",
+    "unwarranted interference"
+   ],
+   "family": [
+    "warrant (v.)",
+    "warranted (adj.)"
+   ],
+   "synonyms": [
+    "unjustified",
+    "groundless"
+   ]
+  },
+  {
+   "word": "upbringing",
+   "image": true,
+   "collocations": [
+    "a strict upbringing",
+    "a sheltered upbringing",
+    "a privileged upbringing"
+   ],
+   "family": [
+    "bring up (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "uphold",
+   "image": true,
+   "collocations": [
+    "uphold the law",
+    "uphold human rights",
+    "uphold standards"
+   ],
+   "family": [],
+   "synonyms": [
+    "maintain",
+    "defend"
+   ]
+  },
+  {
+   "word": "upkeep",
+   "image": true,
+   "collocations": [
+    "regular upkeep",
+    "cost of upkeep",
+    "property upkeep"
+   ],
+   "family": [],
+   "synonyms": [
+    "maintenance"
+   ]
+  },
+  {
+   "word": "urge",
+   "image": true,
+   "collocations": [
+    "urge someone to do something",
+    "urge caution"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "usage",
+   "image": true,
+   "collocations": [
+    "energy usage",
+    "data usage",
+    "common usage",
+    "usage patterns"
+   ],
+   "family": [
+    "use (v.)",
+    "user (n.)",
+    "usable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "utilise",
+   "image": true,
+   "collocations": [
+    "utilise resources",
+    "fully utilise",
+    "utilise technology"
+   ],
+   "family": [
+    "utilisation (n.)",
+    "utilisable (adj.)"
+   ],
+   "synonyms": [
+    "use",
+    "employ"
+   ]
+  },
+  {
+   "word": "utmost",
+   "image": true,
+   "collocations": [
+    "of the utmost importance",
+    "with utmost care",
+    "utmost respect"
+   ],
+   "family": [],
+   "synonyms": [
+    "greatest"
+   ]
+  },
+  {
+   "word": "vaccinate",
+   "image": true,
+   "collocations": [
+    "vaccinate against measles",
+    "vaccinate children",
+    "get vaccinated"
+   ],
+   "family": [
+    "vaccine (n.)",
+    "vaccination (n.)"
+   ],
+   "synonyms": [
+    "immunise",
+    "inoculate"
+   ]
+  },
+  {
+   "word": "vaccination",
+   "image": true,
+   "collocations": [
+    "a vaccination programme",
+    "vaccination against flu",
+    "vaccination coverage"
+   ],
+   "family": [
+    "vaccinate (v.)",
+    "vaccine (n.)",
+    "vaccinated (adj.)"
+   ],
+   "synonyms": [
+    "immunisation"
+   ]
+  },
+  {
+   "word": "vague",
+   "image": true,
+   "collocations": [
+    "vague idea",
+    "vague memory",
+    "vague instructions",
+    "vague about"
+   ],
+   "family": [
+    "vaguely (adv.)",
+    "vagueness (n.)"
+   ],
+   "synonyms": [
+    "unclear",
+    "imprecise"
+   ]
+  },
+  {
+   "word": "valley",
+   "image": true,
+   "collocations": [
+    "a river valley",
+    "a deep valley",
+    "the valley floor"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "value",
+   "image": true,
+   "collocations": [
+    "value for money",
+    "place a high value on",
+    "property value"
+   ],
+   "family": [
+    "valuable (adj.)",
+    "valuation (n.)",
+    "invaluable (adj.)",
+    "valueless (adj.)"
+   ],
+   "synonyms": [
+    "worth"
+   ]
+  },
+  {
+   "word": "vapour",
+   "image": true,
+   "collocations": [
+    "water vapour",
+    "vapour pressure",
+    "release vapour"
+   ],
+   "family": [
+    "vaporise (v.)",
+    "vaporisation (n.)"
+   ],
+   "synonyms": []
+  }
+ ]
+}

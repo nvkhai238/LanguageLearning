@@ -1,0 +1,1066 @@
+{
+ "items": [
+  {
+   "word": "chemical",
+   "image": true,
+   "collocations": [
+    "harmful chemicals"
+   ],
+   "family": [
+    "chemistry (n.)",
+    "chemist (n.)",
+    "chemically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "childhood",
+   "image": true,
+   "collocations": [
+    "early childhood",
+    "childhood memories",
+    "a happy childhood"
+   ],
+   "family": [
+    "child (n.)",
+    "childish (adj.)",
+    "childlike (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "chronic",
+   "image": true,
+   "collocations": [
+    "chronic disease",
+    "chronic pain"
+   ],
+   "family": [
+    "chronically (adv.)"
+   ],
+   "synonyms": [
+    "persistent",
+    "long-standing"
+   ]
+  },
+  {
+   "word": "chronological",
+   "image": true,
+   "collocations": [
+    "chronological order",
+    "chronological account",
+    "chronological sequence"
+   ],
+   "family": [
+    "chronology (n.)",
+    "chronologically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "circular",
+   "image": true,
+   "collocations": [
+    "a circular table",
+    "a circular route"
+   ],
+   "family": [
+    "circle (n.)",
+    "circle (v.)"
+   ],
+   "synonyms": [
+    "round"
+   ]
+  },
+  {
+   "word": "circumstance",
+   "image": true,
+   "collocations": [
+    "under the circumstances",
+    "personal circumstances",
+    "unforeseen circumstances",
+    "under no circumstances"
+   ],
+   "family": [
+    "circumstantial (adj.)"
+   ],
+   "synonyms": [
+    "situation"
+   ]
+  },
+  {
+   "word": "citizen",
+   "image": true,
+   "collocations": [
+    "become a citizen",
+    "a responsible citizen"
+   ],
+   "family": [
+    "citizenship (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "citizenship",
+   "image": true,
+   "collocations": [
+    "apply for citizenship",
+    "dual citizenship",
+    "grant citizenship"
+   ],
+   "family": [
+    "citizen (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "civic",
+   "image": true,
+   "collocations": [
+    "civic centre",
+    "civic responsibility",
+    "civic pride",
+    "civic engagement"
+   ],
+   "family": [
+    "civics (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "civilian",
+   "image": true,
+   "collocations": [
+    "protect civilians"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "civilization",
+   "image": true,
+   "collocations": [
+    "ancient civilization",
+    "the rise of civilization",
+    "human civilization"
+   ],
+   "family": [
+    "civilize (v.)",
+    "civilized (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "claim",
+   "image": true,
+   "collocations": [
+    "claim that"
+   ],
+   "family": [],
+   "synonyms": [
+    "assert",
+    "maintain"
+   ]
+  },
+  {
+   "word": "clarification",
+   "image": true,
+   "collocations": [
+    "ask for clarification",
+    "provide clarification",
+    "clarification of the rules",
+    "seek clarification on"
+   ],
+   "family": [
+    "clarify (v.)",
+    "clarity (n.)",
+    "clear (adj.)"
+   ],
+   "synonyms": [
+    "explanation"
+   ]
+  },
+  {
+   "word": "clarify",
+   "image": true,
+   "collocations": [
+    "clarify a point",
+    "clarify the situation",
+    "clarify the meaning"
+   ],
+   "family": [
+    "clarification (n)",
+    "clarity (n)",
+    "clear (adj)"
+   ],
+   "synonyms": [
+    "explain"
+   ]
+  },
+  {
+   "word": "clarity",
+   "image": true,
+   "collocations": [
+    "clarity of thought",
+    "for clarity",
+    "lack of clarity"
+   ],
+   "family": [
+    "clear (adj.)",
+    "clearly (adv.)",
+    "clarify (v.)",
+    "clarification (n.)"
+   ],
+   "synonyms": [
+    "clearness",
+    "lucidity"
+   ]
+  },
+  {
+   "word": "clash",
+   "image": true,
+   "collocations": [
+    "a clash of interests",
+    "a scheduling clash"
+   ],
+   "family": [],
+   "synonyms": [
+    "conflict",
+    "disagreement"
+   ]
+  },
+  {
+   "word": "classification",
+   "image": true,
+   "collocations": [
+    "classification system",
+    "classification of species",
+    "data classification"
+   ],
+   "family": [
+    "classify (v.)",
+    "class (n.)",
+    "classified (adj.)"
+   ],
+   "synonyms": [
+    "categorisation"
+   ]
+  },
+  {
+   "word": "classify",
+   "image": true,
+   "collocations": [
+    "classify as",
+    "classify according to"
+   ],
+   "family": [
+    "classification (n.)",
+    "classified (adj.)",
+    "unclassified (adj.)"
+   ],
+   "synonyms": [
+    "categorise",
+    "group"
+   ]
+  },
+  {
+   "word": "clue",
+   "image": true,
+   "collocations": [
+    "a clue to",
+    "provide clues"
+   ],
+   "family": [
+    "clueless (adj.)"
+   ],
+   "synonyms": [
+    "hint",
+    "indication"
+   ]
+  },
+  {
+   "word": "cluster",
+   "image": true,
+   "collocations": [
+    "a cluster of",
+    "industrial cluster"
+   ],
+   "family": [
+    "clustered (adj.)",
+    "clustering (n.)"
+   ],
+   "synonyms": [
+    "group"
+   ]
+  },
+  {
+   "word": "coal",
+   "image": true,
+   "collocations": [
+    "coal mine",
+    "burn coal",
+    "coal-fired power station"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "code",
+   "image": true,
+   "collocations": [
+    "write code"
+   ],
+   "family": [
+    "coding (n.)",
+    "coder (n.)",
+    "encode (v.)",
+    "decode (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "coherence",
+   "image": true,
+   "collocations": [
+    "logical coherence",
+    "overall coherence",
+    "lack coherence",
+    "improve coherence"
+   ],
+   "family": [
+    "coherent (adj.)",
+    "coherently (adv.)",
+    "incoherent (adj.)",
+    "incoherence (n.)"
+   ],
+   "synonyms": [
+    "logical consistency"
+   ]
+  },
+  {
+   "word": "coherent",
+   "image": true,
+   "collocations": [
+    "a coherent argument",
+    "a coherent explanation",
+    "a coherent strategy"
+   ],
+   "family": [
+    "coherence (n.)",
+    "coherently (adv.)",
+    "incoherent (adj.)"
+   ],
+   "synonyms": [
+    "logical",
+    "consistent"
+   ]
+  },
+  {
+   "word": "cohesion",
+   "image": true,
+   "collocations": [
+    "social cohesion",
+    "team cohesion"
+   ],
+   "family": [
+    "cohesive (adj.)",
+    "cohesively (adv.)",
+    "cohere (v.)"
+   ],
+   "synonyms": [
+    "unity",
+    "togetherness"
+   ]
+  },
+  {
+   "word": "cohesive",
+   "image": true,
+   "collocations": [
+    "cohesive team",
+    "cohesive society"
+   ],
+   "family": [
+    "cohesion (n.)",
+    "cohesiveness (n.)",
+    "cohesively (adv.)"
+   ],
+   "synonyms": [
+    "united",
+    "integrated"
+   ]
+  },
+  {
+   "word": "coincide",
+   "image": true,
+   "collocations": [
+    "coincide with",
+    "coincide exactly"
+   ],
+   "family": [
+    "coincidence (n.)",
+    "coincidental (adj.)",
+    "coincidentally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "collapse",
+   "image": true,
+   "collocations": [
+    "a building collapses"
+   ],
+   "family": [
+    "collapsible (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "collection",
+   "image": true,
+   "collocations": [
+    "a collection of"
+   ],
+   "family": [
+    "collect (v.)",
+    "collector (n.)",
+    "collectible (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "colonial",
+   "image": true,
+   "collocations": [
+    "colonial rule",
+    "colonial period",
+    "colonial powers",
+    "colonial legacy"
+   ],
+   "family": [
+    "colony (n.)",
+    "colonialism (n.)",
+    "colonize (v.)",
+    "colonization (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "colonialism",
+   "image": true,
+   "collocations": [
+    "the legacy of colonialism",
+    "resistance to colonialism",
+    "the end of colonialism"
+   ],
+   "family": [
+    "colony (n.)",
+    "colonial (adj.)",
+    "colonise (v.)",
+    "colonisation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "colony",
+   "image": true,
+   "collocations": [
+    "a former colony"
+   ],
+   "family": [
+    "colonial (adj.)",
+    "colonise (v.)",
+    "colonisation (n.)",
+    "colonist (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "column",
+   "image": true,
+   "collocations": [
+    "a column of figures"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "combat",
+   "image": true,
+   "collocations": [
+    "combat climate change",
+    "combat poverty",
+    "combat disease"
+   ],
+   "family": [
+    "combatant (n.)",
+    "combative (adj.)"
+   ],
+   "synonyms": [
+    "fight",
+    "counter"
+   ]
+  },
+  {
+   "word": "combine",
+   "image": true,
+   "collocations": [
+    "combine A with B",
+    "combine efforts",
+    "combine theory and practice"
+   ],
+   "family": [
+    "combination (n.)",
+    "combined (adj.)"
+   ],
+   "synonyms": [
+    "merge"
+   ]
+  },
+  {
+   "word": "commence",
+   "image": true,
+   "collocations": [
+    "commence work",
+    "commence proceedings",
+    "commence with"
+   ],
+   "family": [
+    "commencement (n.)"
+   ],
+   "synonyms": [
+    "begin",
+    "start"
+   ]
+  },
+  {
+   "word": "commitment",
+   "image": true,
+   "collocations": [
+    "commitment to a cause",
+    "long-term commitment"
+   ],
+   "family": [
+    "commit (v)",
+    "committed (adj)"
+   ],
+   "synonyms": [
+    "dedication",
+    "devotion"
+   ]
+  },
+  {
+   "word": "commonly",
+   "image": true,
+   "collocations": [
+    "commonly used",
+    "commonly known as",
+    "commonly found",
+    "commonly believed"
+   ],
+   "family": [
+    "common (adj.)",
+    "uncommon (adj.)",
+    "commonness (n.)"
+   ],
+   "synonyms": [
+    "often",
+    "frequently"
+   ]
+  },
+  {
+   "word": "commonplace",
+   "image": true,
+   "collocations": [
+    "become commonplace",
+    "increasingly commonplace",
+    "a commonplace occurrence"
+   ],
+   "family": [],
+   "synonyms": [
+    "ordinary",
+    "common",
+    "unremarkable"
+   ]
+  },
+  {
+   "word": "communicate",
+   "image": true,
+   "collocations": [
+    "communicate with",
+    "communicate effectively",
+    "communicate ideas"
+   ],
+   "family": [
+    "communication (n.)",
+    "communicative (adj.)",
+    "communicator (n.)"
+   ],
+   "synonyms": [
+    "convey"
+   ]
+  },
+  {
+   "word": "communication",
+   "image": true,
+   "collocations": [
+    "communication skills",
+    "effective communication",
+    "nonverbal communication",
+    "a breakdown in communication"
+   ],
+   "family": [
+    "communicate (v.)",
+    "communicative (adj.)",
+    "communicator (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "commute",
+   "image": true,
+   "collocations": [
+    "commute to work",
+    "commute by train"
+   ],
+   "family": [
+    "commuter (n.)",
+    "commuting (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "comparative",
+   "image": true,
+   "collocations": [
+    "comparative study",
+    "comparative analysis"
+   ],
+   "family": [
+    "compare (v.)",
+    "comparison (n.)",
+    "comparatively (adv.)",
+    "comparable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "comparatively",
+   "image": true,
+   "collocations": [
+    "comparatively low",
+    "comparatively inexpensive",
+    "comparatively little"
+   ],
+   "family": [
+    "compare (v.)",
+    "comparison (n.)",
+    "comparative (adj.)",
+    "comparable (adj.)"
+   ],
+   "synonyms": [
+    "relatively"
+   ]
+  },
+  {
+   "word": "compensate",
+   "image": true,
+   "collocations": [
+    "compensate someone for a loss",
+    "fully compensate"
+   ],
+   "family": [
+    "compensation (n.)",
+    "compensatory (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "compete",
+   "image": true,
+   "collocations": [
+    "compete with",
+    "compete for",
+    "compete in a tournament"
+   ],
+   "family": [
+    "competition (n.)",
+    "competitor (n.)",
+    "competitive (adj.)",
+    "competitively (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "competent",
+   "image": true,
+   "collocations": [
+    "competent teacher",
+    "competent at",
+    "technically competent"
+   ],
+   "family": [
+    "competence (n.)",
+    "competently (adv.)",
+    "incompetent (adj.)"
+   ],
+   "synonyms": [
+    "capable",
+    "proficient"
+   ]
+  },
+  {
+   "word": "competitiveness",
+   "image": true,
+   "collocations": [
+    "international competitiveness",
+    "enhance competitiveness",
+    "price competitiveness",
+    "economic competitiveness"
+   ],
+   "family": [
+    "compete (v.)",
+    "competitive (adj.)",
+    "competition (n.)",
+    "competitor (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "competitor",
+   "image": true,
+   "collocations": [
+    "a major competitor",
+    "a direct competitor",
+    "a strong competitor"
+   ],
+   "family": [
+    "compete (v.)",
+    "competition (n.)",
+    "competitive (adj.)",
+    "competitively (adv.)"
+   ],
+   "synonyms": [
+    "rival"
+   ]
+  },
+  {
+   "word": "compile",
+   "image": true,
+   "collocations": [
+    "compile a report",
+    "compile data",
+    "compile a list"
+   ],
+   "family": [
+    "compilation (n.)",
+    "compiler (n.)"
+   ],
+   "synonyms": [
+    "assemble"
+   ]
+  },
+  {
+   "word": "complicate",
+   "image": true,
+   "collocations": [
+    "complicate matters",
+    "complicate the situation",
+    "complicate the process"
+   ],
+   "family": [
+    "complicated (adj.)",
+    "complication (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "complication",
+   "image": true,
+   "collocations": [
+    "an unexpected complication",
+    "a serious complication",
+    "avoid complications"
+   ],
+   "family": [
+    "complicate (v.)",
+    "complicated (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "composite",
+   "image": true,
+   "collocations": [
+    "composite material",
+    "composite image",
+    "composite index"
+   ],
+   "family": [
+    "composition (n.)",
+    "compose (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "composition",
+   "image": true,
+   "collocations": [
+    "chemical composition",
+    "soil composition"
+   ],
+   "family": [
+    "compose (v.)",
+    "compositional (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "compound",
+   "image": true,
+   "collocations": [
+    "chemical compound"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "comprehension",
+   "image": true,
+   "collocations": [
+    "reading comprehension",
+    "listening comprehension",
+    "beyond comprehension"
+   ],
+   "family": [
+    "comprehend (v.)",
+    "comprehensible (adj.)",
+    "incomprehensible (adj.)"
+   ],
+   "synonyms": [
+    "understanding"
+   ]
+  },
+  {
+   "word": "compress",
+   "image": true,
+   "collocations": [
+    "compress air",
+    "compress into"
+   ],
+   "family": [
+    "compression (n.)",
+    "compressed (adj.)",
+    "compressible (adj.)",
+    "compressor (n.)"
+   ],
+   "synonyms": [
+    "squeeze"
+   ]
+  },
+  {
+   "word": "compromise",
+   "image": true,
+   "collocations": [
+    "reach a compromise",
+    "a reasonable compromise"
+   ],
+   "family": [
+    "uncompromising (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "compulsory",
+   "image": true,
+   "collocations": [
+    "compulsory education",
+    "compulsory subject",
+    "compulsory attendance"
+   ],
+   "family": [
+    "compulsorily (adv.)",
+    "compulsion (n.)",
+    "compel (v.)"
+   ],
+   "synonyms": [
+    "mandatory",
+    "obligatory"
+   ]
+  },
+  {
+   "word": "computation",
+   "image": true,
+   "collocations": [
+    "complex computation",
+    "numerical computation",
+    "parallel computation",
+    "computation time"
+   ],
+   "family": [
+    "compute (v.)",
+    "computer (n.)",
+    "computational (adj.)"
+   ],
+   "synonyms": [
+    "calculation"
+   ]
+  },
+  {
+   "word": "compute",
+   "image": true,
+   "collocations": [
+    "compute the cost",
+    "compute an average",
+    "compute a value"
+   ],
+   "family": [
+    "computer (n.)",
+    "computation (n.)",
+    "computational (adj.)",
+    "computing (n.)"
+   ],
+   "synonyms": [
+    "calculate"
+   ]
+  },
+  {
+   "word": "conceal",
+   "image": true,
+   "collocations": [
+    "conceal evidence",
+    "conceal something from someone"
+   ],
+   "family": [
+    "concealment (n.)",
+    "concealed (adj.)"
+   ],
+   "synonyms": [
+    "hide",
+    "cover"
+   ]
+  },
+  {
+   "word": "concede",
+   "image": true,
+   "collocations": [
+    "concede that",
+    "concede a point"
+   ],
+   "family": [
+    "concession (n.)"
+   ],
+   "synonyms": [
+    "admit",
+    "acknowledge"
+   ]
+  },
+  {
+   "word": "conceivable",
+   "image": true,
+   "collocations": [
+    "every conceivable way",
+    "every conceivable option",
+    "it is conceivable that"
+   ],
+   "family": [
+    "conceive (v.)",
+    "conceivably (adv.)",
+    "inconceivable (adj.)"
+   ],
+   "synonyms": [
+    "imaginable",
+    "possible"
+   ]
+  },
+  {
+   "word": "conceive",
+   "image": true,
+   "collocations": [
+    "conceive an idea",
+    "conceive of"
+   ],
+   "family": [
+    "conception (n.)",
+    "conceivable (adj.)",
+    "conceivably (adv.)",
+    "inconceivable (adj.)"
+   ],
+   "synonyms": [
+    "imagine"
+   ]
+  },
+  {
+   "word": "concentrate",
+   "image": true,
+   "collocations": [
+    "concentrate on a task"
+   ],
+   "family": [
+    "concentration (n.)"
+   ],
+   "synonyms": [
+    "focus"
+   ]
+  },
+  {
+   "word": "concentration",
+   "image": true,
+   "collocations": [
+    "lose concentration",
+    "improve concentration"
+   ],
+   "family": [
+    "concentrate (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "conception",
+   "image": true,
+   "collocations": [
+    "conception of",
+    "a broad conception"
+   ],
+   "family": [
+    "conceive (v.)",
+    "conceivable (adj.)",
+    "inconceivable (adj.)"
+   ],
+   "synonyms": [
+    "notion",
+    "idea"
+   ]
+  },
+  {
+   "word": "concern",
+   "image": true,
+   "collocations": [
+    "concern about safety",
+    "raise concerns",
+    "a major concern"
+   ],
+   "family": [
+    "concerned (adj.)"
+   ],
+   "synonyms": [
+    "worry"
+   ]
+  },
+  {
+   "word": "concerted",
+   "image": true,
+   "collocations": [
+    "concerted effort",
+    "concerted action",
+    "concerted campaign"
+   ],
+   "family": [
+    "concertedly (adv.)"
+   ],
+   "synonyms": [
+    "coordinated",
+    "joint"
+   ]
+  }
+ ]
+}

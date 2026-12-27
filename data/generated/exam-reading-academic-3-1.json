@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "explanation": "Đoạn A cho biết cứ khoảng sáu người lao động thì có một người làm việc ban đêm và liệt kê nhiều ngành có ca đêm. Vì vậy, iv phù hợp nhất vì nêu được mức độ phổ biến của công việc này. Hai câu cuối chỉ giới thiệu vấn đề cơ thể khó thích nghi, được giải thích ở đoạn B.",
+   "keyProblem": ""
+  },
+  {
+   "n": 2,
+   "explanation": "Đoạn B giải thích vì sao cơ thể khó thích nghi với lịch làm việc mới nên chọn i. Đồng hồ sinh học được điều chỉnh nhờ ánh sáng và chi phối cả thân nhiệt lẫn mức độ tỉnh táo. Đoạn này chưa đề cập đến sai sót nên vi không phù hợp.",
+   "keyProblem": ""
+  },
+  {
+   "n": 3,
+   "explanation": "Đoạn C mô tả việc người làm ca đêm phải ngủ vào lúc cơ thể đã sẵn sàng thức, khiến giấc ngủ ngắn hơn và ít có thời gian ngủ sâu hơn. Vì vậy, chọn ii. Tiêu đề i chỉ đề cập đến đồng hồ sinh học, một trong những nguyên nhân khiến họ khó ngủ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 4,
+   "explanation": "Đoạn D cho biết sai sót thường tập trung từ 2 đến 6 giờ sáng, vào cuối ca kéo dài hơn mười tiếng và trong hai hoặc ba đêm đầu của một đợt làm ca đêm. Vì vậy, chọn vi. Câu cuối có nhắc đến lịch làm việc, nhưng cách sắp xếp ca trong tiêu đề iii được bàn ở đoạn E.",
+   "keyProblem": ""
+  },
+  {
+   "n": 5,
+   "explanation": "Đoạn E phân tích hai yếu tố cần cân nhắc khi xếp lịch làm việc là hướng luân chuyển ca và tốc độ đổi ca, cùng những lợi ích và bất lợi của từng lựa chọn. Vì vậy, chọn iii. Các biện pháp mà người sử dụng lao động đã áp dụng, như tiêu đề viii gợi ý, được trình bày ở đoạn F.",
+   "keyProblem": ""
+  },
+  {
+   "n": 6,
+   "explanation": "Đoạn F viết \"it delays the nightly fall in temperature\", nên điền \"temperature\". Ánh sáng mạnh giúp trì hoãn thời điểm thân nhiệt giảm vào ban đêm, còn \"alertness\" là trạng thái tỉnh táo mà ánh sáng giúp duy trì đến muộn hơn.",
+   "keyProblem": ""
+  },
+  {
+   "n": 7,
+   "explanation": "Đoạn F cho biết ngày càng nhiều nơi cho phép nhân viên chợp mắt, thường trong một khung giờ cố định trước 3 giờ sáng. Cụm \"Controlled napping\" cho thấy từ cần điền là \"napping\". Dạng \"nap\" không xuất hiện trong bài, còn \"sleep\" không có trong đoạn F.",
+   "keyProblem": ""
+  },
+  {
+   "n": 8,
+   "explanation": "Đoạn F dùng cụm \"An interval of eleven hours between consecutive shifts\" để nói về khoảng nghỉ giữa hai ca liên tiếp, được đưa vào thỏa thuận xếp ca tiêu chuẩn từ những năm 1990. Chỉ điền \"interval\" vì đề đã có sẵn \"of eleven hours\".",
+   "keyProblem": ""
+  },
+  {
+   "n": 9,
+   "explanation": "Đoạn G dùng cụm \"less punishing than morning types do\" để nói rằng người có xu hướng thức khuya thấy làm ca đêm đỡ vất vả hơn người quen dậy sớm. Vì vậy, điền \"punishing\". Từ \"hard\" xuất hiện trong câu nói về kết quả khảo sát, không phải trong câu so sánh hai nhóm người.",
+   "keyProblem": ""
+  },
+  {
+   "n": 10,
+   "explanation": "Đoạn C cho biết giấc ngủ buổi sáng của người làm ca đêm trung bình ngắn hơn khoảng hai tiếng so với giấc ngủ ban đêm của chính người đó. Cụm \"on average\" trong bài tương ứng với \"typically\" trong câu hỏi, nên đáp án là TRUE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 11,
+   "explanation": "Đoạn D cho biết sai sót thường tập trung từ 2 đến 6 giờ sáng. Bài đọc không so sánh chi phí khắc phục sai sót vào thời gian này với chi phí khắc phục sai sót ban ngày, nên đáp án là NOT GIVEN.",
+   "keyProblem": ""
+  },
+  {
+   "n": 12,
+   "explanation": "Đoạn E cho biết khi các ca luân chuyển theo chiều ngược, người lao động thích nghi kém hơn rõ rệt, thể hiện qua cụm \"noticeably less well\". Câu hỏi lại nói họ thích nghi tốt hơn khi đổi ca theo chiều này, nên đáp án là FALSE.",
+   "keyProblem": ""
+  },
+  {
+   "n": 13,
+   "explanation": "Đoạn G cho biết những người không chịu được ca đêm thường bỏ việc này sau một hoặc hai năm. Khảo sát chỉ những người vẫn làm ca đêm sẽ đánh giá thấp khó khăn mà những người khác gặp phải, khiến công việc này có vẻ dễ chịu hơn thực tế. Vì vậy, đáp án là TRUE.",
+   "keyProblem": ""
+  }
+ ]
+}

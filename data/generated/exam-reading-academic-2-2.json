@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "n": 14,
+   "explanation": "Đoạn A cho biết Anne Hidalgo đã đưa ý tưởng này vào chiến dịch tái tranh cử thị trưởng Paris năm 2020. Năm 1933 ở đoạn B là năm ra đời của một bản hiến chương về quy hoạch đô thị.",
+   "keyProblem": ""
+  },
+  {
+   "n": 15,
+   "explanation": "Đoạn D cho biết một tiệm bánh cần khoảng 1.500 hộ gia đình trong phạm vi 400 mét đi bộ để duy trì hoạt động. Các số liệu ở đoạn C nói về việc đi lại, không cho biết một cửa hàng cần bao nhiêu hộ dân sống gần đó.",
+   "keyProblem": ""
+  },
+  {
+   "n": 16,
+   "explanation": "Đoạn E giải thích rằng thị trường lao động lớn giúp những người có kỹ năng đặc biệt tìm được nhà tuyển dụng phù hợp, qua đó góp phần nâng cao năng suất của thành phố. Các con số ở đoạn D chỉ cho biết cần bao nhiêu người để duy trì các dịch vụ địa phương.",
+   "keyProblem": ""
+  },
+  {
+   "n": 17,
+   "explanation": "Đoạn C cho biết kết quả quan trắc tại một khu vực ở Barcelona cho thấy nồng độ nitơ điôxít giảm khoảng một phần tư. Đoạn F cũng đề cập đến tác động của việc cải thiện môi trường sống, nhưng số liệu được theo dõi là giá thuê nhà.",
+   "keyProblem": ""
+  },
+  {
+   "n": 18,
+   "explanation": "Đoạn G cho biết Paris mở cửa sân trường vào cuối tuần để người dân dùng làm quảng trường khu phố vì thành phố vốn đã sở hữu những sân trường này. Đoạn C cũng nói đến việc dành đường phố cho người đi bộ nhưng không đề cập đến quyền sở hữu.",
+   "keyProblem": ""
+  },
+  {
+   "n": 19,
+   "explanation": "Đoạn D viết \"A single bakery needs roughly 1,500 households\", nên điền 1,500. Số 4,000 là số người mà một hiệu thuốc cần phục vụ. Từ \"households\" đã có sẵn sau chỗ trống.",
+   "keyProblem": ""
+  },
+  {
+   "n": 20,
+   "explanation": "Đoạn D viết \"a pharmacy needs about 4,000 people\", nên điền 4,000 vì sau chỗ trống đã có \"people\". Số 3,000 ở ngay sau đó là số nhà ở trong khu vực mà trường tiểu học phục vụ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 21,
+   "explanation": "Đoạn D viết \"a two-form primary school draws on some 3,000 dwellings\", nên điền 3,000. Chú ý đơn vị \"dwellings\" là nhà ở, còn 4,000 là số người mà hiệu thuốc cần phục vụ và 10,000 là số cư dân mà trung tâm y tế phục vụ.",
+   "keyProblem": ""
+  },
+  {
+   "n": 22,
+   "explanation": "Đoạn D viết \"a health centre is normally planned for 10,000 residents\", nên điền 10,000. Từ \"residents\" đã có sẵn sau chỗ trống. Số 3,000 là số nhà ở ứng với trường tiểu học.",
+   "keyProblem": ""
+  },
+  {
+   "n": 23,
+   "explanation": "Chọn C vì đoạn A nhấn mạnh điểm khác thường của ý tưởng là \"its unit of measurement\". Moreno đề xuất đo khoảng cách bằng số phút đi bộ. Cụm \"unusual speed\" dễ khiến bạn chọn B, nhưng cụm này chỉ mô tả tốc độ lan truyền của ý tưởng.",
+   "keyProblem": ""
+  },
+  {
+   "n": 24,
+   "explanation": "Chọn B vì câu cuối đoạn B cho biết việc tách riêng các khu chức năng khiến người dân phải đi xa ngay cả khi làm những việc vặt thường ngày. A trái với từ \"hygienic\", còn giới hạn mở rộng thành phố ở C thuộc thời kỳ trước khi có phương tiện giao thông cơ giới.",
+   "keyProblem": ""
+  },
+  {
+   "n": 25,
+   "explanation": "Chọn C vì các khảo sát ở Pháp và Tây Ban Nha cho thấy gần 40% số chuyến đi bằng ô tô dài dưới 3 km, quãng đường mà đa số người lớn có thể đạp xe trong 10 phút. Kết quả theo dõi ở Barcelona chỉ đề cập đến chất lượng không khí và người đi bộ, không cho thấy tỷ lệ sở hữu ô tô giảm như B.",
+   "keyProblem": ""
+  },
+  {
+   "n": 26,
+   "explanation": "Chọn B vì cụm \"persuasive as far as it goes\" cho thấy tác giả thấy lời giải đáp của những người ủng hộ mô hình này có sức thuyết phục ở một mức độ nhất định. Tác giả chỉ ra rằng họ cũng thừa nhận mô hình này phát huy hiệu quả nhất khi bổ trợ cho hệ thống giao thông công cộng tốt, nên C sai.",
+   "keyProblem": ""
+  }
+ ]
+}

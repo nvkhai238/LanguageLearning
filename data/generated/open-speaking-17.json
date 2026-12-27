@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "id": "set_learning_from_a_screen_405",
+   "topic": "Technology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "have a go at something",
+     "vi": "thử làm việc gì đó"
+    },
+    {
+     "en": "work your way through something",
+     "vi": "làm lần lượt từng bước cho đến hết"
+    },
+    {
+     "en": "get the hang of something",
+     "vi": "quen tay, nắm được cách làm"
+    },
+    {
+     "en": "trial and error",
+     "vi": "thử và sai, vừa làm vừa rút kinh nghiệm"
+    },
+    {
+     "en": "come unstuck",
+     "vi": "thất bại giữa chừng, đổ bể"
+    },
+    {
+     "en": "pick something up",
+     "vi": "tự học được, học lỏm được"
+    },
+    {
+     "en": "hands-on",
+     "vi": "mang tính thực hành, trực tiếp bắt tay vào làm"
+    },
+    {
+     "en": "skip ahead",
+     "vi": "tua qua, bỏ qua để đến phần sau"
+    },
+    {
+     "en": "cut corners",
+     "vi": "làm tắt, làm qua loa cho nhanh"
+    },
+    {
+     "en": "from scratch",
+     "vi": "từ đầu, từ con số không"
+    }
+   ]
+  },
+  {
+   "id": "set_keeping_in_touch_406",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "keep in touch",
+     "vi": "giữ liên lạc"
+    },
+    {
+     "en": "drift apart",
+     "vi": "dần trở nên xa cách"
+    },
+    {
+     "en": "drop someone a line",
+     "vi": "nhắn vài dòng cho ai đó"
+    },
+    {
+     "en": "catch up on someone's news",
+     "vi": "hỏi thăm, cập nhật tình hình của ai đó"
+    },
+    {
+     "en": "out of the blue",
+     "vi": "bất ngờ, đột ngột"
+    },
+    {
+     "en": "lose touch with someone",
+     "vi": "mất liên lạc với ai đó"
+    },
+    {
+     "en": "fall by the wayside",
+     "vi": "bị bỏ dở giữa chừng"
+    },
+    {
+     "en": "small talk",
+     "vi": "chuyện phiếm, câu chuyện xã giao"
+    },
+    {
+     "en": "get round to something",
+     "vi": "cuối cùng cũng làm việc đã trì hoãn bấy lâu"
+    },
+    {
+     "en": "be long overdue",
+     "vi": "đáng lẽ phải diễn ra từ lâu"
+    }
+   ]
+  },
+  {
+   "id": "set_first_phone_and_screens_407",
+   "topic": "Technology",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "hand something down",
+     "vi": "để lại đồ cũ cho người nhỏ tuổi hơn trong nhà"
+    },
+    {
+     "en": "get your hands on something",
+     "vi": "kiếm được, có được thứ mình muốn"
+    },
+    {
+     "en": "be built to last",
+     "vi": "được làm chắc chắn, bền lâu"
+    },
+    {
+     "en": "battery life",
+     "vi": "thời lượng pin"
+    },
+    {
+     "en": "bulky",
+     "vi": "cồng kềnh"
+    },
+    {
+     "en": "make do with something",
+     "vi": "dùng tạm, xoay xở với thứ đang có"
+    },
+    {
+     "en": "a status symbol",
+     "vi": "biểu tượng thể hiện địa vị"
+    },
+    {
+     "en": "wear something out",
+     "vi": "dùng đến mòn, đến hỏng"
+    },
+    {
+     "en": "beyond repair",
+     "vi": "hỏng đến mức không thể sửa được"
+    },
+    {
+     "en": "look back on something",
+     "vi": "nhìn lại, nhớ lại chuyện đã qua"
+    }
+   ]
+  },
+  {
+   "id": "set_what_you_dont_share_408",
+   "topic": "Technology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "have second thoughts",
+     "vi": "bắt đầu do dự, thấy phân vân về quyết định của mình"
+    },
+    {
+     "en": "think better of something",
+     "vi": "nghĩ lại và quyết định không làm nữa"
+    },
+    {
+     "en": "put something out there",
+     "vi": "công khai điều gì đó cho mọi người thấy"
+    },
+    {
+     "en": "a digital footprint",
+     "vi": "dấu chân số, dấu vết để lại trên mạng"
+    },
+    {
+     "en": "keep something to yourself",
+     "vi": "giữ kín điều gì đó cho riêng mình"
+    },
+    {
+     "en": "be none of someone's business",
+     "vi": "không phải việc của ai đó"
+    },
+    {
+     "en": "hold something back",
+     "vi": "giữ lại, không tiết lộ điều gì đó"
+    },
+    {
+     "en": "err on the side of caution",
+     "vi": "thà cẩn thận quá còn hơn mạo hiểm"
+    },
+    {
+     "en": "opt out of something",
+     "vi": "chọn không tham gia"
+    },
+    {
+     "en": "on reflection",
+     "vi": "sau khi suy nghĩ kỹ lại"
+    }
+   ]
+  },
+  {
+   "id": "set_teacher_influence_301",
+   "topic": "Education",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "bring a subject to life",
+     "vi": "làm cho môn học trở nên sinh động"
+    },
+    {
+     "en": "get through the syllabus",
+     "vi": "dạy hoặc học hết chương trình đúng thời hạn"
+    },
+    {
+     "en": "learn something by heart",
+     "vi": "học thuộc lòng"
+    },
+    {
+     "en": "write yourself off",
+     "vi": "tự cho là mình kém cỏi rồi bỏ cuộc"
+    },
+    {
+     "en": "it clicks",
+     "vi": "bỗng nhiên vỡ lẽ, hiểu ra"
+    },
+    {
+     "en": "spoon-feed someone",
+     "vi": "mớm sẵn đáp án, cầm tay chỉ việc cho ai đó"
+    },
+    {
+     "en": "have a knack for something",
+     "vi": "có năng khiếu, có khiếu làm việc gì"
+    },
+    {
+     "en": "make sense of something",
+     "vi": "hiểu ra được điều phức tạp"
+    },
+    {
+     "en": "set someone thinking",
+     "vi": "khiến ai đó phải suy ngẫm"
+    },
+    {
+     "en": "switch off",
+     "vi": "mất tập trung, không còn chú ý nữa"
+    }
+   ]
+  },
+  {
+   "id": "set_favourite_subject_302",
+   "topic": "Education",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "look forward to something",
+     "vi": "mong chờ, háo hức đợi điều gì đó"
+    },
+    {
+     "en": "trial and error",
+     "vi": "thử và sai nhiều lần để rút kinh nghiệm"
+    },
+    {
+     "en": "get your head around something",
+     "vi": "hiểu ra được điều khó hiểu"
+    },
+    {
+     "en": "hands-on",
+     "vi": "mang tính thực hành, trực tiếp bắt tay vào làm"
+    },
+    {
+     "en": "go over something",
+     "vi": "xem lại, giảng lại từ đầu"
+    },
+    {
+     "en": "be drawn to something",
+     "vi": "bị cuốn hút bởi điều gì đó"
+    },
+    {
+     "en": "put something into practice",
+     "vi": "áp dụng điều đã học vào thực tế"
+    },
+    {
+     "en": "second nature",
+     "vi": "thói quen ăn sâu, làm tự nhiên không cần nghĩ"
+    },
+    {
+     "en": "drag on",
+     "vi": "kéo dài lê thê"
+    },
+    {
+     "en": "a core subject",
+     "vi": "môn học bắt buộc, môn chính"
+    }
+   ]
+  }
+ ]
+}

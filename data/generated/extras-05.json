@@ -1,0 +1,957 @@
+{
+ "items": [
+  {
+   "word": "gene",
+   "image": true,
+   "collocations": [
+    "gene expression",
+    "gene therapy",
+    "inherit a gene"
+   ],
+   "family": [
+    "genetic (adj.)",
+    "genetically (adv.)",
+    "genetics (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "comfort",
+   "image": true,
+   "collocations": [
+    "in comfort",
+    "creature comforts"
+   ],
+   "family": [
+    "comfortable (adj.)",
+    "comfortably (adv.)",
+    "comforting (adj.)",
+    "discomfort (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "obvious",
+   "image": true,
+   "collocations": [
+    "an obvious advantage",
+    "for obvious reasons",
+    "obvious to everyone"
+   ],
+   "family": [
+    "obviously (adv.)",
+    "obviousness (n.)"
+   ],
+   "synonyms": [
+    "clear",
+    "evident",
+    "apparent"
+   ]
+  },
+  {
+   "word": "border",
+   "image": true,
+   "collocations": [
+    "cross the border",
+    "border controls",
+    "share a border"
+   ],
+   "family": [
+    "bordering (adj.)",
+    "borderless (adj.)"
+   ],
+   "synonyms": [
+    "boundary"
+   ]
+  },
+  {
+   "word": "finger",
+   "image": true,
+   "collocations": [
+    "index finger",
+    "middle finger",
+    "point a finger at"
+   ],
+   "family": [
+    "fingertip (n.)",
+    "fingernail (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "innocent",
+   "image": true,
+   "collocations": [
+    "innocent of a crime",
+    "innocent victims"
+   ],
+   "family": [
+    "innocence (n.)",
+    "innocently (adv.)"
+   ],
+   "synonyms": [
+    "blameless"
+   ]
+  },
+  {
+   "word": "detective",
+   "image": true,
+   "collocations": [
+    "detective work",
+    "detective novel"
+   ],
+   "family": [
+    "detect (v.)",
+    "detection (n.)",
+    "detectable (adj.)"
+   ],
+   "synonyms": [
+    "investigator"
+   ]
+  },
+  {
+   "word": "incredible",
+   "image": false,
+   "collocations": [
+    "an incredible achievement"
+   ],
+   "family": [
+    "incredibly (adv.)",
+    "credible (adj.)",
+    "credibility (n.)"
+   ],
+   "synonyms": [
+    "unbelievable",
+    "amazing"
+   ]
+  },
+  {
+   "word": "personally",
+   "image": true,
+   "collocations": [
+    "personally speaking"
+   ],
+   "family": [
+    "person (n.)",
+    "personal (adj.)",
+    "personality (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "confidence",
+   "image": true,
+   "collocations": [
+    "build confidence",
+    "lack confidence"
+   ],
+   "family": [
+    "confident (adj.)",
+    "confidently (adv.)",
+    "self-confidence (n.)"
+   ],
+   "synonyms": [
+    "self-assurance"
+   ]
+  },
+  {
+   "word": "crash",
+   "image": true,
+   "collocations": [
+    "a car crash"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "mount",
+   "image": false,
+   "collocations": [],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "determine",
+   "image": true,
+   "collocations": [
+    "determine the cause",
+    "determine whether"
+   ],
+   "family": [
+    "determination (n.)",
+    "determined (adj.)",
+    "determinant (n.)"
+   ],
+   "synonyms": [
+    "establish",
+    "ascertain"
+   ]
+  },
+  {
+   "word": "shift",
+   "image": true,
+   "collocations": [],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "minimum",
+   "image": false,
+   "collocations": [
+    "minimum wage",
+    "minimum requirements"
+   ],
+   "family": [
+    "minimise (v.)",
+    "minimisation (n.)",
+    "minimal (adj.)",
+    "minimally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "stress",
+   "image": true,
+   "collocations": [
+    "under stress",
+    "reduce stress"
+   ],
+   "family": [
+    "stressful (adj.)",
+    "stressed (adj.)"
+   ],
+   "synonyms": [
+    "strain"
+   ]
+  },
+  {
+   "word": "tank",
+   "image": true,
+   "collocations": [
+    "a water tank",
+    "a fuel tank",
+    "a fish tank",
+    "fill the tank"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "slightly",
+   "image": true,
+   "collocations": [
+    "slightly higher",
+    "slightly different",
+    "slightly more"
+   ],
+   "family": [
+    "slight (adj.)"
+   ],
+   "synonyms": [
+    "a little",
+    "somewhat"
+   ]
+  },
+  {
+   "word": "suicide",
+   "image": true,
+   "collocations": [
+    "suicide prevention",
+    "suicide risk",
+    "die by suicide"
+   ],
+   "family": [
+    "suicidal (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "marine",
+   "image": true,
+   "collocations": [
+    "marine life",
+    "marine ecosystem",
+    "marine pollution",
+    "marine transport"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "breath",
+   "image": true,
+   "collocations": [
+    "take a deep breath",
+    "out of breath",
+    "hold your breath",
+    "catch your breath"
+   ],
+   "family": [
+    "breathe (v.)",
+    "breathless (adj.)",
+    "breathlessness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "brief",
+   "image": true,
+   "collocations": [
+    "a brief pause"
+   ],
+   "family": [
+    "briefly (adv.)",
+    "brevity (n.)"
+   ],
+   "synonyms": [
+    "short"
+   ]
+  },
+  {
+   "word": "maintain",
+   "image": true,
+   "collocations": [
+    "maintain a balance",
+    "maintain standards",
+    "maintain equipment"
+   ],
+   "family": [
+    "maintenance (n.)",
+    "maintainable (adj.)"
+   ],
+   "synonyms": [
+    "preserve",
+    "sustain"
+   ]
+  },
+  {
+   "word": "trail",
+   "image": true,
+   "collocations": [
+    "a hiking trail"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "medium",
+   "image": true,
+   "collocations": [
+    "medium heat",
+    "medium size"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "funeral",
+   "image": true,
+   "collocations": [
+    "attend a funeral",
+    "funeral service",
+    "funeral procession",
+    "funeral arrangements"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "capacity",
+   "image": true,
+   "collocations": [
+    "seating capacity"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "counter",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "counteraction (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "minor",
+   "image": true,
+   "collocations": [
+    "minor injury",
+    "minor changes",
+    "minor issue"
+   ],
+   "family": [],
+   "synonyms": [
+    "slight",
+    "small"
+   ]
+  },
+  {
+   "word": "dealer",
+   "image": true,
+   "collocations": [
+    "a car dealer",
+    "an art dealer",
+    "a reputable dealer"
+   ],
+   "family": [
+    "deal (v.)",
+    "dealings (n.)"
+   ],
+   "synonyms": [
+    "trader"
+   ]
+  },
+  {
+   "word": "extreme",
+   "image": true,
+   "collocations": [
+    "extreme weather",
+    "extreme poverty"
+   ],
+   "family": [
+    "extremely (adv.)"
+   ],
+   "synonyms": [
+    "severe",
+    "excessive"
+   ]
+  },
+  {
+   "word": "capable",
+   "image": true,
+   "collocations": [
+    "capable of doing something",
+    "highly capable",
+    "a capable leader"
+   ],
+   "family": [
+    "capability (n)",
+    "capably (adv)",
+    "incapable (adj)"
+   ],
+   "synonyms": [
+    "able"
+   ]
+  },
+  {
+   "word": "bound",
+   "image": false,
+   "collocations": [
+    "bound by law"
+   ],
+   "family": [
+    "bind (v.)",
+    "binding (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "nearby",
+   "image": true,
+   "collocations": [
+    "a nearby park",
+    "nearby residents"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "normally",
+   "image": true,
+   "collocations": [
+    "normally expect"
+   ],
+   "family": [
+    "normal (adj.)",
+    "normality (n.)",
+    "abnormal (adj.)",
+    "abnormally (adv.)"
+   ],
+   "synonyms": [
+    "usually",
+    "ordinarily"
+   ]
+  },
+  {
+   "word": "regional",
+   "image": true,
+   "collocations": [
+    "regional development",
+    "regional differences",
+    "regional economy",
+    "regional cooperation"
+   ],
+   "family": [
+    "region (n.)",
+    "regionally (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "launch",
+   "image": true,
+   "collocations": [
+    "launch a product"
+   ],
+   "family": [
+    "relaunch (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "reasonable",
+   "image": true,
+   "collocations": [
+    "a reasonable explanation",
+    "a reasonable price",
+    "reasonable expectations"
+   ],
+   "family": [
+    "reason (n.)",
+    "reasonably (adv.)",
+    "unreasonable (adj.)",
+    "reasonableness (n.)"
+   ],
+   "synonyms": [
+    "sensible",
+    "fair"
+   ]
+  },
+  {
+   "word": "jazz",
+   "image": true,
+   "collocations": [
+    "jazz band",
+    "jazz festival",
+    "jazz musician"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "avenue",
+   "image": true,
+   "collocations": [
+    "tree-lined avenue"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "eastern",
+   "image": true,
+   "collocations": [
+    "eastern coast",
+    "eastern region",
+    "eastern boundary"
+   ],
+   "family": [
+    "east (n.)",
+    "eastward (adv.)",
+    "easterly (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "academy",
+   "image": true,
+   "collocations": [
+    "a music academy",
+    "a military academy"
+   ],
+   "family": [
+    "academic (adj.)",
+    "academically (adv.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "forgive",
+   "image": true,
+   "collocations": [
+    "forgive someone for something",
+    "forgive a mistake"
+   ],
+   "family": [
+    "forgiveness (n.)",
+    "forgiving (adj.)",
+    "forgivable (adj.)",
+    "unforgivable (adj.)"
+   ],
+   "synonyms": [
+    "pardon"
+   ]
+  },
+  {
+   "word": "plain",
+   "image": true,
+   "collocations": [],
+   "family": [
+    "plainly (adv.)",
+    "plainness (n.)"
+   ],
+   "synonyms": [
+    "simple"
+   ]
+  },
+  {
+   "word": "afford",
+   "image": true,
+   "collocations": [
+    "can afford to do"
+   ],
+   "family": [
+    "affordable (adj.)",
+    "affordability (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "bond",
+   "image": true,
+   "collocations": [
+    "a strong bond",
+    "form a bond"
+   ],
+   "family": [
+    "bonding (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "signature",
+   "image": true,
+   "collocations": [
+    "require a signature",
+    "electronic signature"
+   ],
+   "family": [
+    "sign (v.)",
+    "signatory (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "measure",
+   "image": false,
+   "collocations": [
+    "a measure of success"
+   ],
+   "family": [
+    "measurement (n.)",
+    "measurable (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "concept",
+   "image": true,
+   "collocations": [
+    "basic concept",
+    "grasp a concept",
+    "the concept of",
+    "abstract concept"
+   ],
+   "family": [
+    "conceptual (adj.)",
+    "conceptually (adv.)",
+    "conceptualise (v.)"
+   ],
+   "synonyms": [
+    "idea",
+    "notion"
+   ]
+  },
+  {
+   "word": "exit",
+   "image": true,
+   "collocations": [
+    "emergency exit",
+    "fire exit",
+    "nearest exit"
+   ],
+   "family": [],
+   "synonyms": [
+    "way out"
+   ]
+  },
+  {
+   "word": "maintenance",
+   "image": true,
+   "collocations": [
+    "routine maintenance",
+    "maintenance costs"
+   ],
+   "family": [
+    "maintain (v.)",
+    "maintainable (adj.)"
+   ],
+   "synonyms": [
+    "upkeep"
+   ]
+  },
+  {
+   "word": "distribution",
+   "image": false,
+   "collocations": [
+    "distribution network"
+   ],
+   "family": [
+    "distribute (v.)",
+    "distributor (n.)",
+    "redistribution (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "rescue",
+   "image": false,
+   "collocations": [
+    "a rescue team",
+    "a rescue operation",
+    "come to the rescue"
+   ],
+   "family": [
+    "rescuer (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "hunt",
+   "image": false,
+   "collocations": [],
+   "family": [
+    "hunter (n.)",
+    "hunting (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "confirm",
+   "image": true,
+   "collocations": [
+    "confirm a booking",
+    "confirm that",
+    "confirm a diagnosis",
+    "confirm receipt"
+   ],
+   "family": [
+    "confirmation (n.)",
+    "confirmed (adj.)"
+   ],
+   "synonyms": [
+    "verify"
+   ]
+  },
+  {
+   "word": "loud",
+   "image": true,
+   "collocations": [
+    "loud noise",
+    "loud music",
+    "loud and clear"
+   ],
+   "family": [
+    "loudly (adv.)",
+    "loudness (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "resort",
+   "image": true,
+   "collocations": [
+    "seaside resort"
+   ],
+   "family": [],
+   "synonyms": []
+  },
+  {
+   "word": "massive",
+   "image": true,
+   "collocations": [
+    "massive investment",
+    "massive increase",
+    "massive stone walls",
+    "massive impact"
+   ],
+   "family": [
+    "massively (adv.)",
+    "massiveness (n.)"
+   ],
+   "synonyms": [
+    "huge",
+    "enormous",
+    "immense"
+   ]
+  },
+  {
+   "word": "literature",
+   "image": true,
+   "collocations": [
+    "English literature",
+    "children's literature"
+   ],
+   "family": [
+    "literary (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "injury",
+   "image": true,
+   "collocations": [
+    "suffer an injury",
+    "a serious injury",
+    "a knee injury",
+    "risk of injury"
+   ],
+   "family": [
+    "injure (v.)",
+    "injured (adj.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "generally",
+   "image": true,
+   "collocations": [
+    "generally accepted",
+    "generally regarded as"
+   ],
+   "family": [
+    "general (adj.)",
+    "generalise (v.)",
+    "generalisation (n.)"
+   ],
+   "synonyms": [
+    "usually",
+    "normally"
+   ]
+  },
+  {
+   "word": "rough",
+   "image": true,
+   "collocations": [
+    "a rough surface"
+   ],
+   "family": [
+    "roughness (n.)",
+    "roughen (v.)"
+   ],
+   "synonyms": [
+    "uneven"
+   ]
+  },
+  {
+   "word": "mile",
+   "image": true,
+   "collocations": [
+    "a mile away",
+    "square mile",
+    "miles per hour"
+   ],
+   "family": [
+    "mileage (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "recovery",
+   "image": true,
+   "collocations": [
+    "make a full recovery"
+   ],
+   "family": [
+    "recover (v.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "resource",
+   "image": true,
+   "collocations": [
+    "natural resources",
+    "human resources",
+    "learning resources",
+    "allocate resources"
+   ],
+   "family": [
+    "resourceful (adj.)",
+    "resourcefulness (n.)",
+    "resourcing (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "variety",
+   "image": true,
+   "collocations": [
+    "a wide variety of",
+    "a variety of reasons"
+   ],
+   "family": [
+    "vary (v.)",
+    "various (adj.)",
+    "varied (adj.)",
+    "variation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "stream",
+   "image": true,
+   "collocations": [
+    "a mountain stream"
+   ],
+   "family": [],
+   "synonyms": [
+    "brook"
+   ]
+  },
+  {
+   "word": "proposal",
+   "image": true,
+   "collocations": [
+    "put forward a proposal",
+    "approve a proposal",
+    "a proposal to do something"
+   ],
+   "family": [
+    "propose (v.)",
+    "proposed (adj.)"
+   ],
+   "synonyms": [
+    "suggestion",
+    "plan"
+   ]
+  },
+  {
+   "word": "cancel",
+   "image": true,
+   "collocations": [
+    "cancel a booking",
+    "cancel a flight"
+   ],
+   "family": [
+    "cancellation (n.)"
+   ],
+   "synonyms": []
+  },
+  {
+   "word": "height",
+   "image": true,
+   "collocations": [
+    "average height",
+    "at a height of"
+   ],
+   "family": [
+    "high (adj.)",
+    "heighten (v.)"
+   ],
+   "synonyms": []
+  }
+ ]
+}

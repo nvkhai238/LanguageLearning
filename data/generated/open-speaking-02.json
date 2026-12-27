@@ -1,0 +1,282 @@
+{
+ "items": [
+  {
+   "id": "set_long_running_hobby_807",
+   "topic": "Psychology",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "get into something",
+     "vi": "bắt đầu hứng thú và theo đuổi một hoạt động nào đó"
+    },
+    {
+     "en": "do something up",
+     "vi": "sửa sang, tân trang lại đồ cũ"
+    },
+    {
+     "en": "fall by the wayside",
+     "vi": "dần bị bỏ dở để nhường chỗ cho những việc khác"
+    },
+    {
+     "en": "a labour of love",
+     "vi": "công việc tốn nhiều công sức nhưng làm vì đam mê"
+    },
+    {
+     "en": "tinker with something",
+     "vi": "mày mò chỉnh sửa thứ gì đó cho vui"
+    },
+    {
+     "en": "get the hang of something",
+     "vi": "nắm được cách làm sau một thời gian luyện tập"
+    },
+    {
+     "en": "spare time",
+     "vi": "thời gian rảnh rỗi"
+    },
+    {
+     "en": "wind down",
+     "vi": "dần thư giãn sau khi làm việc căng thẳng"
+    },
+    {
+     "en": "hands-on",
+     "vi": "thiên về thực hành"
+    },
+    {
+     "en": "on and off",
+     "vi": "lúc làm lúc nghỉ trong một thời gian dài"
+    }
+   ]
+  },
+  {
+   "id": "set_traditional_occasion_808",
+   "topic": "Culture",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "carry on a tradition",
+     "vi": "tiếp nối một truyền thống"
+    },
+    {
+     "en": "take something for granted",
+     "vi": "mặc nhiên cho rằng điều gì đó sẽ luôn tồn tại"
+    },
+    {
+     "en": "feel out of place",
+     "vi": "cảm thấy lạc lõng"
+    },
+    {
+     "en": "go through the motions",
+     "vi": "làm cho có lệ"
+    },
+    {
+     "en": "look back on something",
+     "vi": "nhìn lại một chuyện đã qua"
+    },
+    {
+     "en": "have second thoughts",
+     "vi": "bắt đầu phân vân về quyết định của mình"
+    },
+    {
+     "en": "be the odd one out",
+     "vi": "là người duy nhất khác biệt trong nhóm"
+    },
+    {
+     "en": "an outsider",
+     "vi": "người ngoài cuộc"
+    },
+    {
+     "en": "a rite of passage",
+     "vi": "nghi lễ đánh dấu một bước chuyển trong đời người"
+    }
+   ]
+  },
+  {
+   "id": "set_a_decision_501",
+   "topic": "Psychology",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "tip the balance",
+     "vi": "là yếu tố khiến một phương án chiếm ưu thế khi hai bên gần như ngang nhau"
+    },
+    {
+     "en": "on paper",
+     "vi": "nếu chỉ xét trên giấy tờ"
+    },
+    {
+     "en": "sit on a decision",
+     "vi": "trì hoãn việc ra quyết định để suy nghĩ thêm"
+    },
+    {
+     "en": "have second thoughts",
+     "vi": "bắt đầu nghi ngờ lựa chọn của mình"
+    },
+    {
+     "en": "weigh something up",
+     "vi": "cân nhắc kỹ các mặt lợi và hại"
+    },
+    {
+     "en": "go with your gut",
+     "vi": "quyết định theo trực giác"
+    },
+    {
+     "en": "talk something over with someone",
+     "vi": "bàn bạc với ai đó trước khi quyết định"
+    },
+    {
+     "en": "a close call",
+     "vi": "một lựa chọn khó khăn vì các phương án gần như ngang nhau"
+    },
+    {
+     "en": "back out of something",
+     "vi": "rút lui khỏi việc mình đã đồng ý làm"
+    },
+    {
+     "en": "spoilt for choice",
+     "vi": "có quá nhiều lựa chọn hấp dẫn đến mức khó chọn"
+    }
+   ]
+  },
+  {
+   "id": "set_life_change_502",
+   "topic": "Society",
+   "easier": true,
+   "phrases": [
+    {
+     "en": "take the plunge",
+     "vi": "cuối cùng cũng quyết tâm làm điều mà mình vẫn chần chừ vì sợ rủi ro"
+    },
+    {
+     "en": "a turning point",
+     "vi": "một bước ngoặt"
+    },
+    {
+     "en": "settle in",
+     "vi": "dần quen và cảm thấy thoải mái với môi trường mới"
+    },
+    {
+     "en": "put something off",
+     "vi": "trì hoãn việc mình ngại làm"
+    },
+    {
+     "en": "make ends meet",
+     "vi": "xoay xở đủ tiền trang trải cuộc sống"
+    },
+    {
+     "en": "a clean break",
+     "vi": "sự đoạn tuyệt hoàn toàn với lối sống cũ"
+    },
+    {
+     "en": "find your feet",
+     "vi": "dần trở nên tự tin trong hoàn cảnh mới"
+    },
+    {
+     "en": "look back on something",
+     "vi": "nhìn lại một chuyện đã qua"
+    },
+    {
+     "en": "unsettling",
+     "vi": "khiến người ta cảm thấy bất an"
+    },
+    {
+     "en": "at short notice",
+     "vi": "chỉ được báo trước trong thời gian rất ngắn"
+    }
+   ]
+  },
+  {
+   "id": "set_an_achievement_503",
+   "topic": "Education",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "stick at something",
+     "vi": "kiên trì theo đuổi một việc dù gặp khó khăn"
+    },
+    {
+     "en": "get through something",
+     "vi": "vượt qua một thử thách hoặc hoàn thành một việc khó khăn"
+    },
+    {
+     "en": "pay off",
+     "vi": "mang lại kết quả sau nhiều nỗ lực"
+    },
+    {
+     "en": "an uphill struggle",
+     "vi": "một quá trình đầy khó khăn từ đầu đến cuối"
+    },
+    {
+     "en": "have something to show for it",
+     "vi": "có thành quả cụ thể sau những nỗ lực đã bỏ ra"
+    },
+    {
+     "en": "set your sights on something",
+     "vi": "quyết tâm đạt được một mục tiêu nào đó"
+    },
+    {
+     "en": "a steep learning curve",
+     "vi": "giai đoạn phải học rất nhiều thứ trong thời gian ngắn"
+    },
+    {
+     "en": "hard-won",
+     "vi": "phải rất vất vả mới đạt được"
+    },
+    {
+     "en": "recognition",
+     "vi": "sự ghi nhận của mọi người đối với thành quả của ai đó"
+    },
+    {
+     "en": "on merit",
+     "vi": "dựa vào năng lực thực sự chứ không nhờ quan hệ"
+    }
+   ]
+  },
+  {
+   "id": "set_a_mistake_504",
+   "topic": "Psychology",
+   "easier": false,
+   "phrases": [
+    {
+     "en": "slip through the net",
+     "vi": "bị bỏ sót dù lẽ ra phải được phát hiện"
+    },
+    {
+     "en": "own up to something",
+     "vi": "thừa nhận lỗi mình đã mắc"
+    },
+    {
+     "en": "run something past someone",
+     "vi": "đưa cho ai đó xem và góp ý trước khi sử dụng"
+    },
+    {
+     "en": "a costly mistake",
+     "vi": "một sai lầm gây tốn kém nhiều tiền bạc hoặc thời gian"
+    },
+    {
+     "en": "learn something the hard way",
+     "vi": "phải trả giá mới rút ra được bài học"
+    },
+    {
+     "en": "put something right",
+     "vi": "khắc phục điều đã làm sai"
+    },
+    {
+     "en": "cut corners",
+     "vi": "làm tắt, bỏ qua các bước cần thiết để tiết kiệm thời gian hoặc chi phí"
+    },
+    {
+     "en": "sign something off",
+     "vi": "chính thức phê duyệt thứ gì đó trước khi đưa vào sử dụng"
+    },
+    {
+     "en": "a second pair of eyes",
+     "vi": "một người khác giúp kiểm tra lại công việc của mình"
+    },
+    {
+     "en": "blame culture",
+     "vi": "văn hóa làm việc coi trọng việc quy lỗi và xử phạt hơn việc tìm hiểu nguyên nhân sai sót"
+    }
+   ]
+  }
+ ]
+}
