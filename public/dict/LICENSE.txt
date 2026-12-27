@@ -1,0 +1,4 @@
+English-Vietnamese dictionary, https://github.com/skypediacode/english-vietnamese-dictionary, commit 7134a5617ec58561de8dc3f71baaa79d3a5c50cb
+Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. The files in this folder are under the same licence.
+Credit: Skypedia (skypediacode); minhqnd/dictionary; Wiktionary; vntk/dictionary; Ho Ngoc Duc's Vietnamese Dictionary Project; WikDict; open-dict-data.
+Changes: split into sorted JSON files, at most 8 senses for each word, entries that only name an inflected form point to the base word.

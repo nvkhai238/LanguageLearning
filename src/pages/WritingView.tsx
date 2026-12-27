@@ -72,7 +72,7 @@ export function WritingView({ lesson }: { lesson: WritingLesson }) {
         {side === 'task' && (
           <div className="brief">
             <p className="guide">{lesson.task}, ít nhất {lesson.minWords} từ, trong {lesson.minutes} phút</p>
-            <WordLookup>
+            <WordLookup from={{ to: `/lesson/${lesson.id}`, title: lesson.title }}>
               {lesson.prompt.split(/\n+/).map((p, i) => <p key={i} className="reading" lang="en">{p}</p>)}
             </WordLookup>
             {lesson.chart ? <Chart chart={lesson.chart} /> : table.rows.length > 0 && <Chart chart={{ kind: 'table', title: table.caption, rows: [table.headers, ...table.rows] }} />}
@@ -84,7 +84,7 @@ export function WritingView({ lesson }: { lesson: WritingLesson }) {
           <section className="sample">
             <h2>Bài mẫu {lesson.level}</h2>
             <p>So từng đoạn với bài của bạn: đã trả lời đúng câu hỏi chưa, mỗi đoạn có một ý chính chưa, có dùng được cụm từ nào trong đề không.</p>
-            <WordLookup><div className="reading" lang="en">{lesson.sample.split(/\n+/).map((p, i) => <p key={i}>{p}</p>)}</div></WordLookup>
+            <WordLookup from={{ to: `/lesson/${lesson.id}`, title: lesson.title }}><div className="reading" lang="en">{lesson.sample.split(/\n+/).map((p, i) => <p key={i}>{p}</p>)}</div></WordLookup>
           </section>
         )}
         {side === 'feedback' && feedback && <Feedback feedback={feedback} essay={marked} changed={marked !== text} task={lesson.task} />}

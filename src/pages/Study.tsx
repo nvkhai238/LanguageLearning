@@ -5,6 +5,7 @@ import { Icon } from '../components/Icon.tsx'
 import { Cover, LevelTag, POS_NAMES, SpeakButton, TOPIC_NAMES } from '../components/ui.tsx'
 import { WordFacts } from '../components/WordFacts.tsx'
 import { loadWords } from '../lib/data.ts'
+import { useWords } from '../lib/notes.ts'
 import { advance, blank, formsIn, isSpelled, makeOptions, planSession, type Mode, type Step } from '../lib/quiz.ts'
 import { speak } from '../lib/speak.ts'
 import { pickSession } from '../lib/srs.ts'
@@ -18,15 +19,15 @@ export function Study() {
   const [round, setRound] = useState<{ n: number; only?: string[] }>({ n: 0 })
   const mode = MODES.find(([m]) => m === params.get('mode'))?.[0] ?? 'mix'
   // A new key gives a fresh queue for each round, mode or filter.
-  return <Session key={`${params}-${round.n}`} mode={mode} level={params.get('level')} topic={params.get('topic')} only={round.only} onAgain={(only) => setRound({ n: round.n + 1, only })} />
+  return <Session key={`${params}-${round.n}`} mode={mode} level={params.get('level')} topic={params.get('topic')} noted={params.has('notes')} from={params.get('from')} only={round.only} onAgain={(only) => setRound({ n: round.n + 1, only })} />
 }
 
-type SessionProps = { mode: Mode; level: string | null; topic: string | null; only?: string[]; onAgain: (only?: string[]) => void }
+type SessionProps = { mode: Mode; level: string | null; topic: string | null; noted: boolean; from: string | null; only?: string[]; onAgain: (only?: string[]) => void }
 
-function Session({ mode, level, topic, only, onAgain }: SessionProps) {
+function Session({ mode, level, topic, noted, from, only, onAgain }: SessionProps) {
   const words = use(loadWords())
-  const { cards } = useProgress()
-  const pool = words.filter((w) => (only ? only.includes(w.word) : (!level || w.level === level) && (!topic || w.topic === topic)))
+  const { cards, notes } = useProgress()
+  const pool = useWords().filter((w) => (only ? only.includes(w.word) : (!level || w.level === level) && (!topic || w.topic === topic) && (!noted || notes[w.word]) && (!from || notes[w.word]?.from?.to === from)))
   const [start] = useState(() => planSession(pool, cards, mode))
   const [queue, setQueue] = useState(start)
   const [turn, setTurn] = useState(0)
@@ -242,12 +243,12 @@ function Typing({ step: { word, kind }, onResult, onNext }: StepProps) {
         {listening ? (
           <>
             <button type="button" className="btn vo-replay" onClick={() => { speak(word); input.current?.focus() }}>Nghe lại <kbd>Space</kbd></button>
-            <p id="hint" className="vo-hint"><strong>{word.vi}</strong> <span>({POS_NAMES[word.pos]})</span></p>
+            <p id="hint" className="vo-hint">{word.vi ? <strong>{word.vi}</strong> : <span lang="en">{blank(word.def, word)}</span>} {word.pos && <span>({POS_NAMES[word.pos]})</span>}</p>
           </>
         ) : (
           <>
             <p lang="en" className="vo-question">{blank(word.example, word)}</p>
-            <p id="hint" className="vo-hint">{word.exampleVi}</p>
+            <p id="hint" className="vo-hint">{word.exampleVi || word.vi}</p>
           </>
         )}
         {done ? !done.right && typed.trim() && <p>Bạn viết: <del lang="en">{typed}</del></p> : (
@@ -276,7 +277,7 @@ function Feedback({ word, right, children }: { word: Word; right: boolean; child
     <div ref={box} className="vo-feedback" role="status">
       {children}
       <p className="wordline vo-answer"><strong lang="en">{word.word}</strong>{word.ipa && <span className="ipa">{word.ipa}</span>}<SpeakButton word={word} /></p>
-      {right ? <><p>{word.vi}</p><p lang="en" className="reading">{word.example}</p></> : <WordFacts word={word} />}
+      {right ? <><p>{word.vi || word.def}</p><p lang="en" className="reading">{word.example}</p></> : <WordFacts word={word} />}
     </div>
   )
 }
@@ -322,7 +323,7 @@ function Summary({ total, firstTry, missed, more, mode, onAgain }: SummaryProps)
       {missed.length > 0 && (
         <section className="card">
           <h2>{missed.length} từ cần xem lại</h2>
-          <ul>{missed.map((w) => <li key={w.word}><SpeakButton word={w} /><div><strong lang="en">{w.word}</strong><p>{w.vi}</p></div></li>)}</ul>
+          <ul>{missed.map((w) => <li key={w.word}><SpeakButton word={w} /><div><strong lang="en">{w.word}</strong><p>{w.vi || w.def}</p></div></li>)}</ul>
         </section>
       )}
       <div className="actions">

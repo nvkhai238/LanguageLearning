@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react'
-import type { ExamAttempt, ExamResult, Goal, Mistake, TypeStats, WritingFeedback, WrongAnswer } from '../types.ts'
+import type { ExamAttempt, ExamResult, Goal, Mistake, Note, TypeStats, WritingFeedback, WrongAnswer } from '../types.ts'
 import { dayKey, review, type Card } from './srs.ts'
 
 export type Result = { score: number; total: number; at: string }
@@ -22,11 +22,13 @@ type State = {
   /** What was done on each day, for the daily goal. */
   activity: Record<string, { words: number; questions: number }>
   feedback: Record<string, WritingFeedback>
+  /** Words noted while reading, by word. */
+  notes: Record<string, Note>
 }
 
 // The site's first name. Renaming the keys would lose saved progress.
 const KEY = 'vo-anh:v1'
-const EMPTY: State = { cards: {}, results: {}, drafts: {}, days: [], mistakes: [], goal: null, attempts: {}, exams: [], wrong: [], types: {}, activity: {}, feedback: {} }
+const EMPTY: State = { cards: {}, results: {}, drafts: {}, days: [], mistakes: [], goal: null, attempts: {}, exams: [], wrong: [], types: {}, activity: {}, feedback: {}, notes: {} }
 
 function read(): State {
   const raw = localStorage.getItem(KEY)
@@ -85,6 +87,18 @@ export const reviewWord = (word: string, remembered: boolean) =>
 
 /** Puts a word on today's list without counting it as studied. */
 export const addWord = (word: string) => update((s) => (s.cards[word] ? {} : { cards: { ...s.cards, [word]: { box: 0, due: dayKey() } } }))
+
+/** Keeps a note and puts its word on today's list. */
+export const saveNote = (note: Note) =>
+  update((s) => ({ notes: { ...s.notes, [note.word]: note }, ...(!s.cards[note.word] && { cards: { ...s.cards, [note.word]: { box: 0, due: dayKey() } } }) }))
+
+/** Removes a note. A word that exists only through its note leaves the review list as well. */
+export const removeNote = (word: string, listed: boolean) =>
+  update((s) => {
+    const { [word]: _, ...notes } = s.notes
+    const { [word]: __, ...cards } = s.cards
+    return listed ? { notes } : { notes, cards }
+  })
 
 export const saveResult = (id: string, score: number, total: number, types: TypeStats = {}, wrong: WrongAnswer[] = []) =>
   update((s) => ({ results: { ...s.results, [id]: { score, total, at: dayKey() } }, types: addTypes(s.types, types), wrong: replaceWrong(s, id, wrong), ...studied(s, 0, total) }))

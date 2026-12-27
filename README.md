@@ -22,7 +22,7 @@ npm run test:e2e   # test trên trình duyệt, cần Google Chrome cài sẵn
 | Đường dẫn | Nội dung |
 |---|---|
 | `src/pages` | Mỗi màn hình một file |
-| `src/components` | Khung trang và các thành phần dùng chung; `exam/` là phòng thi thử, `WordLookup.tsx` là tra từ khi bấm đúp |
+| `src/components` | Khung trang và các thành phần dùng chung; `exam/` là phòng thi thử, `WordLookup.tsx` là tra từ khi bấm đúp, `NoteEditor.tsx` là form ghi chú từ |
 | `src/styles.css` | Màu, khung trang, nút, thẻ dùng chung; CSS riêng của trang nằm cạnh file trang |
 | `src/lib/covers.ts` | Ảnh bìa cho từng chủ đề, file ở `public/media/covers` |
 | `src/lib` | Logic không dính giao diện: lịch ôn (`srs.ts`), bài tập từ (`quiz.ts`), kế hoạch mỗi ngày (`plan.ts`), đề thi (`exam.ts`), chấm điểm (`grade.ts`), lưu tiến độ (`store.ts`), tải dữ liệu (`data.ts`) |
@@ -33,6 +33,17 @@ npm run test:e2e   # test trên trình duyệt, cần Google Chrome cài sẵn
 | `data/open` | Dữ liệu từ hai kho mở IELTS Prep và Word Atlas; nguồn, giấy phép và thay đổi ghi trong `data/open/README.md` |
 | `data/generated` | Nội dung AI soạn từ `data/raw`, mỗi lô một file; sửa nội dung ở đây |
 | `public/data` | File web đọc; do `data:build` tạo và ghi đè, không sửa tay |
+| `public/dict` | Từ điển Anh-Việt chia thành tệp nhỏ; do `data:dict` tạo |
+
+## Tra và ghi từ khi đọc
+
+Bấm đúp một từ hoặc bôi đen một cụm (tối đa năm từ) trong bài đọc, lời thoại sau khi nộp bài, bài viết mẫu hoặc khi xem lại đề thi. Nút "Tra từ" có ở mọi trang, gõ tiếng Anh; gõ tiếng Việt thì chỉ tìm trong danh sách của web. Sau khi nộp bài, mục "Từ vựng trong bài" (`WordPanel.tsx`) có ô tìm từ, gợi ý từ đáng học và nút ôn riêng từ của bài đó.
+
+Thứ tự tra (`src/lib/dictionary.ts`): danh sách của web, rồi từ điển Anh-Việt trong `public/dict`, cuối cùng mới gửi từ tới [Free Dictionary API](https://dictionaryapi.dev) (dữ liệu Wiktionary, CC BY-SA). Form ghi chú cũng hỏi Free Dictionary API để có thêm định nghĩa tiếng Anh.
+
+`public/dict` do `npm run data:dict` tạo từ [english-vietnamese-dictionary](https://github.com/skypediacode/english-vietnamese-dictionary) (CC BY-SA 4.0, hơn 120.000 từ và cụm từ); trình duyệt chỉ tải tệp chứa từ đang tra. Tác giả bộ này ghi rằng dữ liệu được rà bằng AI, chưa có chuyên gia kiểm định, nên nghĩa đứng đầu có thể không hợp với câu. Từ đã lưu kèm câu gốc trong bài, vào lịch ôn, và nằm ở Từ vựng, trạng thái "Có ghi chú".
+
+Cambridge không cho web khác chép nội dung và chặn truy cập tự động, nên web chỉ mở đúng trang của từ; người học tự dán định nghĩa và ví dụ vào ghi chú của mình. Ghi chú nằm trong trình duyệt và trong bản sao lưu ở trang Tiến độ.
 
 ## AI Tutor và chấm bài viết
 

@@ -3,6 +3,7 @@ import { Link, Outlet, useLocation } from 'react-router'
 import { forgetFailures } from '../lib/data.ts'
 import { streak } from '../lib/srs.ts'
 import { useProgress } from '../lib/store.ts'
+import { LookupButton } from './WordSearch.tsx'
 import { Icon } from './Icon.tsx'
 
 /** Address, label, the other addresses that belong to the section, and the icon. */
@@ -43,6 +44,8 @@ export function Layout() {
       <a className="skip" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus() }}>Tới nội dung chính</a>
       {!focus && <header className="side">
         <Link to="/" className="brand"><img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" /><span>Wordhaven</span></Link>
+        {/* A lesson has its own button, which also notes the lesson a word comes from. */}
+        {!pathname.startsWith('/lesson/') && <LookupButton from={null} />}
         <nav aria-label="Chính">
           {NAV.map(([to, label, children, icon]) => {
             const active = [to, ...children].some((section) => within(pathname, section))
@@ -69,6 +72,7 @@ export function Layout() {
           <summary>Nguồn dữ liệu và giấy phép</summary>
           <ul>
             <li>Từ vựng: The CEFR-J Wordlist Version 1.5 (Yukio Tono, Tokyo University of Foreign Studies); <a href="https://github.com/openlanguageprofiles/olp-en-cefrj">Octanove Vocabulary Profile C1/C2</a> và <a href="https://kaikki.org/dictionary/">Wiktionary qua kaikki.org</a>, theo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, đã biên soạn lại.</li>
+            <li>Tra từ Anh-Việt: <a href="https://github.com/skypediacode/english-vietnamese-dictionary">Skypedia English-Vietnamese Dictionary</a> (từ minhqnd/dictionary, Wiktionary và các nguồn mở khác), theo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, đã chia nhỏ và lược bớt. Từ không có ở đó: Wiktionary qua <a href="https://dictionaryapi.dev">Free Dictionary API</a>, theo <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li>
             <li>Kết hợp từ, họ từ, hình minh họa và một phần từ mới cùng âm thanh: <a href="https://github.com/designfuchen/word-atlas">Word Atlas contributors</a>, theo <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, đã chỉnh sửa.</li>
             <li>Đề thi thử và một phần bài luyện: <a href="https://github.com/Luxshan2000/ielts-prep">IELTS Prep / BandReady</a>, nội dung theo CC0.</li>
             <li>Âm thanh: phát âm từ Wikimedia Commons; giọng đọc trong đề nghe tạo bằng Kokoro.</li>

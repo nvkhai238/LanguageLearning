@@ -5,10 +5,11 @@ import { speak } from '../lib/speak.ts'
 import { Icon } from './Icon.tsx'
 
 export const SKILL_NAMES: Record<Skill, string> = { reading: 'Reading', listening: 'Listening', writing: 'Writing', speaking: 'Speaking' }
-export const POS_NAMES: Record<Word['pos'], string> = { noun: 'danh từ', verb: 'động từ', adjective: 'tính từ', adverb: 'trạng từ' }
+export const POS_NAMES: Record<Word['pos'], string> = { noun: 'danh từ', verb: 'động từ', adjective: 'tính từ', adverb: 'trạng từ', '': '' }
 
 /** Level name plus a four-step meter, so difficulty can be compared at a glance. */
-export function LevelTag({ level }: { level: Level }) {
+export function LevelTag({ level }: { level: Level | '' }) {
+  if (!level) return null
   const rank = LEVELS.indexOf(level)
   return (
     <span className="level">
@@ -34,7 +35,7 @@ export function Bar({ value }: { value: number }) {
 
 export function SpeakButton({ word }: { word: Word }) {
   return (
-    <button className="speak" onClick={() => speak(word)} aria-label={`Nghe phát âm ${word.word}`}>
+    <button type="button" className="speak" onClick={() => speak(word)} aria-label={`Nghe phát âm ${word.word}`}>
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11" fill="none" stroke="currentColor" strokeWidth="1.800" strokeLinecap="round" strokeLinejoin="round" /></svg>
     </button>
   )

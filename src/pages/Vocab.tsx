@@ -1,24 +1,26 @@
 import './Vocab.css'
-import { use, useDeferredValue, useEffect, useRef, useState, useSyncExternalStore } from 'react'
+import { useDeferredValue, useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router'
+import { NoteEditor } from '../components/NoteEditor.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { Bar, Cover, LevelTag, POS_NAMES, Select, SpeakButton, TOPIC_NAMES } from '../components/ui.tsx'
+import { LookupButton } from '../components/WordSearch.tsx'
 import { WordFacts } from '../components/WordFacts.tsx'
-import { loadWords } from '../lib/data.ts'
 import { bare, searchWords } from '../lib/lookup.ts'
+import { useWords } from '../lib/notes.ts'
 import { MASTERED_BOX, isDue, type Card } from '../lib/srs.ts'
 import { addWord, useProgress } from '../lib/store.ts'
 import { LEVELS, type Word } from '../types.ts'
 
 const PAGE = 60
-const STATUS = [['', 'Tất cả'], ['new', 'Chưa học'], ['due', 'Cần ôn'], ['learned', 'Trong danh sách ôn'], ['mastered', 'Thuộc lâu']] as const
+const STATUS = [['', 'Tất cả'], ['new', 'Chưa học'], ['due', 'Cần ôn'], ['learned', 'Trong danh sách ôn'], ['mastered', 'Thuộc lâu'], ['noted', 'Có ghi chú']] as const
 const FILTERS = ['q', 'level', 'topic', 'status', 'all'] as const
 const topicName = (t: string) => TOPIC_NAMES[t] ?? t
 const stateName = (card: Card | undefined) => (!card ? '' : isDue(card) ? 'Cần ôn' : card.box >= MASTERED_BOX ? 'Thuộc lâu' : 'Đang học')
 
 export function Vocab() {
-  const words = use(loadWords())
-  const { cards } = useProgress()
+  const words = useWords()
+  const { cards, notes } = useProgress()
   const [params, setParams] = useSearchParams()
   const location = useLocation()
   const navigate = useNavigate()
@@ -53,11 +55,11 @@ export function Vocab() {
   const found = !browsing ? [] : searchWords(words.filter((w) => {
     const card = cards[w.word]
     return (!level || w.level === level) && (!topic || w.topic === topic)
-      && (!status || (status === 'new' ? !card : status === 'due' ? card && isDue(card) : status === 'mastered' ? card && card.box >= MASTERED_BOX : card))
+      && (!status || (status === 'new' ? !card : status === 'noted' ? notes[w.word] : status === 'due' ? card && isDue(card) : status === 'mastered' ? card && card.box >= MASTERED_BOX : card))
   }), search)
   const topics = [...new Set(words.map((w) => w.topic))].sort((a, b) => topicName(a).localeCompare(topicName(b), 'vi'))
-  const study = new URLSearchParams({ ...(level && { level }), ...(topic && { topic }) })
-  const scope = [level, topic && topicName(topic)].filter(Boolean).join(', ')
+  const study = new URLSearchParams({ ...(level && { level }), ...(topic && { topic }), ...(status === 'noted' && { notes: '1' }) })
+  const scope = [status === 'noted' && 'đã ghi', level, topic && topicName(topic)].filter(Boolean).join(', ')
 
   return (
     <div className="page">
@@ -91,13 +93,14 @@ export function Vocab() {
                     {w.image ? <img className="vo-thumb" src={`${import.meta.env.BASE_URL}media/words/${encodeURIComponent(w.image)}`} alt="" width="256" height="256" loading="lazy" decoding="async" />
                       : <span className="vo-thumb" aria-hidden="true">{w.word[0]}</span>}
                     <strong lang="en">{w.word}</strong>
-                    <span className="vo-meaning">{w.vi}</span>
+                    <span className="vo-meaning">{w.vi || w.def}</span>
                     <span className="vo-side"><LevelTag level={w.level} />{cards[w.word] && <span className={`chip ${isDue(cards[w.word]!) ? 'now' : cards[w.word]!.box >= MASTERED_BOX ? 'done' : ''}`}>{stateName(cards[w.word])}</span>}</span>
                   </button>
                   <SpeakButton word={w} />
                 </li>
               ))}
             </ul>
+            {search.trim() && <p className="nw-more">Chưa thấy từ cần tìm? <LookupButton from={null} initial={search.trim()} label={`Tra “${search.trim()}” trong từ điển lớn`} /></p>}
             {found.length > shown && <button className="btn more" onClick={() => setShown(shown + PAGE)}>Xem thêm {Math.min(PAGE, found.length - shown)} từ</button>}
           </div>
         ) : <Contents words={words} cards={cards} topics={topics} />}
@@ -109,6 +112,7 @@ export function Vocab() {
 
 /** The front page: ways into the list instead of the list itself. */
 function Contents({ words, cards, topics }: { words: Word[]; cards: Record<string, Card>; topics: string[] }) {
+  const noted = Object.keys(useProgress().notes).length
   const mine = words.filter((w) => cards[w.word])
   const due = mine.filter((w) => isDue(cards[w.word]!)).length
   const tally = (all: Word[]) => ({ total: all.length, learned: all.filter((w) => cards[w.word]).length })
@@ -121,6 +125,7 @@ function Contents({ words, cards, topics }: { words: Word[]; cards: Record<strin
             <li className="due"><Link to="/vocab?status=due"><b>{due}</b> Cần ôn hôm nay</Link></li>
             <li><Link to="/vocab?status=learned"><b>{mine.length}</b> Tất cả từ của bạn</Link></li>
             <li><Link to="/vocab?status=mastered"><b>{mine.filter((w) => cards[w.word]!.box >= MASTERED_BOX).length}</b> Thuộc lâu</Link></li>
+            <li><Link to="/vocab?status=noted"><b>{noted}</b> Có ghi chú</Link></li>
           </ul>
         ) : <p>Chưa có từ nào. Bấm “Học ngay” để bắt đầu với vài từ mới, hoặc mở một chủ đề bên dưới.</p>}
         <Link className="btn primary" to="/study">{due ? 'Ôn ngay' : mine.length ? 'Học từ mới' : 'Học ngay'}</Link>
@@ -173,6 +178,8 @@ function Detail({ word, words, card, onShow, onClose }: DetailProps) {
   const isWide = useSyncExternalStore(onWide, () => wide.matches)
   const box = useRef<HTMLDialogElement>(null)
   const heading = useRef<HTMLHeadingElement>(null)
+  const note = useProgress().notes[word.word]
+  const [editing, setEditing] = useState(false)
 
   useEffect(() => {
     const dialog = box.current!
@@ -187,7 +194,7 @@ function Detail({ word, words, card, onShow, onClose }: DetailProps) {
   }, [word])
   useEffect(() => {
     if (!isWide) return
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose() }
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape' && !editing) onClose() }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
   })
@@ -208,6 +215,8 @@ function Detail({ word, words, card, onShow, onClose }: DetailProps) {
           : <button className="btn primary" onClick={() => { addWord(word.word); heading.current?.focus() }}>Thêm vào danh sách ôn</button>}
       </div>
       <WordFacts word={word} />
+      <button className="btn" onClick={() => setEditing(true)}>{note ? 'Sửa ghi chú' : 'Ghi chú'}</button>
+      {editing && <NoteEditor start={note ?? { word: word.word, pos: word.pos, ipa: word.ipa, audio: word.audio, vi: word.vi, def: word.def, example: word.example, note: '', context: '', from: null, at: '' }} onClose={() => setEditing(false)} />}
       {!!word.family?.length && <section><h3>Họ từ</h3><ul className="vo-related">{related(word.family)}</ul></section>}
       {!!word.synonyms?.length && <section><h3>Từ gần nghĩa</h3><ul className="vo-related">{related(word.synonyms)}</ul></section>}
       <p className="hint">Chủ đề: {topicName(word.topic)}</p>

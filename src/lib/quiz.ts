@@ -31,7 +31,14 @@ export function planSession(words: Word[], cards: Record<string, Card>, mode: Mo
   const picked = pickSession(words, cards, SIZE)
   if (mode === 'flip') return picked.map((word) => ({ word, kind: 'flip' }))
 
-  const step = (word: Word, kind: Kind): Step => ({ word, kind: mode === 'spell' ? 'spell' : kind === 'gap' && !formsIn(word.example, word).length ? 'word' : kind })
+  const step = (word: Word, kind: Kind): Step => {
+    if (mode === 'spell') return { word, kind: 'spell' }
+    if (kind === 'gap' && !formsIn(word.example, word).length) kind = 'word'
+    // The learner's own words may lack a meaning in one of the languages.
+    if (kind === 'meaning' && !word.vi) kind = 'word'
+    if (kind === 'word' && !word.def) kind = word.vi ? 'meaning' : 'spell'
+    return { word, kind }
+  }
   const recall: Kind[] = ['meaning', 'word', 'gap', 'spell']
   const steps = picked.filter((w) => isKnown(w, cards)).map((w, i) => step(w, recall[i % 4]!))
 
@@ -85,11 +92,12 @@ export function overlaps(a: Word, b: Word): boolean {
 
 /** The answer among three wrong options of the same word class and a similar level. */
 export function makeOptions(answer: Word, words: Word[], random = Math.random): Word[] {
-  const rank = LEVELS.indexOf(answer.level)
+  const levelOf = (w: Word) => LEVELS.findIndex((l) => l === w.level)
+  const rank = levelOf(answer)
   const options = [answer]
-  const pool = shuffle(words.filter((w) => w.pos === answer.pos && w.word !== answer.word), random)
+  const pool = shuffle(words.filter((w) => (!answer.pos || w.pos === answer.pos) && w.word !== answer.word), random)
   // The neighbouring levels nearly always suffice; the others only fill up a small list.
-  const near = (w: Word) => Math.abs(LEVELS.indexOf(w.level) - rank) <= 1
+  const near = (w: Word) => Math.abs(levelOf(w) - rank) <= 1
   for (const w of [...pool.filter(near), ...pool.filter((x) => !near(x))]) {
     if (options.length === 4) break
     if (!options.some((o) => overlaps(o, w))) options.push(w)

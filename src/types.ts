@@ -6,8 +6,10 @@ export type Skill = (typeof SKILLS)[number]
 
 export type Word = {
   word: string
-  pos: 'noun' | 'verb' | 'adjective' | 'adverb'
-  level: Level
+  /** Empty for a learner's own word of another class. */
+  pos: 'noun' | 'verb' | 'adjective' | 'adverb' | ''
+  /** Empty for a learner's own word. */
+  level: Level | ''
   topic: string
   ipa: string
   audio: string | null
@@ -21,6 +23,15 @@ export type Word = {
   synonyms?: string[]
   /** File name in public/media/words. */
   image?: string
+}
+
+/** What the learner wrote down about a word. The key is the dictionary form in lower case. */
+export type Note = Pick<Word, 'word' | 'pos' | 'ipa' | 'audio' | 'vi' | 'def' | 'example'> & {
+  note: string
+  /** The sentence it was found in. */
+  context: string
+  from: { to: string; title: string } | null
+  at: string
 }
 
 export type Question = {

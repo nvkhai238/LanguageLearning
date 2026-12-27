@@ -3,6 +3,7 @@ import { isRight, numbersOf, questionsOf } from '../../lib/exam.ts'
 import type { Exam, ExamQuestion, Mark, QuestionGroup } from '../../types.ts'
 import { Highlighter, spotUnder, type OpenMark } from './Highlighter.tsx'
 import { PaperContext, type Paper } from './paper.tsx'
+import { WordLookup } from '../WordLookup.tsx'
 import { Passage, type Target } from './Passage.tsx'
 import { GroupView } from './Questions.tsx'
 
@@ -114,6 +115,8 @@ export function Workspace(props: Props) {
   }
   const STATE = { right: 'đúng', wrong: 'sai', filled: 'đã trả lời', '': 'chưa trả lời' }
 
+  const passage = <Passage section={part} target={target} onPlay={listening ? playAt : undefined} />
+
   return (
     <PaperContext value={paper}>
       <div className="ex-room" style={{ '--ex-size': SIZES[size], '--ex-left': `${left}%` } as CSSProperties}>
@@ -137,7 +140,12 @@ export function Workspace(props: Props) {
           {split && (
             <>
               <div className="ex-pane text" key={`t${section}`} tabIndex={0} role="region" aria-label={listening ? 'Lời thoại' : 'Bài đọc'}>
-                <Passage section={part} target={target} onPlay={listening ? playAt : undefined} />
+                {review ? (
+                  <WordLookup from={{ to: `/exam/${exam.id}`, title: exam.title }}>
+                    <p className="hint">Bấm đúp vào một từ, hoặc bôi đen một cụm, để tra và ghi lại. Trên điện thoại, nhấn giữ.</p>
+                    {passage}
+                  </WordLookup>
+                ) : passage}
               </div>
               <div
                 className="ex-divider" role="separator" tabIndex={0} aria-orientation="vertical" aria-label="Độ rộng bài đọc" aria-valuenow={left} aria-valuemin={25} aria-valuemax={75}

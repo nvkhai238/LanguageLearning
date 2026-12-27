@@ -4,6 +4,7 @@ import { Link, useSearchParams } from 'react-router'
 import { Icon } from '../components/Icon.tsx'
 import { Bar, Cover, LevelTag, SKILL_NAMES, SkillMark } from '../components/ui.tsx'
 import { loadExams, loadLessons, loadWords } from '../lib/data.ts'
+import { useWords } from '../lib/notes.ts'
 import { DEFAULT_QUESTIONS, DEFAULT_WORDS, buildPlan, daysUntil, skillBands, type Step } from '../lib/plan.ts'
 import { dayKey, streak } from '../lib/srs.ts'
 import { saveGoal, useProgress } from '../lib/store.ts'
@@ -31,7 +32,7 @@ export function Home() {
 }
 
 function Today() {
-  const words = use(loadWords())
+  const words = useWords()
   const lessons = use(loadLessons())
   const exams = use(loadExams())
   const progress = useProgress()

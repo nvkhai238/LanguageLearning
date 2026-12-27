@@ -3,7 +3,8 @@ import { use, useState, type ChangeEvent } from 'react'
 import { Link } from 'react-router'
 import { Icon, type IconName } from '../components/Icon.tsx'
 import { Bar, LevelTag, SKILL_NAMES, SkillMark } from '../components/ui.tsx'
-import { loadExams, loadLessons, loadWords } from '../lib/data.ts'
+import { loadExams, loadLessons } from '../lib/data.ts'
+import { useWords } from '../lib/notes.ts'
 import { TYPE_NAMES } from '../lib/names.ts'
 import { dayOf, examTitle, rankTypes, skillBands, type SkillBand } from '../lib/plan.ts'
 import { lessonForType, weakTypes } from '../lib/practice.ts'
@@ -29,7 +30,7 @@ const WEEKDAYS = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN']
 const shortDate = (day: string) => day.split('-').slice(1).reverse().map(Number).join('/')
 
 export function Progress() {
-  const words = use(loadWords())
+  const words = useWords()
   const lessons = use(loadLessons())
   const exams = use(loadExams())
   const progress = useProgress()

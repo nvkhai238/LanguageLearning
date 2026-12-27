@@ -12,7 +12,8 @@
     "test:e2e": "playwright test",
     "data:fetch": "node scripts/data/fetch-vocab.mjs && node scripts/data/fetch-articles.mjs && node scripts/data/fetch-open.mjs",
     "data:generate": "node scripts/data/generate.mjs",
-    "data:build": "node scripts/data/build.mjs"
+    "data:build": "node scripts/data/build.mjs",
+    "data:dict": "node scripts/data/build-dict.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.25.0",

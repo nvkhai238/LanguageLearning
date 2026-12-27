@@ -1,5 +1,8 @@
 import { use, useEffect, useRef, useState, type CSSProperties } from 'react'
 import { Link } from 'react-router'
+import { NotedWords } from '../components/NotedWords.tsx'
+import { WordPanel } from '../components/WordPanel.tsx'
+import { LookupButton } from '../components/WordSearch.tsx'
 import { WordLookup } from '../components/WordLookup.tsx'
 import { Bar, clock } from '../components/ui.tsx'
 import { loadLessons } from '../lib/data.ts'
@@ -44,6 +47,7 @@ export function TextLessonView({ lesson, type }: { lesson: TextLesson; type: str
   const answered = asked.filter((i) => answers[i]?.trim()).length
   const { right, types, wrong } = gradeLesson(lesson, answers, asked)
   const listening = lesson.skill === 'listening'
+  const from = { to: `/lesson/${lesson.id}`, title: lesson.title }
   const showText = !listening || submitted
   const next = submitted ? nextLesson(lessons.filter((l) => l.skill === lesson.skill && l.id !== lesson.id && (!focused || (l.types?.includes(type as Question['type']) ?? true))), results, goal?.band) : undefined
 
@@ -72,6 +76,7 @@ export function TextLessonView({ lesson, type }: { lesson: TextLesson; type: str
       <div className="le-tools">
         {fixing ? <p className="le-focus">Bạn đang sửa {asked.length} câu đã sai. Điểm lần đầu vẫn được giữ.</p>
           : focused && <p className="le-focus">Chỉ luyện dạng <strong>{TYPE_NAMES[type as Question['type']]}</strong>, {asked.length} câu. <Link to={`/lesson/${lesson.id}`}>Làm cả bài</Link></p>}
+        <LookupButton from={from} texts={showText ? lesson.paragraphs : undefined} />
         <div className="le-seg" role="group" aria-label="Cỡ chữ">
           <span aria-hidden="true">Cỡ chữ</span>
           {SIZES.map(([name], i) => <button key={name} type="button" aria-pressed={size === i} onClick={() => setSize(i)}>{name}</button>)}
@@ -85,9 +90,10 @@ export function TextLessonView({ lesson, type }: { lesson: TextLesson; type: str
       )}
       <div className={showText ? 'split' : 'single'}>
         {showText && (
-          <WordLookup>
+          <WordLookup from={from}>
             <article className="passage reading" lang="en" tabIndex={0} aria-label={listening ? 'Lời thoại' : 'Bài đọc'}>
-              <p className="hint" lang="vi">Bấm đúp vào một từ để tra nghĩa. Trên điện thoại, nhấn giữ từ đó.</p>
+              <p className="hint" lang="vi">Bấm đúp vào một từ, hoặc bôi đen một cụm, để tra và ghi lại. Trên điện thoại, nhấn giữ.</p>
+              <NotedWords to={from.to} quote={quote} />
               {lesson.paragraphs.map((p, i) => {
                 const at = quote ? p.indexOf(quote) : -1
                 return (
@@ -127,6 +133,7 @@ export function TextLessonView({ lesson, type }: { lesson: TextLesson; type: str
               </div>
             </div>
           )}
+          {submitted && <WordPanel texts={lesson.paragraphs} level={lesson.level} from={from} />}
           {asked.map((i, at) => {
             const q = questions[i]!
             return (

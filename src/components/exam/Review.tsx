@@ -4,6 +4,8 @@ import { isRight, questionsOf, weakestType } from '../../lib/exam.ts'
 import { TYPE_NAMES } from '../../lib/names.ts'
 import type { Exam, ExamResult, ExamType } from '../../types.ts'
 import { Bar, SkillMark, clock } from '../ui.tsx'
+import { WordPanel } from '../WordPanel.tsx'
+import { LookupButton } from '../WordSearch.tsx'
 import { Player } from './Player.tsx'
 import { Workspace, type Jump } from './Workspace.tsx'
 
@@ -25,13 +27,16 @@ export function Review({ exam, result }: { exam: Exam; result: ExamResult }) {
   const firstWrong = exam.sections.flatMap(questionsOf).sort((a, b) => a.n - b.n).find((q) => !isRight(q, answers[q.n]))
   const listening = exam.skill === 'listening'
 
+  const from = { to: `/exam/${exam.id}`, title: exam.title }
+  const texts = exam.sections.flatMap((s) => s.paragraphs.map((p) => p.text))
+
   if (!summary) {
     return (
       <Workspace
         exam={exam} section={section} setSection={setSection} answers={answers} checked={() => true} review jump={jump} setJump={setJump}
         onExit={() => navigate('/exams')}
         playAt={listening ? (at) => { audio.current!.currentTime = at; audio.current!.play().catch(() => {}) } : undefined}
-        bar={<button type="button" className="btn primary" onClick={() => setSummary(true)}>Kết quả</button>}
+        bar={<><LookupButton from={from} texts={texts} /><button type="button" className="btn primary" onClick={() => setSummary(true)}>Kết quả</button></>}
         strip={listening && <Player audio={audio} src={exam.sections[section]!.audio} strict={false} start={0} label={exam.sections.length > 1 ? `phần ${section + 1}` : 'phần này'} />}
       />
     )
@@ -71,6 +76,7 @@ export function Review({ exam, result }: { exam: Exam; result: ExamResult }) {
           ))}
         </tbody>
       </table></div>
+      <WordPanel texts={texts} level="B2" from={from} />
     </div>
   )
 }
